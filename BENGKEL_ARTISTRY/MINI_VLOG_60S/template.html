@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Storyboard Mini Vlog</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@600;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --krim:#F2EEE5;--kertas:#FBF9F4;--dakwat:#35362F;--sage:#7F9373;--sageg:#556A4C;--kayu:#A3876A;
+  --lav:#9A86C8;--lav2:#EEE8F8;--lavg:#5B4A93;--pink:#E0567A;
+  --bg:#F2EEE5;--card:#FBF9F4;--txt:#35362F;--mut:#6d6e66;--line:#e2dccf;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#22231f;--card:#2d2e29;--txt:#efece4;--mut:#b5b2a8;--line:#43443d}}
+:root[data-theme="dark"]{--bg:#22231f;--card:#2d2e29;--txt:#efece4;--mut:#b5b2a8;--line:#43443d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:Nunito,system-ui,sans-serif;line-height:1.5}
+.wrap{max-width:1040px;margin:0 auto;padding:28px 16px 60px}
+h1{font-family:Fredoka,sans-serif;font-size:clamp(26px,5vw,38px);margin:0 0 4px;color:var(--lavg)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) h1{color:#c9bcf0}}
+h2{font-family:Fredoka,sans-serif;font-size:22px;margin:36px 0 12px}
+.sub{color:var(--mut);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.box h3{font-family:Fredoka,sans-serif;margin:0 0 6px;font-size:18px}
+.box .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--lav);color:#fff;font-family:Fredoka;margin-right:6px}
+.box p{margin:4px 0;color:var(--mut);font-size:14px}
+.timeline{display:flex;height:34px;border-radius:10px;overflow:hidden;font-size:12px;font-weight:800;color:#fff}
+.timeline div{display:grid;place-items:center;white-space:nowrap;overflow:hidden}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin-top:6px}
+.flag{border-left:5px solid var(--pink);background:var(--card);border-radius:10px;padding:12px 14px;margin:8px 0;font-size:14px}
+.flag b{color:var(--pink)}
+.scene{display:grid;grid-template-columns:250px 1fr;gap:20px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin:14px 0}
+@media (max-width:640px){.scene{grid-template-columns:1fr}.mock{justify-self:center}}
+.hd{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px}
+.time{font-family:Fredoka;font-size:20px}
+.beat{font-size:12px;font-weight:800;padding:3px 10px;border-radius:99px;color:#fff;background:var(--sage)}
+.b-hook .beat{background:var(--pink)}.b-cerita .beat{background:var(--kayu)}.b-fakta .beat{background:var(--lav)}.b-tutup .beat{background:var(--sageg)}
+.grad{position:absolute;inset:0;background:linear-gradient(180deg,rgba(53,40,90,.65) 0%,rgba(53,40,90,.25) 45%,transparent 60%)}
+.no{margin-left:auto;color:var(--mut);font-size:13px}
+dl{margin:0;display:grid;grid-template-columns:130px 1fr;gap:6px 12px;font-size:14.5px}
+@media (max-width:480px){dl{grid-template-columns:1fr}dt{margin-top:6px}}
+dt{font-weight:800;color:var(--mut)}dd{margin:0}
+dd.vo{font-style:italic;background:var(--lav2);color:#3b3160;padding:6px 10px;border-radius:8px}
+
+/* ---- Mock telefon 9:16 (1080x1920 → 250x444) ---- */
+.phone{position:relative;width:250px;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#ccc center/cover no-repeat;box-shadow:0 6px 18px rgba(0,0,0,.18);font-family:Nunito}
+.phone.lav{background:linear-gradient(160deg,#F3EEFB,#E4DAF5 60%,#F7E9F1)}
+.phone.soft{background-size:cover}
+.safe{position:absolute;left:5.6%;right:13%;top:8.3%;bottom:25%;border:1px dashed rgba(255,255,255,.55);border-radius:6px;pointer-events:none}
+.tag{position:absolute;right:13.9%;top:9.5%;background:rgba(251,249,244,.85);color:#556A4C;font-weight:800;font-size:8px;padding:2px 7px;border-radius:99px;z-index:5}
+.dim{position:absolute;inset:0;background:rgba(53,54,47,.35)}
+.hook{position:absolute;left:7%;right:15%;top:15%;font-family:Fredoka;font-weight:700;font-size:22px;line-height:1.15;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.45)}
+.hook .big{font-size:56px;color:#F5E6FF;-webkit-text-stroke:1.5px #5B4A93}
+.strip{position:absolute;inset:0;display:grid;grid-template-rows:repeat(5,1fr);gap:3px}
+.strip img{width:100%;height:100%;object-fit:cover;display:block}
+.cap{position:absolute;left:7%;right:15%;top:38%;background:#FBF9F4;color:#35362F;font-family:Fredoka;font-weight:700;font-size:15px;line-height:1.15;text-align:center;padding:9px 6px;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.chip{position:absolute;left:25%;right:30%;top:55%;background:#9A86C8;color:#fff;font-weight:800;font-size:11px;text-align:center;border-radius:99px;padding:3px}
+.ctr{position:absolute;left:7%;right:15%;top:22%;text-align:center;color:#fff}
+.ctr-k{font-weight:800;letter-spacing:3px;font-size:11px}
+.ctr-n{font-family:Fredoka;font-weight:700;font-size:88px;line-height:1;color:#F5E6FF;text-shadow:0 4px 14px rgba(91,74,147,.7)}
+.ctr-t{display:inline-block;background:#FBF9F4;color:#35362F;font-family:Fredoka;font-weight:700;font-size:15px;padding:5px 12px;border-radius:12px;margin-top:4px}
+.stk{position:absolute;z-index:4}
+.stk-bl{left:8%;bottom:26%;width:38%}
+.stk-br{right:14%;bottom:26%;width:28%}
+.card2{position:absolute;left:7%;right:15%;top:14%;background:#FBF9F4;color:#35362F;border-radius:14px;padding:9px;box-shadow:0 4px 14px rgba(0,0,0,.2);font-size:10.5px}
+.card2 .row{display:flex;gap:6px;align-items:center;margin-bottom:6px}
+.card2 .row b{font-family:Fredoka;background:#9A86C8;color:#fff;border-radius:7px;padding:2px 5px;font-size:10px;min-width:70px;text-align:center}
+.card2 .row i{color:#5B4A93;font-weight:800;font-style:normal}
+.sw{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;margin:4px 0}
+.sw div{aspect-ratio:1;border-radius:5px;display:grid;place-items:end center;font-size:8px;font-weight:800;padding-bottom:2px}
+.chips{display:flex;gap:3px;justify-content:center;margin-top:4px}
+.chips span{background:#EEE8F8;color:#5B4A93;font-weight:800;border-radius:99px;padding:1px 7px;font-size:9.5px}
+.brow svg{width:100%;display:block}
+.abc p{margin:3px 0;font-size:10px}.abc b{display:inline-grid;place-items:center;width:15px;height:15px;border-radius:50%;background:#E0567A;color:#fff;font-size:9px;margin-right:3px}
+.checks{position:absolute;left:7%;right:15%;top:14%}
+.checks p{margin:0 0 6px;background:#FBF9F4;color:#35362F;font-weight:800;font-size:12px;padding:6px 8px;border-radius:10px;box-shadow:0 3px 10px rgba(0,0,0,.2)}
+.pola{position:absolute;background:#fff;padding:5px 5px 16px;border-radius:3px;box-shadow:0 5px 14px rgba(0,0,0,.25)}
+.pola img{display:block;width:100%}
+.p1{left:8%;top:14%;width:62%;transform:rotate(-6deg)}
+.p2{left:22%;top:31%;width:62%;transform:rotate(5deg)}
+.p3{left:14%;top:46%;width:56%;transform:rotate(-2deg)}
+.hand{position:absolute;left:8%;right:14%;top:79%;font-family:Caveat;font-size:21px;line-height:1;color:#5B4A93;text-align:center}
+.q{position:absolute;left:7%;right:15%;top:14%;background:#FBF9F4;color:#35362F;font-family:Fredoka;font-weight:700;font-size:15px;line-height:1.15;text-align:center;border-radius:14px;padding:9px 6px}
+.q span{display:block;margin-top:4px;font-size:12px;color:#5B4A93}
+.cta{position:absolute;left:7%;right:15%;top:34%;background:#FBF9F4;border:2px solid #556A4C;color:#556A4C;font-weight:800;font-size:9.5px;text-align:center;border-radius:10px;padding:4px}
+.pen{position:absolute;left:7%;right:15%;top:41%;color:#fff;font-size:7px;text-align:center;background:rgba(53,54,47,.7);border-radius:99px;padding:2px 4px}
+pre{white-space:pre-wrap;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;font-family:Nunito;font-size:14.5px}
+table{border-collapse:collapse;width:100%;font-size:14px;background:var(--card);border-radius:12px;overflow:hidden}
+td,th{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.sw2{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:4px;border:1px solid rgba(0,0,0,.1)}
+</style>
+</head>
+<body><div class="wrap">
+<h1>🦋 Storyboard: Mini Vlog Bengkel (60 s)</h1>
+<p class="sub">9:16 · 1080×1920 · 30 fps · TikTok &amp; Reels · Personal branding · Sticker set: Satin · DRAF untuk semakan Momyizz</p>
+
+<h2>3 pelajaran (dipilih dari gambar bengkel)</h2>
+<div class="grid">
+ <div class="box"><h3><span class="n">1</span>Kenal undertone</h3><p>Overtone = warna permukaan kulit, boleh berubah (matahari, penjagaan kulit, solekan). Undertone = rona dasar yang kekal: warm, cool atau neutral.</p><p><i>Sumber: slaid bengkel, gambar 25, 23, 26, 30.</i></p></div>
+ <div class="box"><h3><span class="n">2</span>Kening 3 titik</h3><p>A Permulaan: lembut &amp; semula jadi. B Puncak: titik tertinggi, ikut bentuk asal. C Hujung: runcing untuk hasil kemas.</p><p><i>Sumber: slaid “Bentuk Kening”, gambar 72.</i></p></div>
+ <div class="box"><h3><span class="n">3</span>Layan pelanggan tanpa tekanan</h3><p>Tanya &amp; dengar sebelum cadang. Beri ruang pelanggan buat pilihan tanpa tekanan. Jangan janji hasil.</p><p><i>Sumber: slaid Janji Khidmat, Langkah 5–7, Batasan Profesional (gambar 95–98).</i></p></div>
+</div>
+<p class="sub" style="margin-top:10px">Kenapa 3 ni: satu ilmu warna (Hari 1), satu teknik solekan (Hari 2), satu nilai khidmat. Ilmu, kemahiran, nilai. Sesuai untuk bina “percaya” dalam personal branding.</p>
+
+<h2>Garis masa</h2>
+<div class="timeline">
+ <div style="flex:3;background:#E0567A">Hook</div>
+ <div style="flex:6;background:#A3876A">Cerita</div>
+ <div style="flex:13;background:#9A86C8">Pelajaran 1</div>
+ <div style="flex:14;background:#8673B8">Pelajaran 2</div>
+ <div style="flex:14;background:#7462A8">Pelajaran 3</div>
+ <div style="flex:5;background:#7F9373">Raikan</div>
+ <div style="flex:5;background:#556A4C">CTA</div>
+</div>
+<div class="legend"><span>0 s</span><span>3</span><span>9</span><span>22</span><span>36</span><span>50</span><span>55</span><span>60 s</span></div>
+
+<h2>Babak demi babak</h2>
+<p class="sub">Garis putus-putus putih dalam mock = safe zone (x 60–940, y 160–1440). Tag @empayarbiz_momyizz di kanan atas sepanjang video.</p>
+{{CARDS}}
+
+<h2>Skrip voiceover penuh (±125 patah perkataan, ±55 s)</h2>
+<pre>[0–3 s]   Dua hari dalam bengkel ni… tiga benda ni paling melekat.
+[3–9 s]   Bengkel transformasi perniagaan kecantikan. Pagi sampai petang, penuh ilmu, penuh semangat.
+[9–22 s]  Satu: kenal undertone.
+          Overtone tu warna di permukaan kulit, boleh berubah sebab matahari, penjagaan kulit atau solekan.
+          Undertone pula rona dasar yang kekal: warm, cool atau neutral.
+          Sebab tu warna yang sama boleh nampak lain pada orang lain.
+[22–36 s] Dua: kening ada tiga titik.
+          Permulaan, kekal lembut dan semula jadi. Puncak, ikut lengkung asal. Hujung, runcingkan supaya kemas.
+[36–50 s] Tiga, dan yang ni paling Momyizz pegang.
+          Tanya dan dengar dulu sebelum cadang apa-apa. Beri ruang pelanggan buat keputusan, tanpa tekanan.
+          Dan jangan sekali-kali janji hasil.
+[50–55 s] Penat? Ya. Berbaloi? Sangat.
+[55–60 s] Korang nak Momyizz kongsi yang mana dulu? Komen satu, dua atau tiga!</pre>
+<div class="box"><h3>Tips rakam voiceover</h3>
+<p>• Rakam dalam bilik kecil (bilik tidur/almari baju kurang gema). Telefon 15–20 cm dari mulut, sedikit ke tepi.</p>
+<p>• Senyum masa bercakap: suara jadi lebih mesra. Nada santai macam cerita pada kawan.</p>
+<p>• Rakam ikut blok masa di atas, satu blok satu fail. Jeda 2 saat antara blok. Salah sebut? Ulang ayat itu sahaja.</p>
+<p>• Hantar fail audio (m4a/mp3) di sini. Momyizz tak nak bersuara? Video tetap jalan dengan teks + muzik sahaja.</p></div>
+
+<h2>Gaya visual</h2>
+<table>
+<tr><th>Elemen</th><th>Pilihan (CADANGAN)</th></tr>
+<tr><td>Warna</td><td><span class="sw2" style="background:#F2EEE5"></span>Krim <span class="sw2" style="background:#FBF9F4"></span>Kertas <span class="sw2" style="background:#35362F"></span>Dakwat <span class="sw2" style="background:#9A86C8"></span>Lavender <span class="sw2" style="background:#EEE8F8"></span>Lavender lembut <span class="sw2" style="background:#E0567A"></span>Pink aksen <span class="sw2" style="background:#556A4C"></span>Sage gelap (tag &amp; CTA)<br><small>Asas MUJI kekal; lavender dari tema rama-rama bengkel (dibenarkan bawah “kelonggaran warna”).</small></td></tr>
+<tr><td>Font</td><td>Fredoka (hook, nombor, tajuk) · Nunito ExtraBold (sari kata, kad) · Caveat (satu nota tangan, babak 9)</td></tr>
+<tr><td>Motif</td><td>Rama-rama kecil 🦋 sebagai peralihan, kad polaroid, tanda ✓ dilukis</td></tr>
+<tr><td>Muzik</td><td>Pustaka CapCut / TikTok Commercial Music Library. Kata kunci: <b>“cute vlog”, “lofi pop happy”, “day in my life upbeat”</b>, 100–115 BPM. Muzik 18–24 dB lebih rendah daripada suara.</td></tr>
+<tr><td>Sari kata</td><td>Nunito 800, kotak Kertas, ikut voiceover, maksimum 2 baris</td></tr>
+</table>
+
+<h2>Caption (siap salin)</h2>
+<pre>2 hari belajar. 3 benda ni paling melekat 🦋
+
+1️⃣ Kenal undertone: warna permukaan kulit boleh berubah, rona dasar kekal (warm, cool atau neutral)
+2️⃣ Kening ada 3 titik: permulaan, puncak, hujung
+3️⃣ Tanya & dengar dulu. Beri ruang. Tiada tekanan, tiada janji hasil.
+
+Penat? Ya. Berbaloi? Sangat. 💜
+Korang nak Momyizz kongsi yang mana dulu? Komen 1, 2 atau 3 👇
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+Nak dapatkan produk? Klik LINK di Bio
+
+#MomyizzBelajar #MiniVlog #Undertone #AnalisisWarna #TipsKening #BengkelKecantikan #UsahawanWanita #BelajarTakPernahHabis</pre>
+
+<h2>Perlu keputusan Momyizz</h2>
+<div class="flag"><b>Muka kawan:</b> storyboard ini sengaja guna gambar Momyizz seorang (dan latar dewan sahaja). Kalau kawan-kawan dah setuju, Momyizz boleh tambah babak “kawan baru” (gambar 48, 83, 81) dalam babak 2.</div>
+<div class="flag"><b>Sijil (gambar 42):</b> nama atas sijil dikaburkan. Beritahu kalau mahu nama itu kelihatan.</div>
+<div class="flag"><b>CTA produk:</b> peraturan repo wajibkan “Nak dapatkan produk? Klik LINK di Bio” di setiap video, jadi ia diletak kecil di babak akhir. Soalan “Komen 1, 2 atau 3” kekal sebagai CTA utama kerana video ini personal branding.</div>
+<div class="flag"><b>Nama jenama:</b> tiada nama jenama dalam teks skrin, voiceover, caption atau hashtag. Logo yang memang ada dalam gambar sendiri (slaid, photobooth, apron) dibiarkan.</div>
+<div class="flag"><b>Warna:</b> lavender + krim dipilih ikut tema bengkel. Mahu MUJI penuh (sage + krim)? Beritahu, mudah ditukar.</div>
+</div></body></html>
