@@ -2,10 +2,13 @@
 import base64, io, json, os
 from PIL import Image
 D = os.path.dirname(os.path.abspath(__file__))
-imgs = []
-for i in range(1, 8):
-    im = Image.open(f"{D}/slaid/kening_{i}.png").convert("RGB"); im.thumbnail((720, 900))
-    b = io.BytesIO(); im.save(b, "JPEG", quality=82); imgs.append("data:image/jpeg;base64," + base64.b64encode(b.getvalue()).decode())
+def load(fmt, box):
+    out = []
+    for i in range(1, 8):
+        im = Image.open(f"{D}/slaid_{fmt}/kening_{fmt}_{i}.png").convert("RGB"); im.thumbnail(box)
+        b = io.BytesIO(); im.save(b, "JPEG", quality=80); out.append("data:image/jpeg;base64," + base64.b64encode(b.getvalue()).decode())
+    return out
+imgs = {"ig": load("ig", (640, 800)), "tiktok": load("tiktok", (450, 800))}
 CAPS = [
  {"p": "Instagram", "max": 2200, "t": """Kening cantik cuma perlu 3 titik ✍️
 
@@ -67,10 +70,14 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 Nak dapatkan produk? Klik LINK di Bio
 
 #Momyizz #TipsKening"""},
+ {"p": "TikTok", "max": 4000, "t": """Kening cantik cuma perlu 3 titik ✍️ A permulaan, B puncak, C hujung + warna pensel ikut ton kulit. Save untuk solek esok pagi! Titik mana paling susah untuk korang: A, B atau C? 👇
+Perkongsian ilmu umum. Bukan nasihat perubatan. Nak dapatkan produk? Klik LINK di Bio
+#Momyizz #TipsKening #TipsSolekan #Undertone #fyp"""},
  {"p": "Komen pin", "max": 500, "t": """Komen "TON" kalau nak Momyizz kongsi cara mudah semak ton kulit sendiri (sejuk, hangat atau neutral) 💜"""},
 ]
 LIST = {"Sebelum post": ["Semak ejaan setiap slaid", "Tag @empayarbiz_momyizz ada di setiap slaid", "Simpan 7 PNG ikut susunan (kening_1 → kening_7)"],
-        "Instagram": ["Post sebagai carousel 4:5, jangan crop", "Tampal caption IG", "Tambah alt text + lokasi", "Lagu (pilihan) & share ke Story"],
+        "Instagram": ["Guna set IG (4:5), post sebagai carousel, jangan crop", "Tampal caption IG", "Tambah alt text + lokasi", "Lagu (pilihan) & share ke Story"],
+        "TikTok": ["Guna set TikTok (9:16), pilih Photo / carousel", "Tampal caption TikTok, tambah lagu", "Semak teks tak ditutup butang TikTok"],
         "Threads / Facebook": ["Threads: upload slaid + caption Threads, topik TipsSolekan", "Facebook: upload album + caption FB"],
         "Lepas post": ["Pin komen", "Balas komen dalam 1 jam pertama", "Semak save & share selepas 24 jam"]}
 html = open(f"{D}/preview_template.html").read()

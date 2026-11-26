@@ -17,6 +17,18 @@ h2{font-family:Fredoka,sans-serif;font-size:21px;margin:30px 0 10px}
 .sub{color:var(--mut);margin:0 0 16px;font-size:14.5px}
 .strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
 .strip figure{margin:0;flex:0 0 min(78%,320px);scroll-snap-align:start}
+.strip.tt figure{flex-basis:min(60%,240px)}
+.strip.tt img{aspect-ratio:9/16}
+.tabs{display:flex;gap:8px;margin:18px 0 10px}
+.tab{font:800 14px Nunito,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--txt);border-radius:99px;padding:8px 16px;cursor:pointer}
+.tab.on{background:var(--lavg);color:#fff;border-color:var(--lavg)}
+.pbtns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pbtn{font:800 17px Nunito,sans-serif;border:2px solid var(--line);background:var(--card);color:var(--txt);border-radius:16px;padding:14px 10px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+.pbtn .ic{font-size:26px;line-height:1}
+.pbtn small{font-size:12.5px;color:var(--mut);font-weight:800}
+.pbtn.on{background:var(--ok);border-color:var(--ok);color:#fff}
+.pbtn.on small{color:#e6f0e3}
+.note{font-size:13px;color:var(--mut);margin-top:8px}
 .strip img{width:100%;aspect-ratio:4/5;border-radius:14px;display:block;box-shadow:0 6px 18px rgba(0,0,0,.12)}
 .strip figcaption{font-size:12.5px;color:var(--mut);text-align:center;margin-top:4px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:12px 0}
@@ -39,7 +51,18 @@ label.it.on span{text-decoration:line-through;color:var(--mut)}
 </head>
 <body><div class="wrap">
 <h1>Carousel: Kening Cantik 3 Titik</h1>
-<p class="sub">7 slaid · 1080×1350 (4:5) · tips solekan dari bengkel · leret ke kanan untuk tengok semua slaid</p>
+<p class="sub">7 slaid · tips solekan dari bengkel · leret ke kanan untuk tengok semua slaid</p>
+
+<div class="card post">
+ <div class="pf" style="margin-bottom:8px">Status posting</div>
+ <div class="pbtns">
+  <button class="pbtn" data-k="ig"><span class="ic">○</span> Instagram<small>Belum post</small></button>
+  <button class="pbtn" data-k="tiktok"><span class="ic">○</span> TikTok<small>Belum post</small></button>
+ </div>
+ <div class="note">Tekan bila dah post. Status disimpan dalam pelayar ini sahaja.</div>
+</div>
+
+<div class="tabs"><button class="tab on" data-f="ig">Instagram · 4:5</button><button class="tab" data-f="tiktok">TikTok · 9:16</button></div>
 <div class="strip" id="strip"></div>
 
 <h2>Caption</h2>
@@ -53,7 +76,18 @@ label.it.on span{text-decoration:line-through;color:var(--mut)}
 </div>
 <script>
 const IMGS=__IMGS__, CAPS=__CAPS__, LIST=__LIST__;
-document.getElementById('strip').innerHTML=IMGS.map((s,i)=>`<figure><img src="${s}" alt="Slaid ${i+1}"><figcaption>Slaid ${i+1}</figcaption></figure>`).join('');
+function show(f){const st=document.getElementById('strip');st.className='strip'+(f==='tiktok'?' tt':'');
+ st.innerHTML=IMGS[f].map((s,i)=>`<figure><img src="${s}" alt="Slaid ${i+1}"><figcaption>Slaid ${i+1}</figcaption></figure>`).join('');
+ document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.dataset.f===f));}
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>show(t.dataset.f));show('ig');
+// status posting
+const PK='carousel-kening-posted';let posted={};try{posted=JSON.parse(localStorage.getItem(PK)||'{}')}catch(e){}
+function drawPosted(){document.querySelectorAll('.pbtn').forEach(b=>{const v=posted[b.dataset.k];b.classList.toggle('on',!!v);
+ b.querySelector('.ic').textContent=v?'✓':'○';b.querySelector('small').textContent=v?('Dah post · '+v):'Belum post';});}
+document.querySelectorAll('.pbtn').forEach(b=>b.onclick=()=>{const k=b.dataset.k;
+ if(posted[k])delete posted[k];else posted[k]=new Date().toLocaleDateString('ms-MY',{day:'numeric',month:'short'})+' '+new Date().toLocaleTimeString('ms-MY',{hour:'2-digit',minute:'2-digit'});
+ try{localStorage.setItem(PK,JSON.stringify(posted))}catch(e){}drawPosted();});
+drawPosted();
 function copyText(t,btn){
  const done=()=>{btn.textContent="Disalin ✓";btn.classList.add('done');setTimeout(()=>{btn.textContent="Salin";btn.classList.remove('done')},1800)};
  const fb=()=>{const ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){btn.textContent="Salin manual"}ta.remove()};
