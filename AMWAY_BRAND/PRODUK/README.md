@@ -33,6 +33,8 @@ Simpan gambar produk **asli** di sini untuk digunakan dalam video biasa dan vide
 | `bodykey-nutritious-meal-shake-banana.png` | ⭐ BodyKey Nutritious Meal Shake PERISA PISANG (baharu), kotak | amway.my (`Product_588Wx588H_NUT_128188M_1_NEW_IMG.jpg`); latar putih & label "NEW" dibuang | 18 Nov 2026 |
 | `bodykey-banana-gaya-studio.jpg` | Shake pisang: kotak, gelas & pisang (gambar gaya rasmi, latar kuning) | amway.my (`pdpcontent/MYBN/assets/img/128188_PDP_img1.jpg`) | 18 Nov 2026 |
 | `bodykey-banana-gaya-beg.jpg` | Paket shake pisang dikeluarkan dari beg tangan + shaker (gambar gaya rasmi) | amway.my (`pdpcontent/MYBN/assets/img/128188_PDP_img2.jpg`) | 18 Nov 2026 |
+| `artistry-go-vibrant-brow-taupe.jpg` | ARTISTRY GO VIBRANT Waterproof Brow Pencil + Tinted Gel, warna **Taupe** (perang lebih cerah), pensel + gel + calitan warna, latar putih | amway.my (`pdpcontent/MYBN/assets/img/126746_PDP_img8.jpg`, 406×406) | 26 Nov 2026 |
+| `artistry-go-vibrant-brow-brown.jpg` | ARTISTRY GO VIBRANT Waterproof Brow Pencil + Tinted Gel, warna **Brown** (perang lebih dalam), pensel + gel + calitan warna, latar putih | amway.my (`pdpcontent/MYBN/assets/img/126746_PDP_img9.jpg`, 406×406) | 26 Nov 2026 |
 
 **Nota Bio C Plus:** buah ceri acerola dalam gambar asal bertindih dengan botol, jadi botol tidak dipisahkan supaya label tidak terpotong.
 

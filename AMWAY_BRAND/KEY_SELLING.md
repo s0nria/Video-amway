@@ -248,3 +248,23 @@ Sumber: https://www.amway.my/Brands/Nutrilite/Nutrilite-Cranberry-Fruit-Drink-Ba
 
 ## NUTRILITE MIXED FIBER POWDER (4.5g x 30 paket, #102736)
 Halaman produk tiada maklumat ramuan / dakwaan semasa semakan 20 Nov 2026. ❌ PERLU SEMAK label sebelum digunakan. Untuk serat prebiotik, guna **Mixed FOS with Grape Ferment** (di atas).
+
+---
+
+## ARTISTRY GO VIBRANT Waterproof Brow Pencil + Tinted Gel (Taupe 126746D · Brown 126747D)
+Sumber: https://www.amway.my/pdpcontent/MYBN/126746_en.html · halaman produk https://www.amway.my/p/126746D dan https://www.amway.my/p/126747D (semak 26 Nov 2026).
+Gambar: `PRODUK/artistry-go-vibrant-brow-taupe.jpg` · `PRODUK/artistry-go-vibrant-brow-brown.jpg`
+
+**Pilihan warna ikut ton kulit (slaid bengkel solekan, Nov 2026):** ton sejuk (tona merah jambu / kemerahan) → Taupe, perang lebih cerah untuk kening lebih lembut · ton hangat (tona keemasan / kekuningan) → Brown, perang lebih dalam untuk kening lebih jelas · ton neutral → cuba salah satu.
+
+| | Key selling (BM) | Petikan rasmi |
+|---|---|---|
+| ✅ | 2 dalam 1: pensel kening + gel berwarna | "2-in-1 GO VIBRANT Waterproof Brow Pencil + Tinted Gel" |
+| ✅ | Kalis air, tak comot, tak berpindah | "Waterproof, Smudge-proof, Transfer-proof" |
+| ✅ | Hujung pensel segi tiga: isi atau tegaskan kening | "ingenious triangle tip … designed with multiple angles to fill or define brows" |
+| ✅ | Gel cepat kering, set kening tanpa kaku (92% pengguna setuju, ujian pengguna 1 minggu) | "92% said the tinted gel sets brows in place without making them stiff" · "*After 1 week, in a consumer test" |
+| ✅ | Warna boleh dibina (94% pengguna setuju, ujian pengguna 1 minggu) | "94% said the pencil provides buildable colour" |
+| ✅ | Formula vegan, ARTISTRY Clean, tanpa pewangi | "This vegan formula meets the ARTISTRY Clean standards … It is also fragrance-free" |
+| ✅ | Cara guna: pensel dulu (isi, warna, tegaskan), kemudian gel (sapu ke arah hidung, kemudian ke atas & luar ikut arah bulu) | "HOW TO USE" |
+| ❌ | Jangan guna: "Carbon Black dan Talc berbahaya" | Ayat menakutkan, elak walaupun ada di laman |
+| ❌ | Jangan guna: dakwaan "menyuburkan / menumbuhkan bulu kening" | Laman hanya kata bahan "condition and nourish the delicate skin around your eyes"; jangan besarkan |

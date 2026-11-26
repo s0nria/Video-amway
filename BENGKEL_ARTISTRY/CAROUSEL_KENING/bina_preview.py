@@ -20,6 +20,8 @@ Selalu rasa kening kiri kanan tak sama, atau depan kening nampak macam "dilukis"
 • Ton hangat (keemasan / kekuningan) → perang lebih dalam
 • Ton neutral → boleh cuba salah satu
 
+Yang Momyizz pakai sekarang: pensel 2 dalam 1 (pensel + gel berwarna), kalis air, tak comot, tak berpindah 💜
+
 💡 Tip: Bentuk → Isi → Tetapkan. Lukis halus, jangan tekan kuat di depan.
 
 Save post ni untuk solek esok pagi 📌 Tag kawan yang selalu "kening tak sama" 😆
@@ -54,6 +56,8 @@ Warna pensel kening pula ikut ton kulit:
 • Ton sejuk (tona merah jambu / kemerahan): perang lebih cerah, gaya lembut
 • Ton hangat (tona keemasan / kekuningan): perang lebih dalam, lebih jelas
 • Ton neutral: boleh cuba salah satu
+
+Momyizz suka pensel 2 dalam 1 (pensel + gel berwarna): kalis air, tak comot dan tak berpindah, jadi kening kekal kemas sepanjang hari.
 
 Urutannya senang: Bentuk → Isi → Tetapkan.
 
