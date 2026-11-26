@@ -45,7 +45,7 @@ TikTok: 26% penonton umur 45+. Tambah sudut ibu bapa / warga emas dan pramenopau
 ## Add-on ikut platform
 
 ### 1. Semua platform (buat dulu)
-- [ ] Masa post baharu ikut platform (jadual di bawah)
+- [ ] Masa post baharu ikut platform (jadual di atas)
 - [ ] Setiap post ada pintu: soalan A/B atau kata kunci komen → DM
 - [ ] Bio sama di semua platform: siapa Momyizz + apa yang dikongsi + link WhatsApp
 - [ ] Siri bernombor (contoh "Sarapan 5 Minit Ibu, Part 2/5") untuk sebab follow
@@ -58,7 +58,7 @@ TikTok: 26% penonton umur 45+. Tambah sudut ibu bapa / warga emas dan pramenopau
 - [ ] Semak tab Video: average watch time, % tonton penuh, traffic source (aktiviti satu hari sahaja disemak: semak beberapa hari lagi)
 
 ### 3. Threads
-- [ ] Pintu DM dengan kata kunci pada teks 16:00 / 18:30
+- [ ] Pintu DM dengan kata kunci pada teks 15:00 / 17:30
 - [ ] Post pin "Kenalkan Momyizz"
 - [ ] Balas semua komen dalam 1 jam pertama, dengan soalan
 - [ ] 1–2 post seminggu untuk penonton Business & AI (cara ibu guna AI susun konten, kenapa bina bisnes dari rumah; tiada dakwaan pendapatan)
