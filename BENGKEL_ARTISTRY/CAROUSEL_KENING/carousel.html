@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ms"><head><meta charset="utf-8">
+<title>Carousel Kening</title>
+<link rel="stylesheet" href="../../VIDEO_3D/fonts_local.css">
+<style>
+/* IG carousel 4:5 · 1080x1350 · margin selamat 80 px */
+:root{--kertas:#FBF9F4;--dakwat:#35362F;--sageg:#556A4C;--lav:#9A86C8;--lav2:#EEE8F8;--lavg:#5B4A93;--pink:#E0567A;--brow:#6B4F3A}
+*{box-sizing:border-box;margin:0}
+body{background:#ccc;font-family:Nunito,sans-serif;color:var(--dakwat)}
+.s{position:relative;width:1080px;height:1350px;overflow:hidden;background:linear-gradient(160deg,#F5F0FC 0%,#E8DEF7 55%,#F8ECF3 100%);margin-bottom:20px}
+.wm{position:absolute;right:60px;top:52px;background:rgba(251,249,244,.9);color:var(--sageg);font-weight:800;font-size:28px;padding:6px 18px;border-radius:99px;z-index:9}
+.no{position:absolute;left:80px;top:52px;font-family:Fredoka;font-weight:700;font-size:30px;color:var(--lavg);background:rgba(251,249,244,.9);padding:4px 16px;border-radius:99px}
+.swipe{position:absolute;right:80px;bottom:56px;font-weight:800;font-size:30px;color:var(--lavg)}
+.bf{position:absolute;width:110px}
+h1{font-family:Fredoka;font-weight:700;line-height:1.05}
+.card{background:var(--kertas);border-radius:44px;box-shadow:0 14px 40px rgba(70,50,130,.18)}
+.big{font-family:Fredoka;font-weight:700;color:var(--lavg)}
+.pt{display:inline-grid;place-items:center;width:96px;height:96px;border-radius:50%;background:var(--pink);color:#fff;font-family:Fredoka;font-weight:700;font-size:58px}
+.lead{font-size:44px;font-weight:800;line-height:1.3}
+.mut{color:#6d6e66}
+.pill{display:inline-block;background:var(--lav);color:#fff;font-weight:800;border-radius:99px;padding:8px 26px;font-size:32px}
+.foot{position:absolute;left:80px;right:80px;bottom:50px;font-size:24px;color:#6d6e66;font-weight:800}
+</style></head><body>
+
+<svg width="0" height="0" style="position:absolute"><defs>
+ <symbol id="bfly" viewBox="0 0 90 80"><path d="M45 40 C30 5 2 8 6 30 C9 46 30 46 45 40 Z" fill="#B9A6E6"/><path d="M45 40 C60 5 88 8 84 30 C81 46 60 46 45 40 Z" fill="#E7A6C8"/><path d="M45 42 C34 52 20 70 34 72 C42 73 44 58 45 42 Z" fill="#9A86C8"/><path d="M45 42 C56 52 70 70 56 72 C48 73 46 58 45 42 Z" fill="#E0567A" opacity=".8"/><rect x="43" y="28" width="4" height="34" rx="2" fill="#5B4A93"/></symbol>
+ <!-- ilustrasi mata + kening -->
+ <symbol id="eye" viewBox="0 0 800 420">
+  <path d="M170 300 Q400 150 640 300 Q400 420 170 300 Z" fill="#fff" stroke="#3b2f2a" stroke-width="10"/>
+  <circle cx="405" cy="292" r="68" fill="#6B4F3A"/><circle cx="405" cy="292" r="32" fill="#2a1f1a"/><circle cx="428" cy="270" r="14" fill="#fff"/>
+  <path d="M170 300 Q400 150 640 300" fill="none" stroke="#2a1f1a" stroke-width="16" stroke-linecap="round"/>
+ </symbol>
+</defs></svg>
+
+<!-- 1 COVER -->
+<section class="s" id="s1">
+ <img src="../MINI_VLOG_60S/render/aset/g44.jpg" style="position:absolute;left:0;top:-60px;width:1080px;height:1080px;object-fit:cover;object-position:50% 40%">
+ <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(45,32,85,0) 0%,rgba(45,32,85,0) 42%,rgba(60,42,110,.92) 66%,#4A3A7E 100%)"></div>
+ <div class="wm">@empayarbiz_momyizz</div>
+ <div style="position:absolute;left:80px;top:52px;background:rgba(251,249,244,.9);color:#5B4A93;font-weight:800;font-size:28px;padding:6px 18px;border-radius:99px">Nota bengkel solekan ✍️</div>
+ <h1 style="position:absolute;left:80px;right:80px;top:770px;color:#fff;font-size:92px;text-shadow:0 4px 18px rgba(20,10,50,.45)">Kening cantik<br>cuma perlu <span style="font-size:150px;color:#F5E6FF;-webkit-text-stroke:4px #E0567A;display:block;line-height:1">3 titik</span></h1>
+ <div style="position:absolute;left:80px;top:1190px" class="pill">+ warna pensel ikut ton kulit</div>
+ <div class="swipe" style="color:#fff">Swipe →</div>
+ <svg class="bf" style="right:110px;top:690px;transform:rotate(14deg)"><use href="#bfly"/></svg>
+</section>
+
+<!-- 2 MASALAH -->
+<section class="s" id="s2">
+ <div class="wm">@empayarbiz_momyizz</div><div class="no">2/7</div><div class="swipe">Swipe →</div>
+ <h1 style="position:absolute;left:80px;right:80px;top:190px;font-size:76px">Pernah rasa macam ni? 🙈</h1>
+ <div style="position:absolute;left:80px;right:80px;top:380px;display:grid;gap:30px">
+  <div class="card" style="padding:34px 40px" ><div class="lead">😩 Kening kiri kanan tak sama</div></div>
+  <div class="card" style="padding:34px 40px"><div class="lead">😬 Depan kening nampak tebal, macam "dilukis"</div></div>
+  <div class="card" style="padding:34px 40px"><div class="lead">🤔 Warna pensel nampak terlalu gelap pada muka</div></div>
+ </div>
+ <div class="big" style="position:absolute;left:80px;right:80px;top:1060px;font-size:56px;text-align:center">Jom betulkan ikut 3 titik ni 👉</div>
+ <svg class="bf" style="left:70px;top:1180px;transform:rotate(-12deg)"><use href="#bfly"/></svg>
+</section>
+
+<!-- 3,4,5 TITIK -->
+<template id="tpl-pt">
+<section class="s">
+ <div class="wm">@empayarbiz_momyizz</div><div class="no"></div><div class="swipe">Swipe →</div>
+ <div class="card" style="position:absolute;left:80px;right:80px;top:150px;height:560px;padding:20px">
+  <svg viewBox="0 0 800 420" style="width:100%;height:100%">
+   <use href="#eye"/>
+   <path d="M150 170 Q420 20 610 70 T760 150" fill="none" stroke="#6B4F3A" stroke-width="44" stroke-linecap="round" opacity=".9"/>
+   <g class="guides"></g>
+  </svg>
+ </div>
+ <div style="position:absolute;left:80px;right:80px;top:770px;display:flex;gap:30px;align-items:center"><span class="pt"></span><h1 class="ttl" style="font-size:88px"></h1></div>
+ <div class="lead desc" style="position:absolute;left:80px;right:80px;top:910px"></div>
+ <div class="card tip" style="position:absolute;left:80px;right:80px;top:1080px;padding:26px 34px;font-size:36px;font-weight:800;background:#EEE8F8;color:#5B4A93"></div>
+</section>
+</template>
+
+<!-- 6 WARNA -->
+<section class="s" id="s6">
+ <div class="wm">@empayarbiz_momyizz</div><div class="no">6/7</div><div class="swipe">Swipe →</div>
+ <h1 style="position:absolute;left:80px;right:80px;top:160px;font-size:80px">Warna pensel kening<br><span style="color:#5B4A93">ikut ton kulit</span></h1>
+ <div style="position:absolute;left:80px;right:80px;top:400px;display:grid;gap:26px">
+  <div class="card" style="padding:30px 36px;display:flex;gap:28px;align-items:center">
+   <div style="flex:0 0 120px;height:120px;border-radius:30px;background:linear-gradient(135deg,#F3D3DE,#E8B9C8)"></div>
+   <div><div style="font-family:Fredoka;font-weight:700;font-size:48px">Ton sejuk</div><div class="lead mut" style="font-size:34px">tona merah jambu / kemerahan</div><div class="lead" style="font-size:38px">→ <span style="display:inline-block;width:34px;height:34px;border-radius:50%;background:#8A766B;vertical-align:-4px"></span> perang <b>lebih cerah</b>, gaya lembut</div></div></div>
+  <div class="card" style="padding:30px 36px;display:flex;gap:28px;align-items:center">
+   <div style="flex:0 0 120px;height:120px;border-radius:30px;background:linear-gradient(135deg,#F1D9C6,#E5C3A8)"></div>
+   <div><div style="font-family:Fredoka;font-weight:700;font-size:48px">Ton neutral</div><div class="lead mut" style="font-size:34px">gabungan tona sejuk &amp; hangat</div><div class="lead" style="font-size:38px">→ boleh cuba <b>salah satu</b></div></div></div>
+  <div class="card" style="padding:30px 36px;display:flex;gap:28px;align-items:center">
+   <div style="flex:0 0 120px;height:120px;border-radius:30px;background:linear-gradient(135deg,#F2D29E,#DDB079)"></div>
+   <div><div style="font-family:Fredoka;font-weight:700;font-size:48px">Ton hangat</div><div class="lead mut" style="font-size:34px">tona keemasan / kekuningan</div><div class="lead" style="font-size:38px">→ <span style="display:inline-block;width:34px;height:34px;border-radius:50%;background:#4E3426;vertical-align:-4px"></span> perang <b>lebih dalam</b>, lebih jelas</div></div></div>
+ </div>
+ <div class="foot" style="font-size:30px;bottom:110px">Tak pasti ton kulit sendiri? Komen "TON", Momyizz kongsi cara semak 💜</div>
+</section>
+
+<!-- 7 RUMUSAN + CTA -->
+<section class="s" id="s7">
+ <div class="wm">@empayarbiz_momyizz</div><div class="no">7/7</div>
+ <h1 style="position:absolute;left:80px;right:80px;top:160px;font-size:84px">Ringkasnya ✨</h1>
+ <div style="position:absolute;left:80px;right:80px;top:300px;display:flex;gap:20px;justify-content:space-between">
+  <div class="card" style="flex:1;padding:28px 10px;text-align:center"><div class="big" style="font-size:52px">Bentuk</div><div class="lead mut" style="font-size:30px">ikut A · B · C</div></div>
+  <div class="big" style="align-self:center;font-size:60px">→</div>
+  <div class="card" style="flex:1;padding:28px 10px;text-align:center"><div class="big" style="font-size:52px">Isi</div><div class="lead mut" style="font-size:30px">lukis halus</div></div>
+  <div class="big" style="align-self:center;font-size:60px">→</div>
+  <div class="card" style="flex:1;padding:28px 10px;text-align:center"><div class="big" style="font-size:52px">Tetapkan</div><div class="lead mut" style="font-size:30px">supaya kemas</div></div>
+ </div>
+ <img src="../MINI_VLOG_60S/render/aset/g57.jpg" style="position:absolute;left:80px;top:540px;width:520px;height:520px;object-fit:cover;border-radius:36px;border:14px solid #fff;box-shadow:0 14px 40px rgba(70,50,130,.25);transform:rotate(-3deg)">
+ <div style="position:absolute;left:640px;right:80px;top:580px" class="lead">Save post ni untuk solek esok pagi 📌<br><br>Tag kawan yang selalu "kening tak sama" 😆</div>
+ <div class="card" style="position:absolute;left:80px;right:80px;top:1120px;padding:20px 30px;text-align:center;border:5px solid #556A4C;color:#556A4C;font-weight:800;font-size:36px">Nak dapatkan produk? Klik LINK di Bio</div>
+ <div style="position:absolute;left:80px;right:80px;top:1238px;text-align:center;font-size:24px;font-weight:800;color:#6d6e66">Perkongsian ilmu umum. Bukan nasihat perubatan.</div>
+ <svg class="bf" style="right:90px;top:960px;transform:rotate(10deg)"><use href="#bfly"/></svg>
+</section>
+
+<script>
+// slaid titik A, B, C (3,4,5) dari templat
+const PTS=[
+ {n:'3/7',L:'A',t:'Permulaan',d:'Titik mula kening. Kekalkan bahagian depan <b>lembut dan semula jadi</b>.',tip:'💡 Jangan tekan kuat di depan: lukis halus, ikut arah bulu kening.',
+  g:'<line x1="170" y1="160" x2="170" y2="400" stroke="#9A86C8" stroke-width="7" stroke-dasharray="14 12"/><circle cx="170" cy="162" r="34" fill="#E0567A"/><text x="170" y="176" font-family="Fredoka" font-weight="700" font-size="40" fill="#fff" text-anchor="middle">A</text>'},
+ {n:'4/7',L:'B',t:'Puncak',d:'Titik <b>tertinggi</b> lengkungan. Ikut bentuk kening <b>semula jadi</b> korang.',tip:'💡 Puncak tak perlu tajam. Lengkung lembut nampak lebih segar.',
+  g:'<line x1="590" y1="66" x2="590" y2="400" stroke="#9A86C8" stroke-width="7" stroke-dasharray="14 12"/><circle cx="590" cy="66" r="34" fill="#E0567A"/><text x="590" y="80" font-family="Fredoka" font-weight="700" font-size="40" fill="#fff" text-anchor="middle">B</text>'},
+ {n:'5/7',L:'C',t:'Hujung',d:'Bahagian hujung kening. Bentukkan secara <b>menirus</b> untuk hasil kemas.',tip:'💡 Hujung jangan jatuh lebih rendah dari permulaan, nanti nampak sedih.',
+  g:'<line x1="430" y1="400" x2="755" y2="150" stroke="#9A86C8" stroke-width="7" stroke-dasharray="14 12"/><circle cx="755" cy="150" r="34" fill="#E0567A"/><text x="755" y="164" font-family="Fredoka" font-weight="700" font-size="40" fill="#fff" text-anchor="middle">C</text>'}
+];
+const tpl=document.getElementById('tpl-pt'), s6=document.getElementById('s6');
+PTS.forEach((p,i)=>{const n=tpl.content.firstElementChild.cloneNode(true);n.id='s'+(i+3);
+ n.querySelector('.no').textContent=p.n;n.querySelector('.pt').textContent=p.L;n.querySelector('.ttl').textContent=p.t;
+ n.querySelector('.desc').innerHTML=p.d;n.querySelector('.tip').textContent=p.tip;n.querySelector('.guides').innerHTML=p.g;
+ s6.parentNode.insertBefore(n,s6);});
+Promise.all([...document.images].map(i=>i.decode().catch(()=>{}))).then(()=>document.fonts.ready).then(()=>{window.READY=true});
+</script>
+</body></html>

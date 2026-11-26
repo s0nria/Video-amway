@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carousel Tips Kening</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F2EEE5;--card:#FBF9F4;--txt:#35362F;--mut:#6d6e66;--line:#e2dccf;--lav:#9A86C8;--lavg:#5B4A93;--lav2:#EEE8F8;--sageg:#556A4C;--ok:#4E7347;--warn:#A65B4B}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#22231f;--card:#2d2e29;--txt:#efece4;--mut:#b5b2a8;--line:#43443d;--lav2:#3a3450;--lavg:#c9bcf0}}
+:root[data-theme="dark"]{--bg:#22231f;--card:#2d2e29;--txt:#efece4;--mut:#b5b2a8;--line:#43443d;--lav2:#3a3450;--lavg:#c9bcf0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:Nunito,system-ui,sans-serif;line-height:1.5}
+.wrap{max-width:780px;margin:0 auto;padding:24px 16px 56px}
+h1{font-family:Fredoka,sans-serif;font-size:clamp(24px,5vw,32px);margin:0 0 4px;color:var(--lavg)}
+h2{font-family:Fredoka,sans-serif;font-size:21px;margin:30px 0 10px}
+.sub{color:var(--mut);margin:0 0 16px;font-size:14.5px}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.strip figure{margin:0;flex:0 0 min(78%,320px);scroll-snap-align:start}
+.strip img{width:100%;aspect-ratio:4/5;border-radius:14px;display:block;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.strip figcaption{font-size:12.5px;color:var(--mut);text-align:center;margin-top:4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:12px 0}
+.hd{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.pf{font-family:Fredoka;font-size:18px}
+.cnt{font-size:12.5px;color:var(--mut);margin-left:auto}
+.cnt.bad{color:var(--warn);font-weight:800}
+button.copy{font:800 14px Nunito,sans-serif;border:0;border-radius:99px;padding:8px 16px;background:var(--lav);color:#fff;cursor:pointer;min-width:92px}
+button.copy.done{background:var(--ok)}
+pre{white-space:pre-wrap;word-wrap:break-word;margin:0;font:600 15px/1.55 Nunito,sans-serif;background:var(--lav2);border-radius:12px;padding:12px 14px}
+.prog{display:flex;align-items:center;gap:12px;margin:8px 0 4px}
+.bar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--sageg);transition:width .2s}
+.grp{font-weight:800;margin:16px 0 4px;color:var(--lavg)}
+label.it{display:flex;gap:10px;align-items:flex-start;padding:7px 4px;border-bottom:1px dashed var(--line);cursor:pointer;font-size:15px}
+label.it input{width:20px;height:20px;margin-top:2px;accent-color:var(--sageg);flex:0 0 20px}
+label.it.on span{text-decoration:line-through;color:var(--mut)}
+.reset{font:800 13px Nunito,sans-serif;background:none;border:1px solid var(--line);color:var(--mut);border-radius:99px;padding:5px 12px;cursor:pointer}
+</style>
+</head>
+<body><div class="wrap">
+<h1>Carousel: Kening Cantik 3 Titik</h1>
+<p class="sub">7 slaid · 1080×1350 (4:5) · tips solekan dari bengkel · leret ke kanan untuk tengok semua slaid</p>
+<div class="strip" id="strip"></div>
+
+<h2>Caption</h2>
+<div id="caps"></div>
+
+<h2>Checklist posting</h2>
+<div class="card">
+ <div class="prog"><div class="bar"><i id="bar"></i></div><b id="pc">0/0</b><button class="reset" id="reset">Reset</button></div>
+ <div id="list"></div>
+</div>
+</div>
+<script>
+const IMGS=__IMGS__, CAPS=__CAPS__, LIST=__LIST__;
+document.getElementById('strip').innerHTML=IMGS.map((s,i)=>`<figure><img src="${s}" alt="Slaid ${i+1}"><figcaption>Slaid ${i+1}</figcaption></figure>`).join('');
+function copyText(t,btn){
+ const done=()=>{btn.textContent="Disalin ✓";btn.classList.add('done');setTimeout(()=>{btn.textContent="Salin";btn.classList.remove('done')},1800)};
+ const fb=()=>{const ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){btn.textContent="Salin manual"}ta.remove()};
+ if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done,fb)}else fb();
+}
+const caps=document.getElementById('caps');
+CAPS.forEach(c=>{const n=[...c.t].length;const d=document.createElement('div');d.className='card';
+ d.innerHTML=`<div class="hd"><span class="pf"></span><span class="cnt ${n>c.max?'bad':''}">${n}/${c.max} aksara</span><button class="copy">Salin</button></div><pre></pre>`;
+ d.querySelector('.pf').textContent=c.p;d.querySelector('pre').textContent=c.t;d.querySelector('button').onclick=e=>copyText(c.t,e.target);caps.appendChild(d);});
+const KEY='carousel-kening-checklist';let st={};try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+const list=document.getElementById('list');let total=0;
+for(const [g,items] of Object.entries(LIST)){const h=document.createElement('div');h.className='grp';h.textContent=g;list.appendChild(h);
+ items.forEach((it,i)=>{const id=g+i;total++;const l=document.createElement('label');l.className='it'+(st[id]?' on':'');
+  l.innerHTML=`<input type="checkbox" ${st[id]?'checked':''}><span></span>`;l.querySelector('span').textContent=it;
+  l.querySelector('input').onchange=e=>{st[id]=e.target.checked;l.classList.toggle('on',e.target.checked);save()};list.appendChild(l);});}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}upd()}
+function upd(){const n=Object.values(st).filter(Boolean).length;document.getElementById('pc').textContent=`${n}/${total}`;document.getElementById('bar').style.width=(100*n/total)+'%'}
+document.getElementById('reset').onclick=()=>{st={};document.querySelectorAll('#list input').forEach(i=>{i.checked=false;i.parentElement.classList.remove('on')});save()};
+upd();
+</script>
+</body></html>
