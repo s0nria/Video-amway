@@ -45,6 +45,7 @@ Fail PNG lutsinar dalam `STICKERS/`. Dua set pakaian + kartun:
 | `17-blazer-panggil` | Tangan di mulut, memanggil | "Jom!", panggil perhatian, ajakan |
 | `05-satin-semangat` · `18-blazer-semangat` | Genggam tangan, semangat | Cabaran, tip berjaya, motivasi |
 | `08-satin-thumbs-up` · `19-blazer-thumbs-up` | Ibu jari | Amalan betul, rumusan, setuju |
+| `21-blazer-tepuk-tangan` | Tepuk tangan | Penutup, tahniah, raikan langkah yang betul |
 | `06-satin-lambai-dua-tangan` · `07-satin-lambai-satu-tangan` | Melambai | Sapaan pembukaan / penutup |
 | `11-kartun-berdiri-penuh` | Berdiri penuh (kartun) | Intro siri, watak Momyizz |
 
