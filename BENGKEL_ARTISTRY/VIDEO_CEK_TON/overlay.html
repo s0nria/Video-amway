@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ms"><head><meta charset="utf-8">
+<title>Overlay Cek Ton</title>
+<link rel="stylesheet" href="../../VIDEO_3D/fonts_local.css">
+<style>
+/* Lapisan grafik lutsinar 1080x1920 atas base.mp4. Isi dalam x 100–880, y 180–1420 (selamat TikTok & Reels, skrin panjang). */
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;background:transparent;overflow:hidden;font-family:Nunito,sans-serif}
+.L{position:absolute;opacity:0}
+#wm{position:absolute;right:200px;top:196px;background:rgba(251,249,244,.88);color:#556A4C;font-weight:800;font-size:28px;padding:6px 18px;border-radius:99px;opacity:1;z-index:20}
+.big{left:100px;width:780px;top:250px;font-family:Fredoka;font-weight:700;font-size:74px;line-height:1.08;color:#fff;text-shadow:0 4px 16px rgba(30,20,60,.65)}
+.big em{font-style:normal;color:#F5E6FF;-webkit-text-stroke:3px #E0567A}
+.pill{left:100px;top:270px;background:#FBF9F4;color:#35362F;font-family:Fredoka;font-weight:700;font-size:54px;padding:12px 30px;border-radius:26px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.sub{left:100px;width:780px;top:390px;background:rgba(91,74,147,.92);color:#fff;font-weight:800;font-size:38px;padding:10px 24px;border-radius:20px;display:inline-block}
+.kad{left:100px;top:250px;display:flex;align-items:center;gap:18px}
+.kad b{display:grid;place-items:center;width:120px;height:120px;border-radius:50%;background:#E0567A;color:#fff;font-family:Fredoka;font-size:76px;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.kad span{background:#FBF9F4;color:#35362F;font-family:Fredoka;font-weight:700;font-size:52px;padding:10px 26px;border-radius:24px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+#hint{left:100px;top:1330px;background:rgba(53,54,47,.75);color:#fff;font-weight:800;font-size:34px;padding:8px 22px;border-radius:99px}
+.gn{width:84px;height:84px;border-radius:50%;background:#E0567A;color:#fff;display:grid;place-items:center;font-family:Fredoka;font-weight:700;font-size:52px;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+#gt{left:100px;width:780px;top:270px;text-align:center;font-family:Fredoka;font-weight:700;font-size:56px;color:#5B4A93}
+#dim{position:absolute;inset:0;background:rgba(40,30,70,.45)}
+#q{left:100px;width:780px;top:270px;background:#FBF9F4;border-radius:36px;padding:30px 24px;text-align:center;font-family:Fredoka;font-weight:700;font-size:60px;line-height:1.12;color:#35362F;box-shadow:0 12px 34px rgba(0,0,0,.3)}
+#q small{display:block;font-size:46px;color:#5B4A93;margin-top:10px}
+#cta{left:100px;width:780px;top:1180px;background:#FBF9F4;border:5px solid #556A4C;color:#556A4C;border-radius:24px;text-align:center;font-weight:800;font-size:36px;padding:12px}
+#pen{left:130px;width:720px;top:1290px;background:rgba(53,54,47,.78);color:#fff;border-radius:99px;text-align:center;font-weight:800;font-size:27px;padding:8px}
+#flash{position:absolute;inset:0;background:#fff;opacity:0}
+</style></head><body>
+<div id="dim" class="L"></div>
+<div id="flash"></div>
+<div id="hook" class="L big">Warna mana buat<br>wajah Momyizz <em>berseri?</em> 🎨</div>
+<div id="st1" class="L pill">Dalam bengkel: ujian warna 🧣</div>
+<div id="st2" class="L sub">Warna sesuai → wajah nampak lebih segar</div>
+<div id="kad1" class="L kad"><b>1</b><span>Kad warna 1</span></div>
+<div id="kad2" class="L kad"><b>2</b><span>Kad warna 2</span></div>
+<div id="kad3" class="L kad"><b>3</b><span>Kad warna 3</span></div>
+<div id="kad4" class="L kad"><b>4</b><span>Kad warna 4</span></div>
+<div id="hint" class="L">👀 Tengok wajah, bukan kad</div>
+<div id="gt" class="L">Yang mana paling berseri?</div>
+<div id="g1" class="L gn" style="left:96px;top:386px">1</div>
+<div id="g2" class="L gn" style="left:570px;top:386px">2</div>
+<div id="g3" class="L gn" style="left:96px;top:936px">3</div>
+<div id="g4" class="L gn" style="left:570px;top:936px">4</div>
+<div id="q" class="L">Korang rasa kad mana<br>paling sesuai untuk Momyizz?<small>Komen 1, 2, 3 atau 4 ↓</small></div>
+<div id="cta" class="L">Nak dapatkan produk? Klik LINK di Bio</div>
+<div id="pen" class="L">Perkongsian ilmu umum. Bukan nasihat perubatan.</div>
+<div id="wm">@empayarbiz_momyizz</div>
+<script>
+const $=id=>document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),P=(t,s,d)=>clamp((t-s)/d);
+const eo=x=>1-Math.pow(1-clamp(x),3);
+const back=x=>{x=clamp(x);const c=1.5;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function vis(t,s,e,fi=.25,fo=.2){if(t<s||t>e)return 0;return Math.min(fi>0?P(t,s,fi):1,fo>0?1-P(t,e-fo,fo):1)}
+function pop(id,t,s,e,fi=.25){const o=vis(t,s,e,fi);const el=$(id);el.style.opacity=o;el.style.transform=`scale(${.88+.12*back(P(t,s,.35))})`;el.style.transformOrigin='left center'}
+function up(id,t,s,e){const o=vis(t,s,e);const el=$(id);el.style.opacity=o;el.style.transform=`translateY(${(1-eo(P(t,s,.35)))*40}px)`}
+// sempadan babak (saat): hook 0, bengkel 2.53, kad 6.57/9.80/13.03/16.27, grid 19.50, cta 23.50, tamat 27.53
+const KAD=[6.57,9.80,13.03,16.27,19.50];
+function renderAt(t){
+ // hook kelihatan dari bingkai pertama (cover)
+ {const el=$('hook');el.style.opacity=t<2.33?1:1-P(t,2.33,.2);el.style.transform=`scale(${1+.03*Math.sin(Math.min(t,2.3)*2.2)})`;el.style.transformOrigin='left top'}
+ pop('st1',t,2.6,6.5); up('st2',t,3.1,6.5);
+ for(let i=0;i<4;i++)pop('kad'+(i+1),t,KAD[i]+.05,KAD[i+1]-.02,.2);
+ up('hint',t,6.8,19.45);
+ up('gt',t,19.55,23.45);
+ for(let i=0;i<4;i++){const o=vis(t,19.7+i*.25,23.45,.15);const el=$('g'+(i+1));el.style.opacity=o;el.style.transform=`scale(${back(P(t,19.7+i*.25,.3))})`}
+ $('dim').style.opacity=vis(t,23.5,27.6,.3,0);
+ up('q',t,23.6,27.6); $('q').querySelector('small').style.opacity=eo(P(t,24.4,.3));
+ pop('cta',t,24.0,27.6); up('pen',t,24.0,27.6);
+ // kilat putih setiap pertukaran kad / grid
+ let fl=0;for(const s of [2.53,...KAD]){if(t>=s&&t<s+.16)fl=Math.max(fl,.6*(1-(t-s)/.16))}
+ $('flash').style.opacity=fl;
+}
+document.fonts.ready.then(()=>{renderAt(0);window.READY=true});
+</script></body></html>
