@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="ms"><head><meta charset="utf-8">
+<title>Mini Vlog Bengkel 60s</title>
+<link rel="stylesheet" href="../../../VIDEO_3D/fonts_local.css">
+<style>
+/* Kanvas 1080x1920 · safe zone x 60–940, y 160–1440 */
+:root{--krim:#F2EEE5;--kertas:#FBF9F4;--dakwat:#35362F;--sageg:#556A4C;--lav:#9A86C8;--lav2:#EEE8F8;--lavg:#5B4A93;--pink:#E0567A;--kayu:#A3876A}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Nunito,sans-serif;color:var(--dakwat);background:linear-gradient(160deg,#F3EEFB,#E4DAF5 55%,#F7E9F1)}
+.L{position:absolute;opacity:0;will-change:transform,opacity}
+.bg{position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover}
+.full{inset:0}
+.dim{position:absolute;inset:0;background:rgba(40,34,60,.38)}
+.gradTop{position:absolute;inset:0;background:linear-gradient(180deg,rgba(45,32,85,.78) 0%,rgba(45,32,85,.35) 34%,rgba(0,0,0,0) 52%)}
+.gradBot{position:absolute;inset:0;background:linear-gradient(0deg,rgba(30,25,45,.55) 0%,rgba(0,0,0,0) 35%)}
+/* tag wajib */
+#wm{position:absolute;right:150px;top:182px;background:rgba(251,249,244,.86);color:var(--sageg);font-weight:800;font-size:28px;padding:6px 18px;border-radius:99px;z-index:50;opacity:1}
+/* hook */
+#hook{left:70px;width:840px;top:270px;font-family:Fredoka;font-weight:700;color:#fff;text-shadow:0 4px 18px rgba(30,20,60,.55)}
+#hook .l1{font-size:96px;line-height:1.05;display:block}
+#hook .l2{display:flex;align-items:center;gap:18px;font-size:88px;line-height:1}
+#hook .three{font-size:230px;line-height:.9;color:#F5E6FF;-webkit-text-stroke:5px var(--lavg);display:inline-block}
+#hook .l3{font-size:96px;line-height:1.05;display:block}
+/* sari kata */
+#sub{left:60px;width:880px;top:1250px;height:190px;display:flex;align-items:flex-end;justify-content:center;z-index:40}
+#sub span{background:var(--kertas);color:var(--dakwat);font-weight:800;font-size:54px;line-height:1.22;padding:12px 26px;border-radius:22px;text-align:center;box-shadow:0 6px 20px rgba(0,0,0,.18);max-width:880px}
+/* tajuk bengkel */
+#title{left:90px;width:820px;top:280px;background:var(--kertas);border-radius:32px;padding:26px 20px;text-align:center;font-family:Fredoka;font-weight:700;font-size:64px;line-height:1.1;box-shadow:0 10px 30px rgba(60,40,110,.22)}
+#chip{left:300px;width:400px;top:500px;background:var(--lav);color:#fff;text-align:center;font-weight:800;font-size:38px;border-radius:99px;padding:8px}
+.frame{position:absolute;left:150px;top:600px;width:700px;height:640px;background:#fff;padding:18px;border-radius:18px;box-shadow:0 16px 40px rgba(60,40,110,.30)}
+.frame img{width:100%;height:100%;object-fit:cover;border-radius:8px;display:block}
+/* kad nombor */
+.ctr{left:60px;width:880px;top:330px;text-align:center;color:#fff}
+.ctr .k{font-weight:800;letter-spacing:14px;font-size:44px}
+.ctr .n{font-family:Fredoka;font-weight:700;font-size:340px;line-height:1;color:#F5E6FF;text-shadow:0 10px 40px rgba(70,50,140,.75);display:inline-block}
+.ctr .t{display:inline-block;background:var(--kertas);color:var(--dakwat);font-family:Fredoka;font-weight:700;font-size:64px;padding:14px 40px;border-radius:30px;margin-top:6px}
+.stkUp{left:300px;top:860px;width:400px}
+/* kad pelajaran 1 */
+.card{left:80px;width:840px;top:300px;background:var(--kertas);border-radius:40px;padding:40px 40px 36px;box-shadow:0 14px 40px rgba(30,20,60,.3)}
+.row{display:flex;gap:26px;align-items:flex-start;margin-bottom:26px}
+.row b{flex:0 0 280px;font-family:Fredoka;font-weight:700;font-size:44px;background:var(--lav);color:#fff;text-align:center;border-radius:20px;padding:10px 0}
+.row .d{font-size:42px;font-weight:800;line-height:1.2}
+.row .d i{font-style:normal;color:var(--pink)}
+.chips{display:flex;gap:14px;flex-wrap:wrap;margin:-6px 0 22px 306px}
+.chips span{font-weight:800;font-size:32px;padding:6px 18px;border-radius:99px;background:var(--lav2);color:var(--lavg)}
+.ut span{color:var(--dakwat)}
+.sw{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:8px}
+.sw div{height:140px;border-radius:18px;display:flex;align-items:flex-end;justify-content:center;font-weight:800;font-size:28px;padding-bottom:8px}
+.swt{font-family:Fredoka;font-weight:700;font-size:44px;text-align:center;margin-top:16px;color:var(--lavg)}
+/* kening */
+.brow svg{width:100%;display:block}
+.abc p{font-size:42px;font-weight:800;margin:14px 0;display:flex;align-items:center;gap:18px}
+.abc p b{flex:0 0 64px;height:64px;border-radius:50%;background:var(--pink);color:#fff;display:grid;place-items:center;font-family:Fredoka;font-size:38px}
+.abc p span{color:#6d6e66;font-weight:800}
+/* senarai semak */
+.chk{left:80px;width:840px;background:var(--kertas);border-radius:30px;padding:26px 30px;font-size:48px;font-weight:800;display:flex;gap:22px;align-items:center;box-shadow:0 10px 30px rgba(30,20,60,.3)}
+.chk svg{flex:0 0 70px}
+/* polaroid */
+.pola{background:#fff;padding:16px 16px 54px;border-radius:6px;box-shadow:0 14px 36px rgba(40,30,80,.32)}
+.pola img{display:block;width:100%}
+.hand{left:60px;width:880px;top:1170px;text-align:center;font-family:Caveat;font-weight:700;font-size:96px;line-height:1;color:var(--lavg)}
+/* CTA */
+#q{left:80px;width:840px;top:290px;background:var(--kertas);border-radius:36px;padding:30px 24px;text-align:center;font-family:Fredoka;font-weight:700;font-size:66px;line-height:1.12;box-shadow:0 12px 34px rgba(0,0,0,.25)}
+#q small{display:block;font-size:52px;color:var(--lavg);margin-top:12px}
+#cta{left:90px;width:820px;top:640px;white-space:nowrap;background:var(--kertas);border:5px solid var(--sageg);color:var(--sageg);border-radius:26px;text-align:center;font-weight:800;font-size:37px;padding:14px}
+#pen{left:150px;width:700px;top:750px;background:rgba(53,54,47,.72);color:#fff;border-radius:99px;text-align:center;font-weight:800;font-size:28px;padding:8px}
+.stkThumb{left:62px;top:1120px;width:330px}
+.bfly{position:absolute;width:90px;height:80px;z-index:30;opacity:0}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;z-index:45}
+</style></head>
+<body><div id="stage">
+
+<!-- latar -->
+<img id="b75" class="L bg" src="aset/g75.jpg">
+<div id="lav" class="L full" style="background:linear-gradient(160deg,#F3EEFB,#E4DAF5 55%,#F7E9F1)"></div>
+<img id="b25b" class="L bg" src="aset/g25b.jpg"><img id="b26b" class="L bg" src="aset/g26b.jpg"><img id="b30b" class="L bg" src="aset/g30b.jpg">
+<img id="b72b" class="L bg" src="aset/g72b.jpg"><img id="b57" class="L bg" src="aset/g57.jpg">
+<img id="b97b" class="L bg" src="aset/g97b.jpg"><img id="b96" class="L bg" src="aset/g96.jpg"><img id="b98b" class="L bg" src="aset/g98b.jpg">
+<img id="b76" class="L bg" src="aset/g76.jpg">
+<div id="dim" class="L dim"></div><div id="gT" class="L gradTop"></div><div id="gB" class="L gradBot"></div>
+
+<!-- 1 hook -->
+<div id="hook" class="L"><span class="l1" id="h1">2 hari belajar.</span>
+ <span class="l2" id="h2"><span class="three" id="h3">3</span><span>benda ni</span></span>
+ <span class="l3" id="h4">paling melekat</span></div>
+
+<!-- 2 cerita -->
+<div id="fr" class="L full"></div>
+<div id="title" class="L">Bengkel Transformasi<br>Perniagaan Kecantikan</div>
+<div id="chip" class="L">Hari 1 &amp; Hari 2</div>
+
+<!-- kad nombor -->
+<div id="c1" class="L ctr"><div class="k">PELAJARAN</div><div class="n">01</div><br><div class="t">Kenal undertone</div></div>
+<div id="c2" class="L ctr"><div class="k">PELAJARAN</div><div class="n">02</div><br><div class="t">Kening 3 titik</div></div>
+<div id="c3" class="L ctr"><div class="k">PELAJARAN</div><div class="n">03</div><br><div class="t">Layan tanpa tekanan</div></div>
+<img id="sUp" class="L stkUp" src="aset/03-satin-tunjuk-atas.png">
+
+<!-- pelajaran 1 -->
+<div id="p1" class="L card">
+ <div class="row L" id="r1" style="position:relative"><b>OVERTONE</b><div class="d">warna di permukaan kulit<br><i>boleh berubah</i></div></div>
+ <div class="chips" id="ch1"><span class="L" style="position:relative" id="o1">matahari</span><span class="L" style="position:relative" id="o2">penjagaan kulit</span><span class="L" style="position:relative" id="o3">solekan</span></div>
+ <div class="row L" id="r2" style="position:relative"><b>UNDERTONE</b><div class="d">rona dasar kulit<br><i>kekal</i></div></div>
+ <div class="chips ut"><span class="L" style="position:relative;background:#F6D3B8" id="u1">warm</span><span class="L" style="position:relative;background:#F2CFE0" id="u2">cool</span><span class="L" style="position:relative;background:#E8DFCF" id="u3">neutral</span></div>
+ <div id="swb" class="L" style="position:relative">
+  <div class="sw"><div style="background:#E9D98A">cool</div><div style="background:#F2A13A">warm</div><div style="background:#2F54E8;color:#fff">cool</div><div style="background:#2C46A8;color:#fff">warm</div></div>
+  <div class="swt">Warna sama, nampak lain ✦</div></div>
+</div>
+
+<!-- pelajaran 2 -->
+<div id="p2" class="L card brow">
+ <svg viewBox="0 0 760 330">
+  <path id="bp" d="M70 230 Q300 70 500 95 T720 190" fill="none" stroke="#6B4F3A" stroke-width="34" stroke-linecap="round"/>
+  <line id="la" x1="90" y1="226" x2="90" y2="325" stroke="#9A86C8" stroke-dasharray="12 12" stroke-width="6"/>
+  <line id="lb" x1="500" y1="95" x2="500" y2="325" stroke="#9A86C8" stroke-dasharray="12 12" stroke-width="6"/>
+  <line id="lc" x1="380" y1="325" x2="716" y2="192" stroke="#9A86C8" stroke-dasharray="12 12" stroke-width="6"/>
+  <g id="pa"><circle cx="90" cy="226" r="28" fill="#E0567A"/><text x="90" y="238" font-family="Fredoka" font-weight="700" font-size="34" fill="#fff" text-anchor="middle">A</text></g>
+  <g id="pb"><circle cx="500" cy="95" r="28" fill="#E0567A"/><text x="500" y="107" font-family="Fredoka" font-weight="700" font-size="34" fill="#fff" text-anchor="middle">B</text></g>
+  <g id="pc"><circle cx="716" cy="192" r="28" fill="#E0567A"/><text x="716" y="204" font-family="Fredoka" font-weight="700" font-size="34" fill="#fff" text-anchor="middle">C</text></g>
+ </svg>
+ <div class="abc"><p class="L" style="position:relative" id="ta"><b>A</b>Permulaan <span>· lembut</span></p>
+ <p class="L" style="position:relative" id="tb"><b>B</b>Puncak <span>· ikut lengkung asal</span></p>
+ <p class="L" style="position:relative" id="tc"><b>C</b>Hujung <span>· runcing &amp; kemas</span></p></div>
+</div>
+
+<!-- pelajaran 3 -->
+<div id="k1" class="L chk" style="top:320px"><svg viewBox="0 0 70 70"><circle cx="35" cy="35" r="33" fill="#9A86C8"/><path class="tk" d="M18 36 L30 48 L53 23" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>Tanya &amp; dengar dulu</div>
+<div id="k2" class="L chk" style="top:480px"><svg viewBox="0 0 70 70"><circle cx="35" cy="35" r="33" fill="#9A86C8"/><path class="tk" d="M18 36 L30 48 L53 23" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>Beri ruang buat keputusan</div>
+<div id="k3" class="L chk" style="top:640px"><svg viewBox="0 0 70 70"><circle cx="35" cy="35" r="33" fill="#9A86C8"/><path class="tk" d="M18 36 L30 48 L53 23" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>Tiada tekanan, tiada janji hasil</div>
+
+<!-- raikan -->
+<div id="po0" class="L pola" style="left:110px;top:300px;width:620px"><img src="aset/g43.jpg"></div>
+<div id="po1" class="L pola" style="left:270px;top:360px;width:620px"><img src="aset/g44.jpg"></div>
+<div id="po2" class="L pola" style="left:120px;top:440px;width:620px"><img src="aset/g45.jpg"></div>
+<div id="po3" class="L pola" style="left:260px;top:520px;width:620px"><img src="aset/g46.jpg"></div>
+<div id="po4" class="L pola" style="left:150px;top:590px;width:620px"><img src="aset/g47.jpg"></div>
+<div id="po5" class="L pola" style="left:230px;top:330px;width:560px"><img src="aset/g42.jpg"></div>
+<div id="hd1" class="L hand" style="top:1060px">Penat? Ya.</div>
+<div id="hd2" class="L hand" style="top:1160px">Berbaloi? Tersangat.</div>
+
+<!-- CTA -->
+<div id="q" class="L">Nak Momyizz kongsi<br>yang mana dulu?<small id="qs">Komen 1, 2 atau 3 ↓</small></div>
+<div id="cta" class="L">Nak dapatkan produk? Klik LINK di Bio</div>
+<div id="pen" class="L">Perkongsian ilmu umum. Bukan nasihat perubatan.</div>
+<img id="sTh" class="L stkThumb" src="aset/08-satin-thumbs-up.png">
+
+<div id="sub" class="L"><span id="subt"></span></div>
+<div id="flash"></div>
+<div id="wm">@empayarbiz_momyizz</div>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const eo=x=>1-Math.pow(1-clamp(x),3);              // ease-out
+const back=x=>{x=clamp(x);const c=1.4;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)}; // pop lembut
+const P=(t,s,d)=>clamp((t-s)/d);
+// keterlihatan dengan fade masuk/keluar
+function vis(t,s,e,fi=.3,fo=.25){if(t<s||t>e)return 0;return Math.min(P(t,s,fi),1-P(t,e-fo,fo));}
+function set(id,o,tf=''){const el=$(id);el.style.opacity=o;el.style.transform=tf;}
+function pop(id,t,s,e,extra=''){const o=vis(t,s,e);const k=.9+.1*back(P(t,s,.35));set(id,o,`scale(${o?k:1}) ${extra}`);}
+function slideUp(id,t,s,e){const o=vis(t,s,e);set(id,o,`translateY(${(1-eo(P(t,s,.4)))*40}px)`);}
+function kb(id,t,s,e,z0=1,z1=1.08,dx=0){const o=vis(t,s,e,.45,.45);const p=P(t,s,e-s);set(id,o,`scale(${z0+(z1-z0)*p}) translateX(${dx*p}px)`);}
+
+// sari kata (masa dari voiceover)
+const SUB=[[3.85,7.4,'Bengkel transformasi perniagaan kecantikan.'],[7.5,8.5,'Pagi sampai petang,'],[8.5,10.6,'penuh ilmu, penuh semangat.'],
+[10.66,12.65,'Satu, kenal undertone.'],[12.8,15.0,'Overtone tu, warna di permukaan kulit,'],[15.0,17.0,'boleh berubah sebab matahari,'],[17.0,19.1,'penjagaan kulit ataupun solekan.'],
+[19.2,22.45,'Undertone pula rona dasar yang kekal:'],[22.45,24.4,'warm, cool ataupun neutral.'],[24.5,26.3,'Sebab tu, warna yang sama'],[26.3,28.3,'boleh nampak lain pada orang lain.'],
+[28.4,31.25,'Dua: kening ada tiga titik.'],[31.3,33.85,'Permulaan, kekal lembut dan semula jadi.'],[33.9,35.85,'Puncak, ikut lengkung asal,'],[35.85,38.7,'dan hujung, runcingkan supaya kemas.'],
+[39.0,41.95,'Tiga, dan yang ni paling Momyizz pegang.'],[42.05,44.95,'Tanya dan dengar dulu sebelum cadang apa-apa.'],[45.05,48.35,'Beri ruang pelanggan buat keputusan tanpa tekanan,'],[48.35,50.8,'dan jangan sekali-kali janjikan hasil.']];
+
+// rama-rama
+const BF=`<svg viewBox="0 0 90 80"><path d="M45 40 C30 5 2 8 6 30 C9 46 30 46 45 40 Z" fill="#B9A6E6"/><path d="M45 40 C60 5 88 8 84 30 C81 46 60 46 45 40 Z" fill="#E7A6C8"/><path d="M45 42 C34 52 20 70 34 72 C42 73 44 58 45 42 Z" fill="#9A86C8"/><path d="M45 42 C56 52 70 70 56 72 C48 73 46 58 45 42 Z" fill="#E0567A" opacity=".8"/><rect x="43" y="28" width="4" height="34" rx="2" fill="#5B4A93"/></svg>`;
+const flies=[];for(let i=0;i<6;i++){const d=document.createElement('div');d.className='bfly';d.innerHTML=BF;$('stage').appendChild(d);flies.push(d);}
+// [mula, tempoh, x0,y0,x1,y1, saiz]
+const FLY=[[0.3,3.2,-100,900,1180,420,1],[3.7,2.4,1180,1500,-120,700,.8],[12.6,2.2,-120,1250,1180,950,.7],[31.1,2.2,1180,1200,-120,900,.7],[50.9,3,-120,1300,1180,250,1.1],[51.4,2.6,1180,1150,-120,380,.8]];
+
+// bingkai foto cerita
+const FR=[['g74',3.8],['g21',5.15],['g34',6.5],['g92',7.85],['g39',9.2]];
+$('fr').innerHTML=FR.map((f,i)=>`<div class="frame" id="f${i}"><img src="aset/${f[0]}.jpg"></div>`).join('');
+
+function renderAt(t){
+ // ---------- latar ----------
+ kb('b75',t,0,3.95,1,1.08);
+ set('lav',vis(t,3.7,10.75,.3,.2)+0*0); if(t>50.75&&t<54.25)set('lav',vis(t,50.75,54.25,.3,.3));
+ kb('b25b',t,10.55,18.1,1.05,1.12); kb('b26b',t,17.8,23.2,1.05,1.12); kb('b30b',t,22.9,28.5,1.05,1.12);
+ kb('b72b',t,28.3,37.6,1.05,1.12); kb('b57',t,37.2,39.0,1,1.06);
+ kb('b97b',t,38.75,42.3,1.05,1.12); kb('b96',t,41.9,46.2,1,1.08,-20); kb('b98b',t,45.9,50.95,1.05,1.12);
+ kb('b76',t,54.0,60.1,1.02,1.1);
+ const dimO=Math.max(vis(t,10.55,28.5,.3,.3)*0.9,vis(t,28.3,39.0,.3,.3)*0.9,vis(t,38.75,50.95,.3,.3)*0.75,vis(t,54,60.1,.3,0)*0.35);
+ set('dim',dimO); set('gT',Math.max(vis(t,0,3.95,.2,.3),vis(t,54,60.1,.3,0)*.7)); set('gB',vis(t,0,3.95,.2,.3));
+
+ // ---------- 1 hook 0–3.8 ----------
+ set('hook',vis(t,0,3.85,.05,.25));
+ slideUp('h1',t,0.05,3.85); slideUp('h4',t,1.6,3.85);
+ const o2=vis(t,0.9,3.85); $('h2').style.opacity=o2; $('h2').style.transform=`translateY(${(1-eo(P(t,.9,.4)))*40}px)`;
+ const beat=P(t,1.75,.5); $('h3').style.transform=`scale(${1+0.22*Math.sin(Math.PI*beat)})`;
+
+ // ---------- 2 cerita 3.8–10.6 ----------
+ set('fr',vis(t,3.8,10.75,.2,.25));
+ FR.forEach((f,i)=>{const s=f[1],e=i<4?FR[i+1][1]:10.75;const el=$('f'+i);
+   const pin=eo(P(t,s,.35)),pout=eo(P(t,e,.35));
+   const x=(1-pin)*900-pout*900, r=(1-pin)*12-pout*10+(i%2?2.5:-2.5);
+   el.style.opacity=(t>=s&&t<=e+.35)?1:0; el.style.transform=`translateX(${x}px) rotate(${r}deg) scale(${1+0.04*P(t,s,e-s)})`;});
+ pop('title',t,3.9,10.6); pop('chip',t,4.5,10.6);
+
+ // ---------- kad nombor ----------
+ for(const [id,s,e] of [['c1',10.6,12.75],['c2',28.35,31.25],['c3',38.85,42.0]]){
+   const o=vis(t,s,e,.2,.25);set(id,o);const n=$(id).querySelector('.n');const f=P(t,s,.45);
+   n.style.transform=`perspective(800px) rotateX(${(1-eo(f))*90}deg)`;
+   $(id).querySelector('.t').style.transform=`scale(${.9+.1*back(P(t,s+.25,.35))})`;}
+ let su=0,sk=0;for(const [s,e] of [[10.6,12.75],[28.35,31.25],[38.85,42.0]]){const o=vis(t,s+.25,e,.3,.25);if(o>su){su=o;sk=s;}}
+ set('sUp',su,`translateY(${(1-eo(P(t,sk+.25,.45)))*120}px) rotate(${Math.sin(t*5)*2}deg)`);
+
+ // ---------- pelajaran 1 12.75–28.35 ----------
+ pop('p1',t,12.75,28.4);
+ slideUp('r1',t,12.85,28.4); pop('o1',t,15.95,28.4); pop('o2',t,17.1,28.4); pop('o3',t,18.4,28.4);
+ slideUp('r2',t,19.25,28.4); pop('u1',t,22.65,28.4); pop('u2',t,23.2,28.4); pop('u3',t,23.8,28.4);
+ pop('swb',t,24.5,28.4);
+ [...$('swb').querySelectorAll('.sw div')].forEach((d,i)=>{d.style.transform=`scale(${.6+.4*back(P(t,24.55+i*.22,.35))})`;});
+
+ // ---------- pelajaran 2 31.2–38.8 ----------
+ pop('p2',t,31.2,38.8);
+ const bp=$('bp');const L=bp.getTotalLength();bp.style.strokeDasharray=L;bp.style.strokeDashoffset=L*(1-eo(P(t,31.3,.9)));
+ for(const [g,l,s,tx] of [['pa','la',31.4,'ta'],['pb','lb',33.9,'tb'],['pc','lc',35.9,'tc']]){
+   const o=t>=s?1:0, k=back(P(t,s,.35));$(g).style.opacity=o;$(g).style.transformOrigin='center';$(g).style.transformBox='fill-box';$(g).style.transform=`scale(${o?k:0})`;
+   $(l).style.opacity=eo(P(t,s,.4)); slideUp(tx,t,s,38.8);}
+
+ // ---------- pelajaran 3 42–50.85 ----------
+ for(const [id,s] of [['k1',42.1],['k2',45.1],['k3',48.4]]){
+   const o=vis(t,s,50.85);set(id,o,`translateX(${(1-eo(P(t,s,.4)))*-140}px)`);
+   const tk=$(id).querySelector('.tk');tk.style.strokeDasharray=60;tk.style.strokeDashoffset=60*(1-eo(P(t,s+.15,.4)));}
+
+ // ---------- raikan 50.85–54.1 ----------
+ const ROT=[-7,6,-4,7,-3,-2];
+ for(let i=0;i<6;i++){const s=i<5?50.9+i*.32:52.45;const e=54.2;const o=vis(t,s,e,.12,.25);
+   const dy=(1-eo(P(t,s,.3)))*-260; const sc=i===5?1+.06*back(P(t,s,.4)):1;
+   set('po'+i,o,`translateY(${dy}px) rotate(${ROT[i]}deg) scale(${sc})`);}
+ let fl=0;for(let i=0;i<6;i++){const s=i<5?50.9+i*.32:52.45;if(t>=s&&t<s+.18)fl=Math.max(fl,.55*(1-(t-s)/.18));}
+ $('flash').style.opacity=fl;
+ slideUp('hd1',t,51.0,54.2); slideUp('hd2',t,52.45,54.2);
+
+ // ---------- CTA 54.1–60 ----------
+ pop('q',t,54.2,60.2); $('qs').style.opacity=eo(P(t,57.4,.3));$('qs').style.transform=`translateY(${Math.sin(clamp((t-57.4)*6,0,Math.PI))*-10}px)`;
+ pop('cta',t,54.7,60.2); slideUp('pen',t,54.7,60.2);
+ set('sTh',vis(t,55.2,60.2),`translateY(${(1-eo(P(t,55.2,.45)))*160}px) rotate(${Math.sin(t*4)*3}deg)`);
+
+ // ---------- sari kata ----------
+ const cue=SUB.find(c=>t>=c[0]&&t<c[1]);
+ if(cue){$('subt').textContent=cue[2];const o=Math.min(P(t,cue[0],.12),1-P(t,cue[1]-.08,.08));set('sub',o,`scale(${.96+.04*eo(P(t,cue[0],.2))})`);}else set('sub',0);
+
+ // ---------- rama-rama ----------
+ FLY.forEach((f,i)=>{const [s,d,x0,y0,x1,y1,z]=f;const p=P(t,s,d);const el=flies[i];
+   el.style.opacity=(t>=s&&t<=s+d)?1:0;const x=x0+(x1-x0)*p,y=y0+(y1-y0)*p+Math.sin(p*Math.PI*3)*50;
+   el.style.transform=`translate(${x}px,${y}px) scale(${z}) scaleX(${.55+.45*Math.abs(Math.cos(t*16+i))})`;});
+}
+Promise.all([...document.images].map(i=>i.decode().catch(()=>{}))).then(()=>document.fonts.ready).then(()=>{renderAt(0);window.READY=true;});
+</script></body></html>

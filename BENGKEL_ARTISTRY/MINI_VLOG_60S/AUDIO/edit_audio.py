@@ -1,9 +1,7 @@
-import numpy as np, soundfile as sf, noisereduce as nr, sys
-a,sr=sf.read('asal48.wav',dtype='float32')
-noise=a[int(2.3*sr):int(5.9*sr)]
-clean=nr.reduce_noise(y=a,sr=sr,y_noise=noise,stationary=True,prop_decrease=0.95,n_fft=2048)
-clean=nr.reduce_noise(y=clean,sr=sr,stationary=False,prop_decrease=0.6,n_fft=2048)
-keep=[(15.85,19.6),(20.75,28.45),(48.1,50.35),(55.6,73.5),(74.2,86.8),(88.2,103.3),(104.1,107.8),(108.2,113.95)]
+import numpy as np, soundfile as sf, sys
+# input: hasil DeepFilterNet3 (dfn.py) atas rakaman asal
+clean,sr=sf.read('asal48_df.wav',dtype='float32')
+keep=[(15.85,19.6),(20.75,28.45),(48.1,50.35),(55.6,73.5),(74.2,86.8),(88.2,102.3),(104.1,107.8),(108.2,113.95)]
 f=int(sr*0.02)
 def db(x): return 20*np.log10(np.sqrt(np.mean(x**2))+1e-9)
 MAXP=float(sys.argv[1]) if len(sys.argv)>1 else 0.22
