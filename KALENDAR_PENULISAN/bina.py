@@ -30,7 +30,7 @@ def bulan_hari(n):
 from soalan_data import JENIS_SOALAN, GILIR_AWAM, SOALAN_AWAM, SKRIP, PADANAN_WA  # noqa: E402
 from fb_pendek_data import FB_PENDEK, HAD_FB  # noqa: E402
 from threads_data import THREADS, CHIPS, GAMBAR_PRODUK  # noqa: E402
-from pintu_data import PINTU, TANPA_PRODUK, BIO, KENALKAN  # noqa: E402
+from pintu_data import PINTU, TANPA_PRODUK, BIO, KENALKAN, CERITA  # noqa: E402
 HARI_PINTU = 15  # Hari 1-14 sudah dipost
 
 
@@ -206,9 +206,19 @@ def check():
     for day in DAYS:
         if day["d"] >= HARI_PINTU and day["tema"] not in PINTU:
             errs.append(f"Hari {day['d']}: tiada PINTU untuk tema '{day['tema']}'")
-    for t in list(_strings(BIO)) + list(_strings(KENALKAN)):
+    for t in list(_strings(BIO)) + list(_strings(KENALKAN)) + list(_strings(CERITA)):
         if BANNED.search(t):
-            errs.append(f"PROFIL: kata ganti dilarang dalam '{t[:40]}'")
+            errs.append(f"PROFIL / CERITA: kata ganti dilarang dalam '{t[:40]}'")
+    for c in CERITA:
+        if len(c["teks"]) > LIMIT_TH:
+            errs.append(f"CERITA {c['n']}: teks {len(c['teks'])} aksara (> {LIMIT_TH})")
+        for i, t in enumerate(c["slaid"], 1):
+            if len(t) > LIMIT_SLAID:
+                errs.append(f"CERITA {c['n']}: slaid {i} terlalu panjang")
+        if len(c["caption"]) > LIMIT_IG:
+            errs.append(f"CERITA {c['n']}: caption terlalu panjang")
+        if re.search(r"bodykey|nutrilite|artistry|espring|amway|RM ?\d|pendapatan|bebas kewangan|pencen", c["teks"] + c["caption"] + " ".join(c["slaid"]) + " ".join(b[2] for b in c["video"]), re.I):
+            errs.append(f"CERITA {c['n']}: nama produk / syarikat atau dakwaan pendapatan dalam konten awam")
     for day in DAYS:
         tag = f"Hari {day['d']}"
         if day.get("produk", ("",))[0] not in PRODUK:
@@ -462,6 +472,35 @@ def pintu_md(day):
     return L + ["", "**Templat balasan DM**", "", "```", pt["dm"], "```", ""]
 
 
+def profil_json():
+    cerita = []
+    for c in CERITA:
+        kata, bahan = c["pintu"]
+        cerita.append(dict(c, video=[list(b) for b in c["video"]], kata=kata, bahan=bahan,
+                           baris=f"Nak {bahan}? Komen {kata}, Momyizz DM 💛"))
+    return {"bio": BIO, "cerita": cerita}
+
+
+def md_cerita():
+    L = ["# Siri Cerita Momyizz (personal branding, 5 post)", "",
+         "Formula: satu misi jelas · kehidupan dulu, bisnes kemudian · 'kenapa mula' dari masalah sebenar · tiada dakwaan pendapatan / gaya hidup.",
+         "Isi setiap **[ ... ]** dengan fakta sebenar sebelum post. Post 5: Threads / IG / FB sahaja (bukan TikTok). Worksheet: tab **Tulis → Profil & bio**.", "",
+         "## Bio", ""]
+    for k, v in BIO.items():
+        L += [f"**{k}**", "", "```", v, "```", ""]
+    for c in CERITA:
+        kata, bahan = c["pintu"]
+        L += [f"## Post {c['n']}: {c['tajuk']}", "", f"> 📅 {c['bila']} · {c['platform']}", "", f"> {c['nota']}", "",
+              "### 🎥 Video", "", "| Masa | Visual | Teks atas skrin / suara |", "|---|---|---|"]
+        L += [f"| {b[0]} | {b[1]} | {b[2]} |" for b in c["video"]]
+        L += ["", "### 🖼️ Carousel", ""]
+        for i, t in enumerate(c["slaid"], 1):
+            L += [f"**Slaid {i}**", "", "```", t, "```", ""]
+        L += ["### ✍️ Teks Threads / Facebook", "", "```", c["teks"], "```", "", "### Caption (TikTok / Reels / IG / FB)", "", "```", c["caption"], "```", "",
+              f"### 🚪 Pintu DM: komen {kata}", "", "```", f"Nak {bahan}? Komen {kata}, Momyizz DM 💛", "```", "", "**Templat balasan DM**", "", "```", c["dm"], "```", ""]
+    return "\n".join(L)
+
+
 def plan_range(days):
     ds = [d["d"] for d in days if "plan" in d]
     return (min(ds), max(ds)) if ds else None
@@ -540,7 +579,7 @@ def inject(data):
         "WRITE_PLAN": "const WRITE_PLAN=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";",
         "MASALAH": "const MASALAH=" + json.dumps(masalah_json(), ensure_ascii=False, separators=(",", ":")) + ";",
         "SOALAN": "const SOALAN=" + json.dumps(soalan_json(), ensure_ascii=False, separators=(",", ":")) + ";",
-        "PROFIL": "const PROFIL=" + json.dumps({"bio": BIO, "kenalkan": KENALKAN}, ensure_ascii=False, separators=(",", ":")) + ";",
+        "PROFIL": "const PROFIL=" + json.dumps(profil_json(), ensure_ascii=False, separators=(",", ":")) + ";",
     }
     for name in ("momyizz-planner.html", "index.html"):
         p = os.path.join(ROOT, name)
@@ -577,7 +616,7 @@ if __name__ == "__main__":
         semak_larangan(d, f"Hari {d['d']}", errs)
     semak_larangan(soalan_json(), "SKRIP", errs)
     semak_larangan(masalah_json(), "MASALAH", errs)
-    semak_larangan({"bio": BIO, "kenalkan": KENALKAN}, "PROFIL", errs)
+    semak_larangan(profil_json(), "PROFIL", errs)
     if errs:
         print("RALAT:\n  " + "\n  ".join(errs))
         sys.exit(1)
@@ -593,6 +632,7 @@ if __name__ == "__main__":
     open(os.path.join(HERE, "README.md"), "w", encoding="utf-8").write(md_index(data))
     open(os.path.join(HERE, "MASALAH_AUDIENS.md"), "w", encoding="utf-8").write(md_masalah())
     open(os.path.join(HERE, "SKRIP_PROSPEK.md"), "w", encoding="utf-8").write(md_skrip())
+    open(os.path.join(HERE, "CERITA_MOMYIZZ.md"), "w", encoding="utf-8").write(md_cerita())
     tulis_threads10()
     inject(data)
     # Ujian sintaks JavaScript worksheet (jika Node ada)
