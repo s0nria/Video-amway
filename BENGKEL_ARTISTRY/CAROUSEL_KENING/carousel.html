@@ -152,8 +152,9 @@ if(FMT==='sq'){
  });
 }
 if(FMT==='tt'){
- // kawasan isi x 130–795, y 225–1125: selamat walaupun TikTok potong tepi skrin panjang, bar carian di atas, butang di kanan & caption di bawah
- const K=.72,X=130-K*80,Y=225-K*52;
+ // Kawasan selamat diukur dari screenshot TikTok sebenar (26 Nov 2026): x 60–890, y 420–1400.
+ // TikTok besarkan ~0.89x, potong ~180 px atas, bar carian ~y 300–400, butang kanan x>900, titik/chip & panel caption dari ~y 1420.
+ const K=.78,X=475-K*540,Y=420-K*52;
  document.querySelectorAll('section.s').forEach(sec=>{
   sec.style.height='1920px';
   const inner=document.createElement('div');
