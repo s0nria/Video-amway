@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Carousel Tips Kening</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#F2EEE5;--card:#FBF9F4;--txt:#35362F;--mut:#6d6e66;--line:#e2dccf;--lav:#9A86C8;--lavg:#5B4A93;--lav2:#EEE8F8;--sageg:#556A4C;--ok:#4E7347;--warn:#A65B4B}
@@ -19,6 +20,10 @@ h2{font-family:Fredoka,sans-serif;font-size:21px;margin:30px 0 10px}
 .strip figure{margin:0;flex:0 0 min(78%,320px);scroll-snap-align:start}
 .strip.tt figure{flex-basis:min(60%,240px)}
 .strip.tt img{aspect-ratio:9/16}
+.dl{font:800 13.5px Nunito,sans-serif;border:0;border-radius:99px;padding:7px 14px;background:var(--sageg);color:#fff;cursor:pointer;margin-top:6px;width:100%}
+.dl.all{width:auto;padding:9px 18px;font-size:14.5px;margin:0}
+.dl.ok{background:var(--ok)}
+.dlbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 10px}
 .tabs{display:flex;gap:8px;margin:18px 0 10px}
 .tab{font:800 14px Nunito,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--txt);border-radius:99px;padding:8px 16px;cursor:pointer}
 .tab.on{background:var(--lavg);color:#fff;border-color:var(--lavg)}
@@ -63,6 +68,7 @@ label.it.on span{text-decoration:line-through;color:var(--mut)}
 </div>
 
 <div class="tabs"><button class="tab on" data-f="ig">Instagram · 4:5</button><button class="tab" data-f="tiktok">TikTok · 9:16</button></div>
+<div class="dlbar"><button class="dl all" id="dlall">⬇ Muat turun semua (ZIP)</button><span class="note" id="dlnote"></span></div>
 <div class="strip" id="strip"></div>
 
 <h2>Caption</h2>
@@ -77,9 +83,30 @@ label.it.on span{text-decoration:line-through;color:var(--mut)}
 <script>
 const IMGS=__IMGS__, CAPS=__CAPS__, LIST=__LIST__;
 function show(f){const st=document.getElementById('strip');st.className='strip'+(f==='tiktok'?' tt':'');
- st.innerHTML=IMGS[f].map((s,i)=>`<figure><img src="${s}" alt="Slaid ${i+1}"><figcaption>Slaid ${i+1}</figcaption></figure>`).join('');
+ st.innerHTML=IMGS[f].map((s,i)=>`<figure><img src="${s}" alt="Slaid ${i+1}" loading="lazy"><figcaption>Slaid ${i+1}</figcaption><button class="dl" data-src="${s}">⬇ Muat turun</button></figure>`).join('');
+ st.querySelectorAll('.dl').forEach(b=>b.onclick=()=>save(b.dataset.src,b));CUR=f;
  document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.dataset.f===f));}
+let CUR='ig',DL=null;
+async function save(src,btn){
+ const note=document.getElementById('dlnote');
+ if(!DL){note.textContent='Muat turun tak tersedia di sini: tekan lama gambar → Simpan gambar.';return;}
+ const label=btn.textContent;btn.textContent='Menyediakan…';
+ try{const blob=await (await fetch(src)).blob();
+  const r=await DL.save({filename:src.split('/').pop(),data:blob});
+  btn.textContent='✓ Disimpan';btn.classList.add('ok');}
+ catch(e){btn.textContent=label;const c=e&&e.code;
+  note.textContent=c==='declined'?'Dibatalkan.':c==='rate_limited'?'Tunggu sekejap, kemudian cuba lagi.':c==='host_unavailable'?'App ini tak boleh simpan fail: buka page ini dalam pelayar (browser).':'Tak dapat muat turun: tekan lama gambar → Simpan gambar.';}
+}
+document.getElementById('dlall').onclick=async e=>{const btn=e.target,note=document.getElementById('dlnote');
+ if(!DL||!window.JSZip){note.textContent='Muat turun ZIP tak tersedia di sini: guna butang setiap slaid, atau tekan lama gambar → Simpan gambar.';return;}
+ const label=btn.textContent;btn.textContent='Menyediakan ZIP…';
+ try{const z=new JSZip();for(const src of IMGS[CUR]){z.file(src.split('/').pop(),await (await fetch(src)).blob());}
+  const blob=await z.generateAsync({type:'blob'});await DL.save({filename:`kening_${CUR}.zip`,data:blob});
+  btn.textContent='✓ ZIP disimpan';btn.classList.add('ok');}
+ catch(err){btn.textContent=label;const c=err&&err.code;note.textContent=c==='declined'?'Dibatalkan.':c==='host_unavailable'?'App ini tak boleh simpan fail: buka page ini dalam pelayar (browser).':'Tak dapat sediakan ZIP: guna butang setiap slaid.';}};
 document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>show(t.dataset.f));show('ig');
+(async()=>{try{DL=await window.claude?.use?.('downloads');}catch(e){DL=null}
+ if(!DL){document.getElementById('dlnote').textContent='Kalau butang tak berfungsi: tekan lama gambar → Simpan gambar.';}})();
 // status posting
 const PK='carousel-kening-posted';let posted={};try{posted=JSON.parse(localStorage.getItem(PK)||'{}')}catch(e){}
 function drawPosted(){document.querySelectorAll('.pbtn').forEach(b=>{const v=posted[b.dataset.k];b.classList.toggle('on',!!v);

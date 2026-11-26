@@ -2,13 +2,8 @@
 import base64, io, json, os
 from PIL import Image
 D = os.path.dirname(os.path.abspath(__file__))
-def load(fmt, box):
-    out = []
-    for i in range(1, 8):
-        im = Image.open(f"{D}/slaid_{fmt}/kening_{fmt}_{i}.png").convert("RGB"); im.thumbnail(box)
-        b = io.BytesIO(); im.save(b, "JPEG", quality=80); out.append("data:image/jpeg;base64," + base64.b64encode(b.getvalue()).decode())
-    return out
-imgs = {"ig": load("ig", (640, 800)), "tiktok": load("tiktok", (450, 800))}
+# gambar penuh diterbitkan sebagai fail sokongan (ig/..., tiktok/...), bukan dibenam
+imgs = {f: [f"{f}/kening_{f}_{i}.png" for i in range(1, 8)] for f in ("ig", "tiktok")}
 CAPS = [
  {"p": "Instagram", "max": 2200, "t": """Kening cantik cuma perlu 3 titik ✍️
 
