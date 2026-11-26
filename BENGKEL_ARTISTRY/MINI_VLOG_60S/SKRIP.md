@@ -55,3 +55,19 @@ Nak dapatkan produk? Klik LINK di Bio
 - [x] Tag @empayarbiz_momyizz sepanjang video, CTA & penafian dalam safe zone
 - [x] Nama atas sijil dikaburkan; muka kawan tidak digunakan
 - [ ] Diluluskan Momyizz (tarikh: )
+
+## Rakaman sebenar (26 Nov 2026) — `AUDIO/voiceover_60s_bersih.m4a`
+Diedit dari `artistry_training.mp3` (1:57): ambil rakaman **terakhir** setiap ayat, buang suara lain, bersihkan bunyi latar, jeda dipendekkan, kelajuan 1.12×, -14 LUFS. Versi kelajuan asal (68 s): `AUDIO/voiceover_68s_kelajuan_asal.m4a`.
+
+| Masa (60 s) | Ayat dirakam | Dari fail asal |
+|---|---|---|
+| 0.1–3.5 | Dua hari dalam bengkel ni, tiga benda ni paling melekat. | 15.9 s (ambilan ke-2) |
+| 3.5–10.1 | Bengkel transformasi perniagaan kecantikan. Pagi sampai petang, penuh ilmu, penuh semangat. | 20.8 s |
+| 10.1–12.1 | Satu, kenal undertone. | 48.1 s (ambilan ke-3) |
+| 12.1–28.1 | Overtone tu, warna di permukaan kulit boleh berubah sebab matahari, penjagaan kulit ataupun solekan. Undertone pula rona dasar yang kekal, warm, cool ataupun neutral. Sebab tu warna yang sama boleh nampak lain pada orang lain. | 55.6 s (ambilan ke-3) |
+| 28.1–38.6 | Dua. Kening ada tiga titik. Permulaan, kekal lembut dan semula jadi. Puncak, ikut lengkung asal, dan hujung runcingkan supaya kemas. | 74.2 s |
+| 38.6–51.6 | Tiga, dan yang ni paling Momyizz pegang. Tanya dan dengar dulu sebelum cadang apa-apa. Beri ruang pelanggan buat keputusan tanpa tekanan. Dan jangan sekali-kali janjikan hasil terlebih dahulu. | 88.2 s |
+| 51.6–55.3 | Penat? Ya. Berbaloi? Tersangat. | 104.1 s |
+| 55.3–60.5 | Korang nak Momyizz kongsi yang mana dulu? Jom komen satu, dua ataupun tiga. | 108.2 s |
+
+Dibuang: suara lain di 0.5–2 s, hook ambilan pertama (8.3 s), "ahem" (31 s), "Satu, kenal undertone" ambilan 1–2 (29 s, 35 s), "Overtone tu…" tersangkut ×2 (51 s, 53.5 s), bunyi di 86.9–88.1 s dan selepas 114 s.
