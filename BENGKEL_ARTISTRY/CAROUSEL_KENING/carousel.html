@@ -135,7 +135,23 @@ PTS.forEach((p,i)=>{const n=tpl.content.firstElementChild.cloneNode(true);n.id='
  n.querySelector('.desc').innerHTML=p.d;n.querySelector('.tip').textContent=p.tip;n.querySelector('.guides').innerHTML=p.g;
  s6.parentNode.insertBefore(n,s6);});
 // Format TikTok 9:16 (?fmt=tt): reka letak 4:5 dikecilkan 0.94 dan diletak dalam safe zone TikTok (x 60–940, y 160–1440)
-if(new URLSearchParams(location.search).get('fmt')==='tt'){
+const FMT=new URLSearchParams(location.search).get('fmt');
+// Format 1:1 (?fmt=sq): reka letak 4:5 dikecilkan 0.8 dan diletak di tengah segi empat 1080x1080
+if(FMT==='sq'){
+ const K=.8,X=(1080-1080*K)/2,Y=0;
+ document.querySelectorAll('section.s').forEach(sec=>{
+  sec.style.height='1080px';
+  const inner=document.createElement('div');
+  inner.style.cssText=`position:absolute;left:0;top:0;width:1080px;height:1350px;transform-origin:0 0;transform:translate(${X}px,${Y}px) scale(${K})`;
+  [...sec.children].filter(c=>!c.classList.contains('bgfull')).forEach(c=>inner.appendChild(c));
+  sec.appendChild(inner);
+  const img=sec.querySelector('img.bgfull');
+  if(img){img.style.top='0';img.style.height='760px';img.style.objectPosition='50% 30%';}
+  const ov=sec.querySelector('.ov');
+  if(ov){ov.style.background='linear-gradient(180deg,rgba(45,32,85,0) 0%,rgba(45,32,85,0) 40%,rgba(60,42,110,.92) 58%,#4A3A7E 72%,#4A3A7E 100%)';}
+ });
+}
+if(FMT==='tt'){
  const K=.94,X=60-K*80,Y=150;
  document.querySelectorAll('section.s').forEach(sec=>{
   sec.style.height='1920px';

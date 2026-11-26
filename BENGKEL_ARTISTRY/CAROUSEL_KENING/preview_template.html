@@ -20,6 +20,7 @@ h2{font-family:Fredoka,sans-serif;font-size:21px;margin:30px 0 10px}
 .strip figure{margin:0;flex:0 0 min(78%,320px);scroll-snap-align:start}
 .strip.tt figure{flex-basis:min(60%,240px)}
 .strip.tt img{aspect-ratio:9/16}
+.strip.sq img{aspect-ratio:1}
 .dl{font:800 13.5px Nunito,sans-serif;border:0;border-radius:99px;padding:7px 14px;background:var(--sageg);color:#fff;cursor:pointer;margin-top:6px;width:100%}
 .dl.all{width:auto;padding:9px 18px;font-size:14.5px;margin:0}
 .dl.ok{background:var(--ok)}
@@ -73,7 +74,7 @@ label.it.on span{text-decoration:line-through;color:var(--mut)}
  <div class="note">Tekan bila dah post. Status disimpan dalam pelayar ini sahaja.</div>
 </div>
 
-<div class="tabs"><button class="tab on" data-f="ig">Instagram · 4:5</button><button class="tab" data-f="tiktok">TikTok · 9:16</button></div>
+<div class="tabs"><button class="tab on" data-f="1x1">Instagram · 1:1</button><button class="tab" data-f="ig">Instagram · 4:5</button><button class="tab" data-f="tiktok">TikTok · 9:16</button></div>
 <div class="dlbar"><button class="dl all" id="dlall">⬇ Muat turun semua (ZIP)</button><span class="note" id="dlnote"></span></div>
 <div class="strip" id="strip"></div>
 
@@ -88,11 +89,11 @@ label.it.on span{text-decoration:line-through;color:var(--mut)}
 </div>
 <script>
 const IMGS=__IMGS__, CAPS=__CAPS__, LIST=__LIST__;
-function show(f){const st=document.getElementById('strip');st.className='strip'+(f==='tiktok'?' tt':'');
+function show(f){const st=document.getElementById('strip');st.className='strip'+(f==='tiktok'?' tt':f==='1x1'?' sq':'');
  st.innerHTML=IMGS[f].map((s,i)=>`<figure><img src="${s}" alt="Slaid ${i+1}" loading="lazy"><figcaption>Slaid ${i+1}</figcaption><button class="dl" data-src="${s}">⬇ Muat turun</button></figure>`).join('');
  st.querySelectorAll('.dl').forEach(b=>b.onclick=()=>saveImg(b.dataset.src,b));CUR=f;
  document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.dataset.f===f));}
-let CUR='ig';
+let CUR='1x1';
 // fungsi simpan platform (null jika tidak tersedia dalam paparan ini)
 const DLP=(window.claude&&window.claude.use)?window.claude.use('downloads').catch(()=>null):Promise.resolve(null);
 let DL;DLP.then(d=>{DL=d;if(!d)document.getElementById('dlnote').textContent='Butang simpan tak tersedia dalam paparan ini: tekan butang untuk buka gambar penuh, kemudian tekan lama → Simpan gambar.';});
@@ -125,8 +126,8 @@ document.getElementById('dlall').onclick=async e=>{const btn=e.currentTarget,lab
   btn.textContent='✓ ZIP disimpan';btn.classList.add('ok');}
  catch(err){btn.textContent=msg(err&&err.code);setTimeout(()=>{btn.textContent=label},3500);}
  btn.disabled=false;};
-document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>show(t.dataset.f));show('ig');
-for(const f of ['ig','tiktok'])IMGS[f].forEach(prep);
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>show(t.dataset.f));show('1x1');
+for(const f of ['1x1','ig','tiktok'])IMGS[f].forEach(prep);
 // status posting
 const PK='carousel-kening-posted';let posted={};try{posted=JSON.parse(localStorage.getItem(PK)||'{}')}catch(e){}
 function drawPosted(){document.querySelectorAll('.pbtn').forEach(b=>{const v=posted[b.dataset.k];b.classList.toggle('on',!!v);

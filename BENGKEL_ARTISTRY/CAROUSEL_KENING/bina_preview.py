@@ -3,7 +3,7 @@ import base64, io, json, os
 from PIL import Image
 D = os.path.dirname(os.path.abspath(__file__))
 # gambar penuh diterbitkan sebagai fail sokongan (ig/..., tiktok/...), bukan dibenam
-imgs = {f: [f"{f}/kening_{f}_{i}.png" for i in range(1, 8)] for f in ("ig", "tiktok")}
+imgs = {f: [f"{f}/kening_{f}_{i}.png" for i in range(1, 8)] for f in ("1x1", "ig", "tiktok")}
 CAPS = [
  {"p": "Instagram", "max": 2200, "t": """Kening cantik cuma perlu 3 titik ✍️
 
@@ -71,7 +71,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan. Nak dapatkan produk? Klik LINK d
  {"p": "Komen pin", "max": 500, "t": """Komen "TON" kalau nak Momyizz kongsi cara mudah semak ton kulit sendiri (sejuk, hangat atau neutral) 💜"""},
 ]
 LIST = {"Sebelum post": ["Semak ejaan setiap slaid", "Tag @empayarbiz_momyizz ada di setiap slaid", "Simpan 7 PNG ikut susunan (kening_1 → kening_7)"],
-        "Instagram": ["Guna set IG (4:5), post sebagai carousel, jangan crop", "Tampal caption IG", "Tambah alt text + lokasi", "Lagu (pilihan) & share ke Story"],
+        "Instagram": ["Guna set 1:1 (paling selamat), atau set 4:5 dan tekan Ratio → 4:5", "Tampal caption IG", "Tambah alt text + lokasi", "Lagu (pilihan) & share ke Story"],
         "TikTok": ["Guna set TikTok (9:16), pilih Photo / carousel", "Tampal caption TikTok, tambah lagu", "Semak teks tak ditutup butang TikTok"],
         "Threads / Facebook": ["Threads: upload slaid + caption Threads, topik TipsSolekan", "Facebook: upload album + caption FB"],
         "Lepas post": ["Pin komen", "Balas komen dalam 1 jam pertama", "Semak save & share selepas 24 jam"]}
