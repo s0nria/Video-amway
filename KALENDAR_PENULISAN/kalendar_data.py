@@ -4,11 +4,11 @@
 Edit fail ini, kemudian jalankan:  python3 KALENDAR_PENULISAN/bina.py
 
 Format setiap hari (DISAHKAN pengguna, pilihan A): SATU topik, isi berbeza untuk setiap konten.
-  video     08:30  🎥 Video STORYTELLING (TikTok / Reels, Flow AI) -> skrip babak + teks atas skrin + caption
-  MG_FULL   13:30 / 19:30  🎞️ 2 video MOTION GRAFIK (tips; masalah -> penyelesaian) -> lihat bawah fail
+  video     09:00 TikTok / 18:30 Reels & FB  🎥 Video STORYTELLING (TikTok / Reels, Flow AI) -> skrip babak + teks atas skrin + caption
+  MG_FULL   11:00 / 19:30  🎞️ 2 video MOTION GRAFIK (tips; masalah -> penyelesaian) -> lihat bawah fail
   carousel  12:30  🖼️ Untuk CAROUSEL (Instagram / Facebook) -> teks setiap slaid + caption
   teks      4 post ✍️ TEKS SAHAJA (Threads / Facebook) -> salin & post terus (<= 500 aksara)
-            10:00 Info ringkas · 16:00 Pertanyaan · 18:30 Tips praktikal · 21:00 Info penting / alert
+            13:00 Info ringkas · 15:00 Pertanyaan · 17:30 Tips praktikal · 21:00 Info penting / alert
   wa        💬 WhatsApp / group tertutup (hard-sell, bila sesuai)
 
 Peraturan: Momyizz & korang sahaja. Produk BOLEH kelihatan dalam video / gambar carousel (botol & jenama,
@@ -26,7 +26,7 @@ DISC = "Perkongsian ilmu umum. Bukan nasihat perubatan."
 CERITA = "Cerita peribadi mesti benar. Ubah butiran ikut kehidupan sebenar Momyizz sebelum rakam."
 
 # Produk penyelesai masalah (DISAHKAN pengguna 18 Nov 2026): setiap hari SATU produk.
-# Muncul dalam video (kelihatan + 1 key selling), 16:00 atau 18:30, dan WhatsApp bila hari hard-sell.
+# Muncul dalam video (kelihatan + 1 key selling), 15:00 atau 17:30, dan WhatsApp bila hari hard-sell.
 # 21:00 alert dan konten bencana / saringan penyakit kekal tanpa produk. Key selling: AMWAY_BRAND/KEY_SELLING.md
 PRODUK = {
  "bodykey": ("BodyKey by Nutrilite Nutritious Meal Shake TERBARU (hero: perisa pisang baharu; juga Chocolate, Café Latte, Berry)", "AMWAY_BRAND/PRODUK/bodykey-nutritious-meal-shake-banana.png · bodykey-banana-gaya-studio.jpg · bodykey-banana-gaya-beg.jpg",
@@ -47,7 +47,8 @@ PRODUK = {
            "330.93mg omega-3 (EPA + DHA) sebiji · salmon, ikan bilis & sardin · 1 biji sehari"),
 }
 
-JENIS_TEKS = [("10:00", "Info ringkas"), ("16:00", "Pertanyaan"), ("18:30", "Tips praktikal"), ("21:00", "Info penting / alert")]
+# Masa dikemas kini 26 Nov 2026 ikut insight platform (INSIGHT_PLATFORM.md)
+JENIS_TEKS = [("13:00", "Info ringkas"), ("15:00", "Pertanyaan"), ("17:30", "Tips praktikal"), ("21:00", "Info penting / alert")]
 
 DAYS = [
 # ================================================================ HARI 1
@@ -521,7 +522,7 @@ DAYS = [
 # ================================================================ VIDEO MOTION GRAFIK (2 sehari)
 # Dibina dalam CapCut guna komponen TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md. Tiada rakaman diperlukan.
 # Babak: (masa, komponen kit, teks atas skrin, animasi)
-MG_INFO = [("13:30", "Tips"), ("19:30", "Masalah → penyelesaian")]
+MG_INFO = [("11:00", "Tips"), ("19:30", "Masalah → penyelesaian")]
 MG_END = ("22–25s", "PENAFIAN + STICKER", "Save & follow Momyizz 🌿\n" + DISC, "Fade masuk, sticker pop")
 
 MG_FULL = {

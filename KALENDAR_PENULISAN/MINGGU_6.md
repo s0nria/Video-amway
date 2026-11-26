@@ -9,7 +9,7 @@ Sumber: `kalendar_data.py` (jangan edit fail ini terus; jalankan `python3 KALEND
 > 🧩 **Produk penyelesai masalah:** NUTRILITE Soy Protein Drink (Original 450g) · **Masalah:** Keliru label snek & minuman; nak pilihan tanpa pemanis tiruan
 > **Key selling:** protein tumbuhan · 8g protein, 9 asid amino perlu · bebas laktosa · tanpa pemanis & tanpa perisa tiruan · **Gambar:** `AMWAY_BRAND/PRODUK/soy-protein-drink-450g.png`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Momyizz baca label snek anak
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Momyizz baca label snek anak
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -36,7 +36,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #BacaLabel #FaktaBukanPanik
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): 3 tanda makanan sangat diproses pada label
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): 3 tanda makanan sangat diproses pada label
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 13-blazer-tunjuk-atas-kanan.
 
@@ -147,7 +147,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (145 / 500 aksara)
+**13:00 · Info ringkas** (145 / 500 aksara)
 
 ```
 Info ringkas: WHO (2023) tidak mengesyorkan pemanis tiruan untuk mengawal berat badan. Air kosong tetap pilihan terbaik untuk hilangkan dahaga. 💧
@@ -159,7 +159,7 @@ Info ringkas: WHO (2023) tidak mengesyorkan pemanis tiruan untuk mengawal berat 
 WHO (2023) tidak syorkan pemanis tiruan untuk kawal berat badan 💧 Air kosong tetap terbaik.
 ```
 
-**16:00 · Pertanyaan** (142 / 500 aksara)
+**15:00 · Pertanyaan** (142 / 500 aksara)
 
 ```
 Soalan jujur: korang baca label sebelum beli snek anak? 🛒
@@ -177,7 +177,7 @@ Momyizz baru mula minggu ni, dan terkejut! 😳
 Korang baca label sebelum beli snek anak? 🛒 Selalu / kadang-kadang / tak pernah
 ```
 
-**18:30 · Tips praktikal** (237 / 500 aksara)
+**17:30 · Tips praktikal** (237 / 500 aksara)
 
 ```
 Tips baca label dalam 10 saat 💡
@@ -202,9 +202,9 @@ Kesan berbeza pada setiap anak (Southampton, 2007). Rujuk doktor jika risau tent
 Anak lebih hiperaktif lepas snek berwarna terang? Kurangkan & perhatikan ⚠️ Risau? Rujuk doktor.
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips baca label dalam 10 saat
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips baca label dalam 10 saat
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -249,6 +249,51 @@ Save & kongsi 💛
 Follow Momyizz untuk tips setiap hari
 ```
 
+### 🚪 PINTU DM: komen BACA
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak cara baca label snek dalam 10 saat? Komen BACA, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Sebelum beli snek anak, korang… Komen 1 untuk Baca label 🔍, 2 untuk Terus ambil 🛒 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak cara baca label snek dalam 10 saat? Komen BACA, Momyizz balas 💛
+Sebelum beli snek anak, korang… 1️⃣ Baca label 🔍 · 2️⃣ Terus ambil 🛒
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Sebelum beli snek anak, korang…
+Pilihan: Baca label 🔍 / Terus ambil 🛒
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Pewarna, pemanis & MSG'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal pewarna, pemanis & msg 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen BACA! Ni cara baca label snek dalam 10 saat yang Momyizz janji:
+
+Tips baca label dalam 10 saat 💡
+
+✅ Senarai ramuan disusun dari paling banyak ke paling sedikit
+✅ Gula di 3 tempat pertama? Fikir dua kali
+✅ Senarai panjang dengan nama susah disebut = makanan sangat diproses
+✅ Pilih yang ramuannya pendek
+
+Boleh Momyizz tanya sikit: Dalam sehari, [nama] rasa protein cukup tak? Biasanya dari mana: ayam, ikan, telur, tauhu?
+```
+
 **Checklist hari ini**
 
 - [ ] 🎥 Video storytelling: TikTok · Reels
@@ -256,9 +301,9 @@ Follow Momyizz untuk tips setiap hari
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 
 ## Hari 41 (22 Dis) · 🔥 Siri trending: Tidur, Otak & Usus · Media sosial, notifikasi & anak
@@ -266,7 +311,7 @@ Follow Momyizz untuk tips setiap hari
 > 🧩 **Produk penyelesai masalah:** BodyKey by Nutrilite Nutritious Meal Shake TERBARU (hero: perisa pisang baharu; juga Chocolate, Café Latte, Berry) · **Masalah:** Snek manis depan skrin; nak snek petang yang kurang gula
 > **Key selling:** meal replacement terbaru untuk SEMUA gaya hidup (sarapan / bekal / on-the-go, sedar gula, urus berat) · 17g protein tumbuhan (soya & chia) · 5g serat prebiotik · 20 vitamin & mineral · hanya 6g gula, GI rendah · siap 1 minit · ada susu & soya · **Gambar:** `AMWAY_BRAND/PRODUK/bodykey-nutritious-meal-shake-banana.png · bodykey-banana-gaya-studio.jpg · bodykey-banana-gaya-beg.jpg`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Anak tiru apa kita buat, bukan apa kita cakap
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Anak tiru apa kita buat, bukan apa kita cakap
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -290,7 +335,7 @@ Anak tiru apa kita buat. Siapa nak cuba 'bakul telefon' waktu makan? 🙋‍♀�
 #Momyizz #Parenting #DigitalDetox
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): 4 setting telefon untuk keluarga
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): 4 setting telefon untuk keluarga
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 17-blazer-panggil.
 
@@ -399,7 +444,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (182 / 500 aksara)
+**13:00 · Info ringkas** (182 / 500 aksara)
 
 ```
 Info ringkas: Surgeon General Amerika (2023) memberi amaran, remaja yang menggunakan media sosial lebih 3 jam sehari berdepan risiko dua kali ganda simptom depresi dan kebimbangan. 📱
@@ -411,7 +456,7 @@ Info ringkas: Surgeon General Amerika (2023) memberi amaran, remaja yang menggun
 Remaja guna media sosial lebih 3 jam sehari: risiko simptom depresi 2 kali ganda 📱 (US Surgeon General)
 ```
 
-**16:00 · Pertanyaan** (154 / 500 aksara)
+**15:00 · Pertanyaan** (154 / 500 aksara)
 
 ```
 Soalan: berapa jam korang guna telefon semalam? (semak 'Screen Time' 👀)
@@ -430,7 +475,7 @@ Momyizz semak… 5 jam. Malu! 😅
 Semak Screen Time: berapa jam korang guna telefon semalam? 📱👇
 ```
 
-**18:30 · Tips praktikal** (207 / 500 aksara)
+**17:30 · Tips praktikal** (207 / 500 aksara)
 
 ```
 Tips bercakap supaya anak betul-betul dengar 💡
@@ -455,9 +500,9 @@ Klinik kesihatan dan kaunselor sekolah boleh jadi langkah pertama.
 Anak sangat marah atau murung tanpa gajet, berlarutan? Dapatkan bantuan profesional ⚠️
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips bercakap supaya anak betul-betul dengar
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips bercakap supaya anak betul-betul dengar
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -502,6 +547,51 @@ Save & kongsi 💛
 Follow Momyizz untuk tips setiap hari
 ```
 
+### 🚪 PINTU DM: komen SKRIN
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak tips bercakap supaya anak betul-betul dengar? Komen SKRIN, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Screen time korang semalam? Komen 1 untuk Bawah 3 jam 📱, 2 untuk Lebih 5 jam 🙈 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak tips bercakap supaya anak betul-betul dengar? Komen SKRIN, Momyizz balas 💛
+Screen time korang semalam? 1️⃣ Bawah 3 jam 📱 · 2️⃣ Lebih 5 jam 🙈
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Screen time korang semalam?
+Pilihan: Bawah 3 jam 📱 / Lebih 5 jam 🙈
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Media sosial, notifikasi & anak'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal media sosial, notifikasi & anak 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen SKRIN! Ni tips bercakap supaya anak betul-betul dengar yang Momyizz janji:
+
+Tips bercakap supaya anak betul-betul dengar 💡
+
+✅ Turun separas mata anak
+✅ Panggil nama, tunggu dia pandang
+✅ Cakap ringkas dengan contoh visual ("macam semalam Amin kemas buku")
+✅ Bercerita, bukan berleter
+
+Boleh Momyizz tanya sikit: Biasanya pagi [nama] sempat sarapan tak? Selalu makan apa?
+```
+
 **Checklist hari ini**
 
 - [ ] 🎥 Video storytelling: TikTok · Reels
@@ -509,7 +599,7 @@ Follow Momyizz untuk tips setiap hari
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook

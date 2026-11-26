@@ -9,7 +9,7 @@ Sumber: `kalendar_data.py` (jangan edit fail ini terus; jalankan `python3 KALEND
 > 🧩 **Produk penyelesai masalah:** BodyKey by Nutrilite Nutritious Meal Shake TERBARU (hero: perisa pisang baharu; juga Chocolate, Café Latte, Berry) · **Masalah:** Nak teruskan tabiat sihat; sarapan GI rendah bila kalut
 > **Key selling:** meal replacement terbaru untuk SEMUA gaya hidup (sarapan / bekal / on-the-go, sedar gula, urus berat) · 17g protein tumbuhan (soya & chia) · 5g serat prebiotik · 20 vitamin & mineral · hanya 6g gula, GI rendah · siap 1 minit · ada susu & soya · **Gambar:** `AMWAY_BRAND/PRODUK/bodykey-nutritious-meal-shake-banana.png · bodykey-banana-gaya-studio.jpg · bodykey-banana-gaya-beg.jpg`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Apa yang baik untuk jantung, baik untuk otak
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Apa yang baik untuk jantung, baik untuk otak
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -36,7 +36,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #KesihatanJantung #KesihatanOtak
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): Checklist saringan kesihatan tahunan
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): Checklist saringan kesihatan tahunan
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 15-blazer-tunjuk-atas-kiri.
 
@@ -148,7 +148,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (191 / 500 aksara)
+**13:00 · Info ringkas** (191 / 500 aksara)
 
 ```
 Info ringkas: AHA menyenaraikan 8 perkara utama untuk kesihatan jantung dan otak: makan sihat, bergerak, tiada nikotin, tidur cukup, berat badan, tekanan darah, gula darah dan kolesterol. ❤️🧠
@@ -160,7 +160,7 @@ Info ringkas: AHA menyenaraikan 8 perkara utama untuk kesihatan jantung dan otak
 8 perkara jantung & otak (AHA): makan, gerak, tanpa rokok, tidur, berat, tekanan darah, gula, kolesterol ❤️🧠
 ```
 
-**16:00 · Pertanyaan** (207 / 500 aksara)
+**15:00 · Pertanyaan** (207 / 500 aksara)
 
 ```
 Daripada siri Tidur, Otak & Usus ni, mana satu korang dah cuba? 🙋‍♀️
@@ -181,7 +181,7 @@ Komen nombor emoji korang!
 Daripada siri Tidur, Otak & Usus, tabiat mana yang korang dah mula? 🙋‍♀️
 ```
 
-**18:30 · Tips praktikal** (232 / 500 aksara)
+**17:30 · Tips praktikal** (232 / 500 aksara)
 
 ```
 Tips buat saringan kesihatan tanpa tangguh 💡
@@ -206,9 +206,9 @@ Kolesterol tinggi biasanya tiada simptom. Satu ujian darah boleh beri jawapan.
 1 dalam 2 yang ada kolesterol tinggi tak tahu (NHMS 2023) ⚠️ Satu ujian darah boleh beri jawapan.
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips buat saringan kesihatan tanpa tangguh
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips buat saringan kesihatan tanpa tangguh
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -253,6 +253,51 @@ Save & kongsi 💛
 Follow Momyizz untuk tips setiap hari
 ```
 
+### 🚪 PINTU DM: komen TABIAT
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak senarai semak 8 tabiat jantung & otak? Komen TABIAT, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Tabiat paling susah nak kekal? Komen 1 untuk Tidur awal 😴, 2 untuk Bergerak 🏃‍♀️ 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak senarai semak 8 tabiat jantung & otak? Komen TABIAT, Momyizz balas 💛
+Tabiat paling susah nak kekal? 1️⃣ Tidur awal 😴 · 2️⃣ Bergerak 🏃‍♀️
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Tabiat paling susah nak kekal?
+Pilihan: Tidur awal 😴 / Bergerak 🏃‍♀️
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Jantung, otak & tidur'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal jantung, otak & tidur 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen TABIAT! Ni senarai semak 8 tabiat jantung & otak yang Momyizz janji:
+
+Tips buat saringan kesihatan tanpa tangguh 💡
+
+✅ Tetapkan bulan lahir sebagai 'bulan saringan' setiap tahun
+✅ Bawa sekali ibu bapa atau pasangan
+✅ Simpan keputusan dalam satu folder di telefon
+✅ Tanya doktor apa nombor sasaran korang
+
+Boleh Momyizz tanya sikit: Biasanya pagi [nama] sempat sarapan tak? Selalu makan apa?
+```
+
 **Checklist hari ini**
 
 - [ ] 🎥 Video storytelling: TikTok · Reels
@@ -260,9 +305,9 @@ Follow Momyizz untuk tips setiap hari
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 
 ## Hari 30 (11 Dis) · 🌸 Siri Wanita Sihat: Probiotik Kranberi · Flora intim wanita: bakteria baik yang jaga keseimbangan
@@ -270,7 +315,7 @@ Follow Momyizz untuk tips setiap hari
 > 🧩 **Produk penyelesai masalah:** NUTRILITE Cranberry Fruit Drink Base with Probiotic, Inulin & FOS · **Masalah:** Malu nak tanya pasal kesihatan intim; nak rutin harian yang mudah
 > **Key selling:** 3 strain probiotik (L. acidophilus NCFM, L. acidophilus La-14, L. rhamnosus HN001) · prebiotik inulin 0.8g + FOS 0.13g sepaket · 150mg serbuk kranberi sepaket · 1 paket sehari, atas lidah atau air / jus sejuk (elak panas) · 30 paket, tak perlu peti sejuk · 12 tahun ke atas, ada susu · hamil / menyusu / ada masalah kesihatan: rujuk doktor · **Gambar:** ``
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Bakteria baik bukan di usus je
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Bakteria baik bukan di usus je
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -297,7 +342,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #WanitaSihat #KesihatanWanita
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): 4 tabiat kecil untuk wanita
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): 4 tabiat kecil untuk wanita
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 16-blazer-tunjuk-kanan.
 
@@ -413,7 +458,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (199 / 500 aksara)
+**13:00 · Info ringkas** (199 / 500 aksara)
 
 ```
 Info ringkas: faraj yang sihat secara semula jadi mempunyai bakteria baik, terutamanya Lactobacillus. Bakteria ini menghasilkan asid laktik yang mengekalkan persekitaran berasid. (Cleveland Clinic) 🌸
@@ -425,7 +470,7 @@ Info ringkas: faraj yang sihat secara semula jadi mempunyai bakteria baik, terut
 Faraj yang sihat ada bakteria baik (Lactobacillus) yang kekalkan persekitaran berasid 🌸 (Cleveland Clinic)
 ```
 
-**16:00 · Pertanyaan** (213 / 500 aksara)
+**15:00 · Pertanyaan** (213 / 500 aksara)
 
 ```
 Soalan untuk wanita: bila ada soalan tentang kesihatan intim, korang biasanya… 🌸
@@ -444,7 +489,7 @@ Komen emoji je pun boleh 👇
 Ada soalan kesihatan intim, korang biasanya: simpan sendiri, Google atau terus tanya doktor? 🌸
 ```
 
-**18:30 · Tips praktikal** (313 / 500 aksara)
+**17:30 · Tips praktikal** (313 / 500 aksara)
 
 ```
 Tips asas jaga keseimbangan flora intim 💡
@@ -471,9 +516,9 @@ Jangan rawat sendiri dengan produk atau ramuan viral. (NHS)
 Keputihan berubah warna / bau, gatal atau pedih? Jumpa doktor, jangan rawat sendiri ⚠️
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips asas jaga keseimbangan flora intim
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips asas jaga keseimbangan flora intim
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -543,6 +588,53 @@ Ini pelengkap kepada makanan seimbang, bukan ubat. Harga terkini Momyizz maklumk
 Perkongsian ilmu umum. Bukan nasihat perubatan.
 ```
 
+### 🚪 PINTU DM: komen WANITA
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak tips asas jaga keseimbangan flora intim? Komen WANITA, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Soalan kesihatan intim, korang biasanya… Komen 1 untuk Simpan sendiri 🙈, 2 untuk Tanya doktor 👩‍⚕️ 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak tips asas jaga keseimbangan flora intim? Komen WANITA, Momyizz balas 💛
+Soalan kesihatan intim, korang biasanya… 1️⃣ Simpan sendiri 🙈 · 2️⃣ Tanya doktor 👩‍⚕️
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Soalan kesihatan intim, korang biasanya…
+Pilihan: Simpan sendiri 🙈 / Tanya doktor 👩‍⚕️
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Flora intim wanita'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal flora intim wanita 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen WANITA! Ni tips asas jaga keseimbangan flora intim yang Momyizz janji:
+
+Tips asas jaga keseimbangan flora intim 💡
+
+✅ Pakai seluar dalam kapas, tukar setiap hari
+✅ Tukar pakaian basah / berpeluh secepat mungkin
+✅ Minum air cukup sepanjang hari
+✅ Makan seimbang: sayur, buah & makanan fermentasi
+
+Momyizz tambah 1 paket probiotik 3 strain + kranberi setiap pagi. Pelengkap, bukan ubat. 🌸
+
+Boleh Momyizz tanya sikit: Rutin pagi [nama] biasanya macam mana: sempat minum air dan sarapan, atau terus kejar masa?
+```
+
 **Checklist hari ini**
 
 - [ ] 🎥 Video storytelling: TikTok · Reels
@@ -550,9 +642,9 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 - [ ] 💬 WhatsApp / group tertutup
 
@@ -561,7 +653,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 > 🧩 **Produk penyelesai masalah:** NUTRILITE Cranberry Fruit Drink Base with Probiotic, Inulin & FOS · **Masalah:** Keliru produk pencuci intim; nak rutin ringkas
 > **Key selling:** 3 strain probiotik (L. acidophilus NCFM, L. acidophilus La-14, L. rhamnosus HN001) · prebiotik inulin 0.8g + FOS 0.13g sepaket · 150mg serbuk kranberi sepaket · 1 paket sehari, atas lidah atau air / jus sejuk (elak panas) · 30 paket, tak perlu peti sejuk · 12 tahun ke atas, ada susu · hamil / menyusu / ada masalah kesihatan: rujuk doktor · **Gambar:** ``
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Makin wangi, makin bersih?
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Makin wangi, makin bersih?
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -588,7 +680,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #WanitaSihat #KebersihanDiri
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): Kebersihan intim: buat vs elak
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): Kebersihan intim: buat vs elak
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 13-blazer-tunjuk-atas-kanan.
 
@@ -703,7 +795,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (179 / 500 aksara)
+**13:00 · Info ringkas** (179 / 500 aksara)
 
 ```
 Info ringkas: faraj membersih diri secara semula jadi melalui keputihan. Douching atau cucian ke dalam tidak disarankan kerana boleh mengganggu keseimbangan bakteria baik. (NHS) 🌸
@@ -715,7 +807,7 @@ Info ringkas: faraj membersih diri secara semula jadi melalui keputihan. Douchin
 Faraj membersih diri secara semula jadi 🌸 Douching tak disarankan, boleh ganggu bakteria baik. (NHS)
 ```
 
-**16:00 · Pertanyaan** (194 / 500 aksara)
+**15:00 · Pertanyaan** (194 / 500 aksara)
 
 ```
 Jujur: apa yang buat korang rasa 'kena guna' produk pencuci intim? 🤔
@@ -734,7 +826,7 @@ Tiada jawapan salah, komen 👇
 Apa yang buat korang rasa 'kena guna' produk pencuci intim? 🤔 Komen jujur 👇
 ```
 
-**18:30 · Tips praktikal** (316 / 500 aksara)
+**17:30 · Tips praktikal** (316 / 500 aksara)
 
 ```
 Tips kebersihan intim harian 💡
@@ -762,9 +854,9 @@ Demam tinggi tiba-tiba, ruam, muntah atau pening semasa guna tampon: tanggalkan 
 Demam tinggi tiba-tiba, ruam atau muntah semasa guna tampon? Tanggalkan & dapatkan rawatan segera ⚠️
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips kebersihan intim harian
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips kebersihan intim harian
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -818,6 +910,54 @@ Save & kongsi 💛
 Follow Momyizz untuk tips setiap hari
 ```
 
+### 🚪 PINTU DM: komen SELESA
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak senarai buat & elak kebersihan intim? Komen SELESA, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Pencuci intim: korang… Komen 1 untuk Guna setiap hari 🧴, 2 untuk Air biasa je 💧 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak senarai buat & elak kebersihan intim? Komen SELESA, Momyizz balas 💛
+Pencuci intim: korang… 1️⃣ Guna setiap hari 🧴 · 2️⃣ Air biasa je 💧
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Pencuci intim: korang…
+Pilihan: Guna setiap hari 🧴 / Air biasa je 💧
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Kebersihan intim'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal kebersihan intim 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen SELESA! Ni senarai buat & elak kebersihan intim yang Momyizz janji:
+
+Tips kebersihan intim harian 💡
+
+✅ Air biasa atau sabun lembut tanpa pewangi, bahagian luar sahaja
+✅ Lap dari depan ke belakang
+✅ Seluar dalam kapas, tukar setiap hari
+✅ Waktu haid: tukar pad / tampon ikut arahan pada pembungkus
+✅ Tukar pakaian sukan / renang yang basah segera
+
+Ringkas, tapi selesa sepanjang hari. 🌸
+
+Boleh Momyizz tanya sikit: Rutin pagi [nama] biasanya macam mana: sempat minum air dan sarapan, atau terus kejar masa?
+```
+
 **Checklist hari ini**
 
 - [ ] 🎥 Video storytelling: TikTok · Reels
@@ -825,9 +965,9 @@ Follow Momyizz untuk tips setiap hari
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 
 ## Hari 32 (13 Dis) · 🌸 Siri Wanita Sihat: Probiotik Kranberi · Kranberi: fakta vs mitos
@@ -835,7 +975,7 @@ Follow Momyizz untuk tips setiap hari
 > 🧩 **Produk penyelesai masalah:** NUTRILITE Cranberry Fruit Drink Base with Probiotic, Inulin & FOS · **Masalah:** Jus kranberi kotak tinggi gula; nak pilihan yang label jelas
 > **Key selling:** 3 strain probiotik (L. acidophilus NCFM, L. acidophilus La-14, L. rhamnosus HN001) · prebiotik inulin 0.8g + FOS 0.13g sepaket · 150mg serbuk kranberi sepaket · 1 paket sehari, atas lidah atau air / jus sejuk (elak panas) · 30 paket, tak perlu peti sejuk · 12 tahun ke atas, ada susu · hamil / menyusu / ada masalah kesihatan: rujuk doktor · **Gambar:** ``
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Jus kranberi kotak, sihat ke?
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Jus kranberi kotak, sihat ke?
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -862,7 +1002,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #WanitaSihat #MitosAtauFakta
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): Baca label jus dalam 10 saat
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): Baca label jus dalam 10 saat
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 03-satin-tunjuk-atas.
 
@@ -976,7 +1116,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (134 / 500 aksara)
+**13:00 · Info ringkas** (134 / 500 aksara)
 
 ```
 Info ringkas: kranberi sangat masam secara semula jadi, sebab itu banyak jus kranberi kotak ditambah gula. Semak label sebelum beli. 🍒
@@ -988,7 +1128,7 @@ Info ringkas: kranberi sangat masam secara semula jadi, sebab itu banyak jus kra
 Kranberi sangat masam, sebab itu banyak jus kotak ditambah gula 🍒 Baca label dulu.
 ```
 
-**16:00 · Pertanyaan** (167 / 500 aksara)
+**15:00 · Pertanyaan** (167 / 500 aksara)
 
 ```
 Soalan: bila dengar 'kranberi untuk wanita', apa yang korang rasa? 🍒
@@ -1007,7 +1147,7 @@ Komen 👇
 Dengar 'kranberi untuk wanita', korang rasa: keliru, pernah cuba atau nak tahu fakta? 🍒
 ```
 
-**18:30 · Tips praktikal** (291 / 500 aksara)
+**17:30 · Tips praktikal** (291 / 500 aksara)
 
 ```
 Tips pilih minuman kranberi 💡
@@ -1033,9 +1173,9 @@ Jus kranberi bukan rawatan. Ambil ubat cair darah (contoh warfarin)? Tanya dokto
 Pedih kencing, demam atau sakit pinggang? Jumpa doktor. Jus kranberi bukan rawatan ⚠️
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips pilih minuman kranberi
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips pilih minuman kranberi
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -1098,6 +1238,52 @@ Ini makanan pelengkap, bukan ubat dan tidak merawat jangkitan. Ada simptom? Jump
 Perkongsian ilmu umum. Bukan nasihat perubatan.
 ```
 
+### 🚪 PINTU DM: komen LABEL
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak cara pilih minuman kranberi ikut label? Komen LABEL, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Jus kranberi kotak, korang rasa… Komen 1 untuk Sihat 🍒, 2 untuk Banyak gula 🍬 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak cara pilih minuman kranberi ikut label? Komen LABEL, Momyizz balas 💛
+Jus kranberi kotak, korang rasa… 1️⃣ Sihat 🍒 · 2️⃣ Banyak gula 🍬
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Jus kranberi kotak, korang rasa…
+Pilihan: Sihat 🍒 / Banyak gula 🍬
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Kranberi'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal kranberi 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen LABEL! Ni cara pilih minuman kranberi ikut label yang Momyizz janji:
+
+Tips pilih minuman kranberi 💡
+
+✅ Baca label: gula dalam 3 ramuan pertama? Fikir dua kali
+✅ Pilih tanpa gula tambahan, atau cairkan dengan air
+✅ Ambil sebagai sebahagian pemakanan seimbang, bukan rawatan
+
+Momyizz pilih paket 2g: 150mg serbuk kranberi + 3 strain probiotik, campur air sejuk. 🍒
+
+Boleh Momyizz tanya sikit: Rutin pagi [nama] biasanya macam mana: sempat minum air dan sarapan, atau terus kejar masa?
+```
+
 **Checklist hari ini**
 
 - [ ] 🎥 Video storytelling: TikTok · Reels
@@ -1105,9 +1291,9 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 - [ ] 💬 WhatsApp / group tertutup
 
@@ -1116,7 +1302,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 > 🧩 **Produk penyelesai masalah:** NUTRILITE Cranberry Fruit Drink Base with Probiotic, Inulin & FOS · **Masalah:** Tangguh saringan; konten saringan tanpa produk (produk hanya bila ditanya)
 > **Key selling:** 3 strain probiotik (L. acidophilus NCFM, L. acidophilus La-14, L. rhamnosus HN001) · prebiotik inulin 0.8g + FOS 0.13g sepaket · 150mg serbuk kranberi sepaket · 1 paket sehari, atas lidah atau air / jus sejuk (elak panas) · 30 paket, tak perlu peti sejuk · 12 tahun ke atas, ada susu · hamil / menyusu / ada masalah kesihatan: rujuk doktor · **Gambar:** ``
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Bila kali terakhir korang buat Pap smear?
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Bila kali terakhir korang buat Pap smear?
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -1143,7 +1329,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #WanitaSihat #PapSmear
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): 4 persediaan sebelum Pap smear
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): 4 persediaan sebelum Pap smear
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 08-satin-thumbs-up.
 
@@ -1252,7 +1438,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (141 / 500 aksara)
+**13:00 · Info ringkas** (141 / 500 aksara)
 
 ```
 Info ringkas: kanser serviks boleh dikesan awal melalui saringan seperti ujian Pap smear dan ujian HPV, sebelum ada sebarang simptom. (KKM) 🩺
@@ -1264,7 +1450,7 @@ Info ringkas: kanser serviks boleh dikesan awal melalui saringan seperti ujian P
 Kanser serviks boleh dikesan awal melalui Pap smear & ujian HPV, sebelum ada simptom 🩺 (KKM)
 ```
 
-**16:00 · Pertanyaan** (208 / 500 aksara)
+**15:00 · Pertanyaan** (208 / 500 aksara)
 
 ```
 Jom komited sama-sama 💛 Bila korang nak buat saringan seterusnya?
@@ -1283,7 +1469,7 @@ Komen 👇 Momyizz pun akan tulis tarikh dalam kalendar!
 Bila korang nak buat saringan seterusnya? 📅 Bulan ni / 3 bulan lagi / dah buat tahun ni 👇
 ```
 
-**18:30 · Tips praktikal** (251 / 500 aksara)
+**17:30 · Tips praktikal** (251 / 500 aksara)
 
 ```
 Tips persediaan ujian Pap smear 💡
@@ -1310,9 +1496,9 @@ Walaupun keputusan saringan sebelum ini normal, jumpa doktor jika ada simptom in
 Darah selepas hubungan atau selepas menopaus bukan perkara biasa. Jumpa doktor ⚠️
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips persediaan ujian Pap smear
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips persediaan ujian Pap smear
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -1359,6 +1545,53 @@ Save & kongsi 💛
 Follow Momyizz untuk tips setiap hari
 ```
 
+### 🚪 PINTU DM: komen SARINGAN
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak senarai persediaan sebelum Pap smear? Komen SARINGAN, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Pap smear terakhir korang… Komen 1 untuk Dalam 3 tahun ✅, 2 untuk Belum pernah 🙈 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak senarai persediaan sebelum Pap smear? Komen SARINGAN, Momyizz balas 💛
+Pap smear terakhir korang… 1️⃣ Dalam 3 tahun ✅ · 2️⃣ Belum pernah 🙈
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Pap smear terakhir korang…
+Pilihan: Dalam 3 tahun ✅ / Belum pernah 🙈
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Bila wanita perlu jumpa doktor & saringan serviks'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal bila wanita perlu jumpa doktor & saringan serviks 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen SARINGAN! Ni senarai persediaan sebelum Pap smear yang Momyizz janji:
+
+Tips persediaan ujian Pap smear 💡
+
+✅ Buat temujanji di luar waktu haid
+✅ Elak hubungan, douching & ubat faraj 2 hari sebelum ujian
+✅ Bawa senarai soalan untuk doktor
+✅ Set peringatan untuk saringan seterusnya
+
+Beberapa minit je, tapi besar maknanya. 💛
+
+Boleh Momyizz tanya sikit: [nama] paling nak tahu apa pasal topik ni?
+```
+
 **Checklist hari ini**
 
 - [ ] 🎥 Video storytelling: TikTok · Reels
@@ -1366,9 +1599,9 @@ Follow Momyizz untuk tips setiap hari
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 
 ## Hari 34 (15 Dis) · 🌸 Siri Wanita Sihat: Probiotik Kranberi · Rutin harian wanita sihat: usus, tidur, air & gerak
@@ -1376,7 +1609,7 @@ Follow Momyizz untuk tips setiap hari
 > 🧩 **Produk penyelesai masalah:** NUTRILITE Cranberry Fruit Drink Base with Probiotic, Inulin & FOS · **Masalah:** Nak rutin wanita sihat yang konsisten; keliru pilih probiotik
 > **Key selling:** 3 strain probiotik (L. acidophilus NCFM, L. acidophilus La-14, L. rhamnosus HN001) · prebiotik inulin 0.8g + FOS 0.13g sepaket · 150mg serbuk kranberi sepaket · 1 paket sehari, atas lidah atau air / jus sejuk (elak panas) · 30 paket, tak perlu peti sejuk · 12 tahun ke atas, ada susu · hamil / menyusu / ada masalah kesihatan: rujuk doktor · **Gambar:** ``
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Rutin wanita sihat versi Momyizz
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Rutin wanita sihat versi Momyizz
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -1403,7 +1636,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #WanitaSihat #RutinSihat
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): Rutin pagi wanita, 1 minit
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): Rutin pagi wanita, 1 minit
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 16-blazer-tunjuk-kanan.
 
@@ -1514,7 +1747,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (157 / 500 aksara)
+**13:00 · Info ringkas** (157 / 500 aksara)
 
 ```
 Info ringkas: kesan probiotik bergantung pada strain. Sebab itu label yang menyatakan nama strain dengan jelas memudahkan kita membuat pilihan. (NIH NCCIH) 🦠
@@ -1526,7 +1759,7 @@ Info ringkas: kesan probiotik bergantung pada strain. Sebab itu label yang menya
 Kesan probiotik bergantung pada strain 🦠 Label yang jelas nyatakan nama strain memudahkan pilihan. (NIH)
 ```
 
-**16:00 · Pertanyaan** (195 / 500 aksara)
+**15:00 · Pertanyaan** (195 / 500 aksara)
 
 ```
 Soalan: kalau rutin harian korang lebih teratur, apa yang korang paling nak rasa? 🌸
@@ -1545,7 +1778,7 @@ Komen 👇
 Kalau rutin lebih teratur, korang nak rasa apa: bertenaga, selesa, lena atau yakin? 🌸
 ```
 
-**18:30 · Tips praktikal** (285 / 500 aksara)
+**17:30 · Tips praktikal** (285 / 500 aksara)
 
 ```
 Tips mula rutin wanita sihat minggu ni 💡
@@ -1569,9 +1802,9 @@ Info penting: hamil, menyusu, ada penyakit atau sedang ambil ubat? Tanya doktor 
 Hamil, menyusu atau ambil ubat? Tanya doktor dulu sebelum mula apa-apa supplemen ⚠️
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips mula rutin wanita sihat minggu ni
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips mula rutin wanita sihat minggu ni
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -1635,6 +1868,52 @@ Ini pelengkap, bukan ubat. [nama] nak Momyizz terangkan yang mana dulu? Harga te
 Perkongsian ilmu umum. Bukan nasihat perubatan.
 ```
 
+### 🚪 PINTU DM: komen RUTIN
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak rutin wanita sihat pagi sampai malam? Komen RUTIN, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Rutin pagi korang… Komen 1 untuk Teratur 🌸, 2 untuk Kelam-kabut 😅 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak rutin wanita sihat pagi sampai malam? Komen RUTIN, Momyizz balas 💛
+Rutin pagi korang… 1️⃣ Teratur 🌸 · 2️⃣ Kelam-kabut 😅
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Rutin pagi korang…
+Pilihan: Teratur 🌸 / Kelam-kabut 😅
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Rutin harian wanita sihat'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal rutin harian wanita sihat 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen RUTIN! Ni rutin wanita sihat pagi sampai malam yang Momyizz janji:
+
+Tips mula rutin wanita sihat minggu ni 💡
+
+✅ Pilih SATU tabiat dulu: air, gerak atau tidur
+✅ Gandingkan dengan tabiat sedia ada (lepas gosok gigi, terus minum air)
+✅ Tandakan di kalendar setiap hari
+
+Rutin pagi Momyizz: segelas air + 1 paket probiotik kranberi atas lidah. 1 minit je. 🌸
+
+Boleh Momyizz tanya sikit: Rutin pagi [nama] biasanya macam mana: sempat minum air dan sarapan, atau terus kejar masa?
+```
+
 **Checklist hari ini**
 
 - [ ] 🎥 Video storytelling: TikTok · Reels
@@ -1642,8 +1921,8 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 - [ ] 💬 WhatsApp / group tertutup

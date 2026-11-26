@@ -28,15 +28,18 @@ Satu kalendar berterusan: **Hari 1 = 12 Nov 2026**. November = Hari 1–19 (12�
 
 | Masa | Konten | Untuk | Salin ke |
 |---|---|---|---|
-| 08:30 | 🎥 Video storytelling | TikTok · Reels | Flow (video AI) + CapCut |
-| 13:30 | 🎞️ Video motion grafik: tips | TikTok · Reels | CapCut + Motion Graphics Kit |
-| 19:30 | 🎞️ Video motion grafik: masalah → penyelesaian | TikTok · Reels | CapCut + Motion Graphics Kit |
-| 12:30 | 🖼️ Carousel | Instagram · Facebook | Canva / CapCut (edit carousel) |
-| 10:00 | ✍️ Teks: info ringkas | Threads · Facebook | Post terus |
-| 16:00 | ✍️ Teks: pertanyaan | Threads · Facebook | Post terus |
-| 18:30 | ✍️ Teks: tips praktikal | Threads · Facebook | Post terus |
+| 09:00 · 18:30 | 🎥 Video storytelling | TikTok pagi · Reels & FB malam | Flow (video AI) + CapCut |
+| 11:00 | 🎞️ Video motion grafik: tips | TikTok · Reels · FB | CapCut + Motion Graphics Kit |
+| 19:30 | 🎞️ Video motion grafik: masalah → penyelesaian | TikTok · Reels · FB | CapCut + Motion Graphics Kit |
+| 12:30 | 🖼️ Carousel | TikTok (photo mode) · Instagram · Facebook | Canva / CapCut (edit carousel) |
+| 13:00 | ✍️ Teks: info ringkas | Threads · Facebook | Post terus |
+| 15:00 | ✍️ Teks: pertanyaan + pintu DM | Threads · Facebook | Post terus |
+| 17:30 | ✍️ Teks: tips praktikal | Threads · Facebook | Post terus |
 | 21:00 | ✍️ Teks: info penting / alert | Threads · Facebook | Post terus |
+| 20:30 | 📱 IG / FB Stories 3 bingkai (poll · di sebalik tabir · kotak soalan) | Instagram · Facebook | Sticker dalam app |
 | Bila sesuai | 💬 Hard-sell | WhatsApp / group tertutup | Hantar terus |
+
+**🚪 Pintu DM (mulai Hari 15):** setiap hari ada kata kunci komen, komen pin TikTok, soalan A/B hujung video, 3 bingkai Stories dan templat balasan DM. Insight & jadual setiap platform: `INSIGHT_PLATFORM.md`.
 
 Produk boleh kelihatan dalam video / gambar, tetapi nama produk tidak disebut dalam sari kata, voiceover, caption atau teks awam (`AMWAY_BRAND/BRAND.md`).
 

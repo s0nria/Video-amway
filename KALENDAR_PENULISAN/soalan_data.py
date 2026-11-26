@@ -22,10 +22,10 @@ JENIS_SOALAN = {
  "komitmen": ("6", "Komitmen", "Bawa kepada langkah seterusnya dengan pilihan, bukan desakan"),
 }
 
-# Gilir jenis soalan untuk teks 16:00 hari rancangan (hari tanpa teks penuh)
+# Gilir jenis soalan untuk teks 15:00 hari rancangan (hari tanpa teks penuh)
 GILIR_AWAM = ["keadaan", "impian", "halangan", "emosi"]
 
-# Teks 16:00 hari siap salin: (jenis, teks baharu atau None = kekal). Dikunci ikut tema supaya selamat jika susunan hari berubah.
+# Teks 15:00 hari siap salin: (jenis, teks baharu atau None = kekal). Dikunci ikut tema supaya selamat jika susunan hari berubah.
 # Hari 1-7 tidak diubah kerana sudah dipost.
 SOALAN_AWAM = {
  "Tidur: masa otak 'membersihkan diri'": ("keadaan", None),

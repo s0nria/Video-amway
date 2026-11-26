@@ -5,7 +5,7 @@ Untuk setiap hari (9-50; Hari 1-8 sudah dipost; Hari 20-50 = 1-31 Disember):
   hook   : teks pendek atas skrin video 3D (tanpa nama produk)
   rakam  : idea video 10 saat jika rakam sendiri (produk sedang digunakan, close-up, bunyi asli)
   gambar : idea 1 gambar untuk dipasangkan
-  teks   : teks harian yang dijadikan kapsyen Threads (0 = 10:00, 1 = 16:00, 2 = 18:30, 3 = 21:00)
+  teks   : teks harian yang dijadikan kapsyen Threads (0 = 13:00, 1 = 15:00, 2 = 17:30, 3 = 21:00)
 
 Video 3D: VIDEO_3D/threads10.html (gambar produk asli + 3 key selling + CTA + penafian), render:
   node VIDEO_3D/render.js "threads10.html?h=10" 10 VIDEO_3D/threads/hari10.mp4

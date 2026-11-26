@@ -2,8 +2,8 @@
 """Versi pendek teks untuk post Facebook berlatar warna.
 
 Facebook hanya membenarkan latar warna untuk teks pendek (lebih kurang 130 aksara atau kurang).
-Setiap entri: tema hari -> (10:00 info ringkas, 16:00 pertanyaan, 21:00 info penting / alert).
-Tips 18:30 tidak perlu: di Facebook ia dipost sebagai carousel tips.
+Setiap entri: tema hari -> (13:00 info ringkas, 15:00 pertanyaan, 21:00 info penting / alert).
+Tips 17:30 tidak perlu: di Facebook ia dipost sebagai carousel tips.
 Hari 1-8 tiada versi pendek kerana sudah dipost. Jalankan bina.py selepas edit (had 130 aksara disemak).
 """
 

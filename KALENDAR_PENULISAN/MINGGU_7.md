@@ -9,7 +9,7 @@ Sumber: `kalendar_data.py` (jangan edit fail ini terus; jalankan `python3 KALEND
 > 🧩 **Produk penyelesai masalah:** NUTRILITE Salmon Omega Complex · **Masalah:** Nak jaga otak sekeluarga; jarang makan ikan berlemak
 > **Key selling:** 330.93mg omega-3 (EPA + DHA) sebiji · salmon, ikan bilis & sardin · 1 biji sehari · **Gambar:** `AMWAY_BRAND/PRODUK/salmon-omega-complex.png`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Demensia bukan hanya masalah orang tua
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Demensia bukan hanya masalah orang tua
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -36,7 +36,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #KesihatanOtak #Demensia
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): 5 langkah jaga otak mulai minggu ni
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): 5 langkah jaga otak mulai minggu ni
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 18-blazer-semangat.
 
@@ -146,7 +146,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (228 / 500 aksara)
+**13:00 · Info ringkas** (228 / 500 aksara)
 
 ```
 Info ringkas: laporan Lancet (2024) menyenaraikan 14 faktor risiko demensia yang boleh diubah, termasuk tekanan darah tinggi, diabetes, kurang bergerak dan hilang pendengaran. Hampir 45% kes berpotensi dicegah atau dilewatkan. 🧠
@@ -158,7 +158,7 @@ Info ringkas: laporan Lancet (2024) menyenaraikan 14 faktor risiko demensia yang
 Lancet 2024: 14 faktor risiko demensia boleh diubah, hampir 45% kes berpotensi dicegah atau dilewatkan 🧠
 ```
 
-**16:00 · Pertanyaan** (181 / 500 aksara)
+**15:00 · Pertanyaan** (181 / 500 aksara)
 
 ```
 Soalan: bila kali terakhir ibu bapa korang periksa pendengaran atau mata? 👂👀
@@ -176,7 +176,7 @@ Momyizz baru sedar ayah tak pernah periksa pendengaran.
 Bila kali terakhir ibu bapa korang periksa pendengaran atau mata? 👂👀
 ```
 
-**18:30 · Tips praktikal** (227 / 500 aksara)
+**17:30 · Tips praktikal** (227 / 500 aksara)
 
 ```
 Tips berjalan untuk otak & mood 💡
@@ -202,9 +202,9 @@ Bawa ibu bapa berjumpa doktor untuk pemeriksaan awal.
 Lupa makin kerap sampai ganggu harian bukan sekadar 'faktor umur' ⚠️ Bawa jumpa doktor.
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips berjalan untuk otak & mood
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips berjalan untuk otak & mood
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -244,6 +244,52 @@ Save & kongsi 💛
 Follow Momyizz untuk tips setiap hari
 ```
 
+### 🚪 PINTU DM: komen OTAK
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak tips berjalan untuk otak & mood? Komen OTAK, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Ibu bapa korang periksa pendengaran? Komen 1 untuk Tahun ni ✅, 2 untuk Tak pernah 🙈 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak tips berjalan untuk otak & mood? Komen OTAK, Momyizz balas 💛
+Ibu bapa korang periksa pendengaran? 1️⃣ Tahun ni ✅ · 2️⃣ Tak pernah 🙈
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Ibu bapa korang periksa pendengaran?
+Pilihan: Tahun ni ✅ / Tak pernah 🙈
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Jaga otak dari sekarang'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal jaga otak dari sekarang 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen OTAK! Ni tips berjalan untuk otak & mood yang Momyizz janji:
+
+Tips berjalan untuk otak & mood 💡
+
+✅ Mula 10 minit selepas makan
+✅ Ajak pasangan / anak / ibu bapa
+✅ Tambah 5 minit setiap minggu
+
+Kajian BMJ (2024): berjalan atau berjoging antara senaman paling berkesan untuk simptom depresi.
+
+Boleh Momyizz tanya sikit: Seminggu, berapa kali keluarga [nama] makan ikan? Ikan jenis apa?
+```
+
 **Checklist hari ini**
 
 - [ ] 🎥 Video storytelling: TikTok · Reels
@@ -251,7 +297,7 @@ Follow Momyizz untuk tips setiap hari
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook

@@ -9,7 +9,7 @@ Sumber: `kalendar_data.py` (jangan edit fail ini terus; jalankan `python3 KALEND
 > 🧩 **Produk penyelesai masalah:** BodyKey by Nutrilite Nutritious Meal Shake TERBARU (hero: perisa pisang baharu; juga Chocolate, Café Latte, Berry) · **Masalah:** Serat tak cukup; hari tak sempat makan sayur
 > **Key selling:** meal replacement terbaru untuk SEMUA gaya hidup (sarapan / bekal / on-the-go, sedar gula, urus berat) · 17g protein tumbuhan (soya & chia) · 5g serat prebiotik · 20 vitamin & mineral · hanya 6g gula, GI rendah · siap 1 minit · ada susu & soya · **Gambar:** `AMWAY_BRAND/PRODUK/bodykey-nutritious-meal-shake-banana.png · bodykey-banana-gaya-studio.jpg · bodykey-banana-gaya-beg.jpg`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Perut tak selesa, mood pun ikut
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Perut tak selesa, mood pun ikut
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -36,7 +36,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #KesihatanUsus #KesihatanOtak
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): 5 makanan tinggi serat yang mudah dapat
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): 5 makanan tinggi serat yang mudah dapat
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 16-blazer-tunjuk-kanan.
 
@@ -147,7 +147,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (145 / 500 aksara)
+**13:00 · Info ringkas** (145 / 500 aksara)
 
 ```
 Info ringkas: WHO (2023) menyarankan dewasa ambil sekurang-kurangnya 25 g serat semula jadi dari makanan sehari, bersama 400 g sayur dan buah. 🌾🥦
@@ -159,7 +159,7 @@ Info ringkas: WHO (2023) menyarankan dewasa ambil sekurang-kurangnya 25 g serat 
 WHO saran 25g serat sehari dari makanan, dan 400g sayur & buah 🌾🥦
 ```
 
-**16:00 · Pertanyaan** (179 / 500 aksara)
+**15:00 · Pertanyaan** (179 / 500 aksara)
 
 ```
 Jujur: apa yang paling susah nak cukupkan sayur & buah setiap hari? 🥦
@@ -178,7 +178,7 @@ Momyizz: tak sempat masak hari bekerja. Korang?
 Apa paling susah nak cukupkan sayur & buah setiap hari? 🥦
 ```
 
-**18:30 · Tips praktikal** (275 / 500 aksara)
+**17:30 · Tips praktikal** (275 / 500 aksara)
 
 ```
 Tips tambah serat tanpa perut kembung 💡
@@ -204,9 +204,9 @@ Jangan bergantung pada julap atau teh 'detoks' berulang kali tanpa nasihat.
 Sembelit berpanjangan atau darah dalam najis? Jumpa doktor, jangan bergantung pada teh 'detoks' ⚠️
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips tambah serat tanpa perut kembung
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips tambah serat tanpa perut kembung
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -258,6 +258,52 @@ Save & kongsi 💛
 Follow Momyizz untuk tips setiap hari
 ```
 
+### 🚪 PINTU DM: komen SERAT
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak cara mudah cukupkan serat sehari? Komen SERAT, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Sayur & buah korang hari ni… Komen 1 untuk Cukup 🥦, 2 untuk Belum langsung 🙈 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak cara mudah cukupkan serat sehari? Komen SERAT, Momyizz balas 💛
+Sayur & buah korang hari ni… 1️⃣ Cukup 🥦 · 2️⃣ Belum langsung 🙈
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Sayur & buah korang hari ni…
+Pilihan: Cukup 🥦 / Belum langsung 🙈
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Usus & otak saling berhubung'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal usus & otak saling berhubung 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen SERAT! Ni cara mudah cukupkan serat sehari yang Momyizz janji:
+
+Tips tambah serat tanpa perut kembung 💡
+
+✅ Tambah sedikit demi sedikit, satu hidangan seminggu
+✅ Minum air kosong yang cukup
+✅ Pilih pelbagai sumber: sayur, buah, kekacang, bijirin penuh
+✅ Kunyah perlahan
+✅ Hari tak cukup sayur: shake pisang ada 5g serat prebiotik sehidangan
+
+Boleh Momyizz tanya sikit: Biasanya pagi [nama] sempat sarapan tak? Selalu makan apa?
+```
+
 **Checklist hari ini**
 
 - [ ] 🎥 Video storytelling: TikTok · Reels
@@ -265,9 +311,9 @@ Follow Momyizz untuk tips setiap hari
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 
 ## Hari 23 (4 Dis) · 🌿 Siri Usus Sihat · Probiotik vs prebiotik vs makanan fermentasi
@@ -275,7 +321,7 @@ Follow Momyizz untuk tips setiap hari
 > 🧩 **Produk penyelesai masalah:** NUTRILITE Botanical Beverage Mix Chicory Root Extract with Probiotics · **Masalah:** Keliru pasal probiotik; nak rutin usus yang mudah
 > **Key selling:** 6.3 bilion bakteria baik (CFU) sepaket · 5 strain probiotik · tahan asid perut & hempedu · ada serat prebiotik inulin · 1 paket sehari · halal IFANCA · tak perlu peti sejuk · **Gambar:** ``
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Probiotik, prebiotik… apa bezanya?
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Probiotik, prebiotik… apa bezanya?
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -302,7 +348,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #Probiotik #UsusSihat
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): 5 sumber prebiotik di dapur
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): 5 sumber prebiotik di dapur
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 16-blazer-tunjuk-kanan.
 
@@ -414,7 +460,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (165 / 500 aksara)
+**13:00 · Info ringkas** (165 / 500 aksara)
 
 ```
 Info ringkas: kesan probiotik bergantung pada jenis strain. Satu strain mungkin berbeza kesannya daripada strain lain, jadi bukan semua probiotik sama. (NIH NCCIH) 🦠
@@ -426,7 +472,7 @@ Info ringkas: kesan probiotik bergantung pada jenis strain. Satu strain mungkin 
 Probiotik = bakteria baik hidup. Prebiotik = 'makanan' untuk bakteria baik 🦠🍌
 ```
 
-**16:00 · Pertanyaan** (159 / 500 aksara)
+**15:00 · Pertanyaan** (159 / 500 aksara)
 
 ```
 Soalan: makanan fermentasi apa yang selalu ada di rumah korang? 🥢
@@ -445,7 +491,7 @@ Momyizz: tempe hampir setiap minggu! 😄
 Makanan fermentasi apa yang selalu ada di rumah korang? Tempe, yogurt, jeruk? 🥢
 ```
 
-**18:30 · Tips praktikal** (202 / 500 aksara)
+**17:30 · Tips praktikal** (202 / 500 aksara)
 
 ```
 Tips tambah prebiotik dalam menu harian 💡
@@ -472,9 +518,9 @@ Habiskan dos seperti diarah doktor. Kalau ada lemah imun atau sakit serius, tany
 Baru habis antibiotik? Habiskan dos & tanya doktor dulu sebelum ambil probiotik ⚠️
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips tambah prebiotik dalam menu harian
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips tambah prebiotik dalam menu harian
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -542,6 +588,53 @@ Ini pelengkap kepada makanan seimbang, bukan ubat. Harga terkini Momyizz maklumk
 Perkongsian ilmu umum. Bukan nasihat perubatan.
 ```
 
+### 🚪 PINTU DM: komen PREBIOTIK
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak senarai prebiotik yang ada di dapur? Komen PREBIOTIK, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Makanan fermentasi di rumah korang… Komen 1 untuk Tempe / yogurt ada 🫘, 2 untuk Tak ada langsung 🙈 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak senarai prebiotik yang ada di dapur? Komen PREBIOTIK, Momyizz balas 💛
+Makanan fermentasi di rumah korang… 1️⃣ Tempe / yogurt ada 🫘 · 2️⃣ Tak ada langsung 🙈
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Makanan fermentasi di rumah korang…
+Pilihan: Tempe / yogurt ada 🫘 / Tak ada langsung 🙈
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Probiotik vs prebiotik vs makanan fermentasi'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal probiotik vs prebiotik vs makanan fermentasi 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen PREBIOTIK! Ni senarai prebiotik yang ada di dapur yang Momyizz janji:
+
+Tips tambah prebiotik dalam menu harian 💡
+
+✅ Tambah bawang & bawang putih dalam masakan
+✅ Pisang sebagai snek pagi
+✅ Oat untuk sarapan
+✅ Kekacang dalam sup atau gulai
+
+Bakteria baik pun perlu 'makan'. 🍌
+
+Boleh Momyizz tanya sikit: Perut [nama] biasanya rasa macam mana lepas makan: selesa, kembung atau tak tentu?
+```
+
 **Checklist hari ini**
 
 - [ ] 🎥 Video storytelling: TikTok · Reels
@@ -549,9 +642,9 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 - [ ] 💬 WhatsApp / group tertutup
 
@@ -560,7 +653,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 > 🧩 **Produk penyelesai masalah:** BodyKey by Nutrilite Nutritious Meal Shake TERBARU (hero: perisa pisang baharu; juga Chocolate, Café Latte, Berry) · **Masalah:** Sarapan otak tapi pagi tak sempat masak
 > **Key selling:** meal replacement terbaru untuk SEMUA gaya hidup (sarapan / bekal / on-the-go, sedar gula, urus berat) · 17g protein tumbuhan (soya & chia) · 5g serat prebiotik · 20 vitamin & mineral · hanya 6g gula, GI rendah · siap 1 minit · ada susu & soya · **Gambar:** `AMWAY_BRAND/PRODUK/bodykey-nutritious-meal-shake-banana.png · bodykey-banana-gaya-studio.jpg · bodykey-banana-gaya-beg.jpg`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Telur setiap pagi: kebiasaan lama yang ada sains
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Telur setiap pagi: kebiasaan lama yang ada sains
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -587,7 +680,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #SarapanSihat #KesihatanOtak
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): 5 sarapan otak bawah 10 minit
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): 5 sarapan otak bawah 10 minit
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 08-satin-thumbs-up.
 
@@ -699,7 +792,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (172 / 500 aksara)
+**13:00 · Info ringkas** (172 / 500 aksara)
 
 ```
 Info ringkas: kuning telur antara sumber kolin terbaik. Badan guna kolin untuk menghasilkan asetilkolin, bahan kimia yang penting untuk ingatan dan pergerakan otot. (NIH) 🥚
@@ -711,7 +804,7 @@ Info ringkas: kuning telur antara sumber kolin terbaik. Badan guna kolin untuk m
 Kuning telur kaya kolin, yang badan guna untuk hasilkan asetilkolin, penting untuk ingatan 🥚 (NIH)
 ```
 
-**16:00 · Pertanyaan** (194 / 500 aksara)
+**15:00 · Pertanyaan** (194 / 500 aksara)
 
 ```
 Soalan: kalau masa tak jadi masalah, sarapan ideal korang macam mana? 🍳
@@ -730,7 +823,7 @@ Komen sarapan impian korang 👇
 Kalau masa tak jadi masalah, sarapan ideal korang apa? 🍳
 ```
 
-**18:30 · Tips praktikal** (265 / 500 aksara)
+**17:30 · Tips praktikal** (265 / 500 aksara)
 
 ```
 Tips telur dadar penuh sayur dalam 5 minit 💡
@@ -757,9 +850,9 @@ Semak nombor pendaftaran MAL dan dakwaannya. Tiada pil yang menggantikan tidur c
 'Pil minda' banyak dijual ⚠️ Semak nombor MAL. Tiada pil ganti tidur, makanan seimbang & bergerak.
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips telur dadar penuh sayur dalam 5 minit
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips telur dadar penuh sayur dalam 5 minit
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -806,6 +899,53 @@ Save & kongsi 💛
 Follow Momyizz untuk tips setiap hari
 ```
 
+### 🚪 PINTU DM: komen SARAPAN
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak menu sarapan otak 5 minit? Komen SARAPAN, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Sarapan korang pasukan mana? Komen 1 untuk Telur 🥚, 2 untuk Oat 🥣 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak menu sarapan otak 5 minit? Komen SARAPAN, Momyizz balas 💛
+Sarapan korang pasukan mana? 1️⃣ Telur 🥚 · 2️⃣ Oat 🥣
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Sarapan korang pasukan mana?
+Pilihan: Telur 🥚 / Oat 🥣
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Sarapan untuk otak'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal sarapan untuk otak 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen SARAPAN! Ni menu sarapan otak 5 minit yang Momyizz janji:
+
+Tips telur dadar penuh sayur dalam 5 minit 💡
+
+✅ 2 biji telur + bawang + sawi / bayam cincang
+✅ Tambah sedikit lada hitam
+✅ Masak dengan minyak sedikit
+✅ Makan dengan roti gandum
+
+Protein + sayur dalam satu pinggan! Pagi tak sempat masak: shake pisang 17g protein. 🍌
+
+Boleh Momyizz tanya sikit: Biasanya pagi [nama] sempat sarapan tak? Selalu makan apa?
+```
+
 **Checklist hari ini**
 
 - [ ] 🎥 Video storytelling: TikTok · Reels
@@ -813,9 +953,9 @@ Follow Momyizz untuk tips setiap hari
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 
 ## Hari 25 (6 Dis) · 🌿 Siri Usus Sihat · Pemakanan usus sihat: 30 jenis tumbuhan seminggu
@@ -823,7 +963,7 @@ Follow Momyizz untuk tips setiap hari
 > 🧩 **Produk penyelesai masalah:** NUTRILITE Mixed FOS with Grape Ferment (BAHARU) · **Masalah:** Susah cukupkan serat setiap hari
 > **Key selling:** prebiotik: 2 serat larut (FOS + maltodekstrin tahan cerna) + grape ferment · menyokong berat badan sihat & kesihatan usus · rasa sedap · **Gambar:** ``
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Cabaran 30 jenis tumbuhan seminggu
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Cabaran 30 jenis tumbuhan seminggu
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -850,7 +990,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #UsusSihat #Serat
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): Kira 30 tumbuhan dengan 4 kategori
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): Kira 30 tumbuhan dengan 4 kategori
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 18-blazer-semangat.
 
@@ -960,7 +1100,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (165 / 500 aksara)
+**13:00 · Info ringkas** (165 / 500 aksara)
 
 ```
 Info ringkas: WHO (2023) saran dewasa ambil sekurang-kurangnya 25g serat semula jadi sehari daripada makanan. Serat ialah 'makanan' utama bakteria baik dalam usus. 🌾
@@ -972,7 +1112,7 @@ Info ringkas: WHO (2023) saran dewasa ambil sekurang-kurangnya 25g serat semula 
 Makan 30 jenis tumbuhan seminggu dikaitkan dengan bakteria usus lebih pelbagai 🌿 (kajian 2018)
 ```
 
-**16:00 · Pertanyaan** (152 / 500 aksara)
+**15:00 · Pertanyaan** (152 / 500 aksara)
 
 ```
 Soalan: kalau korang nak tambah satu jenis tumbuhan baru minggu ni, korang pilih apa? 🥬
@@ -991,7 +1131,7 @@ Komen pilihan korang 👇
 Nak tambah satu tumbuhan baru minggu ni: kekacang, ubi, ulam atau buah tempatan? 🥬
 ```
 
-**18:30 · Tips praktikal** (269 / 500 aksara)
+**17:30 · Tips praktikal** (269 / 500 aksara)
 
 ```
 Tips capai 30 jenis tumbuhan tanpa pening 💡
@@ -1018,9 +1158,9 @@ Tambah sedikit demi sedikit dan minum air cukup. Sakit perut teruk atau berpanja
 Tambah serat perlahan-lahan & minum air cukup supaya perut tak kembung ⚠️
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips capai 30 jenis tumbuhan tanpa pening
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips capai 30 jenis tumbuhan tanpa pening
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -1086,6 +1226,53 @@ Makanan tetap sumber utama serat. Keputusan berbeza mengikut individu. Harga ter
 Perkongsian ilmu umum. Bukan nasihat perubatan.
 ```
 
+### 🚪 PINTU DM: komen 30
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak senarai 30 tumbuhan untuk seminggu? Komen 30, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Seminggu korang makan berapa jenis tumbuhan? Komen 1 untuk Bawah 10 🥲, 2 untuk Lebih 20 🌿 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak senarai 30 tumbuhan untuk seminggu? Komen 30, Momyizz balas 💛
+Seminggu korang makan berapa jenis tumbuhan? 1️⃣ Bawah 10 🥲 · 2️⃣ Lebih 20 🌿
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Seminggu korang makan berapa jenis tumbuhan?
+Pilihan: Bawah 10 🥲 / Lebih 20 🌿
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Pemakanan usus sihat'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal pemakanan usus sihat 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen 30! Ni senarai 30 tumbuhan untuk seminggu yang Momyizz janji:
+
+Tips capai 30 jenis tumbuhan tanpa pening 💡
+
+✅ Beli satu sayur / buah yang jarang dibeli setiap minggu
+✅ Campur 3 jenis kekacang dalam satu sup
+✅ Guna rempah & herba berbeza setiap hari
+✅ Tabur bijirin atau kacang atas sarapan
+
+Pelbagai lebih penting daripada banyak. 💛
+
+Boleh Momyizz tanya sikit: Seminggu, lebih kurang berapa jenis sayur, buah & kekacang [nama] makan?
+```
+
 **Checklist hari ini**
 
 - [ ] 🎥 Video storytelling: TikTok · Reels
@@ -1093,9 +1280,9 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 - [ ] 💬 WhatsApp / group tertutup
 
@@ -1104,7 +1291,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 > 🧩 **Produk penyelesai masalah:** NUTRILITE Botanical Beverage Mix Chicory Root Extract with Probiotics · **Masalah:** Terpengaruh video 'leaky gut'; nak amalan usus yang betul
 > **Key selling:** 6.3 bilion bakteria baik (CFU) sepaket · 5 strain probiotik · tahan asid perut & hempedu · ada serat prebiotik inulin · 1 paket sehari · halal IFANCA · tak perlu peti sejuk · **Gambar:** ``
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): 'Leaky gut' tengah viral. Ini faktanya
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): 'Leaky gut' tengah viral. Ini faktanya
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -1131,7 +1318,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #UsusSihat #FaktaBukanPanik
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): 5 amalan harian untuk dinding usus
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): 5 amalan harian untuk dinding usus
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 19-blazer-thumbs-up.
 
@@ -1243,7 +1430,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (174 / 500 aksara)
+**13:00 · Info ringkas** (174 / 500 aksara)
 
 ```
 Info ringkas: 'leaky gut syndrome' tengah viral, tapi ia belum diiktiraf sebagai diagnosis perubatan. Yang dikaji saintis ialah kebolehtelapan usus dalam penyakit tertentu. 🔬
@@ -1255,7 +1442,7 @@ Info ringkas: 'leaky gut syndrome' tengah viral, tapi ia belum diiktiraf sebagai
 'Leaky gut syndrome' tengah viral, tapi belum diiktiraf sebagai diagnosis perubatan 🔬
 ```
 
-**16:00 · Pertanyaan** (157 / 500 aksara)
+**15:00 · Pertanyaan** (157 / 500 aksara)
 
 ```
 Soalan jujur: korang pernah beli produk sebab video 'leaky gut' viral? 🙈
@@ -1273,7 +1460,7 @@ Momyizz pernah hampir. Sekarang semak fakta dulu. 😅
 Pernah hampir beli produk sebab video 'leaky gut' viral? Jujur je 🙈
 ```
 
-**18:30 · Tips praktikal** (215 / 500 aksara)
+**17:30 · Tips praktikal** (215 / 500 aksara)
 
 ```
 Tips amalan harian untuk usus 💡
@@ -1300,9 +1487,9 @@ Ikut dos, makan selepas makanan, dan tanya doktor atau ahli farmasi jika perlu a
 Ubat tahan sakit jenis NSAID kerap diambil boleh ganggu lapisan perut & usus. Ikut dos ⚠️ (NHS)
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips amalan harian untuk usus
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips amalan harian untuk usus
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -1368,6 +1555,53 @@ Kalau [nama] ada simptom perut berpanjangan, jumpa doktor dulu ya. Harga terkini
 Perkongsian ilmu umum. Bukan nasihat perubatan.
 ```
 
+### 🚪 PINTU DM: komen FAKTA
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak 5 amalan usus yang ada bukti? Komen FAKTA, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Pernah hampir beli produk sebab video 'leaky gut'? Komen 1 untuk Pernah 🙈, 2 untuk Tak pernah ✅ 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak 5 amalan usus yang ada bukti? Komen FAKTA, Momyizz balas 💛
+Pernah hampir beli produk sebab video 'leaky gut'? 1️⃣ Pernah 🙈 · 2️⃣ Tak pernah ✅
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Pernah hampir beli produk sebab video 'leaky gut'?
+Pilihan: Pernah 🙈 / Tak pernah ✅
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Dinding usus & 'leaky gut''. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal dinding usus & 'leaky gut' 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen FAKTA! Ni 5 amalan usus yang ada bukti yang Momyizz janji:
+
+Tips amalan harian untuk usus 💡
+
+✅ Serat dari sayur, buah & kekacang setiap hari
+✅ Ubat tahan sakit ikut dos, jangan ambil sesuka hati
+✅ Tidur 7 jam atau lebih
+✅ Gerak setiap hari
+
+Tabiat kecil, usus rasa bezanya. 🌿
+
+Boleh Momyizz tanya sikit: Perut [nama] biasanya rasa macam mana lepas makan: selesa, kembung atau tak tentu?
+```
+
 **Checklist hari ini**
 
 - [ ] 🎥 Video storytelling: TikTok · Reels
@@ -1375,9 +1609,9 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 - [ ] 💬 WhatsApp / group tertutup
 
@@ -1386,7 +1620,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 > 🧩 **Produk penyelesai masalah:** NUTRILITE Salmon Omega Complex · **Masalah:** Keluarga jarang makan ikan berlemak
 > **Key selling:** 330.93mg omega-3 (EPA + DHA) sebiji · salmon, ikan bilis & sardin · 1 biji sehari · **Gambar:** `AMWAY_BRAND/PRODUK/salmon-omega-complex.png`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Ikan kembung: makanan otak yang murah
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Ikan kembung: makanan otak yang murah
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -1413,7 +1647,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #Omega3 #KesihatanOtak #IkanTempatan
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): 3 cara masak ikan untuk keluarga sibuk
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): 3 cara masak ikan untuk keluarga sibuk
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 18-blazer-semangat.
 
@@ -1526,7 +1760,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (160 / 500 aksara)
+**13:00 · Info ringkas** (160 / 500 aksara)
 
 ```
 Info ringkas: DHA, sejenis omega-3, ialah antara lemak utama dalam otak dan retina mata. Sumber terbaik: ikan berlemak seperti ikan kembung dan sardin. (NIH) 🐟🧠
@@ -1538,7 +1772,7 @@ Info ringkas: DHA, sejenis omega-3, ialah antara lemak utama dalam otak dan reti
 DHA (omega-3) antara lemak utama dalam otak & mata 🐟 Sumber terbaik: ikan kembung, sardin. (NIH)
 ```
 
-**16:00 · Pertanyaan** (210 / 500 aksara)
+**15:00 · Pertanyaan** (210 / 500 aksara)
 
 ```
 Ibu-ibu, bila anak tolak makan ikan, apa yang korang rasa? 🐟
@@ -1557,7 +1791,7 @@ Momyizz: semua sekali dalam satu malam. 😂
 Ibu-ibu, bila anak tolak makan ikan, apa yang korang rasa? 🐟
 ```
 
-**18:30 · Tips praktikal** (314 / 500 aksara)
+**17:30 · Tips praktikal** (314 / 500 aksara)
 
 ```
 Tips anak mahu makan ikan 💡
@@ -1583,9 +1817,9 @@ Tanya doktor atau ahli farmasi sebelum mengambil suplemen minyak ikan / omega-3,
 Makan ubat cair darah? Tanya doktor sebelum ambil minyak ikan / omega-3 ⚠️ (NIH)
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips anak mahu makan ikan
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips anak mahu makan ikan
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -1661,6 +1895,52 @@ Ini pelengkap, bukan pengganti makan ikan. 🙏 Reply "OMEGA" kalau nak tahu leb
 Perkongsian ilmu umum. Bukan nasihat perubatan.
 ```
 
+### 🚪 PINTU DM: komen IKAN
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak resipi ikan kembung yang anak suka? Komen IKAN, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Anak korang makan ikan… Komen 1 untuk Suka 🐟, 2 untuk Tolak 🙅 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak resipi ikan kembung yang anak suka? Komen IKAN, Momyizz balas 💛
+Anak korang makan ikan… 1️⃣ Suka 🐟 · 2️⃣ Tolak 🙅
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Anak korang makan ikan…
+Pilihan: Suka 🐟 / Tolak 🙅
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Makanan untuk otak'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal makanan untuk otak 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen IKAN! Ni resipi ikan kembung yang anak suka yang Momyizz janji:
+
+Tips anak mahu makan ikan 💡
+
+✅ Buang tulang & jadikan isi ikan dalam bubur, nasi goreng atau roti
+✅ Sardin dalam tin: jadikan inti sandwich
+✅ Goreng tepung ringan / bakar dengan sedikit kunyit
+✅ Makan bersama, anak ikut contoh
+✅ Minggu jarang makan ikan: Momyizz ambil pelengkap omega-3 (330mg sebiji) untuk dewasa
+
+Boleh Momyizz tanya sikit: Seminggu, berapa kali keluarga [nama] makan ikan? Ikan jenis apa?
+```
+
 **Checklist hari ini**
 
 - [ ] 🎥 Video storytelling: TikTok · Reels
@@ -1668,9 +1948,9 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 - [ ] 💬 WhatsApp / group tertutup
 
@@ -1679,7 +1959,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 > 🧩 **Produk penyelesai masalah:** NUTRILITE Soy Protein Drink (Original 450g) · **Masalah:** Nak tambah protein tanpa terlalu banyak daging
 > **Key selling:** protein tumbuhan · 8g protein, 9 asid amino perlu · bebas laktosa · tanpa pemanis & tanpa perisa tiruan · **Gambar:** `AMWAY_BRAND/PRODUK/soy-protein-drink-450g.png`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Tempe & soya: protein yang mesra usus
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Tempe & soya: protein yang mesra usus
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -1706,7 +1986,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #ProteinTumbuhan #UsusSihat
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): 4 protein tumbuhan bajet mesra
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): 4 protein tumbuhan bajet mesra
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 08-satin-thumbs-up.
 
@@ -1814,7 +2094,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (131 / 500 aksara)
+**13:00 · Info ringkas** (131 / 500 aksara)
 
 ```
 Info ringkas: tempe, tauhu dan kekacang memberi protein dan serat sekali gus. Serat itu jadi 'makanan' bakteria baik dalam usus. 🫘🌿
@@ -1826,7 +2106,7 @@ Info ringkas: tempe, tauhu dan kekacang memberi protein dan serat sekali gus. Se
 Tempe, tauhu & kekacang: protein dan serat sekali gus 🫘 Serat jadi 'makanan' bakteria baik.
 ```
 
-**16:00 · Pertanyaan** (140 / 500 aksara)
+**15:00 · Pertanyaan** (140 / 500 aksara)
 
 ```
 Soalan: protein tumbuhan mana yang paling selalu ada dalam menu keluarga korang? 🍽️
@@ -1845,7 +2125,7 @@ Komen 👇
 Protein tumbuhan mana paling selalu ada dalam menu keluarga korang? 🍽️
 ```
 
-**18:30 · Tips praktikal** (239 / 500 aksara)
+**17:30 · Tips praktikal** (239 / 500 aksara)
 
 ```
 Tips masak tempe yang anak suka 💡
@@ -1872,9 +2152,9 @@ Baca label setiap produk, termasuk minuman protein dan makanan diproses. Gatal, 
 Alahan soya? Baca label setiap produk. Bengkak bibir atau sesak nafas = kecemasan ⚠️
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips masak tempe yang anak suka
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips masak tempe yang anak suka
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -1940,6 +2220,53 @@ Makanan sebenar tetap utama, ini untuk hari kalut. Ada alahan soya, elakkan ya. 
 Perkongsian ilmu umum. Bukan nasihat perubatan.
 ```
 
+### 🚪 PINTU DM: komen TEMPE
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak 4 idea protein tumbuhan bajet mesra? Komen TEMPE, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Protein paling selalu di rumah korang? Komen 1 untuk Ayam 🍗, 2 untuk Tempe / tauhu 🫘 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak 4 idea protein tumbuhan bajet mesra? Komen TEMPE, Momyizz balas 💛
+Protein paling selalu di rumah korang? 1️⃣ Ayam 🍗 · 2️⃣ Tempe / tauhu 🫘
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Protein paling selalu di rumah korang?
+Pilihan: Ayam 🍗 / Tempe / tauhu 🫘
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Protein tumbuhan & usus'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal protein tumbuhan & usus 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen TEMPE! Ni 4 idea protein tumbuhan bajet mesra yang Momyizz janji:
+
+Tips masak tempe yang anak suka 💡
+
+✅ Potong nipis, goreng garing dengan sedikit garam & kunyit
+✅ Tempe masak kicap manis kurang manis
+✅ Tumis tempe dengan sayur & cili benggala
+✅ Hancurkan dalam nasi goreng
+
+Protein + serat, bajet mesra. 💛
+
+Boleh Momyizz tanya sikit: Dalam sehari, [nama] rasa protein cukup tak? Biasanya dari mana: ayam, ikan, telur, tauhu?
+```
+
 **Checklist hari ini**
 
 - [ ] 🎥 Video storytelling: TikTok · Reels
@@ -1947,8 +2274,8 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 - [ ] 💬 WhatsApp / group tertutup
