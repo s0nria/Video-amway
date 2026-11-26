@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F2EEE5;--card:#FBF9F4;--txt:#35362F;--mut:#6d6e66;--line:#e2dccf;--lav:#9A86C8;--lavg:#5B4A93;--lav2:#EEE8F8;--sageg:#556A4C;--ok:#4E7347;--warn:#A65B4B}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#22231f;--card:#2d2e29;--txt:#efece4;--mut:#b5b2a8;--line:#43443d;--lav2:#3a3450;--lavg:#c9bcf0}}
+:root[data-theme="dark"]{--bg:#22231f;--card:#2d2e29;--txt:#efece4;--mut:#b5b2a8;--line:#43443d;--lav2:#3a3450;--lavg:#c9bcf0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:Nunito,system-ui,sans-serif;line-height:1.5}
+.wrap{max-width:780px;margin:0 auto;padding:24px 16px 56px}
+h1{font-family:Fredoka,sans-serif;font-size:clamp(24px,5vw,32px);margin:0 0 4px;color:var(--lavg)}
+h2{font-family:Fredoka,sans-serif;font-size:21px;margin:30px 0 10px}
+.sub{color:var(--mut);margin:0 0 16px;font-size:14.5px}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.strip figure{margin:0;flex:0 0 min(78%,320px);scroll-snap-align:start}
+.strip.tt figure{flex-basis:min(60%,240px)}
+.strip.tt img{aspect-ratio:9/16}
+.strip.sq img{aspect-ratio:1}
+.dl{font:800 13.5px Nunito,sans-serif;border:0;border-radius:99px;padding:7px 14px;background:var(--sageg);color:#fff;cursor:pointer;margin-top:6px;width:100%}
+.dl.all{width:auto;padding:9px 18px;font-size:14.5px;margin:0}
+.dl.ok{background:var(--ok)}
+.dl:disabled{opacity:.7}
+#viewer{position:fixed;inset:0;background:rgba(20,18,28,.94);z-index:99;display:none;flex-direction:column;align-items:center;padding:12px;gap:10px}
+#viewer.on{display:flex}
+#viewer .vbar{display:flex;gap:10px;align-items:center;justify-content:space-between;width:100%;max-width:520px;color:#fff;font-size:14.5px}
+#viewer button{font:800 14px Nunito,sans-serif;border:0;border-radius:99px;padding:8px 14px;background:#fff;color:#35362F;cursor:pointer}
+#viewer img{max-width:100%;max-height:calc(100vh - 80px);object-fit:contain;border-radius:10px;-webkit-touch-callout:default}
+.dlbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 10px}
+.tabs{display:flex;gap:8px;margin:18px 0 10px}
+.tab{font:800 14px Nunito,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--txt);border-radius:99px;padding:8px 16px;cursor:pointer}
+.tab.on{background:var(--lavg);color:#fff;border-color:var(--lavg)}
+.pbtns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pbtn{font:800 17px Nunito,sans-serif;border:2px solid var(--line);background:var(--card);color:var(--txt);border-radius:16px;padding:14px 10px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+.pbtn .ic{font-size:26px;line-height:1}
+.pbtn small{font-size:12.5px;color:var(--mut);font-weight:800}
+.pbtn.on{background:var(--ok);border-color:var(--ok);color:#fff}
+.pbtn.on small{color:#e6f0e3}
+.note{font-size:13px;color:var(--mut);margin-top:8px}
+.strip img{width:100%;aspect-ratio:4/5;border-radius:14px;display:block;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.strip figcaption{font-size:12.5px;color:var(--mut);text-align:center;margin-top:4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:12px 0}
+.hd{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.pf{font-family:Fredoka;font-size:18px}
+.cnt{font-size:12.5px;color:var(--mut);margin-left:auto}
+.cnt.bad{color:var(--warn);font-weight:800}
+button.copy{font:800 14px Nunito,sans-serif;border:0;border-radius:99px;padding:8px 16px;background:var(--lav);color:#fff;cursor:pointer;min-width:92px}
+button.copy.done{background:var(--ok)}
+pre{white-space:pre-wrap;word-wrap:break-word;margin:0;font:600 15px/1.55 Nunito,sans-serif;background:var(--lav2);border-radius:12px;padding:12px 14px}
+.prog{display:flex;align-items:center;gap:12px;margin:8px 0 4px}
+.bar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--sageg);transition:width .2s}
+.grp{font-weight:800;margin:16px 0 4px;color:var(--lavg)}
+label.it{display:flex;gap:10px;align-items:flex-start;padding:7px 4px;border-bottom:1px dashed var(--line);cursor:pointer;font-size:15px}
+label.it input{width:20px;height:20px;margin-top:2px;accent-color:var(--sageg);flex:0 0 20px}
+label.it.on span{text-decoration:line-through;color:var(--mut)}
+.reset{font:800 13px Nunito,sans-serif;background:none;border:1px solid var(--line);color:var(--mut);border-radius:99px;padding:5px 12px;cursor:pointer}
+</style>
+</head>
+<body><div class="wrap">
+<h1>__H1__</h1>
+<p class="sub">7 slaid · tips solekan dari bengkel · leret ke kanan untuk tengok semua slaid</p>
+
+<div class="card post">
+ <div class="pf" style="margin-bottom:8px">Status posting</div>
+ <div class="pbtns">
+  <button class="pbtn" data-k="ig"><span class="ic">○</span> Instagram<small>Belum post</small></button>
+  <button class="pbtn" data-k="tiktok"><span class="ic">○</span> TikTok<small>Belum post</small></button>
+ </div>
+ <div class="note">Tekan bila dah post. Status disimpan dalam pelayar ini sahaja.</div>
+</div>
+
+<div class="tabs"><button class="tab on" data-f="1x1">Instagram · 1:1</button><button class="tab" data-f="ig">Instagram · 4:5</button><button class="tab" data-f="tiktok">TikTok · 9:16</button></div>
+<div class="dlbar"><button class="dl all" id="dlall">⬇ Muat turun semua (ZIP)</button><span class="note" id="dlnote"></span></div>
+<div class="strip" id="strip"></div>
+
+<h2>Caption</h2>
+<div id="caps"></div>
+
+<h2>Checklist posting</h2>
+<div class="card">
+ <div class="prog"><div class="bar"><i id="bar"></i></div><b id="pc">0/0</b><button class="reset" id="reset">Reset</button></div>
+ <div id="list"></div>
+</div>
+</div>
+<script>
+const IMGS=__IMGS__, CAPS=__CAPS__, LIST=__LIST__;
+function show(f){const st=document.getElementById('strip');st.className='strip'+(f==='tiktok'?' tt':f==='1x1'?' sq':'');
+ st.innerHTML=IMGS[f].map((s,i)=>`<figure><img src="${s}" alt="Slaid ${i+1}" loading="lazy"><figcaption>Slaid ${i+1}</figcaption><button class="dl" data-src="${s}">⬇ Muat turun</button></figure>`).join('');
+ st.querySelectorAll('.dl').forEach(b=>b.onclick=()=>saveImg(b.dataset.src,b));CUR=f;
+ document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.dataset.f===f));}
+let CUR='1x1';
+// fungsi simpan platform (null jika tidak tersedia dalam paparan ini)
+const DLP=(window.claude&&window.claude.use)?window.claude.use('downloads').catch(()=>null):Promise.resolve(null);
+let DL;DLP.then(d=>{DL=d;if(!d)document.getElementById('dlnote').textContent='Butang simpan tak tersedia dalam paparan ini: tekan butang untuk buka gambar penuh, kemudian tekan lama → Simpan gambar.';});
+// sediakan gambar awal supaya simpan berlaku terus semasa ditekan
+const BLOBS={};
+function prep(src){return BLOBS[src]||(BLOBS[src]=fetch(src).then(r=>{if(!r.ok)throw new Error(r.status);return r.blob()}));}
+function msg(c){return c==='declined'?'Dibatalkan':c==='rate_limited'?'Tunggu sekejap, cuba lagi':c==='host_unavailable'?'App ni tak boleh simpan: buka dalam Chrome/Safari':c==='too_large'?'Fail terlalu besar':'Tak berjaya ('+(c||'ralat')+')';}
+// paparan penuh: tekan lama untuk simpan (jalan sandaran)
+function viewer(src){let v=document.getElementById('viewer');
+ if(!v){v=document.createElement('div');v.id='viewer';v.innerHTML='<div class="vbar"><span>Tekan lama gambar → <b>Simpan gambar</b></span><button id="vx">Tutup ✕</button></div><img id="vimg" alt="Slaid">';document.body.appendChild(v);
+  v.querySelector('#vx').onclick=()=>v.classList.remove('on');}
+ v.querySelector('#vimg').src=src;v.classList.add('on');}
+async function saveImg(src,btn){
+ const label='⬇ Muat turun';btn.disabled=true;btn.textContent='Menyimpan…';
+ try{
+  const d=DL===undefined?await DLP:DL;
+  if(!d){btn.disabled=false;btn.textContent=label;viewer(src);return;}
+  const blob=await prep(src);
+  await d.save({filename:src.split('/').pop(),data:blob});
+  btn.textContent='✓ Disimpan';btn.classList.add('ok');
+ }catch(e){btn.textContent=msg(e&&e.code);setTimeout(()=>{btn.textContent=label},3500);
+  if(!(e&&['declined','rate_limited'].includes(e.code)))viewer(src);}
+ btn.disabled=false;
+}
+document.getElementById('dlall').onclick=async e=>{const btn=e.currentTarget,label='⬇ Muat turun semua (ZIP)';btn.disabled=true;btn.textContent='Menyediakan ZIP…';
+ try{const d=DL===undefined?await DLP:DL;
+  if(!d||!window.JSZip){btn.textContent='ZIP tak tersedia di sini: guna butang setiap slaid';setTimeout(()=>{btn.textContent=label},4000);btn.disabled=false;return;}
+  const z=new JSZip();for(const src of IMGS[CUR]){z.file(src.split('/').pop(),await prep(src));}
+  const blob=await z.generateAsync({type:'blob'});await d.save({filename:`__PREFIX___${CUR}.zip`,data:blob});
+  btn.textContent='✓ ZIP disimpan';btn.classList.add('ok');}
+ catch(err){btn.textContent=msg(err&&err.code);setTimeout(()=>{btn.textContent=label},3500);}
+ btn.disabled=false;};
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>show(t.dataset.f));show('1x1');
+for(const f of ['1x1','ig','tiktok'])IMGS[f].forEach(prep);
+// status posting
+const PK='__PREFIX__-posted';let posted={};try{posted=JSON.parse(localStorage.getItem(PK)||'{}')}catch(e){}
+function drawPosted(){document.querySelectorAll('.pbtn').forEach(b=>{const v=posted[b.dataset.k];b.classList.toggle('on',!!v);
+ b.querySelector('.ic').textContent=v?'✓':'○';b.querySelector('small').textContent=v?('Dah post · '+v):'Belum post';});}
+document.querySelectorAll('.pbtn').forEach(b=>b.onclick=()=>{const k=b.dataset.k;
+ if(posted[k])delete posted[k];else posted[k]=new Date().toLocaleDateString('ms-MY',{day:'numeric',month:'short'})+' '+new Date().toLocaleTimeString('ms-MY',{hour:'2-digit',minute:'2-digit'});
+ try{localStorage.setItem(PK,JSON.stringify(posted))}catch(e){}drawPosted();});
+drawPosted();
+function copyText(t,btn){
+ const done=()=>{btn.textContent="Disalin ✓";btn.classList.add('done');setTimeout(()=>{btn.textContent="Salin";btn.classList.remove('done')},1800)};
+ const fb=()=>{const ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){btn.textContent="Salin manual"}ta.remove()};
+ if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done,fb)}else fb();
+}
+const caps=document.getElementById('caps');
+CAPS.forEach(c=>{const n=[...c.t].length;const d=document.createElement('div');d.className='card';
+ d.innerHTML=`<div class="hd"><span class="pf"></span><span class="cnt ${n>c.max?'bad':''}">${n}/${c.max} aksara</span><button class="copy">Salin</button></div><pre></pre>`;
+ d.querySelector('.pf').textContent=c.p;d.querySelector('pre').textContent=c.t;d.querySelector('button').onclick=e=>copyText(c.t,e.target);caps.appendChild(d);});
+const KEY='__PREFIX__-checklist';let st={};try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+const list=document.getElementById('list');let total=0;
+for(const [g,items] of Object.entries(LIST)){const h=document.createElement('div');h.className='grp';h.textContent=g;list.appendChild(h);
+ items.forEach((it,i)=>{const id=g+i;total++;const l=document.createElement('label');l.className='it'+(st[id]?' on':'');
+  l.innerHTML=`<input type="checkbox" ${st[id]?'checked':''}><span></span>`;l.querySelector('span').textContent=it;
+  l.querySelector('input').onchange=e=>{st[id]=e.target.checked;l.classList.toggle('on',e.target.checked);save()};list.appendChild(l);});}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}upd()}
+function upd(){const n=Object.values(st).filter(Boolean).length;document.getElementById('pc').textContent=`${n}/${total}`;document.getElementById('bar').style.width=(100*n/total)+'%'}
+document.getElementById('reset').onclick=()=>{st={};document.querySelectorAll('#list input').forEach(i=>{i.checked=false;i.parentElement.classList.remove('on')});save()};
+upd();
+</script>
+</body></html>
