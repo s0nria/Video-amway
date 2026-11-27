@@ -38,6 +38,7 @@ Simpan gambar produk **asli** di sini untuk digunakan dalam video biasa dan vide
 | `artistry-future-glow-serum-foundation-102-cashmere.png` | ARTISTRY FUTURE GLOW Serum Foundation SPF 35 PA++, **102 Cashmere** (C/N), latar dibuang | amway.my (`ART_126719_1_Product_588Wx588H`) | 27 Nov 2026 |
 | `artistry-ever-perfect-longwearing-foundation.png` | ARTISTRY EVER PERFECT Longwearing Foundation SPF 25 (tiub + delima, acerola, bunga), latar dibuang | amway.my (`Product_588Wx588H_ART_127449_1.jpg`) | 27 Nov 2026 |
 | `artistry-ever-perfect-powder-foundation-102-cashmere.png` | ARTISTRY EVER PERFECT Powder Foundation **102 Cashmere** (warm, versi bedak), pan sahaja, bulat | amway.my (`Product_588Wx588H_ART_127833_1_IMG.jpg`), dipotong ikut pan | 27 Nov 2026 |
+| `artistry-ever-perfect-powder-foundation-101-shell.png` | ARTISTRY EVER PERFECT Powder Foundation **101 Shell** (neutral ke cool, versi bedak), pan sahaja, bulat | amway.my (`Product_588Wx588H_ART_127832_1_IMG.jpg`), dipotong ikut pan | 27 Nov 2026 |
 
 **Nota Bio C Plus:** buah ceri acerola dalam gambar asal bertindih dengan botol, jadi botol tidak dipisahkan supaya label tidak terpotong.
 
