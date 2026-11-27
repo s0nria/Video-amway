@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ms"><head><meta charset="utf-8">
+<!-- Lapisan grafik (latar lutsinar) untuk video LIVARA 18 s. Rakaman asas dibina dengan ffmpeg,
+     lapisan ini dirender ke PNG lutsinar dan ditindih. Lihat VIDEO_3D/livara-kopi.sh -->
+<link rel="stylesheet" href="fonts_local.css">
+<style>
+:root{--krim:#F2EEE5;--kertas:#FBF9F4;--dakwat:#35362F;--sage:#7F9373;--sage-gelap:#556A4C;--kayu:#A3876A;--linen:#EAE1D0}
+html,body{margin:0;width:1080px;height:1920px;background:transparent;overflow:hidden}
+#st{position:relative;width:1080px;height:1920px}
+.el{position:absolute;opacity:0;transform-origin:50% 50%}
+#wm{position:absolute;right:150px;top:182px;height:48px;padding:0 22px;border-radius:24px;background:rgba(251,249,244,.82);color:var(--sage-gelap);font:800 28px/48px 'Nunito';box-shadow:0 4px 12px rgba(53,54,47,.10)}
+.card{left:60px;width:880px;box-sizing:border-box;background:rgba(251,249,244,.94);border-radius:36px;padding:30px 36px;text-align:center;box-shadow:0 10px 30px rgba(53,54,47,.22)}
+.big{font:700 84px/1.08 'Fredoka';color:var(--dakwat)}
+.mid{font:700 64px/1.1 'Fredoka';color:var(--dakwat)}
+.kayu{color:var(--kayu)}.sage{color:var(--sage-gelap)}
+.nota{font:700 74px/1 'Caveat';color:var(--kayu);margin-top:8px}
+.sub{font:800 40px/1.25 'Nunito';color:var(--dakwat);margin-top:10px}
+.label{display:inline-block;background:var(--sage-gelap);color:var(--kertas);font:700 34px/1 'Fredoka';letter-spacing:2px;padding:14px 24px;border-radius:18px}
+.chip{left:60px;width:880px;box-sizing:border-box;display:flex;align-items:center;gap:24px;background:rgba(251,249,244,.95);border-radius:30px;padding:22px 30px;box-shadow:0 8px 24px rgba(53,54,47,.2)}
+.chip .ic{flex:none;width:76px;height:76px;border-radius:50%;background:var(--kayu);color:#fff;font:700 40px/76px 'Fredoka';text-align:center}
+.chip .tx{font:800 44px/1.2 'Nunito';color:var(--dakwat)}
+.cta{left:60px;width:510px;box-sizing:border-box;background:var(--kertas);border:6px solid var(--sage-gelap);border-radius:34px;padding:26px 30px;text-align:center}
+.cta .q{font:800 40px/1.2 'Nunito';color:var(--dakwat)}
+.cta .a{font:700 60px/1.1 'Fredoka';color:var(--sage-gelap);margin-top:6px}
+.pen{left:60px;width:880px;text-align:center;font:800 26px/40px 'Nunito';color:var(--dakwat)}
+.pen span{background:rgba(251,249,244,.85);padding:6px 16px;border-radius:14px}
+#stk{left:575px;top:960px;width:365px}
+</style></head><body><div id="st">
+  <div id="wm">@empayarbiz_momyizz</div>
+
+  <div id="h1" class="el card" style="top:300px">
+    <div class="label">PETANG HUJAN ☔</div>
+    <div class="big" style="margin-top:18px">Tiber hujan pulak…</div>
+    <div class="big kayu">jom ngopi dulu 🥰</div>
+  </div>
+
+  <div id="h2" class="el card" style="top:1150px">
+    <div class="mid">Satu sentuh je,</div>
+    <div class="mid sage">terus brew ☕</div>
+  </div>
+
+  <div id="h3" class="el card" style="top:1110px">
+    <div class="mid">Vanilla Americano</div>
+    <div class="mid kayu">pepagi &amp; minum petang</div>
+    <div class="nota">surrrr 😋😋</div>
+  </div>
+
+  <div id="t4" class="el card" style="top:300px;padding:24px 30px">
+    <div class="mid">Satu mesin,<br><span class="kayu">banyak pilihan</span></div>
+  </div>
+  <div id="c0" class="el chip" style="top:1010px"><div class="ic">1</div><div class="tx">Serbuk kopi + 2 jenis kapsul</div></div>
+  <div id="c1" class="el chip" style="top:1150px"><div class="ic">2</div><div class="tx">Steam wand untuk buih susu</div></div>
+  <div id="c2" class="el chip" style="top:1290px"><div class="ic">3</div><div class="tx">Kopi ala barista di rumah</div></div>
+
+  <div id="t5" class="el card" style="top:300px;padding:24px 30px">
+    <div class="mid">Ngimbau memori<br><span class="kayu">sambil mengopi 🥰</span></div>
+  </div>
+  <img id="stk" class="el" src="../AMWAY_BRAND/STICKERS/08-satin-thumbs-up.png">
+  <div id="cta" class="el cta" style="top:1050px">
+    <div class="q">Nak dapatkan produk?</div>
+    <div class="a">Klik LINK di Bio</div>
+  </div>
+  <div id="pen" class="el pen" style="top:1385px"><span>Perkongsian ilmu umum. Bukan nasihat perubatan.</span></div>
+</div>
+<script>
+const IN=0.3,OUT=0.2,ease=x=>1-Math.pow(1-x,3);
+function show(id,t,a,b){const e=document.getElementById(id);let o=0,s=.9;
+  if(t>=a&&t<=b){const i=ease(Math.min(1,(t-a)/IN));o=i;s=.9+.1*i;if(t>b-OUT)o*=Math.max(0,(b-t)/OUT);}
+  e.style.opacity=o;e.style.transform=`scale(${s})`;}
+window.renderAt=function(t){
+  show('h1',t,0.15,3.45);
+  show('h2',t,3.65,6.45);
+  show('h3',t,6.65,9.45);
+  show('t4',t,9.65,13.95);
+  show('c0',t,10.1,13.95);show('c1',t,10.8,13.95);show('c2',t,11.5,13.95);
+  show('t5',t,14.1,18.1);
+  show('stk',t,14.4,18.1);
+  show('cta',t,14.7,18.1);
+  show('pen',t,14.9,18.1);
+};
+document.fonts.ready.then(()=>{renderAt(0);window.READY=true;});
+</script></body></html>
