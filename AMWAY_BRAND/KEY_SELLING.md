@@ -268,3 +268,24 @@ Gambar: `PRODUK/artistry-go-vibrant-brow-taupe.jpg` · `PRODUK/artistry-go-vibra
 | ✅ | Cara guna: pensel dulu (isi, warna, tegaskan), kemudian gel (sapu ke arah hidung, kemudian ke atas & luar ikut arah bulu) | "HOW TO USE" |
 | ❌ | Jangan guna: "Carbon Black dan Talc berbahaya" | Ayat menakutkan, elak walaupun ada di laman |
 | ❌ | Jangan guna: dakwaan "menyuburkan / menumbuhkan bulu kening" | Laman hanya kata bahan "condition and nourish the delicate skin around your eyes"; jangan besarkan |
+
+---
+
+## ARTISTRY Foundation: FUTURE GLOW Serum Foundation · EVER PERFECT Longwearing Foundation · EVER PERFECT Powder Foundation
+Sumber (semak 27 Nov 2026): https://www.amway.my/pdpcontent/MYBN/126718_en.html (Future Glow, 102 Cashmere = 126719D) · https://www.amway.my/pdpcontent/MYBN/127449_en.html (Ever Perfect Longwearing, 102 = 127450) · https://www.amway.my/pdpcontent/MYBN/127832_en.html (Ever Perfect Powder, 102 = 127833)
+Gambar: `PRODUK/artistry-future-glow-serum-foundation-102-cashmere.png` · `PRODUK/artistry-ever-perfect-longwearing-foundation.png` · `PRODUK/artistry-ever-perfect-powder-foundation-102-cashmere.png`
+
+**Kod warna cecair (Future Glow & Ever Perfect Longwearing, 17 warna sama):** C = cool, W = warm, N = neutral. Tahap 1 (fair–light): 101 Shell C/N · 102 Cashmere C/N · 103 Ivory W/N · 104 Fawn W. Tahap 2: 201 Beige W · 202 Bamboo C · 203 Honey W/N · 204 Oat N. Tahap 3: 301 Biscotti W/N · 302 Almond W/N · 303 Chestnut C/N · 304 Amber W/N · 305 Cocoa W. Tahap 4: 401 Mocha W/N · 402 Nutmeg W · 403 Java N · 404 Espresso N.
+**Kod bedak padat (Ever Perfect Powder, 8 warna) BERBEZA:** 101 Shell neutral–cool · **102 Cashmere warm** · 103 Ivory neutral–warm · 201 Beige neutral · 202 Bamboo cool rosy · 203 Honey warm golden · 301 Biscotti neutral–warm · 401 Mocha warm bronze. Jangan anggap nombor sama = undertone sama.
+
+| | Key selling (BM) | Petikan rasmi |
+|---|---|---|
+| ✅ | 17 warna Custom Match, kod undertone C/W/N | "17 Custom Match Shades" · "C=Cool tone, W= Warm tone, N= Neutral tone" |
+| ✅ | Future Glow: liputan nipis ke sederhana, hasil sihat berseri (dewy), SPF 35 PA++ | "Buildable Sheer-to-Medium Coverage" · "Healthy Glow Finish" · "dewy finish" |
+| ✅ | Future Glow: kalis air sehingga 10 jam | "Up to 10 Hours Waterproof Coverage" |
+| ✅ | Ever Perfect Longwearing: liputan sederhana ke penuh, matte, SPF 25, lindung daripada air & sebum | "Medium-To-Full Coverage" · "matte finish" · "Protects Against Water And Sebum" |
+| ✅ | Ever Perfect Longwearing & Future Glow: warna sama, beza liputan & kemasan | "offers the same shades as ... Future Glow ... but with a key difference" |
+| ✅ | Ever Perfect Powder: 4 dalam 1, lindung dari air, peluh, haba & kelembapan; tak berkerak; non-comedogenic; 2 aplikator span | "4-in-1 protection – guards against water, sweat, heat, and humidity" · "Does not crease or cake" · "non-comedogenic" · "2x sponge applicators" |
+| ✅ | Vegan, tanpa paraben, tiada ujian haiwan (ikon halaman Future Glow) | ikon "Vegan", "Paraben Free", "No Animal Testing" |
+| ❌ | Jangan guna: "anti-penuaan / kurangkan kedutan" sebagai janji hasil | Ayat ada di laman tetapi berisiko janji hasil; elak dalam konten awam |
+| ❌ | Jangan guna: "sesuai untuk kulit kering / berminyak" | Tiada dalam halaman; guna ciri rasmi (berseri vs matte, kawal sebum) |

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ms"><head><meta charset="utf-8">
+<title>Carousel Foundation Ikut Kod</title>
+<link rel="stylesheet" href="../../VIDEO_3D/fonts_local.css">
+<link rel="stylesheet" href="../CAROUSEL_KIT/base.css">
+<style>
+/* Gaya comel "scrapbook": latar kertas bertitik, pita washi, bubble, tulisan tangan Caveat lebih banyak.
+   Fakta & kod warna: amway.my (126718 / 127449 / 127832, semak 27 Nov 2026). Tiada nama produk dalam teks. */
+.s{background:#FFF6F8 radial-gradient(#F3D9E4 2.2px,transparent 2.4px) 0 0/34px 34px}
+.wm{background:#fff;border:3px solid #F3C6D6}
+.no{background:#fff;border:3px solid #E2D6F5}
+h1{color:#4B3A78}
+.hand{font-family:Caveat;font-weight:700;color:#E0567A}
+.tape{position:absolute;width:150px;height:44px;background:repeating-linear-gradient(45deg,rgba(224,86,122,.55) 0 12px,rgba(255,255,255,.55) 12px 24px);border-radius:4px;z-index:3}
+.tape.l{background:repeating-linear-gradient(45deg,rgba(154,134,200,.6) 0 12px,rgba(255,255,255,.55) 12px 24px)}
+.paper{background:#fff;border-radius:34px;box-shadow:0 10px 0 #F3D9E4,0 18px 34px rgba(120,80,140,.15);border:4px solid #F7E3EC}
+.bub{display:inline-block;background:#fff;border:4px solid #4B3A78;border-radius:30px;padding:10px 26px;font-family:Fredoka;font-weight:700;color:#4B3A78;position:relative}
+.bub:after{content:"";position:absolute;left:46px;bottom:-22px;border:12px solid transparent;border-top-color:#4B3A78}
+.sw{width:150px;height:150px;border-radius:50% 46% 52% 44%;margin:0 auto;box-shadow:inset -10px -12px 0 rgba(0,0,0,.05),0 6px 0 rgba(0,0,0,.05)}
+.tag2{display:inline-block;font-family:Fredoka;font-weight:700;font-size:30px;border-radius:99px;padding:4px 16px;margin:4px 3px}
+.C{background:#DCE6FF;color:#3550A8}.W{background:#FFE2C4;color:#A55A16}.N{background:#EFE6DA;color:#7A6346}
+.star{position:absolute;font-size:56px}
+.chk{display:flex;gap:18px;align-items:flex-start;font-size:36px;font-weight:800;line-height:1.28;margin-bottom:22px}
+.chk b{flex:0 0 64px;height:64px;border-radius:22px;background:#FFE0EA;color:#E0567A;display:grid;place-items:center;font-family:Fredoka;font-size:38px}
+</style></head><body>
+
+<svg width="0" height="0" style="position:absolute"><defs>
+ <symbol id="bfly" viewBox="0 0 90 80"><path d="M45 40 C30 5 2 8 6 30 C9 46 30 46 45 40 Z" fill="#B9A6E6"/><path d="M45 40 C60 5 88 8 84 30 C81 46 60 46 45 40 Z" fill="#E7A6C8"/><path d="M45 42 C34 52 20 70 34 72 C42 73 44 58 45 42 Z" fill="#9A86C8"/><path d="M45 42 C56 52 70 70 56 72 C48 73 46 58 45 42 Z" fill="#E0567A" opacity=".8"/><rect x="43" y="28" width="4" height="34" rx="2" fill="#5B4A93"/></symbol>
+</defs></svg>
+
+<!-- 1 COVER -->
+<section class="s" id="s1">
+ <div class="wm">@empayarbiz_momyizz</div>
+ <div class="no" style="color:#E0567A">nota solekan 🎀</div>
+ <h1 style="position:absolute;left:80px;right:80px;top:150px;font-size:88px;line-height:1.02">Dah tahu<br>undertone? 🤔</h1>
+ <div class="hand" style="position:absolute;left:84px;top:345px;font-size:84px;transform:rotate(-3deg)">jom pilih foundation</div>
+ <div style="position:absolute;left:80px;top:450px"><span class="bub" style="font-size:66px">ikut KOD ✨</span></div>
+ <div class="paper" style="position:absolute;left:80px;top:620px;width:520px;height:600px;padding:16px;transform:rotate(-3deg);overflow:hidden">
+  <img src="../MINI_VLOG_60S/render/aset/g46.jpg" style="width:100%;height:100%;object-fit:cover;object-position:52% 40%;border-radius:22px"></div>
+ <div class="tape" style="left:250px;top:600px;transform:rotate(-8deg)"></div>
+ <img src="../../AMWAY_BRAND/PRODUK/artistry-future-glow-serum-foundation-102-cashmere.png" style="position:absolute;left:690px;top:650px;height:520px;transform:rotate(8deg);filter:drop-shadow(0 16px 20px rgba(80,50,90,.25))">
+ <div class="hand" style="position:absolute;left:640px;top:1170px;font-size:46px;transform:rotate(-4deg)">← kod Momyizz!</div>
+ <div class="swipe">Swipe →</div>
+ <svg class="bf" style="right:90px;top:430px;transform:rotate(14deg)"><use href="#bfly"/></svg>
+ <div class="star" style="left:600px;top:560px">✦</div>
+</section>
+
+<!-- 2 BACA KOD -->
+<section class="s" id="s2">
+ <div class="wm">@empayarbiz_momyizz</div><div class="no">2/7</div><div class="swipe">Swipe →</div>
+ <h1 style="position:absolute;left:80px;right:80px;top:160px;font-size:80px">Cara baca kod 🔍</h1>
+ <div class="paper" style="position:absolute;left:80px;right:80px;top:300px;padding:40px 30px 36px;text-align:center">
+  <div style="font-family:Fredoka;font-weight:700;font-size:104px;line-height:1;color:#4B3A78"><span style="color:#E0567A">1</span>02 Cashmere</div>
+  <div style="margin-top:16px"><span class="tag2 C" style="font-size:52px;padding:6px 26px">C</span><span style="font-family:Fredoka;font-size:52px;color:#4B3A78"> / </span><span class="tag2 N" style="font-size:52px;padding:6px 26px">N</span></div>
+ </div>
+ <div style="position:absolute;left:80px;right:80px;top:640px;display:grid;grid-template-columns:1fr 1fr;gap:22px">
+  <div class="paper" style="padding:26px 28px"><div class="hand" style="font-size:52px">nombor depan</div><div class="lead" style="font-size:31px">= tahap cerah kulit</div>
+   <div class="lead mut" style="font-size:27px;margin-top:8px">1 cerah–sederhana cerah<br>2 cerah–sederhana<br>3 sederhana–sawo matang<br>4 gelap</div></div>
+  <div class="paper" style="padding:26px 28px"><div class="hand" style="font-size:52px">huruf</div><div class="lead" style="font-size:31px">= undertone</div>
+   <div class="lead" style="font-size:30px;margin-top:10px"><span class="tag2 C">C</span> cool</div><div class="lead" style="font-size:30px"><span class="tag2 W">W</span> warm</div><div class="lead" style="font-size:30px"><span class="tag2 N">N</span> neutral</div></div>
+ </div>
+ <div class="hand" style="position:absolute;left:80px;right:80px;top:1110px;font-size:44px;text-align:center">C / N maksudnya sesuai untuk cool atau neutral 💗</div>
+</section>
+
+<!-- 3 LEVEL 1 -->
+<section class="s" id="s3">
+ <div class="wm">@empayarbiz_momyizz</div><div class="no">3/7</div><div class="swipe">Swipe →</div>
+ <h1 style="position:absolute;left:80px;right:80px;top:160px;font-size:76px">Contoh: tahap 1</h1>
+ <div class="hand" style="position:absolute;left:84px;top:255px;font-size:50px">cerah ke sederhana cerah</div>
+ <div style="position:absolute;left:80px;right:80px;top:350px;display:grid;grid-template-columns:1fr 1fr;gap:24px">
+  <div class="paper" style="padding:26px;text-align:center"><div class="sw" style="background:#E9C9B0"></div><div style="font-family:Fredoka;font-weight:700;font-size:46px;margin-top:12px">101 Shell</div><span class="tag2 C">C</span><span class="tag2 N">N</span></div>
+  <div class="paper" style="padding:26px;text-align:center;border-color:#E0567A;position:relative"><div class="sw" style="background:#E5C4B5"></div><div style="font-family:Fredoka;font-weight:700;font-size:46px;margin-top:12px">102 Cashmere</div><span class="tag2 C">C</span><span class="tag2 N">N</span>
+   <div class="hand" style="position:absolute;right:-6px;top:-30px;background:#E0567A;color:#fff;font-size:36px;padding:2px 18px;border-radius:99px;transform:rotate(6deg)">Momyizz 💜</div></div>
+  <div class="paper" style="padding:26px;text-align:center"><div class="sw" style="background:#EDCCAD"></div><div style="font-family:Fredoka;font-weight:700;font-size:46px;margin-top:12px">103 Ivory</div><span class="tag2 W">W</span><span class="tag2 N">N</span></div>
+  <div class="paper" style="padding:26px;text-align:center"><div class="sw" style="background:#E0B992"></div><div style="font-family:Fredoka;font-weight:700;font-size:46px;margin-top:12px">104 Fawn</div><span class="tag2 W">W</span></div>
+ </div>
+ <div class="lead" style="position:absolute;left:80px;right:80px;top:1150px;font-size:32px;text-align:center;color:#4B3A78">Ada <b>17 warna</b> semuanya, dari tahap 1 hingga 4 🌈</div>
+</section>
+
+<!-- 4 DEWY / MATTE -->
+<section class="s" id="s4">
+ <div class="wm">@empayarbiz_momyizz</div><div class="no">4/7</div><div class="swipe">Swipe →</div>
+ <h1 style="position:absolute;left:80px;right:80px;top:160px;font-size:76px">Glowing atau matte?</h1>
+ <div class="hand" style="position:absolute;left:84px;top:255px;font-size:50px">kod warna sama, pilih ikut gaya 😉</div>
+ <div style="position:absolute;left:80px;right:80px;top:360px;display:grid;grid-template-columns:1fr 1fr;gap:24px">
+  <div class="paper" style="padding:30px 24px;text-align:center;height:680px;position:relative">
+   <img src="../../AMWAY_BRAND/PRODUK/artistry-future-glow-serum-foundation-102-cashmere.png" style="height:330px;filter:drop-shadow(0 10px 12px rgba(80,50,90,.2))">
+   <div style="font-family:Fredoka;font-weight:700;font-size:50px;color:#E0567A;margin-top:12px">✨ Glowing</div>
+   <div class="lead" style="font-size:30px">nipis ke sederhana</div><div class="lead mut" style="font-size:28px">hasil sihat berseri<br>SPF 35</div></div>
+  <div class="paper" style="padding:30px 24px;text-align:center;height:680px">
+   <img src="../../AMWAY_BRAND/PRODUK/artistry-ever-perfect-longwearing-foundation.png" style="height:330px;filter:drop-shadow(0 10px 12px rgba(80,50,90,.2))">
+   <div style="font-family:Fredoka;font-weight:700;font-size:50px;color:#5B4A93;margin-top:12px">🌸 Matte</div>
+   <div class="lead" style="font-size:30px">sederhana ke penuh</div><div class="lead mut" style="font-size:28px">tahan lama, kalis air<br>&amp; minyak · SPF 25</div></div>
+ </div>
+ <div class="tape" style="left:200px;top:340px;transform:rotate(-6deg)"></div>
+ <div class="tape l" style="left:700px;top:340px;transform:rotate(5deg)"></div>
+ <div class="lead" style="position:absolute;left:80px;right:80px;top:1100px;font-size:32px;text-align:center;color:#4B3A78">Nak kulit nampak berseri? Glowing. Nak tahan lama &amp; kawal minyak? Matte 💕</div>
+</section>
+
+<!-- 5 AWAS: BEDAK -->
+<section class="s" id="s5">
+ <div class="wm">@empayarbiz_momyizz</div><div class="no">5/7</div><div class="swipe">Swipe →</div>
+ <h1 style="position:absolute;left:80px;right:80px;top:160px;font-size:80px">Eh, awas! ⚠️</h1>
+ <div style="position:absolute;left:80px;top:270px"><span class="bub" style="font-size:44px">Nombor sama ≠ undertone sama</span></div>
+ <div style="position:absolute;left:80px;right:80px;top:420px;display:grid;grid-template-columns:1fr 1fr;gap:24px">
+  <div class="paper" style="padding:28px 22px;text-align:center"><img src="../../AMWAY_BRAND/PRODUK/artistry-future-glow-serum-foundation-102-cashmere.png" style="height:230px">
+   <div class="hand" style="font-size:44px;margin-top:6px">foundation cecair</div><div style="font-family:Fredoka;font-weight:700;font-size:40px">102 Cashmere</div><span class="tag2 C">C</span><span class="tag2 N">N</span></div>
+  <div class="paper" style="padding:28px 22px;text-align:center"><img src="../../AMWAY_BRAND/PRODUK/artistry-ever-perfect-powder-foundation-102-cashmere.png" style="height:230px">
+   <div class="hand" style="font-size:44px;margin-top:6px">bedak padat</div><div style="font-family:Fredoka;font-weight:700;font-size:40px">102 Cashmere</div><span class="tag2 W">warm</span></div>
+ </div>
+ <div class="paper" style="position:absolute;left:80px;right:80px;top:930px;padding:24px 34px;background:#FFF0F4">
+  <div class="lead" style="font-size:33px">💡 Setiap jenis produk ada panduan warna sendiri. Semak kod pada produk yang korang nak beli, jangan ikut nombor je!</div></div>
+</section>
+
+<!-- 6 CARA UJI -->
+<section class="s" id="s6">
+ <div class="wm">@empayarbiz_momyizz</div><div class="no">6/7</div><div class="swipe">Swipe →</div>
+ <h1 style="position:absolute;left:80px;right:80px;top:160px;font-size:76px">Cara uji warna 🖌️</h1>
+ <div class="paper" style="position:absolute;left:80px;right:80px;top:300px;padding:40px 40px 20px">
+  <div class="chk"><b>1</b><span>Pilih 2–3 warna ikut <span style="color:#E0567A">tahap + undertone</span> korang</span></div>
+  <div class="chk"><b>2</b><span>Calit di <span style="color:#E0567A">garis rahang</span>, bukan belakang tangan</span></div>
+  <div class="chk"><b>3</b><span>Tunggu sekejap, kemudian tengok dalam <span style="color:#E0567A">cahaya siang</span></span></div>
+  <div class="chk"><b>4</b><span>Warna yang paling <span style="color:#E0567A">"hilang"</span> ke dalam kulit = paling sesuai 💯</span></div>
+ </div>
+ <div class="hand" style="position:absolute;left:80px;right:80px;top:1060px;font-size:46px;text-align:center;transform:rotate(-2deg)">tak pasti? DM Momyizz, kita cari sama-sama 🤝</div>
+ <svg class="bf" style="right:120px;top:960px;transform:rotate(10deg)"><use href="#bfly"/></svg>
+</section>
+
+<!-- 7 PILIHAN MOMYIZZ + CTA -->
+<section class="s" id="s7">
+ <div class="wm">@empayarbiz_momyizz</div><div class="no">7/7</div>
+ <h1 style="position:absolute;left:80px;right:80px;top:160px;font-size:76px">Momyizz pilih… 🥁</h1>
+ <div class="paper" style="position:absolute;left:80px;width:520px;top:290px;padding:30px;text-align:center;transform:rotate(-2deg)">
+  <img src="../../AMWAY_BRAND/PRODUK/artistry-future-glow-serum-foundation-102-cashmere.png" style="height:380px;filter:drop-shadow(0 12px 14px rgba(80,50,90,.22))">
+  <div style="font-family:Fredoka;font-weight:700;font-size:56px;color:#4B3A78;margin-top:10px">102 Cashmere</div><span class="tag2 C">C</span><span class="tag2 N">N</span></div>
+ <div class="tape" style="left:250px;top:270px;transform:rotate(-6deg)"></div>
+ <img src="../../AMWAY_BRAND/STICKERS/10-satin-terkejut-pipi.png" alt="" style="position:absolute;left:650px;top:300px;width:330px;filter:drop-shadow(0 10px 16px rgba(80,50,90,.22))">
+ <div style="position:absolute;left:640px;top:640px;width:360px;display:grid;gap:10px">
+  <span class="tag2 N" style="font-size:28px;background:#fff;border:3px solid #E2D6F5;color:#4B3A78">🌱 vegan</span>
+  <span class="tag2 N" style="font-size:28px;background:#fff;border:3px solid #E2D6F5;color:#4B3A78">🚫 tanpa paraben</span>
+  <span class="tag2 N" style="font-size:28px;background:#fff;border:3px solid #E2D6F5;color:#4B3A78">🐰 tiada ujian haiwan</span>
+ </div>
+ <div class="lead" style="position:absolute;left:80px;right:80px;top:900px;font-size:34px;color:#4B3A78">Korang pula kod berapa? Komen <b style="color:#E0567A">KOD</b> + undertone korang 👇 Save dulu! 📌</div>
+ <div class="paper" style="position:absolute;left:80px;right:80px;top:1060px;padding:18px 30px;text-align:center;border:5px solid #556A4C;color:#556A4C;font-weight:800;font-size:36px">Nak dapatkan produk? Klik LINK di Bio</div>
+ <div style="position:absolute;left:80px;right:80px;top:1175px;text-align:center;font-size:24px;font-weight:800;color:#6d6e66">Panduan kod warna: amway.my · Perkongsian ilmu umum. Bukan nasihat perubatan.</div>
+</section>
+
+<script src="../CAROUSEL_KIT/fmt.js"></script>
+</body></html>

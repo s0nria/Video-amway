@@ -35,6 +35,9 @@ Simpan gambar produk **asli** di sini untuk digunakan dalam video biasa dan vide
 | `bodykey-banana-gaya-beg.jpg` | Paket shake pisang dikeluarkan dari beg tangan + shaker (gambar gaya rasmi) | amway.my (`pdpcontent/MYBN/assets/img/128188_PDP_img2.jpg`) | 18 Nov 2026 |
 | `artistry-go-vibrant-brow-taupe.jpg` | ARTISTRY GO VIBRANT Waterproof Brow Pencil + Tinted Gel, warna **Taupe** (perang lebih cerah), pensel + gel + calitan warna, latar putih | amway.my (`pdpcontent/MYBN/assets/img/126746_PDP_img8.jpg`, 406×406) | 26 Nov 2026 |
 | `artistry-go-vibrant-brow-brown.jpg` | ARTISTRY GO VIBRANT Waterproof Brow Pencil + Tinted Gel, warna **Brown** (perang lebih dalam), pensel + gel + calitan warna, latar putih | amway.my (`pdpcontent/MYBN/assets/img/126746_PDP_img9.jpg`, 406×406) | 26 Nov 2026 |
+| `artistry-future-glow-serum-foundation-102-cashmere.png` | ARTISTRY FUTURE GLOW Serum Foundation SPF 35 PA++, **102 Cashmere** (C/N), latar dibuang | amway.my (`ART_126719_1_Product_588Wx588H`) | 27 Nov 2026 |
+| `artistry-ever-perfect-longwearing-foundation.png` | ARTISTRY EVER PERFECT Longwearing Foundation SPF 25 (tiub + delima, acerola, bunga), latar dibuang | amway.my (`Product_588Wx588H_ART_127449_1.jpg`) | 27 Nov 2026 |
+| `artistry-ever-perfect-powder-foundation-102-cashmere.png` | ARTISTRY EVER PERFECT Powder Foundation **102 Cashmere** (warm, versi bedak), pan sahaja, bulat | amway.my (`Product_588Wx588H_ART_127833_1_IMG.jpg`), dipotong ikut pan | 27 Nov 2026 |
 
 **Nota Bio C Plus:** buah ceri acerola dalam gambar asal bertindih dengan botol, jadi botol tidak dipisahkan supaya label tidak terpotong.
 
