@@ -41,8 +41,6 @@ html,body{width:1080px;height:1920px;background:transparent;overflow:hidden;font
 <div id="g3" class="L gn" style="left:96px;top:936px">3</div>
 <div id="g4" class="L gn" style="left:570px;top:936px">4</div>
 <div id="q" class="L">Korang rasa kad mana<br>paling sesuai untuk Momyizz?<small>Komen 1, 2, 3 atau 4 ↓</small></div>
-<div id="cta" class="L">Nak dapatkan produk? Klik LINK di Bio</div>
-<div id="pen" class="L">Perkongsian ilmu umum. Bukan nasihat perubatan.</div>
 <div id="wm">@empayarbiz_momyizz</div>
 <script>
 const $=id=>document.getElementById(id);
@@ -64,7 +62,6 @@ function renderAt(t){
  for(let i=0;i<4;i++){const o=vis(t,19.7+i*.25,23.45,.15);const el=$('g'+(i+1));el.style.opacity=o;el.style.transform=`scale(${back(P(t,19.7+i*.25,.3))})`}
  $('dim').style.opacity=vis(t,23.5,27.6,.3,0);
  up('q',t,23.6,27.6); $('q').querySelector('small').style.opacity=eo(P(t,24.4,.3));
- pop('cta',t,24.0,27.6); up('pen',t,24.0,27.6);
  // kilat putih setiap pertukaran kad / grid
  let fl=0;for(const s of [2.53,...KAD]){if(t>=s&&t<s+.16)fl=Math.max(fl,.6*(1-(t-s)/.16))}
  $('flash').style.opacity=fl;
