@@ -1,0 +1,114 @@
+<title>Lagu Trending Momyizz</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@600;800&display=swap">
+<style>
+/* Layout: senarai mingguan satu lajur — minggu terkini di atas sebagai jadual kad, minggu lama boleh dibuka. */
+:root{
+  --bg:#F2EEE5; --surface:#FBF9F4; --line:#DCD4C5; --fg:#35362F; --muted:#6C6B60;
+  --accent:#556A4C; --accent-soft:#E2E8D9; --wood:#A3876A; --warn-bg:#F3E7D4; --warn:#8A5A1E; --ok-bg:#DCE8D5; --ok:#3E6136; --on-accent:#FBF9F4;
+  --f-head:'Fredoka',ui-rounded,'Segoe UI',system-ui,sans-serif; --f-body:'Nunito','Segoe UI',system-ui,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#1E1F1B; --surface:#272822; --line:#3C3D35; --fg:#EEEAE0; --muted:#B0AD9F;
+  --accent:#9DB38F; --accent-soft:#2F3A2C; --wood:#C7A988; --warn-bg:#3A2F20; --warn:#E3B877; --ok-bg:#2B3A27; --ok:#A9CB9B; --on-accent:#1E1F1B; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1E1F1B; --surface:#272822; --line:#3C3D35; --fg:#EEEAE0; --muted:#B0AD9F;
+  --accent:#9DB38F; --accent-soft:#2F3A2C; --wood:#C7A988; --warn-bg:#3A2F20; --warn:#E3B877; --ok-bg:#2B3A27; --ok:#A9CB9B; --on-accent:#1E1F1B; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:15px;line-height:1.5;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 48px}
+.wrap{max-width:860px;margin:0 auto;display:grid;gap:28px}
+h1,h2,h3{font-family:var(--f-head);margin:0;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(26px,5vw,36px)} h2{font-size:22px} h3{font-size:17px}
+p{margin:0}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:800;color:var(--accent)}
+.muted{color:var(--muted)}
+header{display:grid;gap:8px}
+.alert{background:var(--warn-bg);color:var(--fg);border-radius:16px;padding:14px 16px;display:grid;gap:6px;font-size:14px}
+.alert b{color:var(--warn)}
+.alert ol{margin:0;padding-left:20px;display:grid;gap:2px}
+.week{display:grid;gap:12px}
+.week-head{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:baseline;justify-content:space-between}
+.list{display:grid;gap:10px}
+.song{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 14px;display:grid;grid-template-columns:34px 1fr auto;gap:4px 12px;align-items:start}
+.rank{font-family:var(--f-head);font-weight:700;font-size:20px;color:var(--wood);font-variant-numeric:tabular-nums;line-height:1.2}
+.info{min-width:0;display:grid;gap:3px}
+.t{font-weight:800;font-size:16px;overflow-wrap:anywhere}
+.a{color:var(--muted);font-size:14px}
+.why{font-size:13.5px}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:2px}
+.chip{font-size:11.5px;font-weight:800;padding:2px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.chip.ok{background:var(--ok-bg);color:var(--ok)} .chip.chk{background:var(--warn-bg);color:var(--warn)} .chip.new{background:var(--wood);color:var(--on-accent)}
+.copy{font:inherit;font-weight:800;font-size:12.5px;border:1.5px solid var(--accent);background:transparent;color:var(--accent);padding:5px 10px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.copy:focus-visible{outline:2px solid var(--wood);outline-offset:2px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 14px}
+summary{cursor:pointer;font-family:var(--f-head);font-weight:600;font-size:16px}
+details .list{margin-top:10px}
+.src{font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.src a{color:var(--accent)}
+@media (max-width:480px){.song{grid-template-columns:28px 1fr}.song .copy{grid-column:2;justify-self:start}}
+</style>
+
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Momyizz · TikTok Malaysia · dikemas kini setiap Isnin</p>
+    <h1>Lagu Trending Momyizz</h1>
+    <p class="muted" id="updated"></p>
+  </header>
+
+  <div class="alert" role="note">
+    <p><b>Semak dulu sebelum guna (akaun bisnes):</b></p>
+    <ol>
+      <li>TikTok → Add sound → cari tajuk lagu. Keluar = boleh guna. Tak keluar = jangan guna.</li>
+      <li>Tambah lagu dalam app semasa posting, bukan dalam fail MP4.</li>
+      <li>Lesen TikTok untuk TikTok sahaja. Untuk Reels IG/FB, pilih semula dari pustaka muzik Meta.</li>
+    </ol>
+  </div>
+
+  <section class="week" id="current" aria-live="polite"></section>
+  <section id="older" style="display:grid;gap:10px"></section>
+</div>
+
+<script id="weeks-data">
+// DATA MINGGUAN: minggu terkini PERTAMA. Simpan 4 minggu sahaja.
+// lesen: "ok" = disahkan boleh guna akaun bisnes (sumber dinyatakan), "chk" = belum disahkan, semak dalam app
+const WEEKS = [
+ {minggu:"30 Nov 2026", dikemas:"28 Nov 2026", sumber:[
+   ["Kworb · TikTok Trending Songs Malaysia","https://kworb.net/charts/tiktok/my.html"],
+   ["Virlo · status lesen akaun bisnes (sedunia)","https://virlo.ai/tools/trending-tiktok-sounds"]],
+  lagu:[
+   {t:"Santai",a:"Faizal Tahir",why:"#2 TikTok Malaysia, rentak santai",gaya:"E vlog / rutin",lesen:"chk"},
+   {t:"Cupid – Twin Ver. (Sped Up)",a:"FIFTY FIFTY (sped up 8282)",why:"#1 TikTok Malaysia, ceria",gaya:"E2 GRWM / rutin pagi",lesen:"chk"},
+   {t:"Funny Song",a:"Cavendish Music",why:"Baharu masuk #4 Malaysia, lucu",gaya:"C hook lucu / mitos",lesen:"chk"},
+   {t:"Somewhere Only We Know",a:"Gustixa",why:"Top 10 Malaysia, lembut & nostalgik",gaya:"B cerita / keluarga",lesen:"chk"},
+   {t:"Semangat Kerjanya Kawan",a:"Aldo Zee",why:"Top 10 Malaysia, bersemangat",gaya:"A tips / rutin kerja",lesen:"chk"},
+   {t:"Tercipta Satu Senyuman (Chorus)",a:"Reedzwann",why:"Top 15 Malaysia, lagu Melayu hangat",gaya:"B testimoni / keluarga",lesen:"chk"},
+   {t:"Not You",a:"Alan Walker & Emma Steinbakken",why:"Top 15 Malaysia, sinematik",gaya:"D demo produk / E1 recap",lesen:"chk"},
+   {t:"Healing Song",a:"Piano Peace",why:"Naik ke #22 Malaysia, piano tenang",gaya:"B siri Tidur / refleksi",lesen:"chk"},
+   {t:"Nyaman",a:"Ash Fasryll",why:"Top 30 Malaysia, lembut",gaya:"E2 rutin malam",lesen:"chk"},
+   {t:"Very cute melody by marimba tone",a:"Mitsu Sound",why:"Baharu masuk Malaysia, comel",gaya:"A tips ringan / anak-anak",lesen:"chk"}
+  ],
+  nota:"Tiada sumber awam yang menunjukkan status lesen akaun bisnes khusus untuk Malaysia. Semua lagu di atas trending di Malaysia tetapi BELUM disahkan: semak dalam app sebelum guna. Muzik produksi (Cavendish Music, Piano Peace, Mitsu Sound) biasanya lebih mudah dijumpai dalam pustaka komersial."}
+];
+</script>
+<script>
+const lab={ok:["ok","Lesen disahkan"],chk:["chk","Semak dalam app"]};
+function songHTML(s,i){
+  const l=lab[s.lesen]||lab.chk;
+  return `<article class="song"><div class="rank">${i+1}</div>
+   <div class="info"><div class="t">${s.t}</div><div class="a">${s.a}</div><div class="why">${s.why}</div>
+   <div class="chips"><span class="chip">${s.gaya}</span><span class="chip ${l[0]}">${l[1]}</span>${s.kekal?'<span class="chip">kekal</span>':'' }${s.baru?'<span class="chip new">baharu</span>':''}</div></div>
+   <button class="copy" type="button" data-q="${(s.t+' '+s.a).replace(/"/g,'&quot;')}">Salin tajuk</button></article>`;
+}
+const w=WEEKS[0];
+document.getElementById('updated').textContent=`Minggu ${w.minggu} · data dikemas kini ${w.dikemas}`;
+document.getElementById('current').innerHTML=`<div class="week-head"><h2>Minggu ${w.minggu}</h2><span class="muted">${w.lagu.length} lagu</span></div>
+ <div class="list">${w.lagu.map(songHTML).join('')}</div>
+ ${w.nota?`<p class="src">${w.nota}</p>`:''}
+ <p class="src">Sumber: ${w.sumber.map(s=>`<a href="${s[1]}" target="_blank" rel="noopener">${s[0]}</a>`).join(' · ')}</p>`;
+document.getElementById('older').innerHTML=WEEKS.slice(1).map(o=>`<details><summary>Minggu ${o.minggu}</summary><div class="list">${o.lagu.map(songHTML).join('')}</div></details>`).join('');
+document.addEventListener('click',e=>{const b=e.target.closest('.copy');if(!b)return;const q=b.dataset.q;
+  const done=()=>{const o=b.textContent;b.textContent='Disalin';setTimeout(()=>b.textContent=o,1600)};
+  try{navigator.clipboard.writeText(q).then(done,()=>{b.textContent=q})}catch(_){b.textContent=q}});
+</script>
