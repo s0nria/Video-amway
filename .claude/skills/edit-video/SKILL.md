@@ -57,3 +57,6 @@ Peraturan Amway: nama produk/jenama TIDAK dalam sari kata atau teks atas skrin p
 - Threads (yt-dlp tak sokong): `curl -sL "https://www.threads.com/@USER/post/ID/embed"` → ambil `<source src=…>` (tukar `&amp;` → `&`) → `curl` MP4. Post yang perlu log masuk: minta pengguna muat naik fail.
 - Analisa: `select='gt(scene,0.25)'` untuk titik potong + bingkai kontak. Rujukan dari bisnes lain: ambil teknik sahaja, bukan warna/CTA/isi.
 - Gaya baharu yang pengguna suka → tambah sebagai Gaya D, E… dalam `TEMPLATES/GAYA_EDIT_RUJUKAN.md` (repo Video-amway), kemudian jalankan `bash CLAUDE_PROJECT/bina_skill_edit_video.sh` dan minta pengguna muat naik semula `CLAUDE_PROJECT/edit-video.zip`.
+
+## 6. Katalog visual
+Katalog gaya (storyboard Gaya A/B/C, 20 kesan, pek gaya, pembina arahan) diterbitkan dan dipin di claude.ai: https://claude.ai/artifact/P32bwjKoH3i2oPVqsJ4Y2z. Sumber: `CLAUDE_PROJECT/katalog-gaya.html`. Bila gaya/kesan baharu ditambah, kemas kini fail ini dan terbitkan semula ke URL yang sama (Artifact publish dengan `url`).

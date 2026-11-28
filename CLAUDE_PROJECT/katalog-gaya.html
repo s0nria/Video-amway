@@ -1,0 +1,418 @@
+<title>Katalog Gaya Edit Momyizz</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800&family=Caveat:wght@700&display=swap">
+<style>
+/* Layout: katalog storyboard — jalur bingkai 9:16 setiap gaya, grid kesan, pek gaya; pembina arahan melekat di bawah. */
+:root{
+  --bg:#F2EEE5; --surface:#FBF9F4; --panel:#E2E8D9; --line:#D9D1C2;
+  --fg:#35362F; --muted:#6C6B60; --accent:#556A4C; --accent-soft:#7F9373; --wood:#A3876A; --on-accent:#FBF9F4;
+  --chip:#EAE1D0;
+  /* warna dalam bingkai video (tetap, bingkai ada latar sendiri) */
+  --v-room1:#EDE5D6; --v-room2:#D9CBB4; --v-skin:#C9A68A; --v-baju:#7F9373; --v-hijab:#B9A28A;
+  --v-ink:#35362F; --v-paper:#FBF9F4; --v-krim:#F2EEE5; --v-sage:#556A4C; --v-kayu:#A3876A; --v-white:#FFFFFF; --v-dark:#2A2B25;
+  --f-head:'Fredoka',ui-rounded,'Segoe UI',system-ui,sans-serif;
+  --f-body:'Nunito','Segoe UI',system-ui,sans-serif;
+  --f-hand:'Caveat','Comic Sans MS',cursive;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#1E1F1B; --surface:#272822; --panel:#2F3A2C; --line:#3C3D35;
+  --fg:#EEEAE0; --muted:#B0AD9F; --accent:#9DB38F; --accent-soft:#7F9373; --wood:#C7A988; --on-accent:#1E1F1B; --chip:#34352E; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1E1F1B; --surface:#272822; --panel:#2F3A2C; --line:#3C3D35;
+  --fg:#EEEAE0; --muted:#B0AD9F; --accent:#9DB38F; --accent-soft:#7F9373; --wood:#C7A988; --on-accent:#1E1F1B; --chip:#34352E; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:15px;line-height:1.55;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 120px}
+.wrap{max-width:1120px;margin:0 auto;display:grid;gap:44px}
+h1,h2,h3{font-family:var(--f-head);text-wrap:balance;margin:0;line-height:1.15}
+h1{font-size:clamp(28px,5vw,42px);font-weight:700}
+h2{font-size:clamp(22px,3.4vw,28px);font-weight:600}
+h3{font-size:18px;font-weight:600}
+p{margin:0}
+.lead{max-width:62ch;color:var(--muted)}
+.eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:800;color:var(--accent)}
+header{display:grid;gap:12px}
+.how{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px}
+.how code{font-family:var(--f-body);font-weight:800;background:var(--surface);border:1px solid var(--line);padding:3px 9px;border-radius:999px}
+nav.jump{display:flex;flex-wrap:wrap;gap:8px}
+nav.jump a{color:var(--fg);text-decoration:none;font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px;background:var(--chip)}
+nav.jump a:hover,nav.jump a:focus-visible{background:var(--panel);outline:2px solid var(--accent);outline-offset:1px}
+section{display:grid;gap:18px}
+.sec-head{display:grid;gap:6px}
+
+/* Kad gaya (storyboard) */
+.gaya{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:20px;display:grid;gap:16px}
+.gaya-top{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:flex-start}
+.gaya-top .t{display:grid;gap:4px;min-width:0;flex:1 1 320px}
+.tag{display:inline-block;font-size:12px;font-weight:800;padding:2px 9px;border-radius:999px;background:var(--panel);color:var(--accent);margin-right:6px}
+.board{display:flex;gap:14px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x proximity}
+.shot{flex:0 0 132px;display:grid;gap:6px;scroll-snap-align:start}
+.shot .tm{font-size:12px;font-weight:800;color:var(--wood);font-variant-numeric:tabular-nums}
+.shot .ds{font-size:12.5px;line-height:1.35;color:var(--muted)}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;font-size:14px}
+.meta div{background:var(--bg);border-radius:12px;padding:10px 12px}
+.meta b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+
+/* Butang */
+button{font:inherit;cursor:pointer}
+.pick{font-weight:800;font-size:13px;border:1.5px solid var(--accent);background:transparent;color:var(--accent);padding:6px 12px;border-radius:999px;white-space:nowrap}
+.pick[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+.pick:focus-visible,.copy:focus-visible,select:focus-visible{outline:2px solid var(--wood);outline-offset:2px}
+
+/* Grid kesan */
+.fx-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.fx{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:10px;display:grid;gap:8px;align-content:start}
+.fx .nm{font-family:var(--f-head);font-weight:600;font-size:15px;display:flex;gap:6px;align-items:baseline}
+.fx .nm span{font-size:12px;color:var(--wood);font-variant-numeric:tabular-nums}
+.fx .ds{font-size:12.5px;line-height:1.35;color:var(--muted)}
+.badges{display:flex;flex-wrap:wrap;gap:4px}
+.b{font-size:11px;font-weight:800;padding:1px 7px;border-radius:999px;background:var(--chip);color:var(--muted)}
+.b.star{background:var(--panel);color:var(--accent)}
+.fx .pick{justify-self:start;padding:4px 10px;font-size:12px}
+.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:13px;color:var(--muted)}
+
+/* Pek gaya */
+.st-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.st{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px;display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:start}
+.st .r{display:grid;gap:6px;min-width:0}
+.st .su{font-size:13px;color:var(--muted)}
+.st code{font-family:var(--f-body);font-size:12.5px;line-height:1.4;background:var(--bg);border-radius:8px;padding:6px 8px;display:block;overflow-wrap:anywhere}
+.orig{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.orig div{background:var(--surface);border:1px dashed var(--line);border-radius:12px;padding:10px 12px;font-size:13.5px}
+.orig b{font-family:var(--f-head);font-weight:600;font-size:15px;display:block}
+
+/* Pembina arahan */
+.builder{background:var(--panel);border-radius:22px;padding:20px;display:grid;gap:14px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+label{display:grid;gap:4px;font-weight:800;font-size:13px}
+select{font:inherit;font-weight:600;padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--fg);width:100%}
+.out{background:var(--surface);border-radius:14px;padding:14px;font-size:14.5px;white-space:pre-wrap;overflow-wrap:anywhere;border:1px solid var(--line)}
+.copy{font-weight:800;border:0;background:var(--accent);color:var(--on-accent);padding:10px 16px;border-radius:999px}
+.sel-fx{display:flex;flex-wrap:wrap;gap:6px;font-size:13px}
+.sel-fx span{background:var(--surface);padding:3px 9px;border-radius:999px;font-weight:700}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--surface);border-top:1px solid var(--line);
+  padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.dock .in{max-width:1120px;margin:0 auto;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.dock .sum{font-size:13.5px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.toast{font-size:13px;font-weight:800;color:var(--accent)}
+
+/* ===== Bingkai video mini 9:16 ===== */
+.ph{position:relative;width:100%;max-width:100%;aspect-ratio:9/16;border-radius:12px;overflow:hidden;
+  background:linear-gradient(180deg,var(--v-room1),var(--v-room2));box-shadow:inset 0 0 0 1px rgba(0,0,0,.08);font-family:var(--f-head);color:var(--v-ink);container-type:inline-size}
+.ph.land{aspect-ratio:16/9}
+.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(53,54,47,.18),transparent 30%,transparent 55%,rgba(53,54,47,.28));pointer-events:none;z-index:4}
+.ph .hdl{position:absolute;top:3.5%;right:4%;font-family:var(--f-body);font-weight:800;font-size:5.2cqw;color:var(--v-white);text-shadow:0 0 2px rgba(0,0,0,.9),0 1px 4px rgba(0,0,0,.75);z-index:6}
+.pp{position:absolute;left:50%;bottom:0;width:66%;height:56%;transform:translateX(-50%);z-index:2}
+.pp::before{content:"";position:absolute;left:50%;top:0;width:44%;aspect-ratio:1/1.12;transform:translateX(-50%);border-radius:50% 50% 46% 46%;background:var(--v-skin);box-shadow:0 0 0 7cqw var(--v-hijab) inset, 0 0 0 0 transparent}
+.pp::after{content:"";position:absolute;left:0;right:0;bottom:0;height:56%;border-radius:46% 46% 0 0;background:var(--v-baju)}
+.pp.face::before{background:radial-gradient(circle at 50% 58%,var(--v-skin) 52%,var(--v-hijab) 53%)}
+.cap{position:absolute;left:6%;right:6%;top:60%;text-align:center;font-family:var(--f-body);font-weight:800;font-size:7.4cqw;color:var(--v-white);text-shadow:0 0 2px rgba(0,0,0,.9),0 1px 4px rgba(0,0,0,.75);z-index:5;line-height:1.15}
+.cap i{font-style:normal;color:#E9D7B8}
+.cap.top{top:9%}
+.cap.big i{font-size:1.9em;font-family:var(--f-head);font-weight:700;color:#E9D7B8;display:inline-block;line-height:1}
+.ttl{position:absolute;left:6%;right:6%;top:12%;text-align:center;z-index:5}
+.ttl small{display:block;font-family:var(--f-body);font-weight:800;font-size:5.5cqw;color:var(--v-white);text-shadow:0 0 2px rgba(0,0,0,.9),0 1px 4px rgba(0,0,0,.75)}
+.ttl b{display:block;font-weight:700;font-size:12.5cqw;line-height:.95;color:var(--v-kayu);text-shadow:0 2px 0 rgba(255,255,255,.6),0 3px 8px rgba(0,0,0,.25);text-transform:uppercase}
+.card{position:absolute;left:7%;right:7%;top:9%;background:var(--v-paper);border-radius:3.5cqw;padding:4cqw;z-index:5;box-shadow:0 2cqw 5cqw rgba(0,0,0,.15)}
+.card .h{font-weight:700;font-size:6cqw;color:var(--v-sage)}
+.icons{display:flex;justify-content:space-around;margin-top:3cqw}
+.icons span{width:13cqw;height:13cqw;border-radius:3cqw;background:var(--v-krim);position:relative;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.icons span.ok::after{content:"✓";position:absolute;right:-2cqw;top:-2cqw;width:6cqw;height:6cqw;border-radius:50%;background:var(--v-sage);color:var(--v-white);font-size:4.4cqw;display:grid;place-items:center}
+.bub{position:absolute;right:6%;top:14%;background:var(--v-sage);color:var(--v-paper);font-weight:700;font-size:6cqw;line-height:1.05;padding:3cqw 4cqw;border-radius:3cqw;transform:rotate(5deg);z-index:5;text-transform:uppercase;max-width:56%}
+.scr{position:absolute;inset:7% 5% 7% 5%;background:var(--v-white);border-radius:3cqw;z-index:4;box-shadow:0 2cqw 6cqw rgba(0,0,0,.18)}
+.scr::before{content:"";position:absolute;left:0;top:0;bottom:0;width:30%;background:#F1EEE8;border-radius:3cqw 0 0 3cqw}
+.scr::after{content:"";position:absolute;left:38%;right:8%;top:30%;height:30%;background:repeating-linear-gradient(180deg,#E6E1D8 0 3cqw,transparent 3cqw 6cqw)}
+.ty{position:absolute;left:7%;right:7%;top:9%;background:var(--v-paper);border-radius:3cqw;padding:3.5cqw;z-index:5;font-family:var(--f-body);font-weight:800;font-size:5.6cqw}
+.ty span{display:inline-block;border:1.5px solid var(--v-sage);border-radius:2cqw;padding:0 2cqw;color:var(--v-sage)}
+.row-ic{position:absolute;left:0;right:0;top:9%;display:flex;justify-content:center;gap:3cqw;z-index:5}
+.row-ic span{width:10cqw;height:10cqw;border-radius:2.5cqw;background:var(--v-sage);color:var(--v-paper);font-size:5.5cqw;display:grid;place-items:center}
+.handle{position:absolute;left:0;right:0;top:20%;text-align:center;font-family:var(--f-hand);font-size:7cqw;color:var(--v-sage);z-index:5}
+.tc{position:absolute;left:6%;right:6%;bottom:16%;text-align:center;z-index:5}
+.tc small{font-family:var(--f-body);font-weight:800;font-size:4.4cqw;letter-spacing:.06em;color:var(--v-white);text-shadow:0 0 2px rgba(0,0,0,.9),0 1px 4px rgba(0,0,0,.75)}
+.tc b{display:block;font-weight:700;font-size:10cqw;line-height:1;color:var(--v-white);text-shadow:0 2px 6px rgba(0,0,0,.45);text-transform:uppercase}
+.tc em{display:block;font-family:var(--f-hand);font-style:normal;font-size:8cqw;color:#E9D7B8;text-shadow:0 0 2px rgba(0,0,0,.9),0 1px 4px rgba(0,0,0,.75)}
+.broll{position:absolute;inset:0;background:linear-gradient(180deg,#C9D3C2 0 40%,#9FAF96 40% 100%);z-index:3}
+.broll::before{content:"";position:absolute;left:18%;bottom:12%;width:16%;height:38%;background:var(--v-kayu);border-radius:4cqw 4cqw 0 0}
+.broll::after{content:"";position:absolute;left:52%;bottom:12%;width:18%;height:46%;background:var(--v-sage);border-radius:4cqw 4cqw 0 0}
+.app{position:absolute;left:12%;right:12%;top:30%;background:var(--v-paper);border-radius:4cqw;padding:4cqw;z-index:5;box-shadow:0 2cqw 6cqw rgba(0,0,0,.2);font-family:var(--f-body);font-weight:800;font-size:5cqw}
+.app .n{display:inline-block;margin-top:2cqw;font-size:8cqw;color:var(--v-ink);position:relative}
+.app .n::after{content:"";position:absolute;inset:-2cqw -3cqw;border:2px solid var(--v-kayu);border-radius:50%;transform:rotate(-6deg)}
+.blur{position:absolute;inset:0;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);background:rgba(53,54,47,.25);z-index:4}
+.cta-q{position:absolute;left:6%;right:6%;top:30%;text-align:center;z-index:5}
+.cta-q b{display:block;font-weight:700;font-size:10cqw;line-height:1;color:var(--v-white);text-transform:uppercase}
+.cta-q em{display:block;font-family:var(--f-hand);font-style:normal;font-size:8cqw;color:#E9D7B8;margin-top:2cqw}
+.cta-q span{display:inline-block;margin-top:3cqw;background:var(--v-kayu);color:var(--v-paper);font-family:var(--f-body);font-weight:800;font-size:5cqw;padding:1.5cqw 4cqw;border-radius:999px}
+.ser{position:absolute;left:0;right:0;top:4%;text-align:center;font-family:var(--f-body);font-weight:800;font-size:5cqw;line-height:1.15;color:var(--v-white);text-shadow:0 0 2px rgba(0,0,0,.9),0 1px 4px rgba(0,0,0,.75);z-index:6}
+.ser i{font-style:normal;color:#E9D7B8;display:block}
+.fxl{position:absolute;left:0;right:0;bottom:22%;text-align:center;font-family:var(--f-body);font-weight:800;font-size:6.5cqw;color:var(--v-white);text-shadow:0 0 2px rgba(0,0,0,.9),0 1px 4px rgba(0,0,0,.75);z-index:7}
+.fxl i{font-style:normal;color:#E9D7B8;font-size:.7em;margin-right:1cqw}
+
+/* lapisan kesan */
+.z{position:absolute;z-index:5}
+.mark{left:58%;top:22%;width:34%;height:10%;border-bottom:3px solid var(--v-kayu);border-radius:0 0 50% 50%;transform:rotate(-8deg)}
+.mark::after{content:"tak boleh";position:absolute;left:0;top:-30%;font-family:var(--f-hand);font-size:7cqw;color:var(--v-kayu)}
+.dive{inset:0;background:radial-gradient(circle at 50% 40%,transparent 20%,rgba(42,43,37,.45) 70%);z-index:3}
+.cut{left:6%;padding:1.5cqw 2.5cqw;font-family:Georgia,serif;font-weight:700;font-size:4.4cqw;background:var(--v-white);color:var(--v-ink);box-shadow:0 1cqw 2cqw rgba(0,0,0,.2)}
+.cut.d{background:var(--v-dark);color:var(--v-white)}.cut.k{background:#E9D7D0}
+.pw{left:6%;right:6%;top:9%;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5cqw;z-index:3}
+.pw span{aspect-ratio:4/3;background:#8B8A7E;border:1cqw solid var(--v-white)}
+.orb{width:13cqw;height:22cqw;border-radius:2.5cqw;background:var(--v-dark);border:1cqw solid #BDB8AC}
+.zt{inset:12% 18% 30% 18%;border:3px solid var(--v-white);border-radius:2cqw;z-index:3;box-shadow:0 0 0 100cqw rgba(255,255,255,.18)}
+.vt{inset:0;background:repeating-radial-gradient(circle at 50% 45%,transparent 0 12cqw,rgba(255,255,255,.15) 12cqw 13cqw);z-index:1}
+.gs{inset:0;background:linear-gradient(180deg,#F6B26B 0 35%,#B9785A 35% 55%,#6E7E8C 55% 100%);z-index:1}
+.gs::after{content:"";position:absolute;left:10%;bottom:44%;width:10%;height:30%;background:#4B5662;box-shadow:16cqw -6cqw 0 #56616D,40cqw 3cqw 0 #4B5662,56cqw -10cqw 0 #56616D}
+.pb{inset:0;background:var(--v-dark);z-index:1}
+.pb-win{left:24%;right:6%;top:18%;bottom:34%;border-radius:1.5cqw;background:linear-gradient(180deg,var(--v-room1),var(--v-room2));overflow:hidden;z-index:2}
+.pb-tl{left:4%;right:4%;bottom:6%;height:9%;background:repeating-linear-gradient(90deg,#6E6D63 0 10cqw,#4A4A42 10cqw 11cqw);z-index:3}
+.pb-side{left:4%;top:18%;width:16%;bottom:34%;background:repeating-linear-gradient(180deg,#4A4A42 0 3cqw,transparent 3cqw 6cqw);z-index:3}
+.burn{left:30%;right:-4%;top:58%;height:14%;background:var(--v-dark);border-radius:2cqw 0 0 2cqw;box-shadow:0 0 0 1px #E07B39,0 0 6cqw #E07B39;display:flex;align-items:center;justify-content:flex-end;padding-right:4cqw;font-weight:700;font-size:7cqw;color:#F3A15D}
+.wp{display:inline-block;padding:1cqw 2.5cqw;border-radius:1.5cqw;font-family:var(--f-body);font-weight:800;font-size:4cqw;background:var(--v-dark);color:var(--v-white)}
+.wp.y{background:var(--v-kayu);color:var(--v-paper)}
+.bo{inset:0;background:#141412;z-index:1}
+.cs{left:-4%;right:-4%;top:8%;text-align:center;font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:24cqw;color:#8A3B2E;letter-spacing:-.02em;z-index:1}
+.stk{padding:1cqw 2.5cqw;border-radius:1.5cqw;background:var(--v-white);font-family:var(--f-body);font-weight:800;font-size:4.4cqw;box-shadow:0 1cqw 2cqw rgba(0,0,0,.2)}
+.stk.d{background:var(--v-dark);color:var(--v-white)}.stk.y{background:var(--v-kayu);color:var(--v-paper)}
+.pc{inset:0;background:var(--v-krim);z-index:1}
+.pc::before{content:"";position:absolute;left:0;right:0;top:0;height:14%;background:#CFC6B5;clip-path:polygon(0 0,100% 0,100% 70%,90% 100%,78% 75%,64% 100%,50% 70%,36% 100%,22% 72%,10% 100%,0 75%)}
+.pc::after{content:"";position:absolute;left:0;right:0;bottom:0;height:12%;background:var(--v-dark);clip-path:polygon(0 30%,12% 0,26% 35%,40% 5%,55% 40%,70% 0,84% 30%,100% 5%,100% 100%,0 100%)}
+.pp.outl{filter:drop-shadow(0 0 0 var(--v-white)) drop-shadow(2px 0 0 var(--v-white)) drop-shadow(-2px 0 0 var(--v-white)) drop-shadow(0 -2px 0 var(--v-white))}
+.pl{display:inline-grid;place-items:center;width:8cqw;height:9cqw;margin:.5cqw;font-family:Georgia,serif;font-weight:700;font-size:6cqw;background:var(--v-white);color:var(--v-ink);box-shadow:0 1cqw 1.5cqw rgba(0,0,0,.25)}
+.pl:nth-child(even){background:var(--v-dark);color:var(--v-white);transform:rotate(-6deg)}
+.pl:nth-child(3n){background:#E9D7D0;transform:rotate(5deg)}
+.st-txt{left:-2%;right:-2%;top:16%;text-align:center;font-weight:700;font-size:26cqw;color:var(--v-kayu);opacity:.85;z-index:1;letter-spacing:.02em}
+.ba{inset:0;width:48%;background:inherit;filter:grayscale(1);z-index:3;border-right:2px solid var(--v-white);overflow:hidden}
+.ba-l{top:6%;padding:.5cqw 2cqw;border-radius:999px;font-family:var(--f-body);font-weight:800;font-size:3.8cqw;background:var(--v-dark);color:var(--v-white)}
+.sh{inset:0;z-index:4;background:
+  linear-gradient(35deg,transparent 48%,rgba(255,255,255,.9) 49% 50%,transparent 51%),
+  linear-gradient(-55deg,transparent 58%,rgba(255,255,255,.9) 59% 60%,transparent 61%),
+  linear-gradient(80deg,transparent 30%,rgba(255,255,255,.9) 31% 32%,transparent 33%),
+  rgba(255,255,255,.22)}
+.cnt{right:6%;top:30%;background:var(--v-kayu);color:var(--v-paper);font-weight:700;font-size:10cqw;line-height:1;padding:2cqw 3cqw;border-radius:2.5cqw;transform:rotate(4deg);text-align:center}
+.cnt small{display:block;font-size:4cqw}
+.ctacard{right:5%;top:16%;width:62%;background:var(--v-dark);color:var(--v-white);border-radius:3cqw;padding:3.5cqw;font-family:var(--f-body);font-weight:800;font-size:4.6cqw;line-height:1.2}
+.ctacard span{display:inline-block;margin-top:2cqw;background:var(--v-kayu);color:var(--v-paper);padding:1cqw 3cqw;border-radius:2cqw;font-size:5.4cqw}
+.ctacard small{display:block;margin-top:2cqw;font-size:4cqw;opacity:.85}
+
+/* swatch pek gaya */
+.sw{border-radius:12px;width:96px;max-width:100%;aspect-ratio:9/16;position:relative;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(0,0,0,.1)}
+@media (prefers-reduced-motion:no-preference){.fx:hover .ph,.shot:hover .ph{transform:translateY(-2px);transition:transform .2s}}
+@media (max-width:480px){.shot{flex-basis:118px}.st{grid-template-columns:80px 1fr}}
+</style>
+
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Momyizz · Amway · rujukan edit video</p>
+    <h1>Katalog Gaya Edit Momyizz</h1>
+    <p class="lead">Semua gaya, kesan dan pek gaya yang Claude boleh guna bila edit video Momyizz. Pilih yang berkenan, salin arahan di bawah, kemudian hantar bersama video. Semua warna dan font ikut jenama Momyizz.</p>
+    <div class="how">Contoh arahan: <code>edit gaya B, kesan scene text, style scrapbook</code></div>
+    <nav class="jump" aria-label="Lompat ke bahagian">
+      <a href="#gaya">3 gaya utama</a><a href="#kesan">20 kesan</a><a href="#pek">Pek gaya</a><a href="#pembina">Pembina arahan</a>
+    </nav>
+  </header>
+
+  <section id="gaya" aria-labelledby="h-gaya">
+    <div class="sec-head"><p class="eyebrow">Langkah 1 · pilih satu</p><h2 id="h-gaya">3 gaya utama</h2>
+      <p class="lead">Storyboard di bawah tunjuk babak penting setiap gaya, dari hook sampai CTA. Tatal ke kanan untuk lihat semua babak.</p></div>
+    <div id="gaya-list" style="display:grid;gap:18px"></div>
+  </section>
+
+  <section id="kesan" aria-labelledby="h-kesan">
+    <div class="sec-head"><p class="eyebrow">Langkah 2 · pilih 0–3</p><h2 id="h-kesan">20 kesan (perpustakaan Gaya C)</h2>
+      <p class="lead">Kesan boleh dicampur ke dalam mana-mana gaya. Satu atau dua kesan biasanya cukup untuk satu reel.</p>
+      <div class="legend"><span><span class="b star">★ sesuai Amway</span> paling sesuai untuk konten Momyizz</span><span><span class="b">segmentasi</span> perlu pisahkan orang dari latar (lebih lama untuk render)</span></div></div>
+    <div class="fx-grid" id="fx-list"></div>
+  </section>
+
+  <section id="pek" aria-labelledby="h-pek">
+    <div class="sec-head"><p class="eyebrow">Langkah 3 · pilihan</p><h2 id="h-pek">Pek gaya Momyizz</h2>
+      <p class="lead">Rasa visual tambahan. Palet tetap Momyizz, cuma tekstur dan hiasan berbeza. Tak pilih apa-apa? Claude pilih yang paling sesuai dengan mood video.</p></div>
+    <div class="st-grid" id="st-list"></div>
+    <h3 style="margin-top:8px">Style Pack asal (rujukan dari prompt bank)</h3>
+    <p class="lead" style="font-size:14px">Boleh disebut dengan nama, tetapi Claude akan tukar warnanya ke palet Momyizz.</p>
+    <div class="orig" id="orig-list"></div>
+  </section>
+
+  <section id="pembina" aria-labelledby="h-pembina">
+    <div class="builder">
+      <div class="sec-head"><p class="eyebrow">Langkah 4</p><h2 id="h-pembina">Pembina arahan</h2>
+        <p class="lead" style="color:var(--fg)">Pilihan dari kad di atas masuk ke sini secara automatik. Salin, kemudian tampal bersama video dalam sesi Claude Code repo Video-amway.</p></div>
+      <div class="row">
+        <label for="s-gaya">Gaya<select id="s-gaya"></select></label>
+        <label for="s-jenis">Jenis video<select id="s-jenis"></select></label>
+        <label for="s-style">Pek gaya<select id="s-style"></select></label>
+      </div>
+      <div class="sel-fx" id="sel-fx" aria-live="polite"></div>
+      <div class="out" id="out"></div>
+      <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><button class="copy" id="copy" type="button">Salin arahan</button><span class="toast" id="toast" aria-live="polite"></span></div>
+    </div>
+  </section>
+</div>
+
+<div class="dock"><div class="in"><span class="sum" id="dock-sum"></span><button class="copy" id="copy2" type="button">Salin arahan</button></div></div>
+
+<script>
+const H='<span class="hdl">@empayarbiz_momyizz</span>';
+const P='<div class="pp face"></div>';
+const ph=(inner,cls='')=>`<div class="ph ${cls}" aria-hidden="true">${inner}${H}</div>`;
+
+const GAYA=[
+ {k:'A',nama:'Gaya A · Tutorial bertenaga',tags:['tutorial','"X step"','cara guna'],
+  ringkas:'Cakap ke kamera dengan grafik timbul setiap 2–5 saat. Tajuk step kekal di atas, sari kata pendek di tengah.',
+  meta:[['Rentak','Laju: ~11 potongan dalam 45 s, tiada jeda senyap'],['Sari kata','Tengah skrin, 2–3 perkataan, 1 kata kunci warna Kayu'],['Sesuai','Tips, tutorial, perbandingan, cara guna produk']],
+  shots:[
+   ['0–2 s','Hook: tajuk besar + kad pratonton di tangan', P+'<div class="ttl"><small>5 STEP</small><b>Rutin pagi</b></div><div class="cap">5 step <i>mudah</i></div>'],
+   ['2–6 s','Tajuk step kekal di atas', P+'<div class="ttl"><small>STEP 1</small><b>Minum air</b></div><div class="cap">bangun <i>terus</i></div>'],
+   ['6–12 s','Kad info: ikon muncul satu-satu, tanda ✓', P+'<div class="card"><div class="h">3 BENDA JE</div><div class="icons"><span class="ok"></span><span class="ok"></span><span></span></div></div><div class="cap">sediakan <i>tiga</i></div>'],
+   ['12–18 s','Sticker gelembung condong', P+'<div class="bub">Simpan dulu video ni</div><div class="cap">ni <i>trik</i> dia</div>'],
+   ['18–24 s','Rakaman skrin penuh, potong terus', '<div class="scr"></div><div class="cap">buka <i>app</i></div>'],
+   ['24–40 s','Kotak taip huruf demi huruf', P+'<div class="ty">Komen <span>RUTIN|</span></div><div class="cap">nanti <i>Momyizz</i> hantar</div>'],
+   ['40–45 s','CTA: ikon like/share/save/follow berturutan', P+'<div class="row-ic"><span>♥</span><span>➤</span><span>▢</span><span>+</span></div><div class="handle">@empayarbiz_momyizz</div><div class="cap">jangan lupa <i>follow</i></div>']
+  ]},
+ {k:'B',nama:'Gaya B · Cerita santai',tags:['storytelling','testimoni','soft-sell'],
+  ringkas:'A-roll panjang yang tenang. Sari kata kecil di atas kepala, satu perkataan kunci membesar. B-roll pendek diselitkan.',
+  meta:[['Rentak','Perlahan: ~4 potongan dalam 90 s, rentak datang dari sari kata'],['Sari kata','Atas kepala, kecil; kata kunci 2× saiz, Fredoka, warna aksen'],['Sesuai','Cerita peribadi, testimoni, personal branding, soft-sell']],
+  shots:[
+   ['0–3 s','Hook: kad tajuk bawah + nota tulisan tangan', P+'<div class="tc"><small>RUTIN · KELUARGA · SIHAT</small><b>Umur 30-an,<br>baru sedar</b><em>rupanya mudah je</em></div>'],
+   ['3–20 s','Sari kata atas, satu kata membesar', P+'<div class="cap top big">dulu tak <i>CUKUP</i> tidur</div>'],
+   ['20–24 s','B-roll pendek, sari kata kekal', '<div class="broll"></div><div class="cap top">masa <i>pagi</i> tu…</div>'],
+   ['24–40 s','Ikon + angka kecil di sisi badan', P+'<div class="z cnt" style="top:46%;right:8%">7<small>JAM</small></div><div class="cap top">tidur <i>cukup</i></div>'],
+   ['40–60 s','Tangkap layar app + bulatan lakaran', P+'<div class="app">Langkah hari ni<br><span class="n">8,214</span></div><div class="cap top">tengok <i>ni</i></div>'],
+   ['88–95 s','CTA: latar kabur, soalan, butang pil', P+'<div class="blur"></div><div class="cta-q"><b>Korang pun<br>macam ni?</b><em>cuba dulu seminggu</em><span>Komen "RUTIN"</span></div>']
+  ]},
+ {k:'C',nama:'Gaya C · Pameran kesan',tags:['"X tips"','hook kuat','landskap / 9:16'],
+  ringkas:'Satu syot statik, rentak datang dari kesan grafik. Label siri di atas, nama kesan atau poin bernombor di sari kata.',
+  meta:[['Rentak','Satu kesan baharu setiap 1.5–2.5 s'],['Sari kata','Bawah tengah; semasa pameran = "01 nama poin"'],['Sesuai','Video senarai, hook, atau petik 1–2 kesan ke Gaya A/B']],
+  shots:[
+   ['0–3 s','Label siri atas + sari kata', P+'<div class="ser">5 tips tidur<i>yang Momyizz amalkan</i></div><div class="fxl">ni antara <i style="font-size:1em">tips</i> dia</div>'],
+   ['3–5 s','01 · scene text di belakang badan', '<div class="z st-txt">TIDUR</div>'+P+'<div class="ser">5 tips tidur<i>yang Momyizz amalkan</i></div><div class="fxl"><i>01</i>tutup skrin</div>'],
+   ['5–7 s','02 · headline wall', P+'<div class="z cut" style="top:20%">TIDUR 7 JAM</div><div class="z cut d" style="top:28%;left:40%">GELAP = LENA</div><div class="z cut k" style="top:36%;left:14%">kurang kafein</div><div class="fxl"><i>02</i>headline wall</div>'],
+   ['7–9 s','03 · before & after', P+'<div class="z ba" style="background:linear-gradient(180deg,var(--v-room1),var(--v-room2))"></div><div class="z ba-l" style="left:4%">sebelum</div><div class="z ba-l" style="right:4%">selepas</div><div class="fxl"><i>03</i>sebelum &amp; selepas</div>'],
+   ['9–11 s','04 · paper cut', '<div class="z pc"></div><div class="pp face outl"></div><div class="z" style="right:6%;top:24%;width:44%"><span class="pl">T</span><span class="pl">I</span><span class="pl">P</span><span class="pl">S</span></div><div class="fxl"><i>04</i>paper cut</div>'],
+   ['11–14 s','Kiraan + CTA', P+'<div class="z ctacard">nak tips penuh?<br><span>komen "TIDUR"</span><small>atau simpan video ni ↓</small></div><div class="fxl">komen <i style="font-size:1em">kat bawah</i></div>']
+  ]}
+];
+
+const FX=[
+ ['air marker','Garisan & tulisan tangan dilukis di udara',[], P+'<div class="z mark"></div>'],
+ ['screen dive','Zum laju masuk dengan kabur gerakan',[], P+'<div class="z dive"></div>'],
+ ['headline wall','Keratan tajuk akhbar ditampal satu-satu',['star'], P+'<div class="z cut" style="top:14%">FAKTA 1</div><div class="z cut d" style="top:22%;left:44%">KAJIAN BARU</div><div class="z cut k" style="top:30%;left:12%">sumber: KKM</div>'],
+ ['photo wall','Grid thumbnail tersusun di dinding',[], P+'<div class="z pw">'+'<span></span>'.repeat(8)+'</div>'],
+ ['orbit','Kad telefon berputar keliling badan',['seg'], P+'<div class="z orb" style="left:6%;top:34%;transform:rotate(-8deg)"></div><div class="z orb" style="right:8%;top:30%;transform:rotate(6deg)"></div><div class="z orb" style="left:40%;top:16%;transform:scale(.7);z-index:1"></div>'],
+ ['zoom through cut','Zum menembusi bingkai ke syot seterusnya',[], P+'<div class="z zt"></div>'],
+ ['vertigo','Dolly-zoom: latar membesar, orang kekal',[], '<div class="z vt"></div>'+P],
+ ['green screen','Latar dibuang dan diganti',['seg'], '<div class="z gs"></div>'+P],
+ ['pull-back reveal','Zum keluar, rupanya dalam editor',[], '<div class="z pb"></div><div class="z pb-win"><div class="pp face" style="width:70%;height:60%"></div></div><div class="z pb-side"></div><div class="z pb-tl"></div>'],
+ ['timeline burn','Jalur timeline dengan tepi menyala',[], P+'<div class="z burn">BURN</div>'],
+ ['word pile','Label kata kecil jatuh bertimbun',[], P+'<div class="z" style="left:12%;top:40%;display:flex;flex-wrap:wrap;gap:1.5cqw;width:76%;transform:rotate(-4deg)"><span class="wp">tidur</span><span class="wp y">air</span><span class="wp">serat</span><span class="wp y">gerak</span><span class="wp">rehat</span></div>'],
+ ['blackout','Latar jadi hitam, orang kekal',['seg'], '<div class="z bo"></div>'+P],
+ ['cover story','Tajuk serif gergasi gaya muka depan majalah',['star'], '<div class="z cs">MOMY</div>'+P+'<div class="z" style="right:6%;top:30%;font-family:Georgia,serif;font-size:4.4cqw;color:var(--v-ink);text-align:right">EDISI 01<br>rutin pagi</div>'],
+ ['sticky text','Label kecil melekat dan ikut gerakan',[], P+'<div class="z stk" style="left:16%;top:22%">bangun 6</div><div class="z stk y" style="right:12%;top:30%">air dulu</div><div class="z stk d" style="left:26%;top:40%">jalan 10 min</div>'],
+ ['paper cut','Orang jadi sticker atas kertas koyak',['star','seg'], '<div class="z pc"></div><div class="pp face outl"></div><div class="z" style="right:4%;top:20%;width:46%"><span class="pl">T</span><span class="pl">I</span><span class="pl">P</span><span class="pl">S</span></div>'],
+ ['scene text','Teks gergasi di belakang orang',['star','seg'], '<div class="z st-txt">SIHAT</div>'+P],
+ ['before and after','Sapuan: kiri hitam-putih, kanan warna',['star'], P+'<div class="z ba" style="background:linear-gradient(180deg,var(--v-room1),var(--v-room2))"></div><div class="z ba-l" style="left:4%">sebelum</div><div class="z ba-l" style="right:4%">selepas</div>'],
+ ['shatter 3D','Bingkai pecah jadi serpihan',[], P+'<div class="z sh"></div>'],
+ ['counter','Grid thumbnail + lencana kiraan naik',[], P+'<div class="z pw" style="right:6%;left:20%">'+'<span></span>'.repeat(8)+'</div><div class="z cnt">30<small>hari</small></div>'],
+ ['kad CTA','Kad gelap: soalan, butang pil, anak panah',['star'], P+'<div class="z ctacard">suka video ni?<br><span>komen "MOMY"</span><small>atau simpan ↓</small></div>']
+];
+
+const STYLES=[
+ ['Kaca kabur','tips, kesihatan, info','Style: kad kaca kabur warna Kertas di ruang atas kepala, Fredoka tebal, gerakan licin, SFX lembut.',
+   '<div class="ph" style="border-radius:12px">'+P+'<div class="z" style="left:8%;right:8%;top:10%;height:22%;border-radius:4cqw;background:rgba(251,249,244,.55);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.7)"></div></div>'],
+ ['Editorial','fakta bersumber, premium','Style: editorial majalah, kad bab bernombor (No. 01), garis nipis Kayu, latar Linen.',
+   '<div class="ph" style="background:#EAE1D0">'+P+'<div class="z" style="left:8%;right:8%;top:8%;border-top:1px solid var(--v-kayu);border-bottom:1px solid var(--v-kayu);padding:2cqw 0;font-family:Georgia,serif;font-size:7cqw;color:var(--v-ink)">No. 01<br><span style="font-size:5cqw">Tidur</span></div></div>'],
+ ['Cermin solek','kecantikan, penjagaan diri','Style: lampu cermin solek di tepi skrin, tulisan gaya lipstik (Caveat) warna pilar Kecantikan, kilauan lembut.',
+   '<div class="ph" style="background:linear-gradient(180deg,#F3E6E1,#E2CFC7)">'+P+'<div class="z" style="left:3%;top:6%;bottom:6%;width:5%;background:radial-gradient(circle,#FFF6D8 40%,transparent 42%) 0 0/100% 12%"></div><div class="z" style="right:3%;top:6%;bottom:6%;width:5%;background:radial-gradient(circle,#FFF6D8 40%,transparent 42%) 0 0/100% 12%"></div><div class="z" style="left:0;right:0;top:12%;text-align:center;font-family:var(--f-hand);font-size:11cqw;color:#AE8578">glow</div></div>'],
+ ['Scrapbook','rutin, cerita santai, keluarga','Style: scrapbook, kertas koyak, selotep, sticker bulat, nota tangan Caveat, label lokasi.',
+   '<div class="ph">'+P+'<div class="z" style="left:10%;top:12%;width:50%;padding:3cqw;background:var(--v-paper);transform:rotate(-5deg);font-family:var(--f-hand);font-size:8cqw;box-shadow:0 1cqw 2cqw rgba(0,0,0,.15)">hari 1 ✿</div><div class="z" style="left:22%;top:9%;width:20%;height:5%;background:rgba(227,214,170,.85);transform:rotate(-12deg)"></div><div class="z" style="right:10%;top:22%;width:16cqw;height:16cqw;border-radius:50%;background:var(--v-sage)"></div></div>'],
+ ['Gelembung chat','FAQ, cerita pelanggan','Style: mesej ala WhatsApp keluar satu-satu ikut ucapan, bunyi notifikasi lembut.',
+   '<div class="ph">'+P+'<div class="z" style="left:8%;top:10%;max-width:60%;background:var(--v-white);padding:2cqw 3cqw;border-radius:3cqw 3cqw 3cqw 0;font-family:var(--f-body);font-weight:700;font-size:4.6cqw">boleh minum malam?</div><div class="z" style="right:8%;top:22%;max-width:60%;background:#DCEBD3;padding:2cqw 3cqw;border-radius:3cqw 3cqw 0 3cqw;font-family:var(--f-body);font-weight:700;font-size:4.6cqw">boleh, jom Momyizz terangkan ✓✓</div></div>'],
+ ['Sinema lembut','cerita, refleksi, motivasi','Style: tepi filem dan grain lembut, tajuk serif krim, warna hangat.',
+   '<div class="ph" style="background:linear-gradient(180deg,#E7CFA8,#B98F63)">'+P+'<div class="z" style="left:0;top:0;bottom:0;width:7%;background:repeating-linear-gradient(180deg,#1E1E1A 0 4cqw,#E7CFA8 4cqw 6cqw,#1E1E1A 6cqw 8cqw)"></div><div class="z" style="right:0;top:0;bottom:0;width:7%;background:repeating-linear-gradient(180deg,#1E1E1A 0 4cqw,#E7CFA8 4cqw 6cqw,#1E1E1A 6cqw 8cqw)"></div><div class="z" style="left:0;right:0;top:12%;text-align:center;font-family:Georgia,serif;font-style:italic;font-size:9cqw;color:#FBF3E4">Bab satu</div></div>'],
+ ['Retro 90an','dulu vs sekarang, nostalgia','Style: garis scan VHS ringan, tarikh kamkorder di penjuru, warna pudar.',
+   '<div class="ph" style="filter:saturate(.6)">'+P+'<div class="z" style="inset:0;background:repeating-linear-gradient(180deg,rgba(0,0,0,.08) 0 1px,transparent 1px 3px)"></div><div class="z" style="left:6%;bottom:6%;font-family:monospace;font-size:5cqw;color:#FFF">▶ PLAY<br>DIS 12 1998</div></div>'],
+ ['Komik','ringan, keluarga, kanak-kanak','Style: panel komik, titik halftone, gelembung cakap, kotak naratif Kayu.',
+   '<div class="ph" style="background:radial-gradient(circle,rgba(53,54,47,.18) 1px,transparent 1.5px) 0 0/6px 6px,linear-gradient(180deg,var(--v-room1),var(--v-room2));box-shadow:inset 0 0 0 4px var(--v-ink)">'+P+'<div class="z" style="left:6%;top:6%;background:var(--v-kayu);color:var(--v-paper);font-family:var(--f-body);font-weight:800;font-size:4.4cqw;padding:1.5cqw 2.5cqw">SEMENTARA ITU…</div><div class="z" style="right:8%;top:20%;background:#FFF;border:2px solid var(--v-ink);border-radius:50%;padding:3cqw 4cqw;font-weight:700;font-size:6cqw">WAH!</div></div>']
+];
+
+const ORIG=[['Apple Clean Glass','tech, produktiviti'],['Neo-brutalist Zine','hook agresif, tips laju'],['Cinema 35mm','cerita, motivasi, refleksi'],['Game 8-bit HUD','Gen Z, cerita ringan'],['Editorial Ledger','duit, bisnes, premium'],['Vanity Mirror','kecantikan, wanita, lifestyle'],['Resit Kedai','belanja, makan, cerita duit'],['Agent Console','automasi, demo AI, rakaman skrin'],['Scrapbook Sticker','vlog harian, travel, cerita santai'],['Retro VHS 90an','nostalgia, dulu vs sekarang'],['Chat Bubble','drama, DM pelanggan, FAQ'],['Komik','lawak, cerita ringan, kanak-kanak']];
+
+const JENIS=[['','Biar Claude tentukan'],['2.1','Talking head topik kesihatan / lifestyle'],['2.2','Cerita peribadi + pengajaran'],['2.3','Tips / listicle ("3 cara…")'],['2.4','Rutin harian'],['2.5','Sebelum / selepas rutin'],['2.6','Klip podcast / sembang'],['2.7','Komen / react trend'],['3.1','Produk penyelesai masalah (soft-sell)'],['3.2','Unboxing / buka pesanan'],['3.3','Testimoni pelanggan'],['3.4','FAQ (jawab soalan)'],['3.5','Cara guna / resipi'],['3.6','Senaman ringkas'],['3.7','Recap event / training'],['4.1','Tutorial skrin telefon'],['4.2','Explainer diagram'],['5.1','Faceless dari teks'],['5.3','Infografik nombor']];
+
+const state={gaya:'',fx:new Set(),style:'',jenis:''};
+
+// Render gaya
+document.getElementById('gaya-list').innerHTML=GAYA.map(g=>`
+ <article class="gaya" aria-labelledby="g-${g.k}">
+  <div class="gaya-top"><div class="t"><h3 id="g-${g.k}">${g.nama}</h3><div>${g.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div><p style="color:var(--muted);max-width:70ch">${g.ringkas}</p></div>
+   <button class="pick" type="button" data-gaya="${g.k}" aria-pressed="false">Pilih gaya ${g.k}</button></div>
+  <div class="board">${g.shots.map(s=>`<figure class="shot" style="margin:0">${ph(s[2])}<figcaption><div class="tm">${s[0]}</div><div class="ds">${s[1]}</div></figcaption></figure>`).join('')}</div>
+  <div class="meta">${g.meta.map(m=>`<div><b>${m[0]}</b>${m[1]}</div>`).join('')}</div>
+ </article>`).join('');
+
+// Render kesan
+document.getElementById('fx-list').innerHTML=FX.map((f,i)=>`
+ <article class="fx">${ph(f[3])}
+  <div class="nm"><span>${String(i+1).padStart(2,'0')}</span>${f[0]}</div>
+  <div class="ds">${f[1]}</div>
+  <div class="badges">${f[2].includes('star')?'<span class="b star">★ sesuai Amway</span>':''}${f[2].includes('seg')?'<span class="b">segmentasi</span>':''}</div>
+  <button class="pick" type="button" data-fx="${f[0]}" aria-pressed="false">+ Pilih</button>
+ </article>`).join('');
+
+// Render pek gaya
+document.getElementById('st-list').innerHTML=STYLES.map(s=>`
+ <article class="st"><div class="sw">${s[3]}</div>
+  <div class="r"><h3>${s[0]}</h3><div class="su">Sesuai: ${s[1]}</div><code>${s[2]}</code>
+  <button class="pick" type="button" data-style="${s[0]}" aria-pressed="false" style="justify-self:start">Pilih</button></div></article>`).join('');
+document.getElementById('orig-list').innerHTML=ORIG.map((o,i)=>`<div><b>${i+1}. ${o[0]}</b>${o[1]}</div>`).join('');
+
+// Pembina
+const sG=document.getElementById('s-gaya'),sJ=document.getElementById('s-jenis'),sS=document.getElementById('s-style');
+sG.innerHTML='<option value="">Biar Claude pilih</option>'+GAYA.map(g=>`<option value="${g.k}">${g.nama}</option>`).join('');
+sJ.innerHTML=JENIS.map(j=>`<option value="${j[0]}">${j[0]?j[0]+' · ':''}${j[1]}</option>`).join('');
+sS.innerHTML='<option value="">Biar Claude pilih</option>'+STYLES.map(s=>`<option>${s[0]}</option>`).join('')+ORIG.map(o=>`<option value="${o[0]}">${o[0]} (asal)</option>`).join('');
+
+function teks(){
+  const g=GAYA.find(x=>x.k===state.gaya), j=JENIS.find(x=>x[0]===state.jenis);
+  const L=['Edit video ni ikut skill edit-video.'];
+  L.push(g?`Gaya: ${g.nama}.`:'Gaya: pilih yang paling sesuai (A, B atau C) dan beritahu kenapa.');
+  if(state.jenis) L.push(`Jenis video: ${j[1]} (PROMPT_EDIT ${j[0]}).`);
+  if(state.fx.size) L.push(`Kesan: ${[...state.fx].join(', ')}.`);
+  const st=STYLES.find(s=>s[0]===state.style);
+  if(st) L.push(st[2]); else if(state.style) L.push(`Style: ${state.style}, tukar warna ke palet Momyizz.`);
+  else L.push('Style: pilih yang paling sesuai dengan mood video.');
+  L.push('Ikut Asas Momyizz (safe zone, @empayarbiz_momyizz, palet & font, peraturan Amway). Preview dulu, jangan render final.');
+  return L.join('\n');
+}
+function sync(){
+  sG.value=state.gaya; sJ.value=state.jenis; sS.value=state.style;
+  document.querySelectorAll('[data-gaya]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.gaya===state.gaya));
+  document.querySelectorAll('[data-style]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.style===state.style));
+  document.querySelectorAll('[data-fx]').forEach(b=>{const on=state.fx.has(b.dataset.fx);b.setAttribute('aria-pressed',on);b.textContent=on?'✓ Dipilih':'+ Pilih'});
+  document.getElementById('sel-fx').innerHTML=state.fx.size?'Kesan dipilih: '+[...state.fx].map(f=>`<span>${f}</span>`).join(''):'<span style="background:transparent;padding:0;color:var(--muted);font-weight:600">Belum pilih kesan (pilihan).</span>';
+  document.getElementById('out').textContent=teks();
+  const parts=[state.gaya?'Gaya '+state.gaya:'Gaya: Claude pilih', state.fx.size?state.fx.size+' kesan':null, state.style||null].filter(Boolean);
+  document.getElementById('dock-sum').textContent=parts.join(' · ');
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button'); if(!b) return;
+  if(b.dataset.gaya){state.gaya=state.gaya===b.dataset.gaya?'':b.dataset.gaya}
+  else if(b.dataset.fx){const f=b.dataset.fx; state.fx.has(f)?state.fx.delete(f):state.fx.add(f)}
+  else if(b.dataset.style){state.style=state.style===b.dataset.style?'':b.dataset.style}
+  else if(b.id==='copy'||b.id==='copy2'){salin();return}
+  else return;
+  sync();
+});
+sG.addEventListener('change',()=>{state.gaya=sG.value;sync()});
+sJ.addEventListener('change',()=>{state.jenis=sJ.value;sync()});
+sS.addEventListener('change',()=>{state.style=sS.value;sync()});
+function salin(){
+  const t=teks(), toast=document.getElementById('toast');
+  const done=m=>{toast.textContent=m;document.getElementById('dock-sum').textContent=m;setTimeout(()=>{toast.textContent='';sync()},2200)};
+  try{navigator.clipboard.writeText(t).then(()=>done('Disalin. Tampal bersama video.'),()=>pilih())}catch(_){pilih()}
+  function pilih(){const r=document.createRange();r.selectNodeContents(document.getElementById('out'));const s=getSelection();s.removeAllRanges();s.addRange(r);done('Teks dipilih: tekan Salin pada telefon.');document.getElementById('pembina').scrollIntoView({behavior:'smooth'})}
+}
+sync();
+</script>
