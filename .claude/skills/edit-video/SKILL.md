@@ -1,6 +1,6 @@
 ---
 name: edit-video
-description: Edit video Amway Momyizz (raw footage talking-head → reel 9:16 siap) guna FFmpeg, HyperFrames dan yt-dlp, ikut Gaya A (tutorial, grafik banyak) atau Gaya B (cerita santai, kata kunci membesar) dalam TEMPLATES/GAYA_EDIT_RUJUKAN.md. Guna bila pengguna muat naik video (MOV/MP4) untuk diedit, minta sari kata/hook/grafik/CTA, minta muat turun atau analisa video rujukan (Threads/IG/TikTok/YouTube), atau sebut "edit video", "gaya A", "gaya B".
+description: Edit video Amway Momyizz (raw footage talking-head → reel 9:16 siap) guna FFmpeg, HyperFrames dan yt-dlp, ikut Gaya A (tutorial, grafik banyak), Gaya B (cerita santai, kata kunci membesar) atau Gaya C (pameran 18 kesan: scene text, cover story, paper cut, before/after, orbit…) dalam TEMPLATES/GAYA_EDIT_RUJUKAN.md. Guna bila pengguna muat naik video (MOV/MP4) untuk diedit, minta sari kata/hook/grafik/CTA, minta muat turun atau analisa video rujukan (Threads/IG/TikTok/YouTube), atau sebut "edit video", "gaya A", "gaya B", "gaya C", "effect".
 ---
 
 # Edit Video Momyizz
@@ -16,12 +16,13 @@ command -v hyperframes || npm install -g hyperframes
 Bantuan HyperFrames: `hyperframes --help` (`init`, `preview`, `render`, `check`, `snapshot`).
 
 ## 2. Baca rujukan
-- `TEMPLATES/GAYA_EDIT_RUJUKAN.md`: Gaya A dan Gaya B (struktur, lapisan, gerakan).
+- `TEMPLATES/GAYA_EDIT_RUJUKAN.md`: Gaya A, B dan C (struktur, lapisan, gerakan, perpustakaan 18 kesan).
 - `AMWAY_BRAND/BRAND.md`: palet, font (Fredoka / Nunito / Caveat), sticker, CTA.
 - `PRODUCTION_STANDARD.md`: safe zone, saiz teks, audio, eksport, QC.
 - `AMWAY_BRAND/KEY_SELLING.md`: kalau ada produk.
 
-Pilih gaya: **A** untuk tutorial / "X step" / cara guna; **B** untuk storytelling / testimoni / soft-sell. Tak pasti → tanya pengguna.
+Pilih gaya: **A** untuk tutorial / "X step" / cara guna; **B** untuk storytelling / testimoni / soft-sell; **C** = kesan pilihan (boleh dicampur ke A/B). Tak pasti → tanya pengguna.
+Kesan yang perlu segmentasi orang (scene text, paper cut, blackout, green screen, orbit): `pip install rembg` atau MediaPipe untuk mask per bingkai.
 
 ## 3. Petakan gaya ke jenama (jangan guna warna rujukan)
 | Unsur rujukan | Momyizz |

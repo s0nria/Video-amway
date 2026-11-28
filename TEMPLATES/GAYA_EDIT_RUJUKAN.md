@@ -62,7 +62,49 @@ Tempo: jauh lebih perlahan dari Gaya A. Hanya ~4 potongan babak keras; selebihny
 ## Bila guna yang mana (Momyizz)
 - **Gaya A**: tutorial / "X step" / cara guna produk / perbandingan.
 - **Gaya B**: storytelling, testimoni, personal branding, soft-sell.
+- **Gaya C**: perpustakaan kesan, petik 1–2 kesan untuk A/B, atau video "X kesan / X tips" landskap.
 - Warna aksen dan fon: ikut `AMWAY_BRAND/BRAND.md`.
+
+# Gaya C — Pameran kesan (effect showcase, landskap)
+
+Rujukan: video 38 saat, **16:9 landskap** (1280×720), satu syot statik duduk di sofa, ruang tamu hangat + pokok. Satu kesan baharu setiap **~1.5–2.5 saat**, label kesan bernombor di sari kata.
+Gaya ini = **perpustakaan kesan**: ambil satu atau dua kesan untuk Gaya A/B, atau buat video "X kesan" penuh.
+
+## Susun atur tetap
+- **Label siri** atas tengah, sepanjang video: baris kecil warna aksen ("18 effect video") + baris putih ("yang … boleh buat").
+- **Sari kata bawah tengah**: putih tebal, satu kata kunci berwarna aksen. Semasa pameran, sari kata = `01 nama kesan` (nombor kecil berwarna + nama putih).
+- Syot tunggal statik → semua rentak datang dari kesan grafik.
+
+## Perpustakaan kesan (ikut susunan rujukan)
+| # | Kesan | Apa jadi | Perlu |
+|---|---|---|---|
+| 01 | air marker | Garisan/tulisan tangan "dilukis" di udara sebelah kepala | SVG stroke animasi |
+| 02 | screen dive | Kamera zum laju masuk, kabur gerakan, potong | zoom + motion blur |
+| 03 | headline wall | Keratan "tajuk akhbar" (kertas putih/hitam/pink, fon serif) tampal satu-satu, condong | HTML |
+| 04 | photo wall | Grid thumbnail jatuh tersusun di dinding belakang | HTML |
+| 05 | orbit | Kad skrin telefon berputar 3D mengelilingi badan (depan & belakang) | 3D + **segmentasi orang** |
+| 06 | zoom through cut | Zum menembusi bingkai ke syot seterusnya | zoom transisi |
+| 07 | vertigo | Dolly-zoom (latar membesar, subjek kekal) | crop/scale |
+| 08 | green screen | Latar dibuang → hijau → diganti latar lain (cth. bandar senja) | **segmentasi** |
+| 09 | pull-back reveal | Zum keluar, video rupanya dalam editor (panel kesan, timeline) | HTML mockup |
+| 10 | timeline burn | Jalur timeline dengan tepi menyala/terbakar, teks "BURN" | HTML + glow |
+| 11 | word pile | Label kata kecil (hitam/kuning) jatuh bertimbun | fizik ringkas |
+| 12 | blackout | Latar jadi hitam, orang kekal bercahaya | **segmentasi** |
+| 13 | cover story | Tajuk serif gergasi gaya muka depan majalah, nama di belakang/atas kepala | HTML |
+| 14 | sticky text | Label teks kecil melekat dan ikut gerakan | tracking ringkas |
+| 15 | paper cut | Orang dipotong dengan garis putih (gaya sticker), latar kertas koyak, huruf "keratan majalah" | **segmentasi** |
+| 16 | scene text | Teks gergasi **di belakang** orang (orang di hadapan teks) | **segmentasi** |
+| 17 | before and after | Garisan sapu mendedah: kiri hitam-putih "before", kanan warna "after" | mask sapuan |
+| 18 | shatter 3D | Bingkai pecah jadi serpihan 3D | three.js |
+| + | counter | Grid thumbnail + lencana nombor kiraan naik (21 → 32 → 40+) | HTML |
+| + | kad CTA | Kad gelap bucu bulat di kanan: soalan → butang pil "Share" + avatar → "link kat bio" / "komen kat bawah ↓" | HTML |
+
+**Segmentasi orang** (orang dipisah dari latar): guna `rembg` / MediaPipe Selfie Segmentation / RobustVideoMatting untuk hasilkan mask per bingkai, kemudian susun lapisan: latar → teks/grafik → orang.
+
+## Untuk Momyizz
+- Landskap 16:9 untuk YouTube/Facebook; untuk Reels/TikTok ubah ke 9:16 (label siri ke atas, sari kata ke ~60%).
+- Kesan paling sesuai untuk konten Amway: scene text, cover story, before and after (rutin/hasil pakai, tanpa janji hasil), paper cut, headline wall (fakta kesihatan dengan sumber), kad CTA.
+- Warna & fon: ikut `AMWAY_BRAND/BRAND.md` (aksen Kayu/Sage, bukan kuning rujukan).
 
 ## Alat (dalam sesi Claude Code)
 - `ffmpeg` — potong, gabung, campur audio, bingkai kontak (`fps=1,tile=9x5`).
