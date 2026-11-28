@@ -1,0 +1,50 @@
+---
+name: edit-video
+description: Edit video Amway Momyizz (raw footage talking-head → reel 9:16 siap) guna FFmpeg, HyperFrames dan yt-dlp, ikut Gaya A (tutorial, grafik banyak) atau Gaya B (cerita santai, kata kunci membesar) dalam TEMPLATES/GAYA_EDIT_RUJUKAN.md. Guna bila pengguna muat naik video (MOV/MP4) untuk diedit, minta sari kata/hook/grafik/CTA, minta muat turun atau analisa video rujukan (Threads/IG/TikTok/YouTube), atau sebut "edit video", "gaya A", "gaya B".
+---
+
+# Edit Video Momyizz
+
+Ikut penjaga repo dalam `CLAUDE.md` dahulu: Amway sahaja.
+
+## 1. Pastikan alat ada (sesi cloud bermula kosong)
+```bash
+command -v ffmpeg  || (apt-get update -qq && apt-get install -y -qq ffmpeg)
+command -v yt-dlp  || pip install -q -U yt-dlp
+command -v hyperframes || npm install -g hyperframes
+```
+Bantuan HyperFrames: `hyperframes --help` (`init`, `preview`, `render`, `check`, `snapshot`).
+
+## 2. Baca rujukan
+- `TEMPLATES/GAYA_EDIT_RUJUKAN.md`: Gaya A dan Gaya B (struktur, lapisan, gerakan).
+- `AMWAY_BRAND/BRAND.md`: palet, font (Fredoka / Nunito / Caveat), sticker, CTA.
+- `PRODUCTION_STANDARD.md`: safe zone, saiz teks, audio, eksport, QC.
+- `AMWAY_BRAND/KEY_SELLING.md`: kalau ada produk.
+
+Pilih gaya: **A** untuk tutorial / "X step" / cara guna; **B** untuk storytelling / testimoni / soft-sell. Tak pasti → tanya pengguna.
+
+## 3. Petakan gaya ke jenama (jangan guna warna rujukan)
+| Unsur rujukan | Momyizz |
+|---|---|
+| Tajuk kuning tebal | Fredoka 700, Kayu `#A3876A` atau Sage gelap `#556A4C` |
+| Sari kata putih + kata kunci berwarna | Nunito 800 putih, kata kunci Kayu / Sage |
+| Kad info krim | Kertas `#FBF9F4` / Krim `#F2EEE5`, teks Dakwat `#35362F` |
+| Sticker gelembung | Sage gelap + teks Kertas |
+| Nota tulisan tangan | Caveat 700, maksimum 1 pada satu masa |
+| Tanda nama | **@empayarbiz_momyizz** penjuru kanan atas sepanjang video (WAJIB) |
+
+Peraturan Amway: nama produk/jenama TIDAK dalam sari kata atau teks atas skrin post awam; tiada harga RM, "percuma/free", dakwaan perubatan atau pendapatan.
+
+## 4. Aliran kerja
+1. `ffprobe` footage → tempoh, saiz, fps.
+2. Transkrip ucapan (Whisper jika ada; jika tidak, minta skrip dari pengguna) → sari kata 2–3 perkataan setiap frasa.
+3. FFmpeg: buang jeda senyap (`silencedetect`), potong, normalkan audio (-14 LUFS).
+4. HyperFrames: bina komposisi HTML (tajuk, sari kata, kad, sticker, CTA) atas footage, `hyperframes check`, kemudian `render`.
+5. QC: `ffmpeg -vf "fps=1,scale=180:-1,tile=9x5"` → semak bingkai kontak terhadap safe zone dan senarai semak `PRODUCTION_STANDARD.md`.
+6. Hantar MP4 kepada pengguna. Jangan commit MP4 besar atau video orang lain.
+
+## 5. Muat turun video rujukan
+- YouTube / IG / TikTok: `yt-dlp -o "%(id)s.%(ext)s" URL` (simpan dalam scratchpad, bukan repo).
+- Threads (yt-dlp tak sokong): `curl -sL "https://www.threads.com/@USER/post/ID/embed"` → ambil `<source src=…>` (tukar `&amp;` → `&`) → `curl` MP4. Post yang perlu log masuk: minta pengguna muat naik fail.
+- Analisa: `select='gt(scene,0.25)'` untuk titik potong + bingkai kontak. Rujukan dari bisnes lain: ambil teknik sahaja, bukan warna/CTA/isi.
+- Gaya baharu yang pengguna suka → tambah sebagai Gaya C, D… dalam `TEMPLATES/GAYA_EDIT_RUJUKAN.md`.
