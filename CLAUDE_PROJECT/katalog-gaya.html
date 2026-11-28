@@ -218,6 +218,29 @@ select{font:inherit;font-weight:600;padding:9px 10px;border-radius:10px;border:1
 .float{position:absolute;left:38%;top:8%;width:24%;height:26%;border-radius:2.5cqw;background:linear-gradient(90deg,#FFFFFF,#D7D5CF);z-index:5;box-shadow:0 3cqw 5cqw rgba(0,0,0,.35)}
 .qq{position:absolute;left:0;right:0;top:9%;text-align:center;font-family:var(--f-head);font-weight:700;font-size:7cqw;color:var(--v-white);z-index:6;text-shadow:0 0 2px rgba(0,0,0,.9)}
 
+
+/* Gaya E */
+.grid3{position:absolute;inset:0;background:#2A2B25;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5cqw;padding:10cqw 3cqw;z-index:3}
+.grid3 span{border-radius:1cqw;background:linear-gradient(160deg,#9FB7A8,#5C7A58)}
+.grid3 span:nth-child(2n){background:linear-gradient(160deg,#E7CFA8,#A3876A)}
+.grid3 span:nth-child(3n){background:linear-gradient(160deg,#C9D3E0,#557F7A)}
+.grid3 span.off{background:transparent}
+.scrt{position:absolute;left:0;right:0;top:44%;text-align:center;font-family:var(--f-hand);font-size:13cqw;color:var(--v-white);z-index:6;text-shadow:0 0 2px rgba(0,0,0,.8)}
+.aer{position:absolute;inset:0;z-index:1;background:linear-gradient(170deg,#7FB7B0 0 30%,#E9DFC6 30% 52%,#5FA3A0 52%)}
+.recap{position:absolute;left:0;right:0;top:44%;text-align:center;z-index:6;color:var(--v-white);text-shadow:0 0 2px rgba(0,0,0,.6)}
+.recap b{display:block;font-family:Georgia,serif;font-size:11cqw;letter-spacing:.06em}
+.recap small{display:block;font-family:var(--f-body);font-weight:800;font-size:4cqw;letter-spacing:.6em}
+.split{position:absolute;inset:0;z-index:2;display:grid;grid-template-rows:1fr 1fr 1fr;gap:1cqw;background:#141412}
+.split span{background:linear-gradient(160deg,#E7CFA8,#A3876A)}.split span:nth-child(2){background:linear-gradient(160deg,#9FB7A8,#5C7A58)}.split span:nth-child(3){background:linear-gradient(160deg,#C9D3E0,#557F7A)}
+.mask{position:absolute;left:0;right:0;top:36%;text-align:center;z-index:6;font-family:var(--f-head);font-weight:700;font-size:30cqw;line-height:1;background:linear-gradient(170deg,#7FB7B0 0 40%,#E9DFC6 40% 60%,#5FA3A0 60%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.7)}
+.pov{position:absolute;left:30%;bottom:-4%;width:30%;height:40%;background:var(--v-skin);border-radius:8cqw 8cqw 0 0;transform:rotate(-12deg);z-index:3}
+.cup{position:absolute;left:38%;bottom:30%;width:22%;height:18%;background:var(--v-paper);border-radius:0 0 4cqw 4cqw;z-index:4;box-shadow:inset 0 3cqw 0 #C9A27A}
+.tstamp{position:absolute;left:6%;top:9%;z-index:6;font-family:var(--f-body);font-weight:800;font-size:4.6cqw;color:var(--v-white);background:rgba(53,54,47,.55);padding:1cqw 2.5cqw;border-radius:999px}
+.chk{position:absolute;left:8%;top:18%;z-index:6;background:var(--v-paper);border-radius:3cqw;padding:3cqw;font-family:var(--f-body);font-weight:800;font-size:4.6cqw;line-height:1.5}
+.chk i{font-style:normal;color:var(--v-sage)}
+.bye{position:absolute;left:0;right:0;top:40%;text-align:center;font-family:var(--f-hand);font-size:12cqw;color:var(--v-white);z-index:6;text-shadow:0 0 2px rgba(0,0,0,.8)}
+.rampl{position:absolute;right:6%;top:9%;z-index:6;font-family:var(--f-body);font-weight:800;font-size:4cqw;color:var(--v-white);background:var(--v-kayu);padding:.8cqw 2cqw;border-radius:1cqw}
+
 /* swatch pek gaya */
 .sw{border-radius:12px;width:96px;max-width:100%;aspect-ratio:9/16;position:relative;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(0,0,0,.1)}
 @media (prefers-reduced-motion:no-preference){.fx:hover .ph,.shot:hover .ph{transform:translateY(-2px);transition:transform .2s}}
@@ -231,12 +254,12 @@ select{font:inherit;font-weight:600;padding:9px 10px;border-radius:10px;border:1
     <p class="lead">Semua gaya, kesan dan pek gaya yang Claude boleh guna bila edit video Momyizz. Pilih yang berkenan, salin arahan di bawah, kemudian hantar bersama video. Semua warna dan font ikut jenama Momyizz.</p>
     <div class="how">Contoh arahan: <code>edit gaya B, kesan scene text, style scrapbook</code></div>
     <nav class="jump" aria-label="Lompat ke bahagian">
-      <a href="#gaya">4 gaya utama</a><a href="#kesan">20 kesan</a><a href="#pek">Pek gaya</a><a href="#pembina">Pembina arahan</a>
+      <a href="#gaya">5 gaya utama</a><a href="#kesan">20 kesan</a><a href="#pek">Pek gaya</a><a href="#pembina">Pembina arahan</a>
     </nav>
   </header>
 
   <section id="gaya" aria-labelledby="h-gaya">
-    <div class="sec-head"><p class="eyebrow">Langkah 1 · pilih satu</p><h2 id="h-gaya">4 gaya utama</h2>
+    <div class="sec-head"><p class="eyebrow">Langkah 1 · pilih satu</p><h2 id="h-gaya">5 gaya utama</h2>
       <p class="lead">Storyboard di bawah tunjuk babak penting setiap gaya, dari hook sampai CTA. Tatal ke kanan untuk lihat semua babak.</p></div>
     <div id="gaya-list" style="display:grid;gap:18px"></div>
   </section>
@@ -327,6 +350,19 @@ const GAYA=[
    ['30–36 s','Panel atmosfera + teks taip', BK+'<div class="panel atm"><div class="ph-t">Kekalkan rasa asli air|</div></div><div class="w1">kekalkan</div>'],
    ['36–40 s','Produk timbul atas kepala + soalan', BK+'<div class="float"></div><div class="qq">Penapis atau…?</div><div class="w1">pilihan</div>'],
    ['40–42 s','Tamat: produk atas latar hitam', '<div class="z bo"></div><div class="float" style="top:36%"></div>']
+  ]},
+ {k:'E',nama:'Gaya E · Vlog',tags:['E1 recap ikut beat','E2 day in my life','rutin / event / cuti'],
+  ringkas:'E1: klip pendek tanpa cakap, dipotong tepat ikut beat lagu. E2: rutin sehari dengan suara Momyizz, label masa dan senarai semak. Pilih 3–5 teknik untuk satu video.',
+  meta:[['Rentak','E1 ~1.5 s satu klip ikut beat; E2 babak 3–6 s'],['Teks','Tajuk serif/tangan, label masa kecil, nota Caveat'],['Rakaman','Banyak klip 3–5 s: lebar, dekat, POV tangan']],
+  shots:[
+   ['0–2 s','E1 · intro kolaj grid muncul satu-satu', '<div class="grid3"><span></span><span class="off"></span><span></span><span></span><span></span><span class="off"></span><span class="off"></span><span></span><span></span></div><div class="scrt">Hujung minggu</div>'],
+   ['2–4 s','E1 · tajuk serif bertaip atas klip lebar', '<div class="aer"></div><div class="recap"><b>MINGGU NI</b><small>RECAP</small></div>'],
+   ['4–6 s','E1 · bingkai split 3 jalur', '<div class="split"><span></span><span></span><span></span></div>'],
+   ['6–8 s','E1 · teks bertopeng video', '<div class="z bo"></div><div class="mask">JOM</div>'],
+   ['8–20 s','Potong ikut beat + speed ramp, POV tangan', '<div class="aer" style="filter:saturate(.8)"></div><div class="pov"></div><div class="cup"></div><div class="rampl">0.3×</div>'],
+   ['E2','Label masa & tempat di penjuru', P+'<div class="tstamp">7:00 AM · dapur</div><div class="cap">mula dengan <i>air suam</i></div>'],
+   ['E2','Senarai semak rutin ditanda satu-satu', P+'<div class="chk">air suam <i>✓</i><br>jalan 10 min <i>✓</i><br>sarapan</div>'],
+   ['akhir','Bingkai beku + nota tangan', P+'<div class="blur"></div><div class="bye">jumpa esok ♡</div>']
   ]}
 ];
 
@@ -374,7 +410,7 @@ const STYLES=[
 
 const ORIG=[['Apple Clean Glass','tech, produktiviti'],['Neo-brutalist Zine','hook agresif, tips laju'],['Cinema 35mm','cerita, motivasi, refleksi'],['Game 8-bit HUD','Gen Z, cerita ringan'],['Editorial Ledger','duit, bisnes, premium'],['Vanity Mirror','kecantikan, wanita, lifestyle'],['Resit Kedai','belanja, makan, cerita duit'],['Agent Console','automasi, demo AI, rakaman skrin'],['Scrapbook Sticker','vlog harian, travel, cerita santai'],['Retro VHS 90an','nostalgia, dulu vs sekarang'],['Chat Bubble','drama, DM pelanggan, FAQ'],['Komik','lawak, cerita ringan, kanak-kanak']];
 
-const JENIS=[['','Biar Claude tentukan'],['2.1','Talking head topik kesihatan / lifestyle'],['2.2','Cerita peribadi + pengajaran'],['2.3','Tips / listicle ("3 cara…")'],['2.4','Rutin harian'],['2.5','Sebelum / selepas rutin'],['2.6','Klip podcast / sembang'],['2.7','Komen / react trend'],['3.1','Produk penyelesai masalah (soft-sell)'],['3.2','Unboxing / buka pesanan'],['3.3','Testimoni pelanggan'],['3.4','FAQ (jawab soalan)'],['3.5','Cara guna / resipi'],['3.6','Senaman ringkas'],['3.7','Recap event / training'],['4.1','Tutorial skrin telefon'],['4.2','Explainer diagram'],['5.1','Faceless dari teks'],['5.3','Infografik nombor']];
+const JENIS=[['','Biar Claude tentukan'],['2.1','Talking head topik kesihatan / lifestyle'],['2.2','Cerita peribadi + pengajaran'],['2.3','Tips / listicle ("3 cara…")'],['2.4','Rutin harian / day in my life (Gaya E2)'],['E1','Recap montaj ikut beat (Gaya E1)'],['2.5','Sebelum / selepas rutin'],['2.6','Klip podcast / sembang'],['2.7','Komen / react trend'],['3.1','Produk penyelesai masalah (soft-sell)'],['3.2','Unboxing / buka pesanan'],['3.3','Testimoni pelanggan'],['3.4','FAQ (jawab soalan)'],['3.5','Cara guna / resipi'],['3.6','Senaman ringkas'],['3.7','Recap event / training'],['4.1','Tutorial skrin telefon'],['4.2','Explainer diagram'],['5.1','Faceless dari teks'],['5.3','Infografik nombor']];
 
 const state={gaya:'',fx:new Set(),style:'',jenis:''};
 
@@ -412,8 +448,8 @@ sS.innerHTML='<option value="">Biar Claude pilih</option>'+STYLES.map(s=>`<optio
 function teks(){
   const g=GAYA.find(x=>x.k===state.gaya), j=JENIS.find(x=>x[0]===state.jenis);
   const L=['Edit video ni ikut skill edit-video.'];
-  L.push(g?`Gaya: ${g.nama}.`:'Gaya: pilih yang paling sesuai (A, B, C atau D) dan beritahu kenapa.');
-  if(state.jenis) L.push(`Jenis video: ${j[1]} (PROMPT_EDIT ${j[0]}).`);
+  L.push(g?`Gaya: ${g.nama}.`:'Gaya: pilih yang paling sesuai (A, B, C, D atau E) dan beritahu kenapa.');
+  if(state.jenis) L.push(/^\d/.test(j[0])?`Jenis video: ${j[1]} (PROMPT_EDIT ${j[0]}).`:`Jenis video: ${j[1]}.`);
   if(state.fx.size) L.push(`Kesan: ${[...state.fx].join(', ')}.`);
   const st=STYLES.find(s=>s[0]===state.style);
   if(st) L.push(st[2]); else if(state.style) L.push(`Style: ${state.style}, tukar warna ke palet Momyizz.`);

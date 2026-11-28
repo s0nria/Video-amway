@@ -63,6 +63,7 @@ Tempo: jauh lebih perlahan dari Gaya A. Hanya ~4 potongan babak keras; selebihny
 - **Gaya A**: tutorial / "X step" / cara guna produk / perbandingan.
 - **Gaya B**: storytelling, testimoni, personal branding, soft-sell.
 - **Gaya D**: demo produk fizikal / tunjuk ciri & komponen (eSpring, BodyKey, Amway Home).
+- **Gaya E**: vlog: E1 recap montaj ikut beat, E2 day in my life (rutin dengan label masa).
 - **Gaya C**: perpustakaan kesan, petik 1–2 kesan untuk A/B, atau video "X kesan / X tips" landskap.
 - Warna aksen dan fon: ikut `AMWAY_BRAND/BRAND.md`.
 
@@ -139,6 +140,37 @@ Tempo: hanya ~4 potongan keras; rentak datang dari panel atas yang bertukar seti
 - Warna panel: Sage `#7F9373` / Sage gelap atau pilar Mikroplastik `#557F7A` (untuk air); sari kata Kayu cerah atau Kertas; tajuk glow Kayu/emas lembut.
 - Font: Fredoka (tajuk panel, hook), Nunito ExtraBold (sari kata, ciri).
 - Nyatakan sumber kecil bila sebut angka (cth. saiz penapisan).
+
+# Gaya E — Vlog (recap montaj & day in my life)
+
+Rujukan: 3 template vlog popular CapCut (2026-11): "Travel dump" (51s, 33 potongan, 1.8 juta guna), "Vacation Recap" (60s, 42 potongan), mini vlog "Here we go" (21s, 15 potongan) + format biasa "day in my life".
+Hanya teknik diambil; template, lagu dan klip asal tidak disalin.
+
+## Dua versi
+| | **E1 · Recap montaj** | **E2 · Day in my life** |
+|---|---|---|
+| Isi | Klip pendek tanpa cakap, ikut beat lagu | Rutin sehari dengan suara / voiceover Momyizz |
+| Panjang | 20–60s | 45–90s |
+| Rentak | Potong ikut beat, **~1.5s satu klip** | Babak 3–6s, montaj laju untuk rutin |
+| Sesuai Momyizz | Recap event/training, cuti keluarga, "minggu ni" | Rutin pagi/malam, hari bekerja dari rumah, rutin sihat |
+
+## Teknik (ambil 3–5 untuk satu video)
+1. **Intro kolaj grid**: kotak klip/gambar muncul satu-satu atas latar gelap/Krim sampai penuh, tajuk skrip/tulisan tangan di tengah ("Hujung minggu", "Day 1").
+2. **Tajuk serif bertaip** atas klip udara/lebar: baris besar huruf besar + baris kecil jarak huruf lebar ("MINGGU NI / R E C A P").
+3. **Bingkai split / bar hitam**: 2–3 jalur klip bertindan menegak, atau bar hitam atas-bawah membuka ke skrin penuh.
+4. **Teks bertopeng video**: huruf besar ("JOM", "PAGI") dengan klip bermain di dalam huruf, atau setiap perkataan muncul atas klip berbeza.
+5. **Potong ikut beat**: setiap potongan jatuh tepat pada beat (`hyperframes beats` untuk kesan beat), kadang **stutter** (bingkai sama diulang 2–3× pada beat kuat).
+6. **Speed ramp**: laju → perlahan pada momen cantik (tuang air, senyum, ombak).
+7. **Syot POV tangan**: tangan pegang cawan/produk/benda dari sudut mata.
+8. **Label masa & tempat** (E2): "7:00 AM · dapur" kecil di penjuru atas, fon Nunito + ikon jam/pin.
+9. **Senarai semak rutin** (E2): item ditanda ✓ satu-satu ("air suam ✓", "jalan 10 min ✓").
+10. **Penutup**: bingkai terakhir membeku + teks tangan "jumpa esok ♡" atau pudar ke hitam.
+
+## Untuk Momyizz
+- Warna & fon `BRAND.md`; tajuk serif boleh diganti Fredoka; nota tangan Caveat.
+- Produk boleh kelihatan dalam rutin (rakaman sendiri), **tanpa nama di skrin**. Recap training/event: tiada dakwaan pendapatan.
+- Lagu: guna lagu dari pustaka platform semasa terbit (TikTok/IG), atau muzik bebas royalti; jangan tanam lagu berhak cipta dalam MP4.
+- Rakaman: banyak klip pendek 3–5s (syot lebar, dekat, POV tangan), pegun, cahaya semula jadi.
 
 ## Alat (dalam sesi Claude Code)
 - `ffmpeg` — potong, gabung, campur audio, bingkai kontak (`fps=1,tile=9x5`).
