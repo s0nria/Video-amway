@@ -2,7 +2,9 @@
 
 Dianalisa dari reel Threads rujukan (44 saat, 9:16, 720×1280, 30fps).
 Fail video asal **tidak** disimpan dalam repo (kandungan orang lain).
-Rujukan kedua (`threads.com/share/BAWZeLlJYi`) tak dapat dibuka tanpa log masuk, jadi belum dianalisa.
+Rujukan kedua ada di bahagian **Gaya B** di bawah.
+
+# Gaya A — Tutorial bertenaga (grafik banyak)
 
 ## Struktur
 | Masa | Babak |
@@ -33,6 +35,34 @@ Tempo: potongan / sisipan grafik setiap **2–5 saat** (11 potongan babak dalam 
 - Kad & sticker: slide/pop dari atas, item dalam kad stagger ~0.3s.
 - Sari kata: tukar setiap frasa, tiada animasi panjang.
 - Peralihan ke skrin penuh: potong terus (hard cut), bukan fade.
+
+# Gaya B — Cerita santai (minimal, sari kata watak utama)
+
+Rujukan: reel 95 saat, 9:16, cakap ke kamera di tepi tingkap (cahaya semula jadi), mic klip kecil.
+Isi asal ialah bisnes lain (bukan Amway). **Hanya teknik editing yang diambil**: jangan salin warna, CTA, logo atau isinya.
+
+## Struktur
+| Masa | Babak |
+|---|---|
+| 0–3s | **Hook kad tajuk** di bawah tengah: label kecil berpisah titik (`A · B · C`), tajuk 2 baris huruf besar, sub-tajuk tulisan tangan |
+| 3–88s | Cerita satu nafas: A-roll panjang, diselang **B-roll pendek 2–4s** (lokasi, acara, tangkap layar app) |
+| 88–95s | **Kad CTA**: latar A-roll dikaburkan, soalan besar 2 baris, baris tulisan tangan, butang pil "Komen …", anak panah lakaran, @handle |
+
+Tempo: jauh lebih perlahan dari Gaya A. Hanya ~4 potongan babak keras; selebihnya rentak datang dari sari kata.
+
+## Teknik utama
+- **Sari kata di atas kepala** (~8–10% dari atas, bukan tengah), 1–2 baris, putih nipis-sederhana, tanpa kotak.
+- **Satu perkataan kunci membesar**: perkataan penting jadi huruf besar, tebal, warna aksen, ~2× saiz (cth. "tak ada **CREDIT**", "bahagian **REWARDS** you"). Perkataan lain kekal kecil.
+- **Fon campur**: sans tebal untuk tajuk + fon **tulisan tangan** untuk sub-tajuk/nota (beri rasa personal).
+- **Ikon + angka kecil** timbul di sisi badan (cth. ikon hadiah + "50,000 POINT") — callout ringkas, bukan kad penuh.
+- **Tangkap layar app** sebagai kad bucu bulat di tengah, dengan **bulatan lakaran** mengelilingi angka penting.
+- **B-roll potong terus**, sari kata kekal berjalan di atasnya.
+- Penutup: **blur latar + kad teks** (bukan skrin warna rata).
+
+## Bila guna yang mana (Momyizz)
+- **Gaya A**: tutorial / "X step" / cara guna produk / perbandingan.
+- **Gaya B**: storytelling, testimoni, personal branding, soft-sell.
+- Warna aksen dan fon: ikut `AMWAY_BRAND/BRAND.md`.
 
 ## Alat (dalam sesi Claude Code)
 - `ffmpeg` — potong, gabung, campur audio, bingkai kontak (`fps=1,tile=9x5`).
