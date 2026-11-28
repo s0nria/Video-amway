@@ -2,7 +2,7 @@
 
 Prompt siap guna untuk edit video Amway Momyizz dengan Claude (FFmpeg + HyperFrames).
 Ditulis semula untuk Momyizz: ikut `AMWAY_BRAND/BRAND.md`, `PRODUCTION_STANDARD.md` dan gaya dalam `GAYA_EDIT_RUJUKAN.md` (Gaya A, B, C).
-Idea asal diilhamkan dari sebuah prompt bank (Notion "BONUS : PROMPT BANK"); teks di sini ditulis semula dan dipilih untuk Amway sahaja.
+Idea asal diilhamkan dari sebuah prompt bank (Notion "BONUS : PROMPT BANK"); teks di sini ditulis semula dan dipilih untuk Amway sahaja. Salinan penuh asal: `PROMPT_BANK_ASAL.md` (repo private sahaja; peraturan Amway dalam fail ini tetap mengatasi).
 
 **Cara guna:** salin satu prompt asas (bahagian 1–5), ganti `[…]`, tambah satu baris `Style:` (bahagian 6) dan beberapa ayat tambahan (bahagian 7) jika perlu.
 Skill `edit-video` akan sesuaikan prompt ikut video yang diberi: tempoh, topik, produk dan gaya.
