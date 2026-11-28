@@ -24,6 +24,7 @@ Dalam repo Video-amway guna laluan repo. Di luar repo (skill dimuat naik ke akau
 | `PRODUCTION_STANDARD.md`: safe zone, saiz teks, audio, eksport, QC | `references/PRODUCTION_STANDARD.md` |
 | `AMWAY_BRAND/KEY_SELLING.md`: kalau ada produk | `references/KEY_SELLING.md` |
 | `TEMPLATES/PROMPT_EDIT.md`: prompt siap guna ikut jenis video, pek gaya, ayat tambahan, semakan | `references/PROMPT_EDIT.md` |
+| `TEMPLATES/PROMPT_BANK_ASAL.md`: salinan penuh prompt bank asal (rujukan tambahan; peraturan Amway tetap mengatasi) | `references/PROMPT_BANK_ASAL.md` |
 
 Pilih gaya: **A** untuk tutorial / "X step" / cara guna; **B** untuk storytelling / testimoni / soft-sell; **C** = kesan pilihan (boleh dicampur ke A/B). Tak pasti → tanya pengguna.
 Kesan yang perlu segmentasi orang (scene text, paper cut, blackout, green screen, orbit): `pip install rembg` atau MediaPipe untuk mask per bingkai.
