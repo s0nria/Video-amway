@@ -62,6 +62,7 @@ Tempo: jauh lebih perlahan dari Gaya A. Hanya ~4 potongan babak keras; selebihny
 ## Bila guna yang mana (Momyizz)
 - **Gaya A**: tutorial / "X step" / cara guna produk / perbandingan.
 - **Gaya B**: storytelling, testimoni, personal branding, soft-sell.
+- **Gaya D**: demo produk fizikal / tunjuk ciri & komponen (eSpring, BodyKey, Amway Home).
 - **Gaya C**: perpustakaan kesan, petik 1–2 kesan untuk A/B, atau video "X kesan / X tips" landskap.
 - Warna aksen dan fon: ikut `AMWAY_BRAND/BRAND.md`.
 
@@ -105,6 +106,39 @@ Gaya ini = **perpustakaan kesan**: ambil satu atau dua kesan untuk Gaya A/B, ata
 - Landskap 16:9 untuk YouTube/Facebook; untuk Reels/TikTok ubah ke 9:16 (label siri ke atas, sari kata ke ~60%).
 - Kesan paling sesuai untuk konten Amway: scene text, cover story, before and after (rutin/hasil pakai, tanpa janji hasil), paper cut, headline wall (fakta kesihatan dengan sumber), kad CTA.
 - Warna & fon: ikut `AMWAY_BRAND/BRAND.md` (aksen Kayu/Sage, bukan kuning rujukan).
+
+# Gaya D — Demo produk sinematik (panel spek atas, sari kata satu perkataan) ⭐ kegemaran
+
+Rujukan: reel TikTok 42 saat, 9:16. Cakap ke kamera sambil pegang/sentuh produk di depan badan, latar bokeh hangat (lampu kuning kabur), cahaya lembut di muka.
+Isi asal ialah jenama penapis air lain (bukan Amway). **Hanya teknik editing yang diambil**: jangan salin dakwaan, istilah pemasaran, logo atau gambar produknya.
+Sangat sesuai untuk **eSpring, Amway Home, BodyKey, Nutrilite**: produk fizikal yang ada bahagian/ciri untuk ditunjuk.
+
+## Struktur
+| Masa | Babak |
+|---|---|
+| 0–3s | **Hook tajuk bercahaya**: 3 baris (kecil / BESAR / kecil) font serif-sans emas berglow, latar dikaburkan seketika |
+| 3–8s | **Label callout**: kotak putih kecil berteks hitam tebal + garis/anak panah ke bahagian produk |
+| 8–34s | **Panel spek separuh atas**: jalur warna penuh lebar (atas kepala) berisi potongan gambar komponen terapung, **bulatan makro** tekstur bahan, tajuk komponen + 2–4 baris ciri kecil. Panel bertukar ikut komponen yang disebut |
+| 34–38s | **Panel atmosfera**: latar zarah/air bergerak (B-roll) di separuh atas dengan teks taip satu ayat |
+| 38–42s | **Produk timbul di atas kepala** + teks soalan ("…?"), kemudian tamat pada produk atas latar hitam |
+
+Tempo: hanya ~4 potongan keras; rentak datang dari panel atas yang bertukar setiap 2–4s dan sari kata satu perkataan.
+
+## Teknik utama
+- **Sari kata satu perkataan** (karaoke), ~3 perkataan sesaat, kuning hangat tebal di paras dada (~62% dari atas), bayang lembut. Tiada kotak.
+- **Skrin dibahagi dua**: separuh atas = maklumat (panel), separuh bawah = orang + produk. Muka tak pernah ditutup.
+- **Potongan produk terapung** di dalam panel, sedikit bertindih keluar dari tepi panel (rasa 3D).
+- **Bulatan makro** (zoom tekstur bahan dalam bulatan) untuk tunjuk "dalamnya".
+- **Hook bercahaya**: teks emas dengan glow lembut, masuk dengan fade + skala kecil.
+- **Gred warna sinematik**: hangat, kontras sederhana, latar bokeh.
+- Penutup minimum: produk sahaja atas hitam (tiada CTA keras).
+
+## Untuk Momyizz (peraturan Amway)
+- Gambar produk mesti **rakaman/foto sendiri**, latar dibuang (`rembg`), bukan gambar/logo rasmi.
+- Teks panel = **ciri** dari `KEY_SELLING.md`, **tanpa nama produk/jenama** dalam post awam. Tiada dakwaan kesihatan/perubatan yang tidak disahkan.
+- Warna panel: Sage `#7F9373` / Sage gelap atau pilar Mikroplastik `#557F7A` (untuk air); sari kata Kayu cerah atau Kertas; tajuk glow Kayu/emas lembut.
+- Font: Fredoka (tajuk panel, hook), Nunito ExtraBold (sari kata, ciri).
+- Nyatakan sumber kecil bila sebut angka (cth. saiz penapisan).
 
 ## Alat (dalam sesi Claude Code)
 - `ffmpeg` — potong, gabung, campur audio, bingkai kontak (`fps=1,tile=9x5`).

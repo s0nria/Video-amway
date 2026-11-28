@@ -1,6 +1,6 @@
 ---
 name: edit-video
-description: Edit video Amway Momyizz (raw footage talking-head → reel 9:16 siap) guna FFmpeg, HyperFrames dan yt-dlp, ikut Gaya A (tutorial, grafik banyak), Gaya B (cerita santai, kata kunci membesar) atau Gaya C (pameran 18 kesan: scene text, cover story, paper cut, before/after, orbit…) dalam TEMPLATES/GAYA_EDIT_RUJUKAN.md. Guna bila pengguna muat naik video (MOV/MP4) untuk diedit, minta sari kata/hook/grafik/CTA, minta muat turun atau analisa video rujukan (Threads/IG/TikTok/YouTube), atau sebut "edit video", "gaya A", "gaya B", "gaya C", "effect".
+description: Edit video Amway Momyizz (raw footage talking-head → reel 9:16 siap) guna FFmpeg, HyperFrames dan yt-dlp, ikut Gaya A (tutorial, grafik banyak), Gaya B (cerita santai, kata kunci membesar) Gaya C (pameran 18 kesan: scene text, cover story, paper cut, before/after, orbit…) atau Gaya D (demo produk sinematik: panel spek atas, bulatan makro, sari kata satu perkataan) dalam TEMPLATES/GAYA_EDIT_RUJUKAN.md. Guna bila pengguna muat naik video (MOV/MP4) untuk diedit, minta sari kata/hook/grafik/CTA, minta muat turun atau analisa video rujukan (Threads/IG/TikTok/YouTube), atau sebut "edit video", "gaya A", "gaya B", "gaya C", "gaya D", "demo produk", "effect".
 ---
 
 # Edit Video Momyizz
@@ -19,14 +19,14 @@ Bantuan HyperFrames: `hyperframes --help` (`init`, `preview`, `render`, `check`,
 Dalam repo Video-amway guna laluan repo. Di luar repo (skill dimuat naik ke akaun Claude), fail yang sama ada dalam folder `references/` di sebelah SKILL.md ini.
 | Repo Video-amway | Skill dimuat naik |
 |---|---|
-| `TEMPLATES/GAYA_EDIT_RUJUKAN.md`: Gaya A, B, C (struktur, lapisan, gerakan, perpustakaan 18 kesan) | `references/GAYA_EDIT_RUJUKAN.md` |
+| `TEMPLATES/GAYA_EDIT_RUJUKAN.md`: Gaya A, B, C, D (struktur, lapisan, gerakan, perpustakaan 18 kesan, demo produk) | `references/GAYA_EDIT_RUJUKAN.md` |
 | `AMWAY_BRAND/BRAND.md`: palet, font (Fredoka / Nunito / Caveat), sticker, CTA | `references/BRAND.md` |
 | `PRODUCTION_STANDARD.md`: safe zone, saiz teks, audio, eksport, QC | `references/PRODUCTION_STANDARD.md` |
 | `AMWAY_BRAND/KEY_SELLING.md`: kalau ada produk | `references/KEY_SELLING.md` |
 | `TEMPLATES/PROMPT_EDIT.md`: prompt siap guna ikut jenis video, pek gaya, ayat tambahan, semakan | `references/PROMPT_EDIT.md` |
 | `TEMPLATES/PROMPT_BANK_ASAL.md`: salinan penuh prompt bank asal (rujukan tambahan; peraturan Amway tetap mengatasi) | `references/PROMPT_BANK_ASAL.md` |
 
-Pilih gaya: **A** untuk tutorial / "X step" / cara guna; **B** untuk storytelling / testimoni / soft-sell; **C** = kesan pilihan (boleh dicampur ke A/B). Tak pasti → tanya pengguna.
+Pilih gaya: **A** untuk tutorial / "X step" / cara guna; **B** untuk storytelling / testimoni / soft-sell; **C** = kesan pilihan (boleh dicampur ke A/B); **D** = demo produk fizikal (gambar produk mesti foto sendiri, latar dibuang dengan rembg). Tak pasti → tanya pengguna.
 Kesan yang perlu segmentasi orang (scene text, paper cut, blackout, green screen, orbit): `pip install rembg` atau MediaPipe untuk mask per bingkai.
 
 ## 2b. Guna prompt bank
