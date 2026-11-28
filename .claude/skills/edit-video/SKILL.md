@@ -16,10 +16,13 @@ command -v hyperframes || npm install -g hyperframes
 Bantuan HyperFrames: `hyperframes --help` (`init`, `preview`, `render`, `check`, `snapshot`).
 
 ## 2. Baca rujukan
-- `TEMPLATES/GAYA_EDIT_RUJUKAN.md`: Gaya A, B dan C (struktur, lapisan, gerakan, perpustakaan 18 kesan).
-- `AMWAY_BRAND/BRAND.md`: palet, font (Fredoka / Nunito / Caveat), sticker, CTA.
-- `PRODUCTION_STANDARD.md`: safe zone, saiz teks, audio, eksport, QC.
-- `AMWAY_BRAND/KEY_SELLING.md`: kalau ada produk.
+Dalam repo Video-amway guna laluan repo. Di luar repo (skill dimuat naik ke akaun Claude), fail yang sama ada dalam folder `references/` di sebelah SKILL.md ini.
+| Repo Video-amway | Skill dimuat naik |
+|---|---|
+| `TEMPLATES/GAYA_EDIT_RUJUKAN.md`: Gaya A, B, C (struktur, lapisan, gerakan, perpustakaan 18 kesan) | `references/GAYA_EDIT_RUJUKAN.md` |
+| `AMWAY_BRAND/BRAND.md`: palet, font (Fredoka / Nunito / Caveat), sticker, CTA | `references/BRAND.md` |
+| `PRODUCTION_STANDARD.md`: safe zone, saiz teks, audio, eksport, QC | `references/PRODUCTION_STANDARD.md` |
+| `AMWAY_BRAND/KEY_SELLING.md`: kalau ada produk | `references/KEY_SELLING.md` |
 
 Pilih gaya: **A** untuk tutorial / "X step" / cara guna; **B** untuk storytelling / testimoni / soft-sell; **C** = kesan pilihan (boleh dicampur ke A/B). Tak pasti → tanya pengguna.
 Kesan yang perlu segmentasi orang (scene text, paper cut, blackout, green screen, orbit): `pip install rembg` atau MediaPipe untuk mask per bingkai.
@@ -48,4 +51,4 @@ Peraturan Amway: nama produk/jenama TIDAK dalam sari kata atau teks atas skrin p
 - YouTube / IG / TikTok: `yt-dlp -o "%(id)s.%(ext)s" URL` (simpan dalam scratchpad, bukan repo).
 - Threads (yt-dlp tak sokong): `curl -sL "https://www.threads.com/@USER/post/ID/embed"` → ambil `<source src=…>` (tukar `&amp;` → `&`) → `curl` MP4. Post yang perlu log masuk: minta pengguna muat naik fail.
 - Analisa: `select='gt(scene,0.25)'` untuk titik potong + bingkai kontak. Rujukan dari bisnes lain: ambil teknik sahaja, bukan warna/CTA/isi.
-- Gaya baharu yang pengguna suka → tambah sebagai Gaya C, D… dalam `TEMPLATES/GAYA_EDIT_RUJUKAN.md`.
+- Gaya baharu yang pengguna suka → tambah sebagai Gaya D, E… dalam `TEMPLATES/GAYA_EDIT_RUJUKAN.md` (repo Video-amway), kemudian jalankan `bash CLAUDE_PROJECT/bina_skill_edit_video.sh` dan minta pengguna muat naik semula `CLAUDE_PROJECT/edit-video.zip`.

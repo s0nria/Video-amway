@@ -28,6 +28,12 @@ Untuk hasilkan 3–5 konten sehari dari telefon (claude.ai atau app Claude).
 4. Setiap hari: worksheet → tab **Tulis** → pilih hari. Hari 1–7 terus salin teks. Hari 8–30: tekan **Salin arahan untuk Claude**, buka chat baharu dalam Project, tampal.
 5. Bila fail dalam repo dikemas kini, muat naik semula fail itu ke Project (padam versi lama).
 
+## Skill edit video untuk semua projek & sesi
+Supaya gaya edit (Gaya A, B, C) dan alat FFmpeg / HyperFrames / yt-dlp diguna di mana-mana chat, Project atau sesi Claude Code, termasuk di luar repo ini:
+1. Muat turun `CLAUDE_PROJECT/edit-video.zip` dari repo GitHub.
+2. claude.ai → **Settings** → **Capabilities** → **Skills** → **Upload skill** → pilih `edit-video.zip`, kemudian hidupkan.
+3. Bila nota gaya dikemas kini: jalankan `bash CLAUDE_PROJECT/bina_skill_edit_video.sh` (atau minta Claude), muat turun zip baharu dan muat naik semula (padam versi lama).
+
 ## Cara muat turun fail dari GitHub (telefon)
 1. Buka `github.com/s0nria/Video-amway` dalam pelayar dan log masuk.
 2. Tekan fail (contoh `AMWAY_BRAND/BRAND.md`), kemudian ikon **⋯** → **Download** (atau butang **Raw**, kemudian simpan / salin semua teks).
