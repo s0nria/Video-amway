@@ -23,9 +23,13 @@ Dalam repo Video-amway guna laluan repo. Di luar repo (skill dimuat naik ke akau
 | `AMWAY_BRAND/BRAND.md`: palet, font (Fredoka / Nunito / Caveat), sticker, CTA | `references/BRAND.md` |
 | `PRODUCTION_STANDARD.md`: safe zone, saiz teks, audio, eksport, QC | `references/PRODUCTION_STANDARD.md` |
 | `AMWAY_BRAND/KEY_SELLING.md`: kalau ada produk | `references/KEY_SELLING.md` |
+| `TEMPLATES/PROMPT_EDIT.md`: prompt siap guna ikut jenis video, pek gaya, ayat tambahan, semakan | `references/PROMPT_EDIT.md` |
 
 Pilih gaya: **A** untuk tutorial / "X step" / cara guna; **B** untuk storytelling / testimoni / soft-sell; **C** = kesan pilihan (boleh dicampur ke A/B). Tak pasti → tanya pengguna.
 Kesan yang perlu segmentasi orang (scene text, paper cut, blackout, green screen, orbit): `pip install rembg` atau MediaPipe untuk mask per bingkai.
+
+## 2b. Guna prompt bank
+Padankan video dengan prompt dalam `PROMPT_EDIT.md` (jenis video → bahagian 2–5, `Style:` → bahagian 6, ayat tambahan → bahagian 7). Kalau pengguna beri prompt sendiri, gabungkan dengan bahagian 0 (Asas Momyizz) dan sesuaikan ikut isi video: tempoh, topik, produk, gaya. Nyatakan prompt mana yang dipakai.
 
 ## 3. Petakan gaya ke jenama (jangan guna warna rujukan)
 | Unsur rujukan | Momyizz |

@@ -15,7 +15,8 @@ Untuk hasilkan 3–5 konten sehari dari telefon (claude.ai atau app Claude).
    - `PRODUCTION_STANDARD.md`
    - `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`
    - `TEMPLATES/TEKNIK_PENULISAN.md`
-   - `TEMPLATES/GAYA_EDIT_RUJUKAN.md` (gaya edit video A & B)
+   - `TEMPLATES/GAYA_EDIT_RUJUKAN.md` (gaya edit video A, B, C)
+   - `TEMPLATES/PROMPT_EDIT.md` (prompt edit video siap guna)
    - `.claude/skills/edit-video/SKILL.md` (alat + aliran kerja edit video)
    - `KALENDAR_PENULISAN/MINGGU_1.md` (contoh gaya penulisan Momyizz)
    - `KALENDAR_PENULISAN/MINGGU_2.md` hingga `MINGGU_5.md` (hari siap salin)
