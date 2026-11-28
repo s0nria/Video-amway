@@ -62,4 +62,4 @@ Peraturan Amway: nama produk/jenama TIDAK dalam sari kata atau teks atas skrin p
 Katalog gaya (storyboard Gaya A/B/C, 20 kesan, pek gaya, pembina arahan) diterbitkan dan dipin di claude.ai: https://claude.ai/artifact/P32bwjKoH3i2oPVqsJ4Y2z. Sumber: `CLAUDE_PROJECT/katalog-gaya.html`. Bila gaya/kesan baharu ditambah, kemas kini fail ini dan terbitkan semula ke URL yang sama (Artifact publish dengan `url`).
 
 ## 7. Lagu
-Cadangan lagu trending untuk akaun bisnes (dikemas kini setiap minggu): `TEMPLATES/LAGU_TRENDING.md`. Cadangkan 1–2 lagu ikut gaya, tetapi MP4 dihantar tanpa lagu berhak cipta; pengguna tambah lagu dalam app semasa posting.
+Cadangan lagu trending TikTok Malaysia (dikemas kini setiap Isnin): `TEMPLATES/LAGU_TRENDING.md`, halaman dipin https://claude.ai/artifact/9MnUDowChK9r1hsnwgzjx7. Cadangkan 1–2 lagu ikut gaya, tetapi MP4 dihantar tanpa lagu berhak cipta; pengguna tambah lagu dalam app semasa posting.
