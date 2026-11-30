@@ -9,6 +9,26 @@ Sumber: `kalendar_data.py` (jangan edit fail ini terus; jalankan `python3 KALEND
 > 🧩 **Produk penyelesai masalah:** ARTISTRY SKIN NUTRITION Balancing Jelly Cleanser (yang Momyizz guna sekarang) · **Masalah:** Cuci muka tergesa-gesa, kulit rasa ketat
 > **Key selling:** buang pencemaran & kekotoran termasuk PM2.5 (terbukti klinikal) · Shiso Perilla & aloe vera · tidak menanggalkan minyak semula jadi & tidak mengeringkan · pH seimbang · vegan · JANGAN tulis 'untuk kulit kering' (rasmi: berminyak / normal ke berminyak) · **Gambar:** `AMWAY_BRAND/PRODUK/artistry-balancing-jelly-cleanser.png`
 
+### 🌅 07:30 · AYAT POSITIF PAGI (Threads / Facebook latar warna + poster)
+
+```
+Setiap pagi ialah peluang baru untuk mula semula, tanpa beban semalam 🌤️
+```
+
+### ❓ 10:00 · KUIZ PAGI (Threads / Facebook) · jawapan dalam teks 13:00
+
+```
+Kuiz pagi 🤔 Air apa yang disaran pakar dermatologi untuk cuci muka?
+
+A) Air panas
+B) Air suam
+C) Air ais
+
+Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+![Poster ayat pagi](../poster/pagi-03.jpg)
+
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Korang cuci muka berapa saat?
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
@@ -150,10 +170,12 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**13:00 · Info ringkas** (134 / 500 aksara)
+**13:00 · Info: jawapan kuiz 10:00** (159 / 500 aksara)
 
 ```
-Info ringkas: AAD saran cuci muka 2 kali sehari dan selepas berpeluh, guna air suam & hujung jari, bukan berus kasar atau air panas. 🧼
+Jawapan kuiz pagi tadi: B) Air suam ✅
+
+AAD saran cuci muka 2 kali sehari dan selepas berpeluh, guna air suam & hujung jari, bukan berus kasar atau air panas. 🧼
 ```
 
 📘 *Versi FB latar warna* (86 / 130 aksara)
@@ -257,6 +279,16 @@ Save & kongsi 💛
 Follow Momyizz untuk tips setiap hari
 ```
 
+### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
+
+```
+Tak semua perkara perlu selesai hari ni. Yang penting, kita dah cuba.
+
+Selebihnya kita sambung esok, dengan hati yang lebih ringan 🌙
+```
+
+![Poster penutup malam](../poster/malam-03.jpg)
+
 ### 🚪 PINTU DM: komen CUCI
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
@@ -311,7 +343,10 @@ Boleh Momyizz tanya sikit: Kulit [nama] macam mana sekarang: berminyak, kering, 
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] 🌅 07:30 Ayat positif pagi + poster: Threads · Facebook
+- [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
+- [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook
+- [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook
 - [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
 - [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
@@ -320,6 +355,26 @@ Boleh Momyizz tanya sikit: Kulit [nama] macam mana sekarang: berminyak, kering, 
 
 > 🧩 **Produk penyelesai masalah:** BodyKey by Nutrilite Nutritious Meal Shake TERBARU (hero: perisa pisang baharu; juga Chocolate, Café Latte, Berry) · **Masalah:** Makan sihat tapi rasa tak bermaya; nak nutrien cukup bila sibuk
 > **Key selling:** meal replacement terbaru untuk SEMUA gaya hidup (sarapan / bekal / on-the-go, sedar gula, urus berat) · 17g protein tumbuhan (soya & chia) · 5g serat prebiotik · 20 vitamin & mineral · hanya 6g gula, GI rendah · siap 1 minit · ada susu & soya · **Gambar:** `AMWAY_BRAND/PRODUK/bodykey-nutritious-meal-shake-banana.png · bodykey-banana-gaya-studio.jpg · bodykey-banana-gaya-beg.jpg`
+
+### 🌅 07:30 · AYAT POSITIF PAGI (Threads / Facebook latar warna + poster)
+
+```
+Badan yang dijaga hari ini akan berterima kasih esok. Mulakan dengan segelas air 💧
+```
+
+### ❓ 10:00 · KUIZ PAGI (Threads / Facebook) · jawapan dalam teks 13:00
+
+```
+Kuiz pagi 🤔 Di bahagian mana kebanyakan nutrien daripada makanan diserap?
+
+A) Perut
+B) Usus kecil
+C) Usus besar
+
+Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+![Poster ayat pagi](../poster/pagi-04.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Makan sihat, tapi masih letih?
 
@@ -462,10 +517,12 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**13:00 · Info ringkas** (127 / 500 aksara)
+**13:00 · Info: jawapan kuiz 10:00** (154 / 500 aksara)
 
 ```
-Info ringkas: kebanyakan nutrien daripada makanan diserap di usus kecil, sebelum dibawa oleh darah ke seluruh badan. (NIDDK) 🍽️
+Jawapan kuiz pagi tadi: B) Usus kecil ✅
+
+Kebanyakan nutrien daripada makanan diserap di usus kecil, sebelum dibawa oleh darah ke seluruh badan. (NIDDK) 🍽️
 ```
 
 📘 *Versi FB latar warna* (108 / 130 aksara)
@@ -589,6 +646,16 @@ Ini pelengkap, bukan pengganti makanan sebenar. Keputusan berbeza mengikut indiv
 Perkongsian ilmu umum. Bukan nasihat perubatan.
 ```
 
+### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
+
+```
+Terima kasih badan, sebab bekerja keras untuk kita hari ni.
+
+Rehatkan dia dengan tidur yang cukup. Esok kita jaga dia lebih baik lagi 🌿
+```
+
+![Poster penutup malam](../poster/malam-04.jpg)
+
 ### 🚪 PINTU DM: komen USUS
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
@@ -643,7 +710,10 @@ Boleh Momyizz tanya sikit: Biasanya pagi [nama] sempat sarapan tak? Selalu makan
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] 🌅 07:30 Ayat positif pagi + poster: Threads · Facebook
+- [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
+- [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook
+- [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook
 - [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
 - [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
@@ -653,6 +723,26 @@ Boleh Momyizz tanya sikit: Biasanya pagi [nama] sempat sarapan tak? Selalu makan
 
 > 🧩 **Produk penyelesai masalah:** Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) · **Masalah:** Nak 'me time' tapi risau kebersihan servis facial
 > **Key selling:** cleanser ikut jenis kulit: terbukti klinikal buang kekotoran termasuk PM2.5, tak keringkan kulit, pH seimbang · Renewing Foaming Cleanser rasmi sesuai kulit sensitif · ARTISTRY Clean: tanpa paraben, ftalat, minyak mineral, surfaktan sulfat · Multi-Defense UV Protect SPF50+/PA++++ langkah terakhir · sesi [tempoh] di rumah pelanggan, kawasan [kawasan] · **Gambar:** `AMWAY_BRAND/PRODUK/artistry-balancing-jelly-cleanser.png`
+
+### 🌅 07:30 · AYAT POSITIF PAGI (Threads / Facebook latar warna + poster)
+
+```
+Rezeki, tenaga dan semangat datang kepada yang terus berusaha. Teruskan 💪
+```
+
+### ❓ 10:00 · KUIZ PAGI (Threads / Facebook) · jawapan dalam teks 13:00
+
+```
+Kuiz pagi 🤔 Sebelum guna produk kulit baharu pada muka, apa yang pakar dermatologi saran?
+
+A) Terus sapu satu muka
+B) Uji dulu di kawasan kecil
+C) Campur dengan produk lain
+
+Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+![Poster ayat pagi](../poster/pagi-05.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Apa jadi dalam sesi facial Momyizz?
 
@@ -791,10 +881,12 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**13:00 · Info ringkas** (142 / 500 aksara)
+**13:00 · Info: jawapan kuiz 10:00** (184 / 500 aksara)
 
 ```
-Info ringkas: sebelum cuba produk penjagaan kulit baharu, AAD saran uji dulu pada kawasan kecil kulit untuk lihat sama ada ada tindak balas. 🧴
+Jawapan kuiz pagi tadi: B) Uji dulu di kawasan kecil ✅
+
+Sebelum cuba produk penjagaan kulit baharu, AAD saran uji dulu pada kawasan kecil kulit untuk lihat sama ada ada tindak balas. 🧴
 ```
 
 📘 *Versi FB latar warna* (78 / 130 aksara)
@@ -915,6 +1007,16 @@ Ada yang tanya apa sebenarnya dalam sesi facial Momyizz. Ni langkahnya:
 Tempoh lebih kurang [tempoh], di rumah [nama]. Slot Disember: [tarikh / masa]. Harga terkini Momyizz maklumkan 💛
 ```
 
+### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
+
+```
+Kita dah jaga ramai orang hari ni. Sekarang giliran kita untuk berehat.
+
+Duduk diam sekejap, minum air suam, dan ingat satu perkara baik yang kita buat hari ni 💛
+```
+
+![Poster penutup malam](../poster/malam-05.jpg)
+
 ### 🚪 PINTU DM: komen SLOT
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
@@ -969,7 +1071,10 @@ Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi 
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] 🌅 07:30 Ayat positif pagi + poster: Threads · Facebook
+- [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
+- [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook
+- [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook
 - [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
 - [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
@@ -979,6 +1084,26 @@ Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi 
 
 > 🧩 **Produk penyelesai masalah:** BodyKey by Nutrilite Nutritious Meal Shake TERBARU (hero: perisa pisang baharu; juga Chocolate, Café Latte, Berry) · **Masalah:** Serat tak cukup; hari tak sempat makan sayur
 > **Key selling:** meal replacement terbaru untuk SEMUA gaya hidup (sarapan / bekal / on-the-go, sedar gula, urus berat) · 17g protein tumbuhan (soya & chia) · 5g serat prebiotik · 20 vitamin & mineral · hanya 6g gula, GI rendah · siap 1 minit · ada susu & soya · **Gambar:** `AMWAY_BRAND/PRODUK/bodykey-nutritious-meal-shake-banana.png · bodykey-banana-gaya-studio.jpg · bodykey-banana-gaya-beg.jpg`
+
+### 🌅 07:30 · AYAT POSITIF PAGI (Threads / Facebook latar warna + poster)
+
+```
+Tak apa bergerak perlahan, asalkan tak berhenti 🌱
+```
+
+### ❓ 10:00 · KUIZ PAGI (Threads / Facebook) · jawapan dalam teks 13:00
+
+```
+Kuiz pagi 🤔 WHO saran dewasa ambil sekurang-kurangnya berapa gram serat sehari?
+
+A) 10 g
+B) 25 g
+C) 50 g
+
+Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+![Poster ayat pagi](../poster/pagi-06.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Perut tak selesa, mood pun ikut
 
@@ -1118,10 +1243,12 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**13:00 · Info ringkas** (145 / 500 aksara)
+**13:00 · Info: jawapan kuiz 10:00** (166 / 500 aksara)
 
 ```
-Info ringkas: WHO (2023) menyarankan dewasa ambil sekurang-kurangnya 25 g serat semula jadi dari makanan sehari, bersama 400 g sayur dan buah. 🌾🥦
+Jawapan kuiz pagi tadi: B) 25 g ✅
+
+WHO (2023) menyarankan dewasa ambil sekurang-kurangnya 25 g serat semula jadi dari makanan sehari, bersama 400 g sayur dan buah. 🌾🥦
 ```
 
 📘 *Versi FB latar warna* (67 / 130 aksara)
@@ -1229,6 +1356,16 @@ Save & kongsi 💛
 Follow Momyizz untuk tips setiap hari
 ```
 
+### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
+
+```
+Belum sempurna hari ni? Takpe. Esok ada peluang baru.
+
+Yang penting kita sedar dan mahu cuba. Itu langkah pertama yang paling susah 🌙
+```
+
+![Poster penutup malam](../poster/malam-06.jpg)
+
 ### 🚪 PINTU DM: komen SERAT
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
@@ -1282,7 +1419,10 @@ Boleh Momyizz tanya sikit: Biasanya pagi [nama] sempat sarapan tak? Selalu makan
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] 🌅 07:30 Ayat positif pagi + poster: Threads · Facebook
+- [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
+- [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook
+- [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook
 - [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
 - [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
@@ -1291,6 +1431,26 @@ Boleh Momyizz tanya sikit: Biasanya pagi [nama] sempat sarapan tak? Selalu makan
 
 > 🧩 **Produk penyelesai masalah:** Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) · **Masalah:** Keliru perlu toner atau tak
 > **Key selling:** cleanser ikut jenis kulit: terbukti klinikal buang kekotoran termasuk PM2.5, tak keringkan kulit, pH seimbang · Renewing Foaming Cleanser rasmi sesuai kulit sensitif · ARTISTRY Clean: tanpa paraben, ftalat, minyak mineral, surfaktan sulfat · Multi-Defense UV Protect SPF50+/PA++++ langkah terakhir · sesi [tempoh] di rumah pelanggan, kawasan [kawasan] · **Gambar:** `AMWAY_BRAND/PRODUK/artistry-balancing-jelly-cleanser.png`
+
+### 🌅 07:30 · AYAT POSITIF PAGI (Threads / Facebook latar warna + poster)
+
+```
+Minggu baru, halaman baru. Tulis cerita yang lebih baik bermula hari ni ✨
+```
+
+### ❓ 10:00 · KUIZ PAGI (Threads / Facebook) · jawapan dalam teks 13:00
+
+```
+Kuiz pagi 🤔 Bila toner digunakan dalam rutin skincare?
+
+A) Sebelum cuci muka
+B) Selepas cuci muka, sebelum serum
+C) Selepas pelindung matahari
+
+Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+![Poster ayat pagi](../poster/pagi-07.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Toner ni wajib ke?
 
@@ -1429,10 +1589,12 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**13:00 · Info ringkas** (148 / 500 aksara)
+**13:00 · Info: jawapan kuiz 10:00** (197 / 500 aksara)
 
 ```
-Info ringkas: toner digunakan selepas cuci muka dan sebelum serum atau pelembap. Ia bukan pengganti cuci muka, dan perlu dipilih ikut jenis kulit. 💧
+Jawapan kuiz pagi tadi: B) Selepas cuci muka, sebelum serum ✅
+
+Toner digunakan selepas cuci muka dan sebelum serum atau pelembap. Ia bukan pengganti cuci muka, dan perlu dipilih ikut jenis kulit. 💧
 ```
 
 📘 *Versi FB latar warna* (86 / 130 aksara)
@@ -1552,6 +1714,16 @@ Lepas post toner tadi, ada yang tanya toner apa sesuai. Dalam sesi facial, Momyi
 Kulit [nama] jenis apa? Slot facial Disember: [tarikh / masa]. Harga terkini Momyizz maklumkan 💛
 ```
 
+### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
+
+```
+Hari pertama minggu ni dah berjaya dilalui. Bangga dengan diri sendiri.
+
+Senaraikan satu perkara yang kita syukuri hari ni, walaupun kecil 💛
+```
+
+![Poster penutup malam](../poster/malam-07.jpg)
+
 ### 🚪 PINTU DM: komen TONER
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
@@ -1606,7 +1778,10 @@ Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi 
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] 🌅 07:30 Ayat positif pagi + poster: Threads · Facebook
+- [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
+- [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook
+- [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook
 - [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
 - [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
@@ -1616,6 +1791,25 @@ Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi 
 
 > 🧩 **Produk penyelesai masalah:** NUTRILITE Botanical Beverage Mix Chicory Root Extract with Probiotics · **Masalah:** Keliru pasal probiotik; nak rutin usus yang mudah
 > **Key selling:** 6.3 bilion bakteria baik (CFU) sepaket · 5 strain probiotik · tahan asid perut & hempedu · ada serat prebiotik inulin · 1 paket sehari · halal IFANCA · tak perlu peti sejuk · **Gambar:** ``
+
+### 🌅 07:30 · AYAT POSITIF PAGI (Threads / Facebook latar warna + poster)
+
+```
+Hati yang tenang buat keputusan yang lebih baik. Tarik nafas, kemudian mulakan 🍃
+```
+
+### ❓ 10:00 · KUIZ PAGI (Threads / Facebook) · jawapan dalam teks 13:00
+
+```
+Kuiz pagi 🤔 Betul atau salah: semua probiotik sama kesannya?
+
+A) Betul
+B) Salah, kesannya bergantung pada strain
+
+Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+![Poster ayat pagi](../poster/pagi-08.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Probiotik, prebiotik… apa bezanya?
 
@@ -1756,10 +1950,12 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**13:00 · Info ringkas** (165 / 500 aksara)
+**13:00 · Info: jawapan kuiz 10:00** (220 / 500 aksara)
 
 ```
-Info ringkas: kesan probiotik bergantung pada jenis strain. Satu strain mungkin berbeza kesannya daripada strain lain, jadi bukan semua probiotik sama. (NIH NCCIH) 🦠
+Jawapan kuiz pagi tadi: B) Salah, kesannya bergantung pada strain ✅
+
+Kesan probiotik bergantung pada jenis strain. Satu strain mungkin berbeza kesannya daripada strain lain, jadi bukan semua probiotik sama. (NIH NCCIH) 🦠
 ```
 
 📘 *Versi FB latar warna* (79 / 130 aksara)
@@ -1884,6 +2080,16 @@ Ini pelengkap kepada makanan seimbang, bukan ubat. Harga terkini Momyizz maklumk
 Perkongsian ilmu umum. Bukan nasihat perubatan.
 ```
 
+### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
+
+```
+Tutup hari dengan harapan yang baik. Esok bangun dengan hati yang lapang.
+
+Lepaskan apa yang di luar kawalan. Simpan tenaga untuk apa yang boleh kita ubah 🌙
+```
+
+![Poster penutup malam](../poster/malam-08.jpg)
+
 ### 🚪 PINTU DM: komen PREBIOTIK
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
@@ -1938,7 +2144,10 @@ Boleh Momyizz tanya sikit: Perut [nama] biasanya rasa macam mana lepas makan: se
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] 🌅 07:30 Ayat positif pagi + poster: Threads · Facebook
+- [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
+- [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook
+- [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook
 - [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
 - [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
@@ -1948,6 +2157,26 @@ Boleh Momyizz tanya sikit: Perut [nama] biasanya rasa macam mana lepas makan: se
 
 > 🧩 **Produk penyelesai masalah:** Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) · **Masalah:** Keliru susunan skincare, produk jadi berketul
 > **Key selling:** cleanser ikut jenis kulit: terbukti klinikal buang kekotoran termasuk PM2.5, tak keringkan kulit, pH seimbang · Renewing Foaming Cleanser rasmi sesuai kulit sensitif · ARTISTRY Clean: tanpa paraben, ftalat, minyak mineral, surfaktan sulfat · Multi-Defense UV Protect SPF50+/PA++++ langkah terakhir · sesi [tempoh] di rumah pelanggan, kawasan [kawasan] · **Gambar:** `AMWAY_BRAND/PRODUK/artistry-balancing-jelly-cleanser.png`
+
+### 🌅 07:30 · AYAT POSITIF PAGI (Threads / Facebook latar warna + poster)
+
+```
+Kejayaan besar dibina daripada tabiat kecil yang diulang setiap hari 🌿
+```
+
+### ❓ 10:00 · KUIZ PAGI (Threads / Facebook) · jawapan dalam teks 13:00
+
+```
+Kuiz pagi 🤔 Waktu pagi, apa langkah terakhir dalam susunan skincare?
+
+A) Toner
+B) Serum
+C) Pelindung matahari (SPF)
+
+Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+![Poster ayat pagi](../poster/pagi-09.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Skincare berketul? Susunan salah!
 
@@ -2084,10 +2313,12 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**13:00 · Info ringkas** (137 / 500 aksara)
+**13:00 · Info: jawapan kuiz 10:00** (178 / 500 aksara)
 
 ```
-Info ringkas: susunan skincare umumnya dari tekstur paling nipis ke paling pekat. Waktu pagi, pelindung matahari jadi langkah terakhir. ✨
+Jawapan kuiz pagi tadi: C) Pelindung matahari (SPF) ✅
+
+Susunan skincare umumnya dari tekstur paling nipis ke paling pekat. Waktu pagi, pelindung matahari jadi langkah terakhir. ✨
 ```
 
 📘 *Versi FB latar warna* (67 / 130 aksara)
@@ -2191,6 +2422,16 @@ Save & kongsi 💛
 Follow Momyizz untuk tips setiap hari
 ```
 
+### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
+
+```
+Satu langkah kecil setiap hari lebih bermakna daripada sempurna sekali.
+
+Hari ni dah buat satu? Itu dah cukup. Rehatlah ✨
+```
+
+![Poster penutup malam](../poster/malam-09.jpg)
+
 ### 🚪 PINTU DM: komen SUSUN
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
@@ -2245,7 +2486,10 @@ Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi 
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] 🌅 07:30 Ayat positif pagi + poster: Threads · Facebook
+- [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
+- [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook
+- [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook
 - [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
 - [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook

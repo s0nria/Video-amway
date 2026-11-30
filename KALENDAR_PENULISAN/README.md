@@ -28,15 +28,18 @@ Satu kalendar berterusan: **Hari 1 = 12 Nov 2026**. November = Hari 1–19 (12�
 
 | Masa | Konten | Untuk | Salin ke |
 |---|---|---|---|
+| 07:30 | 🌅 Ayat positif pagi + poster (untuk semua, tanpa jualan) | Threads · Facebook (latar warna) | Post terus |
+| 10:00 | ❓ Kuiz pagi (jawapan dalam teks 13:00) | Threads · Facebook | Post terus |
 | 09:00 · 18:30 | 🎥 Video storytelling | TikTok pagi · Reels & FB malam | Flow (video AI) + CapCut |
 | 11:00 | 🎞️ Video motion grafik: tips | TikTok · Reels · FB | CapCut + Motion Graphics Kit |
 | 19:30 | 🎞️ Video motion grafik: masalah → penyelesaian | TikTok · Reels · FB | CapCut + Motion Graphics Kit |
 | 12:30 | 🖼️ Carousel | TikTok (photo mode) · Instagram · Facebook | Canva / CapCut (edit carousel) |
-| 13:00 | ✍️ Teks: info ringkas | Threads · Facebook | Post terus |
+| 13:00 | ✍️ Teks: info ringkas (Disember: mula dengan jawapan kuiz 10:00) | Threads · Facebook | Post terus |
 | 15:00 | ✍️ Teks: pertanyaan + pintu DM | Threads · Facebook | Post terus |
 | 17:30 | ✍️ Teks: tips praktikal | Threads · Facebook | Post terus |
 | 21:00 | ✍️ Teks: info penting / alert | Threads · Facebook | Post terus |
 | 20:30 | 📱 IG / FB Stories 3 bingkai (poll · di sebalik tabir · kotak soalan) | Instagram · Facebook | Sticker dalam app |
+| 22:00 | 🌙 Penutup malam + poster (kata-kata penenang, semangat esok) | Threads · Facebook | Post terus |
 | Bila sesuai | 💬 Hard-sell | WhatsApp / group tertutup | Hantar terus |
 
 **🚪 Pintu DM (mulai Hari 15):** setiap hari ada kata kunci komen, komen pin TikTok, soalan A/B hujung video, 3 bingkai Stories dan templat balasan DM. Insight & jadual setiap platform: `INSIGHT_PLATFORM.md`.

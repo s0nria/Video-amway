@@ -1443,6 +1443,26 @@ Boleh Momyizz tanya sikit: Sekarang air minuman di rumah dari mana? Masak air pa
 > 🧩 **Produk penyelesai masalah:** Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) · **Masalah:** Kulit kusam & penat hujung tahun; tiada masa ke spa
 > **Key selling:** cleanser ikut jenis kulit: terbukti klinikal buang kekotoran termasuk PM2.5, tak keringkan kulit, pH seimbang · Renewing Foaming Cleanser rasmi sesuai kulit sensitif · ARTISTRY Clean: tanpa paraben, ftalat, minyak mineral, surfaktan sulfat · Multi-Defense UV Protect SPF50+/PA++++ langkah terakhir · sesi [tempoh] di rumah pelanggan, kawasan [kawasan] · **Gambar:** `AMWAY_BRAND/PRODUK/artistry-balancing-jelly-cleanser.png`
 
+### 🌅 07:30 · AYAT POSITIF PAGI (Threads / Facebook latar warna + poster)
+
+```
+Hari ni tak perlu sempurna. Cukup jadi lebih baik sedikit daripada semalam 🌿
+```
+
+### ❓ 10:00 · KUIZ PAGI (Threads / Facebook) · jawapan dalam teks 13:00
+
+```
+Kuiz pagi 🤔 Kenapa kulit selalu rasa ketat bila lama duduk dalam bilik beraircond?
+
+A) Kurang tidur
+B) Udara aircond yang kering
+C) Makan pedas
+
+Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+![Poster ayat pagi](../poster/pagi-01.jpg)
+
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Kenapa kulit nampak penat hujung tahun?
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
@@ -1589,10 +1609,12 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**13:00 · Info ringkas** (164 / 500 aksara)
+**13:00 · Info: jawapan kuiz 10:00** (206 / 500 aksara)
 
 ```
-Info ringkas: udara dalam bilik beraircond biasanya kering, dan ini boleh buat kulit rasa ketat & kering. Pelembap selepas cuci muka bantu kunci kelembapan. (AAD) 🌿
+Jawapan kuiz pagi tadi: B) Udara aircond yang kering ✅
+
+Udara dalam bilik beraircond biasanya kering, dan ini boleh buat kulit rasa ketat & kering. Pelembap selepas cuci muka bantu kunci kelembapan. (AAD) 🌿
 ```
 
 📘 *Versi FB latar warna* (111 / 130 aksara)
@@ -1723,6 +1745,16 @@ Dan *ARTISTRY Multi-Defense UV Protect SPF50+/PA++++* sebagai langkah terakhir.
 Slot masih ada: [tarikh / masa]. Harga terkini Momyizz maklumkan bila [nama] berminat 💛
 ```
 
+### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
+
+```
+Penat hari ni tanda kita dah berusaha. Rehatlah, esok kita mula semula.
+
+Letak telefon jauh sikit, tarik nafas perlahan tiga kali, dan beri badan rehat yang dia layak dapat 🌙
+```
+
+![Poster penutup malam](../poster/malam-01.jpg)
+
 ### 🚪 PINTU DM: komen SLOT
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
@@ -1778,7 +1810,10 @@ Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi 
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] 🌅 07:30 Ayat positif pagi + poster: Threads · Facebook
+- [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
+- [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook
+- [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook
 - [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
 - [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
@@ -1788,6 +1823,26 @@ Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi 
 
 > 🧩 **Produk penyelesai masalah:** BodyKey by Nutrilite Nutritious Meal Shake TERBARU (hero: perisa pisang baharu; juga Chocolate, Café Latte, Berry) · **Masalah:** Kopi petang ganggu tidur; perlukan snek petang tanpa kopi
 > **Key selling:** meal replacement terbaru untuk SEMUA gaya hidup (sarapan / bekal / on-the-go, sedar gula, urus berat) · 17g protein tumbuhan (soya & chia) · 5g serat prebiotik · 20 vitamin & mineral · hanya 6g gula, GI rendah · siap 1 minit · ada susu & soya · **Gambar:** `AMWAY_BRAND/PRODUK/bodykey-nutritious-meal-shake-banana.png · bodykey-banana-gaya-studio.jpg · bodykey-banana-gaya-beg.jpg`
+
+### 🌅 07:30 · AYAT POSITIF PAGI (Threads / Facebook latar warna + poster)
+
+```
+Mulakan hari dengan perlahan. Langkah kecil yang konsisten tetap membawa jauh ☀️
+```
+
+### ❓ 10:00 · KUIZ PAGI (Threads / Facebook) · jawapan dalam teks 13:00
+
+```
+Kuiz pagi 🤔 Kafein yang diminum berapa jam sebelum tidur masih boleh kurangkan tidur (kajian 2013)?
+
+A) 1 jam
+B) 3 jam
+C) 6 jam
+
+Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+![Poster ayat pagi](../poster/pagi-02.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Kopi petang yang curi tidur malam
 
@@ -1924,10 +1979,12 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**13:00 · Info ringkas** (175 / 500 aksara)
+**13:00 · Info: jawapan kuiz 10:00** (197 / 500 aksara)
 
 ```
-Info ringkas: kesan kafein boleh bertahan berjam-jam. Kajian 2013 mendapati kafein yang diambil 6 jam sebelum tidur masih mengurangkan tidur, dan peserta sendiri tak sedar. ☕🌙
+Jawapan kuiz pagi tadi: C) 6 jam ✅
+
+Kesan kafein boleh bertahan berjam-jam. Kajian 2013 mendapati kafein yang diambil 6 jam sebelum tidur masih mengurangkan tidur, dan peserta sendiri tak sedar. ☕🌙
 ```
 
 📘 *Versi FB latar warna* (92 / 130 aksara)
@@ -2023,6 +2080,16 @@ Save & kongsi 💛
 Follow Momyizz untuk tips setiap hari
 ```
 
+### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
+
+```
+Biar fikiran reda, biar badan rehat. Esok tenaga kita lebih penuh.
+
+Malapkan lampu, kurangkan skrin, dan biar hari ni berlalu dengan tenang ✨
+```
+
+![Poster penutup malam](../poster/malam-02.jpg)
+
 ### 🚪 PINTU DM: komen KOPI
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
@@ -2076,7 +2143,10 @@ Boleh Momyizz tanya sikit: Biasanya pagi [nama] sempat sarapan tak? Selalu makan
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] 🌅 07:30 Ayat positif pagi + poster: Threads · Facebook
+- [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
+- [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook
+- [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook
 - [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
 - [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
