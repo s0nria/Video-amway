@@ -36,7 +36,32 @@ for _d in DAYS:
     if _d["d"] >= 20 and _d.get("kunci") in THREADS_KUNCI:
         THREADS[_d["d"]] = THREADS_KUNCI[_d["kunci"]]
 from pintu_data import PINTU, TANPA_PRODUK, BIO, KENALKAN, CERITA  # noqa: E402
-from pagi_data import PAGI  # noqa: E402
+from pagi_data import PAGI, MALAM  # noqa: E402
+HARI_MINGGU = ["Isnin", "Selasa", "Rabu", "Khamis", "Jumaat", "Sabtu", "Ahad"]
+EMOJI = re.compile("[\U0001F300-\U0001FAFF\u2600-\u27BF\u2B50\u2764]")
+
+
+def poster_path(jenis, d):
+    rel = f"poster/{jenis}-{d - 19:02d}.jpg"
+    return rel if os.path.exists(os.path.join(ROOT, rel)) else None
+
+
+def poster_data(days):
+    out = {}
+    for day in days:
+        if day["d"] < 20 or day["tema"] not in PAGI:
+            continue
+        n = day["d"] - 19
+        t = datetime.date.fromisoformat(MULA) + datetime.timedelta(days=day["d"] - 1)
+        label = f"{HARI_MINGGU[t.weekday()]} · {t.day} {BLN_PENDEK[t.month - 1]}"
+        sapa = PAGI[day["tema"]][0]
+        m = EMOJI.search(sapa)
+        tajuk, isi = (sapa[:m.start()].strip().rstrip(","), sapa[m.end():].strip()) if m else ("Selamat pagi", sapa)
+        out[f"pagi-{n:02d}"] = {"jenis": "pagi", "v": n % 4, "label": label, "tajuk": tajuk, "teks": isi}
+        out[f"malam-{n:02d}"] = {"jenis": "malam", "v": n % 4, "label": label, "tajuk": "Selamat malam", "teks": MALAM[day["tema"]][1]}
+    open(os.path.join(ROOT, "VIDEO_3D", "poster_data.js"), "w", encoding="utf-8").write(
+        "window.POSTER=" + json.dumps(out, ensure_ascii=False) + ";\n")
+    return out
 HURUF = "ABC"
 
 
@@ -213,6 +238,14 @@ def check():
         for t in (bahan, soalan, a, b):
             if BANNED.search(t) or re.search(r"bodykey|nutrilite|artistry|espring|amway", t, re.I):
                 errs.append(f"PINTU '{tema}': kata ganti dilarang / nama produk: '{t}'")
+    for tema, (teks, baris) in MALAM.items():
+        if len(teks) > LIMIT_TH or len(baris) > 90:
+            errs.append(f"MALAM '{tema}': teks / ayat poster terlalu panjang")
+        for t in (teks, baris):
+            if BANNED.search(t) or re.search(r"bodykey|nutrilite|artistry|espring|amway", t, re.I):
+                errs.append(f"MALAM '{tema}': kata ganti dilarang / nama produk")
+    if set(MALAM) != set(PAGI):
+        errs.append("MALAM & PAGI mesti ada tema yang sama")
     for tema, (sapa, soalan, pilihan, huruf) in PAGI.items():
         if panjang_fb(sapa) > HAD_FB:
             errs.append(f"PAGI '{tema}': sapaan {panjang_fb(sapa)} aksara (> {HAD_FB})")
@@ -372,7 +405,8 @@ def to_json():
             d["ctips"] = carousel_tips(teks[2])
             if day["tema"] in PAGI and day["d"] >= 20:
                 sapa, soalan, pilihan, huruf = PAGI[day["tema"]]
-                d["pagi"] = {"sapaan": sapa, "kuiz": kuiz_teks(soalan, pilihan)}
+                d["pagi"] = {"sapaan": sapa, "kuiz": kuiz_teks(soalan, pilihan), "poster": poster_path("pagi", day["d"])}
+                d["malam"] = {"teks": MALAM[day["tema"]][0], "poster": poster_path("malam", day["d"])}
                 info = re.sub(r"^Info ringkas:\s*", "", d["teks"][0]["t"])
                 d["teks"][0]["t"] = jawapan_awal(pilihan, huruf) + info[:1].upper() + info[1:]
                 d["teks"][0]["jenis"] = "Info: jawapan kuiz 10:00"
@@ -449,6 +483,8 @@ def md_week1(days, minggu=1):
         if day.get("pagi"):
             L += ["### 🌅 07:30 · SAPAAN PAGI (Threads / Facebook latar warna)", "", "```", day["pagi"]["sapaan"], "```", "",
                   "### ❓ 10:00 · KUIZ PAGI (Threads / Facebook) · jawapan dalam teks 13:00", "", "```", day["pagi"]["kuiz"], "```", ""]
+            if day["pagi"].get("poster"):
+                L += [f"![Poster sapaan pagi](../{day['pagi']['poster']})", ""]
         L += [
               f"### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): {v['tajuk']}", "",
               "> Salin skrip ini ke CapCut / Flow untuk edit video.", "", "> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).", ""]
@@ -479,12 +515,17 @@ def md_week1(days, minggu=1):
         if day.get("wa"):
             w = day["wa"]
             L += [f"### 💬 WhatsApp / group tertutup: {w['tajuk']}", "", f"> {w['nota']}", "", "```", w["t"], "```", ""]
+        if day.get("malam"):
+            L += ["### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)", "", "```", day["malam"]["teks"], "```", ""]
+            if day["malam"].get("poster"):
+                L += [f"![Poster penutup malam](../{day['malam']['poster']})", ""]
         L += pintu_md(day)
         L += ["**Checklist hari ini**", "",
               "- [ ] 🎥 Video storytelling: TikTok · Reels"] + [f"- [ ] 🎞️ Motion grafik {g['jenis']}: TikTok · Reels" for g in day["mg"]] + (["- [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook"] if day.get("ctips") else []) + [
               "- [ ] 🖼️ Carousel: Instagram · Facebook"]
         if day.get("pagi"):
-            L += ["- [ ] 🌅 07:30 Sapaan pagi: Threads · Facebook", "- [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook"]
+            L += ["- [ ] 🌅 07:30 Sapaan pagi + poster: Threads · Facebook", "- [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook",
+                  "- [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook"]
         L += [f"- [ ] ✍️ {t['masa']} {t['jenis']}: Threads · Facebook" for t in day["teks"]]
         if day.get("wa"):
             L += ["- [ ] 💬 WhatsApp / group tertutup"]
@@ -597,6 +638,7 @@ def md_index(days):
          "| 17:30 | ✍️ Teks: tips praktikal | Threads · Facebook | Post terus |",
          "| 21:00 | ✍️ Teks: info penting / alert | Threads · Facebook | Post terus |",
          "| 20:30 | 📱 IG / FB Stories 3 bingkai (poll · di sebalik tabir · kotak soalan) | Instagram · Facebook | Sticker dalam app |",
+         "| 22:00 | 🌙 Penutup malam + poster (tenang, positif, semangat esok) | Threads · Facebook | Post terus |",
          "| Bila sesuai | 💬 Hard-sell | WhatsApp / group tertutup | Hantar terus |", "",
          "**🚪 Pintu DM (mulai Hari 15):** setiap hari ada kata kunci komen, komen pin TikTok, soalan A/B hujung video, 3 bingkai Stories dan templat balasan DM. "
          "Insight & jadual setiap platform: `INSIGHT_PLATFORM.md`.", "",
@@ -670,6 +712,7 @@ if __name__ == "__main__":
     open(os.path.join(HERE, "SKRIP_PROSPEK.md"), "w", encoding="utf-8").write(md_skrip())
     open(os.path.join(HERE, "CERITA_MOMYIZZ.md"), "w", encoding="utf-8").write(md_cerita())
     tulis_threads10()
+    poster_data(DAYS)
     inject(data)
     # Ujian sintaks JavaScript worksheet (jika Node ada)
     import shutil, subprocess, tempfile

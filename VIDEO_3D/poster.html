@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Poster pagi & malam Momyizz</title>
+<link rel="stylesheet" href="fonts_local.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden}
+#p{position:relative;width:1080px;height:1350px;overflow:hidden;font-family:'Fredoka',sans-serif}
+svg.bg{position:absolute;inset:0}
+.label{position:absolute;top:96px;left:0;right:0;text-align:center;font:800 34px 'Nunito';letter-spacing:6px;text-transform:uppercase}
+.title{position:absolute;left:80px;right:80px;text-align:center;font:700 112px/1.05 'Caveat'}
+.body{position:absolute;left:110px;right:110px;text-align:center;font:600 58px/1.32 'Fredoka'}
+.wm{position:absolute;bottom:70px;left:0;right:0;text-align:center;font:800 30px 'Nunito';letter-spacing:1px}
+</style>
+<script src="poster_data.js"></script>
+</head>
+<body>
+<div id="p"></div>
+<script>
+const q=new URLSearchParams(location.search), P=window.POSTER[q.get('k')];
+const pagi=P.jenis==='pagi', v=P.v;
+const T={
+ pagi:[
+  {bg:['#FDF1E4','#F7D5BA'],ink:'#5A4636',accent:'#E79B5E',label:'#B0734A'},
+  {bg:['#F4F6EE','#DCE5D0'],ink:'#3E4D37',accent:'#7F9373',label:'#556A4C'},
+  {bg:['#FBF9F4','#EAE1D0'],ink:'#4A3F33',accent:'#A3876A',label:'#8A6E52'},
+  {bg:['#FFF4F2','#F6D9D6'],ink:'#5A3A3E',accent:'#E08E96',label:'#B4646E'}],
+ malam:[
+  {bg:['#2C3A36','#4E6352'],ink:'#F6F1E4',accent:'#F3E3B0',label:'#C9D6BE'},
+  {bg:['#2E2740','#5E4F73'],ink:'#F7F0FA',accent:'#F3DFB0',label:'#D7C6E6'},
+  {bg:['#1C2640','#3D4E75'],ink:'#EEF2FA',accent:'#F5E6B8',label:'#BCC8E4'},
+  {bg:['#24302A','#3C5144'],ink:'#F1F4EC',accent:'#EADFB4',label:'#BFD1B9'}]};
+const c=T[P.jenis][v];
+let s=11;const r=()=>{s=(s*16807)%2147483647;return s/2147483647};
+function motif(){
+ if(pagi){
+  if(v===0)return `<circle cx="540" cy="1130" r="210" fill="${c.accent}" opacity=".55"/><g stroke="${c.accent}" stroke-width="10" stroke-linecap="round" opacity=".45">${[...Array(9)].map((_,i)=>{const a=Math.PI*(i/8);return `<line x1="${540-Math.cos(a)*250}" y1="${1130-Math.sin(a)*250}" x2="${540-Math.cos(a)*320}" y2="${1130-Math.sin(a)*320}"/>`}).join('')}</g><path d="M0 1240 Q270 1180 540 1240 T1080 1240 V1350 H0Z" fill="#FBF9F4" opacity=".7"/>`;
+  if(v===1)return [[120,1150,-25,1],[960,1180,25,1],[70,110,200,.6],[1010,120,150,.6]].map(([x,y,rt,sc])=>`<g transform="translate(${x} ${y}) rotate(${rt}) scale(${sc})" fill="${c.accent}" opacity=".35"><path d="M0 0 C40 -80 120 -90 160 -40 C110 -10 60 20 0 0Z"/><path d="M0 0 C-30 -90 20 -170 80 -190 C80 -120 50 -60 0 0Z"/><path d="M0 0 C70 10 140 60 150 130 C80 120 30 70 0 0Z"/></g>`).join('');
+  if(v===2)return `<g transform="translate(540 1090) scale(.8)" opacity=".5"><path d="M-130 -60 H110 V40 Q110 130 -10 130 Q-130 130 -130 40Z" fill="${c.accent}"/><path d="M110 -30 Q190 -30 190 30 Q190 80 110 80" stroke="${c.accent}" stroke-width="22" fill="none"/><g stroke="${c.accent}" stroke-width="12" fill="none" stroke-linecap="round"><path d="M-70 -110 q-20 -40 0 -80 q20 -40 0 -80"/><path d="M-10 -110 q-20 -40 0 -80 q20 -40 0 -80"/><path d="M50 -110 q-20 -40 0 -80 q20 -40 0 -80"/></g></g>`;
+  return [[160,1150],[920,1170],[540,1210],[110,130],[970,120]].map(([x,y],i)=>`<g transform="translate(${x} ${y}) scale(${i>2?.7:1})" opacity=".45">${[...Array(5)].map((_,k)=>`<ellipse cx="0" cy="-48" rx="30" ry="50" fill="${c.accent}" transform="rotate(${k*72})"/>`).join('')}<circle r="22" fill="#F6C77A"/></g>`).join('');
+ }
+ let st='';for(let i=0;i<46;i++){const x=r()*1080,y=r()*1350,rr=1.5+r()*3.5;st+=`<circle cx="${x}" cy="${y}" r="${rr}" fill="${c.accent}" opacity="${.35+r()*.6}"/>`}
+ const moon=`<defs><mask id="mm"><circle r="120" fill="#fff"/><circle cx="${v%2?-52:52}" cy="-30" r="110" fill="#000"/></mask><radialGradient id="glow"><stop offset="0" stop-color="${c.accent}" stop-opacity=".35"/><stop offset="1" stop-color="${c.accent}" stop-opacity="0"/></radialGradient></defs><g transform="translate(${v%2?820:260} 300)"><circle r="230" fill="url(#glow)"/><circle r="120" fill="${c.accent}" mask="url(#mm)"/></g>`;
+ const extra=v===1?`<path d="M0 1200 Q200 1120 420 1190 T880 1170 T1080 1190 V1350 H0Z" fill="#FFFFFF" opacity=".07"/>`:v===3?[[90,1250,-20],[990,1260,20]].map(([x,y,rt])=>`<g transform="translate(${x} ${y}) rotate(${rt})" fill="#0E1712" opacity=".55"><path d="M0 0 C40 -120 120 -160 170 -120 C110 -60 60 -20 0 0Z"/><path d="M0 0 C-40 -140 10 -260 80 -290 C80 -180 50 -80 0 0Z"/></g>`).join(''):'';
+ return st+moon+extra;
+}
+document.getElementById('p').innerHTML=`<svg class="bg" viewBox="0 0 1080 1350"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c.bg[0]}"/><stop offset="1" stop-color="${c.bg[1]}"/></linearGradient></defs><rect width="1080" height="1350" fill="url(#g)"/>${motif()}</svg>
+ <div class="label" style="color:${c.label}">${P.label}</div>
+ <div class="title" id="t" style="color:${c.ink}">${P.tajuk}</div>
+ <div class="body" id="b" style="color:${c.ink}">${P.teks}</div>
+ <div class="wm" style="color:${c.label}">@empayarbiz_momyizz</div>`;
+document.fonts.ready.then(()=>{
+ const t=document.getElementById('t'),b=document.getElementById('b');
+ let fs=58;b.style.fontSize=fs+'px';
+ while(b.offsetHeight>520&&fs>40){fs-=2;b.style.fontSize=fs+'px'}
+ const gap=36, total=t.offsetHeight+gap+b.offsetHeight;
+ const start=pagi?Math.max(240,250+(650-total)/2):Math.max(500,470+(560-total)/2);
+ t.style.top=start+'px'; b.style.top=(start+t.offsetHeight+gap)+'px';
+ window.READY=true;
+});
+</script>
+</body>
+</html>

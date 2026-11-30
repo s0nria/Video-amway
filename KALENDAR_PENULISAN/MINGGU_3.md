@@ -1461,6 +1461,8 @@ C) Makan pedas
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
+![Poster sapaan pagi](../poster/pagi-01.jpg)
+
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Kenapa kulit nampak penat hujung tahun?
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
@@ -1743,6 +1745,20 @@ Dan *ARTISTRY Multi-Defense UV Protect SPF50+/PA++++* sebagai langkah terakhir.
 Slot masih ada: [tarikh / masa]. Harga terkini Momyizz maklumkan bila [nama] berminat 💛
 ```
 
+### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
+
+```
+Selamat malam, ibu-ibu 🌙
+
+Hari ni mungkin penat, mungkin kalut. Tapi korang tetap sampai ke penghujungnya, dan itu dah cukup hebat.
+
+Letak telefon jauh sikit, tarik nafas perlahan tiga kali, dan beri badan rehat yang dia layak dapat.
+
+Esok kita mula semula, lebih segar 💛
+```
+
+![Poster penutup malam](../poster/malam-01.jpg)
+
 ### 🚪 PINTU DM: komen SLOT
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
@@ -1798,8 +1814,9 @@ Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi 
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] 🌅 07:30 Sapaan pagi: Threads · Facebook
+- [ ] 🌅 07:30 Sapaan pagi + poster: Threads · Facebook
 - [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
+- [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook
 - [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook
 - [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
 - [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
@@ -1828,6 +1845,8 @@ C) 6 jam
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
+
+![Poster sapaan pagi](../poster/pagi-02.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Kopi petang yang curi tidur malam
 
@@ -2065,6 +2084,20 @@ Save & kongsi 💛
 Follow Momyizz untuk tips setiap hari
 ```
 
+### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
+
+```
+Selamat malam 🌙
+
+Kalau hari ni banyak sangat kopi, takpe. Esok boleh cuba kurangkan sikit lepas tengah hari.
+
+Malam ni, cuba matikan lampu terang sejam sebelum tidur dan biar fikiran perlahan-lahan reda.
+
+Tidur yang lena hari ni = tenaga yang cukup esok ✨
+```
+
+![Poster penutup malam](../poster/malam-02.jpg)
+
 ### 🚪 PINTU DM: komen KOPI
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
@@ -2118,8 +2151,9 @@ Boleh Momyizz tanya sikit: Biasanya pagi [nama] sempat sarapan tak? Selalu makan
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] 🌅 07:30 Sapaan pagi: Threads · Facebook
+- [ ] 🌅 07:30 Sapaan pagi + poster: Threads · Facebook
 - [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
+- [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook
 - [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook
 - [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
 - [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook

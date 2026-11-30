@@ -39,6 +39,7 @@ Satu kalendar berterusan: **Hari 1 = 12 Nov 2026**. November = Hari 1–19 (12�
 | 17:30 | ✍️ Teks: tips praktikal | Threads · Facebook | Post terus |
 | 21:00 | ✍️ Teks: info penting / alert | Threads · Facebook | Post terus |
 | 20:30 | 📱 IG / FB Stories 3 bingkai (poll · di sebalik tabir · kotak soalan) | Instagram · Facebook | Sticker dalam app |
+| 22:00 | 🌙 Penutup malam + poster (tenang, positif, semangat esok) | Threads · Facebook | Post terus |
 | Bila sesuai | 💬 Hard-sell | WhatsApp / group tertutup | Hantar terus |
 
 **🚪 Pintu DM (mulai Hari 15):** setiap hari ada kata kunci komen, komen pin TikTok, soalan A/B hujung video, 3 bingkai Stories dan templat balasan DM. Insight & jadual setiap platform: `INSIGHT_PLATFORM.md`.

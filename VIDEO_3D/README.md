@@ -37,3 +37,8 @@ Perlu: Node, Playwright + Chromium, ffmpeg, python3. Render 57 s ambil lebih kur
 
 ## Templat untuk hari lain
 Salin `hari07-span.html`. Masa setiap elemen ditetapkan dalam `window.renderAt(t)` (t dalam saat): `show(id, t, mula, tamat)` untuk teks DOM, dan kedudukan objek 3D dikira terus dari `t`, jadi render sentiasa sama setiap kali.
+
+## Poster sapaan pagi & penutup malam (Disember)
+Templat asli (bukan gambar Pinterest, supaya tiada isu hak cipta): `poster.html` (1080×1350, 4 variasi pagi & 4 variasi malam, palet MUJI).
+Teks dari `KALENDAR_PENULISAN/pagi_data.py` (`PAGI`, `MALAM`); `bina.py` jana `poster_data.js`.
+Render semua: `node VIDEO_3D/render_poster.js` (atau beri kunci, contoh `pagi-01 malam-01`). Hasil: `poster/*.jpg`, dideploy ke Pages bersama worksheet.

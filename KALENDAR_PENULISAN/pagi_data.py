@@ -104,3 +104,101 @@ PAGI = {
   "Selamat pagi, hari terakhir 2026 ✨ Terima kasih sudi bersama Momyizz. Semoga 2027 lebih sihat & bahagia 💛",
   "Purata berapa hari untuk tabiat baharu jadi automatik (Lally, 2010)?", ["7 hari", "21 hari", "66 hari"], "C"),
 }
+
+# 22:00 Penutup malam (DISAHKAN pengguna 30 Nov 2026): tenang, positif, bangkit bertenaga esok. Threads & Facebook + poster.
+# Format: tema -> (teks penuh <= 500 aksara, ayat poster <= 90 aksara)
+MALAM = {
+ "Kulit kusam hujung tahun: aircond, tidur lewat & stres": (
+  "Selamat malam, ibu-ibu 🌙\n\nHari ni mungkin penat, mungkin kalut. Tapi korang tetap sampai ke penghujungnya, dan itu dah cukup hebat.\n\nLetak telefon jauh sikit, tarik nafas perlahan tiga kali, dan beri badan rehat yang dia layak dapat.\n\nEsok kita mula semula, lebih segar 💛",
+  "Penat hari ni tanda korang dah berusaha. Rehatlah, esok kita mula semula 💛"),
+ "Kafein & tidur": (
+  "Selamat malam 🌙\n\nKalau hari ni banyak sangat kopi, takpe. Esok boleh cuba kurangkan sikit lepas tengah hari.\n\nMalam ni, cuba matikan lampu terang sejam sebelum tidur dan biar fikiran perlahan-lahan reda.\n\nTidur yang lena hari ni = tenaga yang cukup esok ✨",
+  "Biar fikiran reda, biar badan rehat. Esok tenaga korang lebih penuh ✨"),
+ "Cara cuci muka yang betul: 60 saat & air suam": (
+  "Selamat malam, cantik 🌙\n\nSebelum tidur, beri satu minit untuk diri sendiri: cuci muka perlahan, sapu pelembap, dan senyum pada cermin.\n\nBukan sebab nak sempurna, tapi sebab korang layak dijaga.\n\nTidur lena, esok kita bangun dengan wajah yang lebih segar 💛",
+  "Satu minit untuk diri sendiri sebelum tidur. Korang layak dijaga 💛"),
+ "Usus: 'otak kedua' & tempat nutrien diserap": (
+  "Selamat malam 🌙\n\nTerima kasih pada badan yang bekerja keras hari ni, mencerna, menyerap dan membawa korang ke sana sini.\n\nMalam ni, rehatkan perut sebelum tidur, minum segelas air, dan lepaskan apa yang tak dapat diubah hari ni.\n\nEsok, kita jaga dia lebih baik lagi 🌿",
+  "Terima kasih badan, sebab bekerja keras hari ni. Rehatlah 🌿"),
+ "Di sebalik tabir: sesi facial di rumah Momyizz": (
+  "Selamat malam, ibu hebat 🌙\n\nHari ni korang mungkin jaga ramai orang. Sekarang giliran korang untuk dijaga, walaupun hanya 10 minit.\n\nDuduk diam, minum air suam, dan ingat satu perkara baik yang korang buat hari ni.\n\nEsok, mulakan dengan rasa cukup 💛",
+  "Sekarang giliran korang untuk dijaga, walaupun hanya 10 minit 💛"),
+ "Usus & otak saling berhubung": (
+  "Selamat malam 🌙\n\nHari ni dah makan sayur? Kalau belum cukup, takpe. Esok ada peluang baru.\n\nYang penting, korang sedar dan mahu cuba. Itu langkah pertama yang paling susah.\n\nTidur awal sikit malam ni, supaya esok badan & fikiran sama-sama segar 🌿",
+  "Belum sempurna hari ni? Takpe. Esok ada peluang baru 🌿"),
+ "Toner: perlu ke tak?": (
+  "Selamat malam Isnin 🌙\n\nHari pertama minggu ni dah lepas. Apa pun yang berlaku, korang dah berjaya melaluinya.\n\nSenaraikan satu perkara yang korang syukuri hari ni, walaupun kecil.\n\nRehat cukup-cukup, esok kita teruskan langkah demi langkah 💛",
+  "Hari pertama minggu ni dah berjaya dilalui. Bangga dengan diri sendiri 💛"),
+ "Probiotik vs prebiotik vs makanan fermentasi": (
+  "Selamat malam 🌙\n\nBadan yang tenang mudah tidur lena. Elak makan berat dekat waktu tidur, dan biar perut berehat.\n\nTutup hari ni dengan doa dan harapan yang baik untuk diri sendiri dan keluarga.\n\nEsok, kita bangun dengan perut ringan & hati lapang 🌿",
+  "Tutup hari dengan harapan yang baik. Esok bangun dengan hati lapang 🌿"),
+ "Susunan skincare: dari nipis ke pekat": (
+  "Selamat malam ✨\n\nTak perlu banyak langkah untuk jaga diri. Cuci muka, lembapkan, tidur cukup. Asas yang konsisten lebih bermakna dari rutin yang sempurna.\n\nSama juga dengan hidup: satu langkah kecil setiap hari.\n\nRehatlah, esok kita sambung lagi 💛",
+  "Satu langkah kecil setiap hari lebih bermakna dari sempurna sekali ✨"),
+ "Sarapan untuk otak: telur, oat & bijirin": (
+  "Selamat malam 🌙\n\nNak pagi esok kurang kalut? Sediakan satu benda malam ni: telur rebus dalam peti, oat dalam bekas, atau botol air di meja.\n\nPersediaan kecil malam ni, pagi esok lebih tenang.\n\nTidur lena, semoga esok penuh tenaga 🍳",
+  "Persediaan kecil malam ni, pagi esok lebih tenang 🌙"),
+ "Soalan paling kerap tentang facial di rumah": (
+  "Selamat malam Jumaat 🌙\n\nMinggu ni dah hampir habis. Terima kasih pada diri sendiri sebab terus bertahan dan berusaha.\n\nMalam ni, tutup telefon awal sikit dan habiskan masa dengan orang tersayang.\n\nSemoga hujung minggu korang tenang & penuh rehat 💛",
+  "Terima kasih pada diri sendiri sebab terus bertahan minggu ni 💛"),
+ "Pemakanan usus sihat: 30 jenis tumbuhan seminggu": (
+  "Selamat malam hujung minggu 🌙\n\nHari ni dah rehat secukupnya? Kalau belum, malam ni masa yang sesuai.\n\nTak perlu buat semua. Cukup buat apa yang buat hati tenang.\n\nEsok kita isi semula tenaga untuk minggu baru 🌿",
+  "Tak perlu buat semua. Cukup buat apa yang buat hati tenang 🌿"),
+ "Kulit sensitif: patch test & bila perlu jumpa doktor kulit": (
+  "Selamat malam Ahad 🌙\n\nMinggu baru bermula esok. Bukan perlu sempurna, cukup bersedia.\n\nSediakan pakaian, beg dan bekal awal malam ni. Kemudian beri diri sendiri izin untuk tidur awal.\n\nKorang dah bersedia lebih dari yang korang sangka 💛",
+  "Minggu baru bermula esok. Bukan perlu sempurna, cukup bersedia 💛"),
+ "Dinding usus & 'leaky gut': fakta vs viral": (
+  "Selamat malam 🔬\n\nBanyak berita menakutkan di media sosial hari ni? Tak semua perlu dibawa tidur.\n\nTutup aplikasi, tarik nafas perlahan, dan fokus pada apa yang korang boleh kawal: makan, tidur, bergerak.\n\nFikiran tenang, tidur lena, esok lebih kuat 💛",
+  "Tak semua berita perlu dibawa tidur. Fokus pada apa yang boleh dikawal 💛"),
+ "Masker muka: berapa kerap & cara betul": (
+  "Selamat malam 🌙\n\nRehat bukan tanda lemah. Rehat ialah cara badan & minda pulih untuk esok.\n\nMalam ni, cuba 5 minit tanpa skrin sebelum tidur. Dengar nafas sendiri, rasakan badan berehat.\n\nEsok, korang bangun dengan versi diri yang lebih segar ✨",
+  "Rehat bukan tanda lemah. Rehat ialah cara kita pulih untuk esok ✨"),
+ "Makanan untuk otak: omega-3 & ikan tempatan": (
+  "Selamat malam 🌙\n\nOtak pun perlu rehat selepas seharian berfikir, merancang dan risau tentang semua orang.\n\nTulis 3 perkara yang perlu dibuat esok, kemudian lepaskan dari fikiran. Kertas boleh ingat untuk korang.\n\nTidur lena, esok fikiran lebih jelas 🧠",
+  "Tulis apa yang perlu dibuat esok, kemudian lepaskan. Tidurlah 🧠"),
+ "Facial di rumah vs di spa: apa bezanya": (
+  "Selamat malam, ibu-ibu 🌙\n\nKorang tak perlu jadi kuat setiap masa. Penat itu normal, menangis pun tak apa.\n\nYang penting, korang tak bersendirian. Ramai ibu di luar sana rasa perkara yang sama.\n\nRehatlah malam ni. Esok, kita bangkit semula sama-sama 💛",
+  "Tak perlu kuat setiap masa. Rehatlah, esok kita bangkit sama-sama 💛"),
+ "Protein tumbuhan & usus: soya, tempe, kekacang": (
+  "Selamat malam 🌙\n\nHari ni dah masak, kemas, jaga keluarga. Itu bukan perkara kecil.\n\nBeri diri sendiri pujian sebelum tidur. Sebut dalam hati: 'Hari ni dah buat yang terbaik.' Momyizz pun buat setiap malam.\n\nEsok, kita teruskan dengan semangat baru 🌿",
+  "Puji diri sendiri sebelum tidur: hari ni dah buat yang terbaik 🌿"),
+ "SPF setiap hari, termasuk selepas facial": (
+  "Selamat malam Sabtu 🌙\n\nSeronok keluar dengan keluarga hari ni? Simpan kenangan baik tu dalam hati.\n\nMalam ni, rehatkan kaki, minum air, dan tidur cukup.\n\nHujung minggu bukan untuk kejar semua, tapi untuk isi semula tenaga 💛",
+  "Hujung minggu bukan untuk kejar semua, tapi untuk isi semula tenaga 💛"),
+ "Jantung, otak & tidur: rumusan siri": (
+  "Selamat malam Ahad 🌙\n\nTabiat sihat bukan perlombaan. Satu langkah kecil yang korang kekalkan lebih bermakna dari sepuluh yang terhenti.\n\nEsok minggu baru. Pilih satu tabiat untuk diteruskan.\n\nTidur lena, jantung tenang, esok lebih bertenaga ❤️",
+  "Tabiat sihat bukan perlombaan. Satu langkah kecil yang kekal ❤️"),
+ "Hadiah hujung tahun: sesi facial untuk ibu & kawan": (
+  "Selamat malam 🌙\n\nSebelum tidur, hantar satu mesej kepada orang yang korang sayang: 'Terima kasih, sebab ada.'\n\nHadiah paling berharga kadang-kadang hanyalah perhatian.\n\nTidur dengan hati yang penuh, esok bangun dengan senyuman 💛",
+  "Hadiah paling berharga kadang-kadang hanyalah perhatian 💛"),
+ "Flora intim wanita: bakteria baik yang jaga keseimbangan": (
+  "Selamat malam, wanita hebat 🌸\n\nBadan korang bijak menjaga dirinya. Tugas kita cuma beri dia rehat, air dan makanan yang baik.\n\nMalam ni, dengar badan. Kalau penat, tidur awal. Kalau risau, tulis dan lepaskan.\n\nEsok, bangun dengan rasa sayang pada diri sendiri 💛",
+  "Dengar badan korang. Kalau penat, tidur awal. Esok lebih kuat 🌸"),
+ "Rutin kulit 5 minit malam untuk ibu sibuk": (
+  "Selamat malam 🌙\n\n5 minit sebelum tidur untuk diri sendiri: cuci muka, sapu pelembap, tutup lampu.\n\nRutin kecil ni bukan sekadar untuk kulit, tapi tanda korang hargai diri sendiri.\n\nTidur lena, esok bangun lebih segar & bersemangat ✨",
+  "5 minit untuk diri sendiri sebelum tidur. Korang layak dihargai ✨"),
+ "Kebersihan intim: kurang produk, lebih selesa": (
+  "Selamat malam 🌸\n\nKadang-kadang kurang itu lebih: kurang risau, kurang bandingkan diri, kurang skrin sebelum tidur.\n\nMalam ni, lepaskan satu perkara yang buat korang rasa berat.\n\nEsok, mulakan dengan hati yang lebih ringan 💛",
+  "Kurang risau, kurang bandingkan diri. Esok hati lebih ringan 💛"),
+ "Kulit dari dalam: tidur, air & pemakanan": (
+  "Selamat malam 🌙\n\nCuti umum hari ni dah dinikmati? Semoga ada masa rehat dan gelak ketawa bersama keluarga.\n\nTidur cukup malam ni ialah 'skincare' paling murah dan paling berkesan untuk badan pulih.\n\nEsok, bangun dengan tenaga yang penuh 🍊",
+  "Tidur cukup ialah rehat terbaik untuk badan pulih. Selamat malam 🌙"),
+ "Kranberi: fakta vs mitos": (
+  "Selamat malam Sabtu 🌙\n\nTak semua yang viral itu betul, dan tak semua yang perlahan itu salah.\n\nTeruskan perjalanan sihat korang dengan tenang, ikut fakta dan ikut keselesaan badan sendiri.\n\nSemoga Ahad esok penuh rehat & bahagia 💛",
+  "Teruskan perjalanan dengan tenang. Perlahan pun tetap maju 💛"),
+ "Kesilapan skincare paling biasa": (
+  "Selamat malam Ahad 🌙\n\nSilap itu sebahagian dari belajar. Momyizz pun banyak kali silap sebelum jumpa rutin yang sesuai.\n\nJangan marah diri sendiri. Esok cuba lagi, dengan ilmu yang lebih.\n\nMinggu terakhir 2026 bermula esok. Jom habiskan dengan baik 💛",
+  "Silap itu sebahagian dari belajar. Esok cuba lagi 💛"),
+ "Bila wanita perlu jumpa doktor & saringan serviks": (
+  "Selamat malam 🩺\n\nMenjaga diri bukan pentingkan diri. Bila korang sihat, keluarga pun lebih bahagia.\n\nKalau ada pemeriksaan yang tertangguh, tulis dalam kalendar malam ni.\n\nTidur lena, esok kita teruskan menjaga diri 💛",
+  "Menjaga diri bukan pentingkan diri. Korang penting 💛"),
+ "Kulit untuk majlis & cuti sekolah: persediaan 7 hari": (
+  "Selamat malam 🎉\n\nHujung tahun memang penuh majlis dan jemputan. Seronok, tapi penat juga.\n\nMalam ni, rehatkan kaki dan minda. Senyuman korang esok lebih cantik bila badan cukup rehat.\n\nTidur lena, semoga esok menyeronokkan 💛",
+  "Senyuman paling cantik datang dari badan yang cukup rehat 💛"),
+ "Rutin harian wanita sihat: usus, tidur, air & gerak": (
+  "Selamat malam 🌸\n\nEsok hari terakhir 2026. Apa satu perkara yang korang bangga capai tahun ni?\n\nKecil pun tak apa: lebih kerap minum air, tidur lebih awal, atau lebih sayang diri sendiri.\n\nTidur lena, esok kita tutup tahun dengan senyuman 💛",
+  "Apa satu perkara yang korang bangga capai tahun ni? 🌸"),
+ "Azam kulit 2027 & refleksi akhir tahun": (
+  "Selamat malam terakhir 2026 ✨\n\nTerima kasih sebab sudi belajar, mencuba dan bertahan bersama Momyizz sepanjang tahun ni.\n\nBawa satu tabiat baik ke 2027. Lepaskan yang memberatkan di 2026.\n\nSemoga tahun baru lebih sihat, tenang & bahagia untuk korang sekeluarga 💛",
+  "Bawa satu tabiat baik ke 2027. Lepaskan yang memberatkan ✨"),
+}

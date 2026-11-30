@@ -27,6 +27,8 @@ C) Gluten
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
+![Poster sapaan pagi](../poster/pagi-10.jpg)
+
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Telur setiap pagi: kebiasaan lama yang ada sains
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
@@ -275,6 +277,20 @@ Save & kongsi 💛
 Follow Momyizz untuk tips setiap hari
 ```
 
+### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
+
+```
+Selamat malam 🌙
+
+Nak pagi esok kurang kalut? Sediakan satu benda malam ni: telur rebus dalam peti, oat dalam bekas, atau botol air di meja.
+
+Persediaan kecil malam ni, pagi esok lebih tenang.
+
+Tidur lena, semoga esok penuh tenaga 🍳
+```
+
+![Poster penutup malam](../poster/malam-10.jpg)
+
 ### 🚪 PINTU DM: komen SARAPAN
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
@@ -329,8 +345,9 @@ Boleh Momyizz tanya sikit: Biasanya pagi [nama] sempat sarapan tak? Selalu makan
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] 🌅 07:30 Sapaan pagi: Threads · Facebook
+- [ ] 🌅 07:30 Sapaan pagi + poster: Threads · Facebook
 - [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
+- [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook
 - [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook
 - [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
 - [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
@@ -357,6 +374,8 @@ B) Salah, boleh, tapi pilih produk teliti & uji dulu
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
+
+![Poster sapaan pagi](../poster/pagi-11.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): 5 soalan paling kerap pasal facial di rumah
 
@@ -622,6 +641,20 @@ Terima kasih bertanya pasal facial di rumah Momyizz! Ringkasnya:
 Boleh Momyizz tahu kulit [nama] jenis apa? Slot yang ada: [pilihan 1] atau [pilihan 2]. Harga terkini Momyizz maklumkan 💛
 ```
 
+### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
+
+```
+Selamat malam Jumaat 🌙
+
+Minggu ni dah hampir habis. Terima kasih pada diri sendiri sebab terus bertahan dan berusaha.
+
+Malam ni, tutup telefon awal sikit dan habiskan masa dengan orang tersayang.
+
+Semoga hujung minggu korang tenang & penuh rehat 💛
+```
+
+![Poster penutup malam](../poster/malam-11.jpg)
+
 ### 🚪 PINTU DM: komen SLOT
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
@@ -676,8 +709,9 @@ Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi 
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] 🌅 07:30 Sapaan pagi: Threads · Facebook
+- [ ] 🌅 07:30 Sapaan pagi + poster: Threads · Facebook
 - [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
+- [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook
 - [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook
 - [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
 - [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
@@ -706,6 +740,8 @@ C) Enzim perut
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
+
+![Poster sapaan pagi](../poster/pagi-12.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Cabaran 30 jenis tumbuhan seminggu
 
@@ -972,6 +1008,20 @@ Makanan tetap sumber utama serat. Keputusan berbeza mengikut individu. Harga ter
 Perkongsian ilmu umum. Bukan nasihat perubatan.
 ```
 
+### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
+
+```
+Selamat malam hujung minggu 🌙
+
+Hari ni dah rehat secukupnya? Kalau belum, malam ni masa yang sesuai.
+
+Tak perlu buat semua. Cukup buat apa yang buat hati tenang.
+
+Esok kita isi semula tenaga untuk minggu baru 🌿
+```
+
+![Poster penutup malam](../poster/malam-12.jpg)
+
 ### 🚪 PINTU DM: komen 30
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
@@ -1026,8 +1076,9 @@ Boleh Momyizz tanya sikit: Seminggu, lebih kurang berapa jenis sayur, buah & kek
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] 🌅 07:30 Sapaan pagi: Threads · Facebook
+- [ ] 🌅 07:30 Sapaan pagi + poster: Threads · Facebook
 - [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
+- [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook
 - [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook
 - [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
 - [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
@@ -1056,6 +1107,8 @@ C) 30 hari
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
+
+![Poster sapaan pagi](../poster/pagi-13.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Kulit sensitif? Uji dulu sebelum sapu satu muka
 
@@ -1322,6 +1375,20 @@ Untuk kulit sensitif, Momyizz guna rangkaian *ARTISTRY Skin Nutrition Renewing*:
 Momyizz tanya sejarah alahan dulu sebelum mula. Slot: [tarikh / masa]. Harga terkini Momyizz maklumkan 💛
 ```
 
+### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
+
+```
+Selamat malam Ahad 🌙
+
+Minggu baru bermula esok. Bukan perlu sempurna, cukup bersedia.
+
+Sediakan pakaian, beg dan bekal awal malam ni. Kemudian beri diri sendiri izin untuk tidur awal.
+
+Korang dah bersedia lebih dari yang korang sangka 💛
+```
+
+![Poster penutup malam](../poster/malam-13.jpg)
+
 ### 🚪 PINTU DM: komen SENSITIF
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
@@ -1376,8 +1443,9 @@ Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi 
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] 🌅 07:30 Sapaan pagi: Threads · Facebook
+- [ ] 🌅 07:30 Sapaan pagi + poster: Threads · Facebook
 - [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
+- [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook
 - [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook
 - [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
 - [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
@@ -1405,6 +1473,8 @@ B) Belum
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
+
+![Poster sapaan pagi](../poster/pagi-14.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): 'Leaky gut' tengah viral. Ini faktanya
 
@@ -1672,6 +1742,20 @@ Kalau [nama] ada simptom perut berpanjangan, jumpa doktor dulu ya. Harga terkini
 Perkongsian ilmu umum. Bukan nasihat perubatan.
 ```
 
+### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
+
+```
+Selamat malam 🔬
+
+Banyak berita menakutkan di media sosial hari ni? Tak semua perlu dibawa tidur.
+
+Tutup aplikasi, tarik nafas perlahan, dan fokus pada apa yang korang boleh kawal: makan, tidur, bergerak.
+
+Fikiran tenang, tidur lena, esok lebih kuat 💛
+```
+
+![Poster penutup malam](../poster/malam-14.jpg)
+
 ### 🚪 PINTU DM: komen FAKTA
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
@@ -1726,8 +1810,9 @@ Boleh Momyizz tanya sikit: Perut [nama] biasanya rasa macam mana lepas makan: se
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] 🌅 07:30 Sapaan pagi: Threads · Facebook
+- [ ] 🌅 07:30 Sapaan pagi + poster: Threads · Facebook
 - [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
+- [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook
 - [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook
 - [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
 - [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
@@ -1755,6 +1840,8 @@ B) Masker berlabel, ikut arahan
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
+
+![Poster sapaan pagi](../poster/pagi-15.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Masker setiap hari, lagi bagus?
 
@@ -2002,6 +2089,20 @@ Save & kongsi 💛
 Follow Momyizz untuk tips setiap hari
 ```
 
+### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
+
+```
+Selamat malam 🌙
+
+Rehat bukan tanda lemah. Rehat ialah cara badan & minda pulih untuk esok.
+
+Malam ni, cuba 5 minit tanpa skrin sebelum tidur. Dengar nafas sendiri, rasakan badan berehat.
+
+Esok, korang bangun dengan versi diri yang lebih segar ✨
+```
+
+![Poster penutup malam](../poster/malam-15.jpg)
+
 ### 🚪 PINTU DM: komen MASKER
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
@@ -2056,8 +2157,9 @@ Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi 
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] 🌅 07:30 Sapaan pagi: Threads · Facebook
+- [ ] 🌅 07:30 Sapaan pagi + poster: Threads · Facebook
 - [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
+- [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook
 - [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook
 - [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
 - [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
@@ -2085,6 +2187,8 @@ C) Rambut
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
+
+![Poster sapaan pagi](../poster/pagi-16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Ikan kembung: makanan otak yang murah
 
@@ -2363,6 +2467,20 @@ Ini pelengkap, bukan pengganti makan ikan. 🙏 Reply "OMEGA" kalau nak tahu leb
 Perkongsian ilmu umum. Bukan nasihat perubatan.
 ```
 
+### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
+
+```
+Selamat malam 🌙
+
+Otak pun perlu rehat selepas seharian berfikir, merancang dan risau tentang semua orang.
+
+Tulis 3 perkara yang perlu dibuat esok, kemudian lepaskan dari fikiran. Kertas boleh ingat untuk korang.
+
+Tidur lena, esok fikiran lebih jelas 🧠
+```
+
+![Poster penutup malam](../poster/malam-16.jpg)
+
 ### 🚪 PINTU DM: komen IKAN
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
@@ -2416,8 +2534,9 @@ Boleh Momyizz tanya sikit: Seminggu, berapa kali keluarga [nama] makan ikan? Ika
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] 🌅 07:30 Sapaan pagi: Threads · Facebook
+- [ ] 🌅 07:30 Sapaan pagi + poster: Threads · Facebook
 - [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
+- [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook
 - [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook
 - [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
 - [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook

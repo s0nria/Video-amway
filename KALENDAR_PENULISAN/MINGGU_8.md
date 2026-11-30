@@ -27,6 +27,8 @@ C) 66 hari
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
+![Poster sapaan pagi](../poster/pagi-31.jpg)
+
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Terima kasih 2026 💛
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
@@ -281,6 +283,20 @@ Slot facial di rumah Januari 2027 dah dibuka. Sesi lebih kurang [tempoh] di [kaw
 Slot Januari: [tarikh / masa]. Harga terkini Momyizz maklumkan 💛
 ```
 
+### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
+
+```
+Selamat malam terakhir 2026 ✨
+
+Terima kasih sebab sudi belajar, mencuba dan bertahan bersama Momyizz sepanjang tahun ni.
+
+Bawa satu tabiat baik ke 2027. Lepaskan yang memberatkan di 2026.
+
+Semoga tahun baru lebih sihat, tenang & bahagia untuk korang sekeluarga 💛
+```
+
+![Poster penutup malam](../poster/malam-31.jpg)
+
 ### 🚪 PINTU DM: komen 2027
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
@@ -335,8 +351,9 @@ Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi 
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] 🌅 07:30 Sapaan pagi: Threads · Facebook
+- [ ] 🌅 07:30 Sapaan pagi + poster: Threads · Facebook
 - [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
+- [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook
 - [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook
 - [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
 - [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
