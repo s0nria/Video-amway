@@ -538,7 +538,7 @@ def md_index(days):
          "Satu kalendar berterusan: **Hari 1 = 12 Nov 2026**. November = Hari 1–19 (12–30 Nov). **Disember = Hari 20–50 (1–31 Dis).**", "",
          "- **November:** fokus BodyKey Nutritious Meal Shake formula baharu (perisa pisang) + 🔥 siri trending Tidur, Otak & Usus (semakan podcast: `PODCAST_SEMAKAN.md`).",
          "- **Disember (selang-seli, disusun semula 30 Nov):** hari **ganjil** (1, 3, 5 … 31 Dis) = 💆‍♀️ Siri Kulit & Facial Spa di Rumah (promosi slot facial, produk ARTISTRY Skin Nutrition; pintu DM 'SLOT'). Hari **genap** = 🔥 siri trending, 🌿 Siri Usus Sihat, kemudian 🌸 Siri Wanita Sihat (22–30 Dis).",
-         "- Facial: 1–11 Dis siap salin; 13–31 Dis rancangan (jana dengan Claude). Isi **[tempoh] [kawasan] [tarikh / masa]** dengan maklumat sebenar. Tiada janji cerah / hilang jerawat, tiada harga dalam teks awam.",
+         "- Facial: semua 16 hari siap salin. Isi **[tempoh] [kawasan] [tarikh / masa]** dengan maklumat sebenar. Tiada janji cerah / hilang jerawat, tiada harga dalam teks awam.",
          "- Konten November yang belum digunakan dipindah ke Januari 2027 (`JANUARI_NANTI` dalam `kalendar_data.py`).",
          "- Konten November yang belum ditick: worksheet tab **Tulis** → **Disember** senaraikan, boleh ganti mana-mana hari Disember.", "",
          "| Fail | Isi |", "|---|---|",

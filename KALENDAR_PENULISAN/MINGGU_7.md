@@ -326,6 +326,312 @@ Boleh Momyizz tanya sikit: Rutin pagi [nama] biasanya macam mana: sempat minum a
 - [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 
+## Hari 44 (25 Dis) · 💆‍♀️ Siri Kulit & Facial Spa di Rumah · Kulit dari dalam: tidur, air & pemakanan
+
+> 🧩 **Produk penyelesai masalah:** Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) · **Masalah:** Banyak produk tapi kulit tetap kusam
+> **Key selling:** cleanser ikut jenis kulit: terbukti klinikal buang kekotoran termasuk PM2.5, tak keringkan kulit, pH seimbang · Renewing Foaming Cleanser rasmi sesuai kulit sensitif · ARTISTRY Clean: tanpa paraben, ftalat, minyak mineral, surfaktan sulfat · Multi-Defense UV Protect SPF50+/PA++++ langkah terakhir · sesi [tempoh] di rumah pelanggan, kawasan [kawasan] · **Gambar:** `AMWAY_BRAND/PRODUK/artistry-balancing-jelly-cleanser.png`
+
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Skincare penuh rak, kulit tetap kusam?
+
+> Salin skrip ini ke CapCut / Flow untuk edit video.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+> Cerita peribadi mesti benar. Ubah butiran ikut kehidupan sebenar Momyizz sebelum rakam. Siri Kulit & Facial Spa. Tiada janji cerah / hilang jerawat / anti-penuaan. Harga & slot dalam DM sahaja. Produk boleh kelihatan, nama tak disebut dalam teks awam. Sticker: 14-blazer-tutup-mulut.
+
+| Masa | Visual | Teks atas skrin / suara |
+|---|---|---|
+| 0–3s | Rak skincare penuh, Momyizz tengok cermin, mengeluh | Rak skincare penuh, tapi kulit tetap nampak penat? 😮‍💨 |
+| 3–15s | Momyizz potong jambu batu & betik | Badan perlukan vitamin C untuk hasilkan kolagen. Sumber tempatan: jambu batu, betik, oren. |
+| 15–28s | Momyizz tutup lampu awal, telefon di luar bilik | Tidur pun penting. Kajian awal dapati orang kurang tidur dinilai nampak lebih letih. |
+| 28–40s | Momyizz minum air, makan ikan & sayur | Air cukup, protein & sayur. Kulit dijaga dari luar dan dari dalam. |
+| 40–45s | Momyizz ke kamera | Mana paling susah: tidur, air atau makan? Komen 👇 | Perkongsian ilmu umum. Bukan nasihat perubatan. |
+
+**Caption video**
+
+```
+Kulit dijaga dari luar & dari dalam 🥗
+
+Sumber: NIH Office of Dietary Supplements; Sundelin et al., 2013.
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #KulitSihat #Pemakanan
+```
+
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): 5 buah tempatan kaya vitamin C
+
+> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 08-satin-thumbs-up.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+| Masa | Komponen kit | Teks atas skrin | Animasi |
+|---|---|---|---|
+| 0–3s | HOOK | 5 buah tempatan kaya vitamin C 🍊 | Pop |
+| 3–9s | CHECKLIST baris 1 | ✓ Jambu batu<br>✓ Betik | Baris muncul |
+| 9–15s | CHECKLIST baris 2 | ✓ Oren<br>✓ Nanas | Baris muncul |
+| 15–22s | CHECKLIST baris 3 + NOTA_TANGAN | ✓ Mangga<br>Vitamin C perlu untuk kolagen | Baris + tulisan tangan |
+| 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
+
+**Caption**
+
+```
+5 buah tempatan kaya vitamin C 🍊 Save!
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #KulitSihat
+```
+
+### 🎞️ 19:30 · UNTUK VIDEO MOTION GRAFIK (Masalah → penyelesaian): Skincare mahal, kulit kusam
+
+> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 14-blazer-tutup-mulut.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+| Masa | Komponen kit | Teks atas skrin | Animasi |
+|---|---|---|---|
+| 0–3s | HOOK | Skincare mahal, kulit tetap kusam? 😮‍💨 | Pop |
+| 3–8s | BIG_WORD | SEMAK TABIAT | Pop besar |
+| 8–15s | KAD_FAKTA | Tidur, pemakanan & air turut mempengaruhi rupa kulit. | Kad naik |
+| 15–22s | NOTA_TANGAN | Luar + dalam = dua-dua penting | Tulisan tangan |
+| 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
+
+**Caption**
+
+```
+Kulit dari luar & dari dalam 🥗
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #Skincare
+```
+
+### 🖼️ 12:30 · UNTUK CAROUSEL (Instagram / Facebook): Pinggan 'glowing' 5 komponen
+
+> Salin teks setiap slaid ke Canva / CapCut untuk edit carousel.
+
+**Slaid 1**
+
+```
+PINGGAN 'GLOWING' 🥗
+5 komponen
+```
+
+**Slaid 2**
+
+```
+1️⃣ BUAH VITAMIN C
+Jambu batu, betik, oren. Perlu untuk kolagen.
+🟢 (NIH)
+```
+
+**Slaid 3**
+
+```
+2️⃣ PROTEIN
+Ikan, telur, tempe, kekacang.
+```
+
+**Slaid 4**
+
+```
+3️⃣ SAYUR BERWARNA
+Separuh pinggan.
+```
+
+**Slaid 5**
+
+```
+4️⃣ LEMAK BAIK
+Ikan berlemak, kacang.
+```
+
+**Slaid 6**
+
+```
+5️⃣ AIR KOSONG
+Bukan minuman manis.
+Save 🥗
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+```
+
+**Caption carousel**
+
+```
+Pinggan 'glowing' 5 komponen. Save 🥗
+
+Sumber: NIH ODS.
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #KulitSihat
+```
+
+### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
+
+**13:00 · Info ringkas** (160 / 500 aksara)
+
+```
+Info ringkas: badan tak boleh menghasilkan vitamin C sendiri, sedangkan ia diperlukan untuk penghasilan kolagen. Dapatkan dari buah & sayur setiap hari. (NIH) 🍊
+```
+
+📘 *Versi FB latar warna* (85 / 130 aksara)
+
+```
+Badan tak boleh hasilkan vitamin C sendiri, sedangkan ia perlu untuk kolagen 🍊 (NIH)
+```
+
+**15:00 · Pertanyaan** (117 / 500 aksara)
+
+```
+Soalan: antara 3 ni, mana paling susah untuk korang? 🤔
+
+😴 Tidur cukup
+💧 Minum air cukup
+🥦 Makan sayur & buah
+
+Komen 👇
+```
+
+📘 *Versi FB latar warna* (62 / 130 aksara)
+
+```
+Mana paling susah: tidur cukup, air cukup atau makan sayur? 👇
+```
+
+**17:30 · Tips praktikal** (213 / 500 aksara)
+
+```
+Tips kulit dari dalam 💡
+
+✅ Sehidang buah tinggi vitamin C setiap hari
+✅ Separuh pinggan sayur
+✅ Tidur 30 minit lebih awal
+✅ Air kosong ganti minuman manis
+
+Skincare dari luar, tabiat dari dalam. Dua-dua penting. 🥗
+```
+
+**21:00 · Info penting / alert** (140 / 500 aksara)
+
+```
+Info penting: jerawat teruk yang meninggalkan parut, atau jerawat yang tiba-tiba muncul bersama haid tak teratur, perlu diperiksa doktor. ⚠️
+```
+
+📘 *Versi FB latar warna* (45 / 130 aksara)
+
+```
+Jerawat teruk berparut? Jumpa doktor kulit ⚠️
+```
+
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips kulit dari dalam
+
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
+
+**Slaid 1**
+
+```
+💡 TIPS
+KULIT DARI DALAM
+(Save untuk rujukan)
+```
+
+**Slaid 2**
+
+```
+TIPS 1
+Sehidang buah tinggi vitamin C setiap hari
+```
+
+**Slaid 3**
+
+```
+TIPS 2
+Separuh pinggan sayur
+```
+
+**Slaid 4**
+
+```
+TIPS 3
+Tidur 30 minit lebih awal
+```
+
+**Slaid 5**
+
+```
+TIPS 4
+Air kosong ganti minuman manis
+```
+
+**Slaid 6**
+
+```
+Skincare dari luar, tabiat dari dalam. Dua-dua penting. 🥗
+
+Save & kongsi 💛
+Follow Momyizz untuk tips setiap hari
+```
+
+### 🚪 PINTU DM: komen GLOWING
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak pinggan glowing 5 komponen? Komen GLOWING, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Kulit korang lebih ikut… Komen 1 untuk Skincare 🧴, 2 untuk Makanan & tidur 🥗 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak pinggan glowing 5 komponen? Komen GLOWING, Momyizz balas 💛
+Kulit korang lebih ikut… 1️⃣ Skincare 🧴 · 2️⃣ Makanan & tidur 🥗
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Kulit korang lebih ikut…
+Pilihan: Skincare 🧴 / Makanan & tidur 🥗
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Kulit dari dalam'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal kulit dari dalam 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen GLOWING! Ni pinggan glowing 5 komponen yang Momyizz janji:
+
+Tips kulit dari dalam 💡
+
+✅ Sehidang buah tinggi vitamin C setiap hari
+✅ Separuh pinggan sayur
+✅ Tidur 30 minit lebih awal
+✅ Air kosong ganti minuman manis
+
+Skincare dari luar, tabiat dari dalam. Dua-dua penting. 🥗
+
+Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi atau sensitif?
+```
+
+**Checklist hari ini**
+
+- [ ] 🎥 Video storytelling: TikTok · Reels
+- [ ] 🎞️ Motion grafik Tips: TikTok · Reels
+- [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
+- [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
+- [ ] 🖼️ Carousel: Instagram · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
+
 ## Hari 45 (26 Dis) · 🌸 Siri Wanita Sihat: Probiotik Kranberi · Kranberi: fakta vs mitos
 
 > 🧩 **Produk penyelesai masalah:** NUTRILITE Cranberry Fruit Drink Base with Probiotic, Inulin & FOS · **Masalah:** Jus kranberi kotak tinggi gula; nak pilihan yang label jelas
@@ -653,6 +959,326 @@ Boleh Momyizz tanya sikit: Rutin pagi [nama] biasanya macam mana: sempat minum a
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 - [ ] 💬 WhatsApp / group tertutup
 
+## Hari 46 (27 Dis) · 💆‍♀️ Siri Kulit & Facial Spa di Rumah · Kesilapan skincare paling biasa
+
+> 🧩 **Produk penyelesai masalah:** Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) · **Masalah:** Ikut trend skincare, kulit jadi teruk
+> **Key selling:** cleanser ikut jenis kulit: terbukti klinikal buang kekotoran termasuk PM2.5, tak keringkan kulit, pH seimbang · Renewing Foaming Cleanser rasmi sesuai kulit sensitif · ARTISTRY Clean: tanpa paraben, ftalat, minyak mineral, surfaktan sulfat · Multi-Defense UV Protect SPF50+/PA++++ langkah terakhir · sesi [tempoh] di rumah pelanggan, kawasan [kawasan] · **Gambar:** `AMWAY_BRAND/PRODUK/artistry-balancing-jelly-cleanser.png`
+
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): 5 kesilapan skincare yang Momyizz pun pernah buat
+
+> Salin skrip ini ke CapCut / Flow untuk edit video.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+> Cerita peribadi mesti benar. Ubah butiran ikut kehidupan sebenar Momyizz sebelum rakam. Siri Kulit & Facial Spa. Tiada janji cerah / hilang jerawat / anti-penuaan. Harga & slot dalam DM sahaja. Produk boleh kelihatan, nama tak disebut dalam teks awam. Sticker: 04-satin-tutup-mulut.
+
+| Masa | Visual | Teks atas skrin / suara |
+|---|---|---|
+| 0–3s | Momyizz susun banyak produk viral di meja | 5 kesilapan skincare yang Momyizz pun pernah buat 🙈 |
+| 3–15s | Momyizz sapu 3 produk baharu serentak, muka merah (efek) | 1. Cuba banyak produk baharu serentak. 2. Gosok muka kuat-kuat. |
+| 15–28s | Momyizz picit jerawat di cermin, kemudian geleng kepala | 3. Picit jerawat. 4. Skip SPF sebab duduk dalam rumah. |
+| 28–40s | Momyizz semak label notifikasi di kotak produk | 5. Beli krim viral tanpa semak notifikasi KKM. |
+| 40–45s | Momyizz ke kamera | Korang pernah buat yang mana? Komen nombor 👇 | Perkongsian ilmu umum. Bukan nasihat perubatan. |
+
+**Caption video**
+
+```
+5 kesilapan skincare paling biasa 🙈 Korang pernah buat yang mana?
+
+Sumber: AAD; KKM.
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #Skincare #KesilapanSkincare
+```
+
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): Kesilapan skincare
+
+> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 04-satin-tutup-mulut.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+| Masa | Komponen kit | Teks atas skrin | Animasi |
+|---|---|---|---|
+| 0–3s | HOOK | 3 kesilapan skincare paling biasa 🙈 | Pop |
+| 3–9s | CHECKLIST baris 1 | ✓ Banyak produk baharu serentak | Baris muncul |
+| 9–15s | CHECKLIST baris 2 | ✓ Picit jerawat | Baris muncul |
+| 15–22s | CHECKLIST baris 3 + NOTA_TANGAN | ✓ Skip SPF<br>Kurang tapi konsisten | Baris + tulisan tangan |
+| 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
+
+**Caption**
+
+```
+3 kesilapan skincare. Korang pernah? 🙈
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #KulitSihat
+```
+
+### 🎞️ 19:30 · UNTUK VIDEO MOTION GRAFIK (Masalah → penyelesaian): Krim viral pedih
+
+> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 09-kartun-terkejut-pipi.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+| Masa | Komponen kit | Teks atas skrin | Animasi |
+|---|---|---|---|
+| 0–3s | HOOK | Krim 'cerah 3 hari' viral, kulit jadi pedih? 😳 | Pop |
+| 3–8s | BIG_WORD | SEMAK NOTIFIKASI | Pop besar |
+| 8–15s | KAD_FAKTA | Kosmetik tanpa notifikasi KKM boleh mengandungi merkuri atau hidrokuinon. (KKM) | Kad naik |
+| 15–22s | NOTA_TANGAN | Berhenti guna & jumpa doktor | Tulisan tangan |
+| 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
+
+**Caption**
+
+```
+Semak notifikasi KKM sebelum beli 🔍
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #Skincare
+```
+
+### 🖼️ 12:30 · UNTUK CAROUSEL (Instagram / Facebook): 5 kesilapan skincare
+
+> Salin teks setiap slaid ke Canva / CapCut untuk edit carousel.
+
+**Slaid 1**
+
+```
+5 KESILAPAN SKINCARE 🙈
+Momyizz pun pernah
+```
+
+**Slaid 2**
+
+```
+1️⃣ BANYAK PRODUK SERENTAK
+Tambah satu produk baharu pada satu masa.
+```
+
+**Slaid 3**
+
+```
+2️⃣ GOSOK KUAT
+Sapu lembut dengan hujung jari.
+🟢 (AAD)
+```
+
+**Slaid 4**
+
+```
+3️⃣ PICIT JERAWAT
+Boleh tinggal parut & jangkitan.
+🟢 (AAD)
+```
+
+**Slaid 5**
+
+```
+4️⃣ SKIP SPF
+UVA boleh menembusi kaca tingkap.
+```
+
+**Slaid 6**
+
+```
+5️⃣ KRIM VIRAL TANPA NOTIFIKASI
+Semak status notifikasi KKM dulu.
+Save 🙈
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+```
+
+**Caption carousel**
+
+```
+5 kesilapan skincare paling biasa. Save & tag kawan 🙈
+
+Sumber: AAD; KKM.
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #Skincare
+```
+
+### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
+
+**13:00 · Info ringkas** (134 / 500 aksara)
+
+```
+Info ringkas: memicit jerawat boleh menolak bakteria lebih dalam dan meninggalkan parut. Pakar dermatologi saran jangan picit. (AAD) 🙈
+```
+
+📘 *Versi FB latar warna* (71 / 130 aksara)
+
+```
+Picit jerawat boleh tolak bakteria lebih dalam & tinggal parut 🙈 (AAD)
+```
+
+**15:00 · Pertanyaan** (162 / 500 aksara)
+
+```
+Jujur: kesilapan skincare mana korang pernah buat? 🙈
+
+1️⃣ Banyak produk serentak
+2️⃣ Gosok kuat
+3️⃣ Picit jerawat
+4️⃣ Skip SPF
+5️⃣ Beli krim viral
+
+Komen nombor 👇
+```
+
+📘 *Versi FB latar warna* (63 / 130 aksara)
+
+```
+Kesilapan skincare mana korang pernah buat? Komen nombor 1–5 👇
+```
+
+**17:30 · Tips praktikal** (242 / 500 aksara)
+
+```
+Tips elak kesilapan skincare 💡
+
+✅ Tambah satu produk baharu setiap 2–4 minggu
+✅ Sapu produk dengan hujung jari, gerakan lembut
+✅ Tangan jauh dari jerawat
+✅ SPF setiap pagi
+✅ Semak notifikasi KKM sebelum beli kosmetik
+
+Kurang tapi konsisten. 🌿
+```
+
+**21:00 · Info penting / alert** (190 / 500 aksara)
+
+```
+Info penting: kosmetik tanpa notifikasi KKM boleh mengandungi bahan terlarang seperti merkuri atau hidrokuinon. ⚠️
+
+Semak status produk sebelum beli, dan hentikan jika kulit bertindak balas.
+```
+
+📘 *Versi FB latar warna* (70 / 130 aksara)
+
+```
+Kosmetik tanpa notifikasi KKM boleh mengandungi merkuri. Semak dulu ⚠️
+```
+
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips elak kesilapan skincare
+
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
+
+**Slaid 1**
+
+```
+💡 TIPS
+ELAK KESILAPAN SKINCARE
+(Save untuk rujukan)
+```
+
+**Slaid 2**
+
+```
+TIPS 1
+Tambah satu produk baharu setiap 2–4 minggu
+```
+
+**Slaid 3**
+
+```
+TIPS 2
+Sapu produk dengan hujung jari, gerakan lembut
+```
+
+**Slaid 4**
+
+```
+TIPS 3
+Tangan jauh dari jerawat
+```
+
+**Slaid 5**
+
+```
+TIPS 4
+SPF setiap pagi
+```
+
+**Slaid 6**
+
+```
+TIPS 5
+Semak notifikasi KKM sebelum beli kosmetik
+```
+
+**Slaid 7**
+
+```
+Kurang tapi konsisten. 🌿
+
+Save & kongsi 💛
+Follow Momyizz untuk tips setiap hari
+```
+
+### 🚪 PINTU DM: komen SILAP
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak senarai 7 kesilapan skincare? Komen SILAP, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Pernah beli skincare sebab viral? Komen 1 untuk Pernah 🙈, 2 untuk Tak pernah ✅ 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak senarai 7 kesilapan skincare? Komen SILAP, Momyizz balas 💛
+Pernah beli skincare sebab viral? 1️⃣ Pernah 🙈 · 2️⃣ Tak pernah ✅
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Pernah beli skincare sebab viral?
+Pilihan: Pernah 🙈 / Tak pernah ✅
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Kesilapan skincare paling biasa'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal kesilapan skincare paling biasa 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen SILAP! Ni senarai 7 kesilapan skincare yang Momyizz janji:
+
+Tips elak kesilapan skincare 💡
+
+✅ Tambah satu produk baharu setiap 2–4 minggu
+✅ Sapu produk dengan hujung jari, gerakan lembut
+✅ Tangan jauh dari jerawat
+✅ SPF setiap pagi
+✅ Semak notifikasi KKM sebelum beli kosmetik
+
+Kurang tapi konsisten. 🌿
+
+Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi atau sensitif?
+```
+
+**Checklist hari ini**
+
+- [ ] 🎥 Video storytelling: TikTok · Reels
+- [ ] 🎞️ Motion grafik Tips: TikTok · Reels
+- [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
+- [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
+- [ ] 🖼️ Carousel: Instagram · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
+
 ## Hari 47 (28 Dis) · 🌸 Siri Wanita Sihat: Probiotik Kranberi · Bila wanita perlu jumpa doktor & saringan serviks
 
 > 🧩 **Produk penyelesai masalah:** NUTRILITE Cranberry Fruit Drink Base with Probiotic, Inulin & FOS · **Masalah:** Tangguh saringan; konten saringan tanpa produk (produk hanya bila ditanya)
@@ -959,6 +1585,329 @@ Boleh Momyizz tanya sikit: [nama] paling nak tahu apa pasal topik ni?
 - [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
 - [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
+
+## Hari 48 (29 Dis) · 💆‍♀️ Siri Kulit & Facial Spa di Rumah · Kulit untuk majlis & cuti sekolah: persediaan 7 hari
+
+> 🧩 **Produk penyelesai masalah:** Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) · **Masalah:** Ada majlis, nak kulit nampak segar
+> **Key selling:** cleanser ikut jenis kulit: terbukti klinikal buang kekotoran termasuk PM2.5, tak keringkan kulit, pH seimbang · Renewing Foaming Cleanser rasmi sesuai kulit sensitif · ARTISTRY Clean: tanpa paraben, ftalat, minyak mineral, surfaktan sulfat · Multi-Defense UV Protect SPF50+/PA++++ langkah terakhir · sesi [tempoh] di rumah pelanggan, kawasan [kawasan] · **Gambar:** `AMWAY_BRAND/PRODUK/artistry-balancing-jelly-cleanser.png`
+
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Ada majlis minggu depan? Pelan kulit 7 hari
+
+> Salin skrip ini ke CapCut / Flow untuk edit video.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+> Cerita peribadi mesti benar. Ubah butiran ikut kehidupan sebenar Momyizz sebelum rakam. Siri Kulit & Facial Spa. Tiada janji cerah / hilang jerawat / anti-penuaan. Harga & slot dalam DM sahaja. Produk boleh kelihatan, nama tak disebut dalam teks awam. Sticker: 16-blazer-tunjuk-kanan.
+
+| Masa | Visual | Teks atas skrin / suara |
+|---|---|---|
+| 0–3s | Momyizz tengok jemputan kahwin di telefon, panik | Majlis minggu depan, kulit tengah penat? 😱 |
+| 3–15s | Kalendar 7 hari ditanda | Pelan 7 hari: jangan cuba produk baharu minggu ni. Kekal dengan yang kulit dah biasa. |
+| 15–28s | Momyizz minum air, tidur awal, sapu SPF | Tidur cukup, air cukup, cuci muka lembut pagi & malam, SPF setiap pagi. |
+| 28–40s | Momyizz buat sesi facial 2–3 hari sebelum majlis | Nak facial? Buat beberapa hari lebih awal, bukan pada hari majlis. |
+| 40–45s | Momyizz ke kamera | Ada majlis bulan ni? Komen MAJLIS 👇 | Perkongsian ilmu umum. Bukan nasihat perubatan. |
+
+**Caption video**
+
+```
+Pelan kulit 7 hari sebelum majlis 🎉 Save!
+
+Slot facial sebelum majlis: komen MAJLIS, Momyizz DM 💛
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #Majlis #Skincare
+```
+
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): Pelan kulit 7 hari sebelum majlis
+
+> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 16-blazer-tunjuk-kanan.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+| Masa | Komponen kit | Teks atas skrin | Animasi |
+|---|---|---|---|
+| 0–3s | HOOK | Majlis minggu depan? Pelan 7 hari 🎉 | Pop |
+| 3–9s | CHECKLIST baris 1 | ✓ Jangan cuba produk baharu | Baris muncul |
+| 9–15s | CHECKLIST baris 2 | ✓ Tidur 7 jam & air cukup | Baris muncul |
+| 15–22s | CHECKLIST baris 3 + NOTA_TANGAN | ✓ Facial 2–3 hari sebelum<br>Komen MAJLIS | Baris + tulisan tangan |
+| 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
+
+**Caption**
+
+```
+Pelan kulit 7 hari sebelum majlis 🎉 Save!
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #KulitSihat
+```
+
+### 🎞️ 19:30 · UNTUK VIDEO MOTION GRAFIK (Masalah → penyelesaian): Facial pada hari majlis?
+
+> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 04-satin-tutup-mulut.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+| Masa | Komponen kit | Teks atas skrin | Animasi |
+|---|---|---|---|
+| 0–3s | HOOK | Buat facial pagi majlis? 😬 | Pop |
+| 3–8s | BIG_WORD | LEBIH AWAL | Pop besar |
+| 8–15s | KAD_FAKTA | Beri kulit masa rehat: buat sesi beberapa hari sebelum majlis. | Kad naik |
+| 15–22s | NOTA_TANGAN | Komen MAJLIS untuk slot 💛 | Tulisan tangan |
+| 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
+
+**Caption**
+
+```
+Facial lebih awal, bukan pada hari majlis 🎉
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #Skincare
+```
+
+### 🖼️ 12:30 · UNTUK CAROUSEL (Instagram / Facebook): Pelan kulit 7 hari sebelum majlis
+
+> Salin teks setiap slaid ke Canva / CapCut untuk edit carousel.
+
+**Slaid 1**
+
+```
+PELAN KULIT 7 HARI 🎉
+Sebelum majlis
+```
+
+**Slaid 2**
+
+```
+HARI 7–5
+Jangan cuba produk baharu. Tidur 7 jam.
+```
+
+**Slaid 3**
+
+```
+HARI 4–3
+Air cukup, kurangkan makanan sangat masin & manis.
+```
+
+**Slaid 4**
+
+```
+HARI 3–2
+Sesi facial (jika mahu), bukan pada hari majlis.
+```
+
+**Slaid 5**
+
+```
+HARI 1
+Cuci muka lembut, pelembap, tidur awal.
+```
+
+**Slaid 6**
+
+```
+HARI MAJLIS
+Pelembap → SPF → mekap ✨
+Komen MAJLIS 💛
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+```
+
+**Caption carousel**
+
+```
+Pelan kulit 7 hari sebelum majlis. Save & tag kawan 🎉
+
+Komen MAJLIS untuk slot facial 💛
+
+#Momyizz #Majlis
+```
+
+### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
+
+**13:00 · Info ringkas** (161 / 500 aksara)
+
+```
+Info ringkas: seminggu sebelum majlis bukan masa untuk cuba produk penjagaan kulit baharu. Kekal dengan produk yang kulit dah biasa untuk elak reaksi mengejut. 🎉
+```
+
+📘 *Versi FB latar warna* (78 / 130 aksara)
+
+```
+Seminggu sebelum majlis: jangan cuba produk baharu. Kekal dengan yang biasa 🎉
+```
+
+**15:00 · Pertanyaan** (129 / 500 aksara)
+
+```
+Soalan: majlis apa korang ada bulan ni? 🎉
+
+💍 Kenduri kahwin
+🎓 Majlis sekolah anak
+🏢 Majlis pejabat
+🙂 Tiada, nak rehat je
+
+Komen 👇
+```
+
+📘 *Versi FB latar warna* (61 / 130 aksara)
+
+```
+Majlis apa korang ada bulan ni? Kenduri, sekolah, pejabat? 👇
+```
+
+**17:30 · Tips praktikal** (284 / 500 aksara)
+
+```
+Tips kulit segar sebelum majlis 💡
+
+✅ Jangan cuba produk baharu seminggu sebelum
+✅ Tidur 7 jam, terutama 3 malam terakhir
+✅ Buat facial 2–3 hari sebelum, bukan pada hari majlis
+✅ Hari majlis: pelembap → SPF → mekap
+
+Slot facial sebelum majlis: Momyizz bantu susun tarikh yang sesuai. 🎉
+```
+
+**21:00 · Info penting / alert** (141 / 500 aksara)
+
+```
+Info penting: jerawat besar yang sakit tiba-tiba sebelum majlis? Jangan picit atau cucuk. ⚠️
+
+Jumpa doktor jika bengkak, panas atau bernanah.
+```
+
+📘 *Versi FB latar warna* (57 / 130 aksara)
+
+```
+Jerawat bengkak & bernanah? Jangan picit, jumpa doktor ⚠️
+```
+
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips kulit segar sebelum majlis
+
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
+
+**Slaid 1**
+
+```
+💡 TIPS
+KULIT SEGAR SEBELUM MAJLIS
+(Save untuk rujukan)
+```
+
+**Slaid 2**
+
+```
+TIPS 1
+Jangan cuba produk baharu seminggu sebelum
+```
+
+**Slaid 3**
+
+```
+TIPS 2
+Tidur 7 jam, terutama 3 malam terakhir
+```
+
+**Slaid 4**
+
+```
+TIPS 3
+Buat facial 2–3 hari sebelum, bukan pada hari majlis
+```
+
+**Slaid 5**
+
+```
+TIPS 4
+Hari majlis: pelembap → SPF → mekap
+```
+
+**Slaid 6**
+
+```
+Slot facial sebelum majlis: Momyizz bantu susun tarikh yang sesuai. 🎉
+
+Save & kongsi 💛
+Follow Momyizz untuk tips setiap hari
+```
+
+### 💬 WhatsApp / group tertutup: Slot facial di rumah: sebelum majlis (ARTISTRY Skin Nutrition)
+
+> Ruang tertutup. Cadang slot 2–3 hari sebelum majlis. Tiada janji hasil. Harga dalam WhatsApp sahaja.
+
+```
+Hai [nama] 😊
+
+Ada majlis bulan ni? Momyizz cadang sesi facial di rumah 2–3 hari sebelum majlis, supaya kulit sempat rehat.
+
+Sesi lebih kurang [tempoh] di [kawasan], dengan produk *ARTISTRY Skin Nutrition* ikut jenis kulit dan *Multi-Defense UV Protect SPF50+/PA++++* untuk sesi siang.
+
+Tarikh majlis [nama] bila? Momyizz semak slot yang sesuai. Harga terkini Momyizz maklumkan 💛
+```
+
+### 🚪 PINTU DM: komen MAJLIS
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak pelan kulit 7 hari sebelum majlis? Komen MAJLIS, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Ada majlis bulan ni? Komen 1 untuk Ada 🎉, 2 untuk Tiada 🙂 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak pelan kulit 7 hari sebelum majlis? Komen MAJLIS, Momyizz balas 💛
+Ada majlis bulan ni? 1️⃣ Ada 🎉 · 2️⃣ Tiada 🙂
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Ada majlis bulan ni?
+Pilihan: Ada 🎉 / Tiada 🙂
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Kulit untuk majlis & cuti sekolah'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal kulit untuk majlis & cuti sekolah 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen MAJLIS! Ni pelan kulit 7 hari sebelum majlis yang Momyizz janji:
+
+Tips kulit segar sebelum majlis 💡
+
+✅ Jangan cuba produk baharu seminggu sebelum
+✅ Tidur 7 jam, terutama 3 malam terakhir
+✅ Buat facial 2–3 hari sebelum, bukan pada hari majlis
+✅ Hari majlis: pelembap → SPF → mekap
+
+Slot facial sebelum majlis: Momyizz bantu susun tarikh yang sesuai. 🎉
+
+Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi atau sensitif?
+```
+
+**Checklist hari ini**
+
+- [ ] 🎥 Video storytelling: TikTok · Reels
+- [ ] 🎞️ Motion grafik Tips: TikTok · Reels
+- [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
+- [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
+- [ ] 🖼️ Carousel: Instagram · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
+- [ ] 💬 WhatsApp / group tertutup
 
 ## Hari 49 (30 Dis) · 🌸 Siri Wanita Sihat: Probiotik Kranberi · Rutin harian wanita sihat: usus, tidur, air & gerak
 

@@ -969,6 +969,334 @@ Boleh Momyizz tanya sikit: Seminggu, lebih kurang berapa jenis sayur, buah & kek
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 - [ ] 💬 WhatsApp / group tertutup
 
+## Hari 32 (13 Dis) · 💆‍♀️ Siri Kulit & Facial Spa di Rumah · Kulit sensitif: patch test & bila perlu jumpa doktor kulit
+
+> 🧩 **Produk penyelesai masalah:** Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) · **Masalah:** Kulit sensitif, takut cuba facial atau produk baharu
+> **Key selling:** cleanser ikut jenis kulit: terbukti klinikal buang kekotoran termasuk PM2.5, tak keringkan kulit, pH seimbang · Renewing Foaming Cleanser rasmi sesuai kulit sensitif · ARTISTRY Clean: tanpa paraben, ftalat, minyak mineral, surfaktan sulfat · Multi-Defense UV Protect SPF50+/PA++++ langkah terakhir · sesi [tempoh] di rumah pelanggan, kawasan [kawasan] · **Gambar:** `AMWAY_BRAND/PRODUK/artistry-balancing-jelly-cleanser.png`
+
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Kulit sensitif? Uji dulu sebelum sapu satu muka
+
+> Salin skrip ini ke CapCut / Flow untuk edit video.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+> Cerita peribadi mesti benar. Ubah butiran ikut kehidupan sebenar Momyizz sebelum rakam. Siri Kulit & Facial Spa. Tiada janji cerah / hilang jerawat / anti-penuaan. Harga & slot dalam DM sahaja. Produk boleh kelihatan, nama tak disebut dalam teks awam. Sticker: 13-blazer-tunjuk-atas-kanan.
+
+| Masa | Visual | Teks atas skrin / suara |
+|---|---|---|
+| 0–3s | Momyizz pegang pipi yang kemerahan (solekan efek / gambar ilustrasi) | Pernah sapu produk baharu, terus pedih satu muka? 😣 |
+| 3–15s | Momyizz sapu sedikit produk di lengan bawah, tampal label tarikh | Sebelum guna produk baharu, uji dulu di kawasan kecil seperti lengan bawah, 2 kali sehari selama 7–10 hari. |
+| 15–28s | Close-up lengan: tiada kemerahan → tanda ✓ | Tiada merah, gatal atau bengkak? Baru cuba di kawasan kecil muka. |
+| 28–40s | Momyizz tulis nota alahan pelanggan sebelum sesi facial | Dalam sesi facial, Momyizz tanya sejarah alahan dulu, dan guna produk yang diuji pakar dermatologi untuk kulit sensitif. |
+| 40–45s | Momyizz ke kamera | Kulit korang sensitif? Komen 1 ya, 2 tak 👇 | Perkongsian ilmu umum. Bukan nasihat perubatan. |
+
+**Caption video**
+
+```
+Kulit sensitif? Uji dulu di kawasan kecil sebelum sapu satu muka 🌸
+
+Sumber: American Academy of Dermatology (AAD).
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #KulitSensitif #Skincare
+```
+
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): 4 tanda kulit sensitif
+
+> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 13-blazer-tunjuk-atas-kanan.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+| Masa | Komponen kit | Teks atas skrin | Animasi |
+|---|---|---|---|
+| 0–3s | HOOK | 4 tanda kulit korang mungkin sensitif 🌸 | Pop |
+| 3–9s | CHECKLIST baris 1 | ✓ Cepat pedih bila cuba produk baharu | Baris muncul |
+| 9–15s | CHECKLIST baris 2 | ✓ Mudah merah selepas cuci muka | Baris muncul |
+| 15–22s | CHECKLIST baris 3 + NOTA_TANGAN | ✓ Gatal dengan pewangi<br>Uji produk dulu di lengan | Baris + tulisan tangan |
+| 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
+
+**Caption**
+
+```
+4 tanda kulit sensitif. Korang ada berapa? 👇
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #KulitSihat
+```
+
+### 🎞️ 19:30 · UNTUK VIDEO MOTION GRAFIK (Masalah → penyelesaian): Pedih lepas cuba produk baharu
+
+> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 09-kartun-terkejut-pipi.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+| Masa | Komponen kit | Teks atas skrin | Animasi |
+|---|---|---|---|
+| 0–3s | HOOK | Sapu produk baharu, terus pedih? 😣 | Pop |
+| 3–8s | BIG_WORD | BERHENTI DULU | Pop besar |
+| 8–15s | KAD_FAKTA | Bilas dengan air. Lain kali uji di lengan bawah 7–10 hari. (AAD) | Kad naik |
+| 15–22s | NOTA_TANGAN | Bengkak / sesak nafas → kecemasan | Tulisan tangan |
+| 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
+
+**Caption**
+
+```
+Pedih lepas cuba produk baharu? Ini langkahnya 🌸
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #Skincare
+```
+
+### 🖼️ 12:30 · UNTUK CAROUSEL (Instagram / Facebook): Cara patch test produk baharu
+
+> Salin teks setiap slaid ke Canva / CapCut untuk edit carousel.
+
+**Slaid 1**
+
+```
+KULIT SENSITIF? 🌸
+Cara uji produk baharu
+```
+
+**Slaid 2**
+
+```
+1️⃣ PILIH KAWASAN
+Lengan bawah bahagian dalam.
+🟢 (AAD)
+```
+
+**Slaid 3**
+
+```
+2️⃣ SAPU SEDIKIT
+2 kali sehari, selama 7–10 hari.
+🟢 (AAD)
+```
+
+**Slaid 4**
+
+```
+3️⃣ PERHATIKAN
+Merah, gatal, bengkak atau pedih? Berhenti.
+```
+
+**Slaid 5**
+
+```
+4️⃣ TIADA REAKSI?
+Cuba di kawasan kecil muka dulu sebelum satu muka.
+```
+
+**Slaid 6**
+
+```
+JUMPA DOKTOR
+Ruam teruk, bengkak, lepuh atau sesak nafas.
+Save 🌸
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+```
+
+**Caption carousel**
+
+```
+Cara patch test produk baharu. Save & kongsi 🌸
+
+Sumber: AAD.
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #KulitSensitif
+```
+
+### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
+
+**13:00 · Info ringkas** (132 / 500 aksara)
+
+```
+Info ringkas: AAD saran uji produk penjagaan kulit baharu di lengan bawah, 2 kali sehari selama 7–10 hari, sebelum guna pada muka. 🌸
+```
+
+📘 *Versi FB latar warna* (79 / 130 aksara)
+
+```
+Produk baharu? Uji di lengan bawah 2 kali sehari selama 7–10 hari dulu 🌸 (AAD)
+```
+
+**15:00 · Pertanyaan** (115 / 500 aksara)
+
+```
+Soalan: kulit korang jenis apa? 🤔
+
+🌸 Sensitif, cepat pedih
+🛢️ Berminyak
+🏜️ Kering
+🎭 Kombinasi
+
+Komen emoji korang 👇
+```
+
+📘 *Versi FB latar warna* (70 / 130 aksara)
+
+```
+Kulit korang jenis apa: sensitif, berminyak, kering atau kombinasi? 👇
+```
+
+**17:30 · Tips praktikal** (293 / 500 aksara)
+
+```
+Tips untuk kulit sensitif 💡
+
+✅ Uji produk baharu dulu di lengan bawah
+✅ Tambah satu produk baharu pada satu masa
+✅ Pilih label 'diuji pakar dermatologi' & tanpa pewangi
+✅ Cuci muka dengan air suam, jangan gosok
+
+Pencuci & toner Momyizz untuk kulit sensitif: diuji pakar dermatologi & alergi. 🌸
+```
+
+**21:00 · Info penting / alert** (139 / 500 aksara)
+
+```
+Info penting: bengkak pada bibir atau mata, ruam merebak atau sesak nafas selepas guna produk ialah kecemasan. ⚠️
+
+Dapatkan rawatan segera.
+```
+
+📘 *Versi FB latar warna* (87 / 130 aksara)
+
+```
+Bengkak bibir / mata atau sesak nafas lepas guna produk? Kecemasan, dapatkan rawatan ⚠️
+```
+
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips untuk kulit sensitif
+
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
+
+**Slaid 1**
+
+```
+💡 TIPS
+UNTUK KULIT SENSITIF
+(Save untuk rujukan)
+```
+
+**Slaid 2**
+
+```
+TIPS 1
+Uji produk baharu dulu di lengan bawah
+```
+
+**Slaid 3**
+
+```
+TIPS 2
+Tambah satu produk baharu pada satu masa
+```
+
+**Slaid 4**
+
+```
+TIPS 3
+Pilih label 'diuji pakar dermatologi' & tanpa pewangi
+```
+
+**Slaid 5**
+
+```
+TIPS 4
+Cuci muka dengan air suam, jangan gosok
+```
+
+**Slaid 6**
+
+```
+Pencuci & toner Momyizz untuk kulit sensitif: diuji pakar dermatologi & alergi. 🌸
+
+Save & kongsi 💛
+Follow Momyizz untuk tips setiap hari
+```
+
+### 💬 WhatsApp / group tertutup: Slot facial di rumah: kulit sensitif (ARTISTRY Skin Nutrition Renewing)
+
+> Ruang tertutup. Hanya produk Renewing (toner, cleanser, pelembap) & krim mata Renewing ditulis rasmi 'sesuai kulit sensitif'. Harga dalam WhatsApp sahaja.
+
+```
+Hai [nama] 😊
+
+Ramai tanya: kulit sensitif boleh buat facial? Boleh, dengan berhati-hati.
+
+Untuk kulit sensitif, Momyizz guna rangkaian *ARTISTRY Skin Nutrition Renewing*:
+• Renewing Foaming Cleanser: sesuai kulit sensitif, bebas sabun, diuji pakar dermatologi & alergi
+• Renewing Softening Toner: tanpa alkohol, pH seimbang, sesuai kulit sensitif
+• Pelembap Renewing: tak menyumbat liang pori, sesuai kulit sensitif
+
+Momyizz tanya sejarah alahan dulu sebelum mula. Slot: [tarikh / masa]. Harga terkini Momyizz maklumkan 💛
+```
+
+### 🚪 PINTU DM: komen SENSITIF
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak cara patch test produk baharu? Komen SENSITIF, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Kulit korang sensitif? Komen 1 untuk Ya, cepat pedih 🌸, 2 untuk Tak sangat 😌 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak cara patch test produk baharu? Komen SENSITIF, Momyizz balas 💛
+Kulit korang sensitif? 1️⃣ Ya, cepat pedih 🌸 · 2️⃣ Tak sangat 😌
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Kulit korang sensitif?
+Pilihan: Ya, cepat pedih 🌸 / Tak sangat 😌
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Kulit sensitif'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal kulit sensitif 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen SENSITIF! Ni cara patch test produk baharu yang Momyizz janji:
+
+Tips untuk kulit sensitif 💡
+
+✅ Uji produk baharu dulu di lengan bawah
+✅ Tambah satu produk baharu pada satu masa
+✅ Pilih label 'diuji pakar dermatologi' & tanpa pewangi
+✅ Cuci muka dengan air suam, jangan gosok
+
+Pencuci & toner Momyizz untuk kulit sensitif: diuji pakar dermatologi & alergi. 🌸
+
+Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi atau sensitif?
+```
+
+**Checklist hari ini**
+
+- [ ] 🎥 Video storytelling: TikTok · Reels
+- [ ] 🎞️ Motion grafik Tips: TikTok · Reels
+- [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
+- [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
+- [ ] 🖼️ Carousel: Instagram · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
+- [ ] 💬 WhatsApp / group tertutup
+
 ## Hari 33 (14 Dis) · 🌿 Siri Usus Sihat · Dinding usus & 'leaky gut': fakta vs viral
 
 > 🧩 **Produk penyelesai masalah:** NUTRILITE Botanical Beverage Mix Chicory Root Extract with Probiotics · **Masalah:** Terpengaruh video 'leaky gut'; nak amalan usus yang betul
@@ -1297,6 +1625,314 @@ Boleh Momyizz tanya sikit: Perut [nama] biasanya rasa macam mana lepas makan: se
 - [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 - [ ] 💬 WhatsApp / group tertutup
+
+## Hari 34 (15 Dis) · 💆‍♀️ Siri Kulit & Facial Spa di Rumah · Masker muka: berapa kerap & cara betul
+
+> 🧩 **Produk penyelesai masalah:** Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) · **Masalah:** Pakai masker ikut trend, kulit jadi pedih
+> **Key selling:** cleanser ikut jenis kulit: terbukti klinikal buang kekotoran termasuk PM2.5, tak keringkan kulit, pH seimbang · Renewing Foaming Cleanser rasmi sesuai kulit sensitif · ARTISTRY Clean: tanpa paraben, ftalat, minyak mineral, surfaktan sulfat · Multi-Defense UV Protect SPF50+/PA++++ langkah terakhir · sesi [tempoh] di rumah pelanggan, kawasan [kawasan] · **Gambar:** `AMWAY_BRAND/PRODUK/artistry-balancing-jelly-cleanser.png`
+
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Masker setiap hari, lagi bagus?
+
+> Salin skrip ini ke CapCut / Flow untuk edit video.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+> Cerita peribadi mesti benar. Ubah butiran ikut kehidupan sebenar Momyizz sebelum rakam. Siri Kulit & Facial Spa. Tiada janji cerah / hilang jerawat / anti-penuaan. Harga & slot dalam DM sahaja. Produk boleh kelihatan, nama tak disebut dalam teks awam. Sticker: 04-satin-tutup-mulut.
+
+| Masa | Visual | Teks atas skrin / suara |
+|---|---|---|
+| 0–3s | Momyizz pegang hirisan lemon & ubat gigi, muka ragu | Masker lemon & ubat gigi viral… selamat ke? 🍋 |
+| 3–15s | Animasi kulit merah pedih (Flow) | Jus lemon & ubat gigi boleh pedihkan kulit. AAD tak syorkan sapu terus pada muka. |
+| 15–28s | Momyizz buka masker helai, letak pada muka selepas toner | Masker helai biasanya 2–3 kali seminggu selepas toner. Ikut arahan label, bukan ikut trend. |
+| 28–40s | Momyizz sapu masker tidur sebagai langkah terakhir malam | Masker tidur pula untuk waktu malam, langkah terakhir selepas pelembap. |
+| 40–45s | Momyizz ke kamera | Korang pakai masker berapa kerap? Komen 👇 | Perkongsian ilmu umum. Bukan nasihat perubatan. |
+
+**Caption video**
+
+```
+Masker muka: ikut label, bukan ikut trend 🧖‍♀️
+
+Sumber: American Academy of Dermatology (AAD).
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #MaskerMuka #Skincare
+```
+
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): 3 kesilapan pakai masker
+
+> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 04-satin-tutup-mulut.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+| Masa | Komponen kit | Teks atas skrin | Animasi |
+|---|---|---|---|
+| 0–3s | HOOK | 3 kesilapan pakai masker muka 🧖‍♀️ | Pop |
+| 3–9s | CHECKLIST baris 1 | ✓ Biar lebih lama dari label | Baris muncul |
+| 9–15s | CHECKLIST baris 2 | ✓ Pakai setiap hari tanpa sebab | Baris muncul |
+| 15–22s | CHECKLIST baris 3 + NOTA_TANGAN | ✓ Sapu DIY lemon / ubat gigi<br>Ikut label, bukan trend | Baris + tulisan tangan |
+| 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
+
+**Caption**
+
+```
+3 kesilapan pakai masker. Pernah buat? 🙈
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #KulitSihat
+```
+
+### 🎞️ 19:30 · UNTUK VIDEO MOTION GRAFIK (Masalah → penyelesaian): Masker DIY viral
+
+> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 14-blazer-tutup-mulut.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+| Masa | Komponen kit | Teks atas skrin | Animasi |
+|---|---|---|---|
+| 0–3s | HOOK | Masker lemon viral? 🍋 | Pop |
+| 3–8s | BIG_WORD | TAK DISYORKAN | Pop besar |
+| 8–15s | KAD_FAKTA | Jus lemon boleh pedihkan kulit & buat kulit lebih sensitif pada matahari. (AAD) | Kad naik |
+| 15–22s | NOTA_TANGAN | Pilih masker berlabel, ikut arahan | Tulisan tangan |
+| 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
+
+**Caption**
+
+```
+Masker DIY viral tak semestinya selamat 🍋
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #Skincare
+```
+
+### 🖼️ 12:30 · UNTUK CAROUSEL (Instagram / Facebook): Masker muka: 4 peraturan
+
+> Salin teks setiap slaid ke Canva / CapCut untuk edit carousel.
+
+**Slaid 1**
+
+```
+MASKER MUKA 🧖‍♀️
+4 peraturan mudah
+```
+
+**Slaid 2**
+
+```
+1️⃣ IKUT LABEL
+Kebanyakan masker helai: 2–3 kali seminggu.
+```
+
+**Slaid 3**
+
+```
+2️⃣ SELEPAS TONER
+Cuci muka → toner → masker → pelembap.
+```
+
+**Slaid 4**
+
+```
+3️⃣ MASKER TIDUR
+Waktu malam sahaja, langkah terakhir.
+```
+
+**Slaid 5**
+
+```
+4️⃣ ELAK DIY VIRAL
+Lemon & ubat gigi boleh pedihkan kulit.
+🟢 (AAD)
+```
+
+**Slaid 6**
+
+```
+LEBIH KERAP ≠ LEBIH BAIK
+Save 🧖‍♀️
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+```
+
+**Caption carousel**
+
+```
+Masker muka: 4 peraturan mudah. Save 🧖‍♀️
+
+Sumber: AAD.
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #MaskerMuka
+```
+
+### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
+
+**13:00 · Info ringkas** (160 / 500 aksara)
+
+```
+Info ringkas: masker DIY seperti jus lemon atau ubat gigi boleh menyebabkan kulit pedih & kemerahan. Pakar dermatologi tak syorkan sapu terus pada muka. (AAD) 🍋
+```
+
+📘 *Versi FB latar warna* (86 / 130 aksara)
+
+```
+Masker DIY lemon atau ubat gigi boleh pedihkan kulit. Ikut label, bukan trend 🍋 (AAD)
+```
+
+**15:00 · Pertanyaan** (127 / 500 aksara)
+
+```
+Jujur: korang pakai masker muka berapa kerap? 🧖‍♀️
+
+📅 Setiap hari
+🗓️ 1–3 kali seminggu
+🙈 Bila teringat je
+❌ Tak pernah
+
+Komen 👇
+```
+
+📘 *Versi FB latar warna* (75 / 130 aksara)
+
+```
+Korang pakai masker berapa kerap? Setiap hari / seminggu sekali / jarang 👇
+```
+
+**17:30 · Tips praktikal** (268 / 500 aksara)
+
+```
+Tips pakai masker yang betul 💡
+
+✅ Cuci muka & toner dulu
+✅ Ikut tempoh dalam label, jangan biar lebih lama
+✅ Lepas tanggal, tepuk baki & sapu pelembap
+✅ Masker tidur: malam sahaja, langkah terakhir
+
+Masker helai yang Momyizz guna: 2–3 kali seminggu selepas toner. 🧖‍♀️
+```
+
+**21:00 · Info penting / alert** (144 / 500 aksara)
+
+```
+Info penting: pedih kuat, panas atau ruam semasa pakai masker? Tanggalkan segera & bilas dengan air. ⚠️
+
+Jumpa doktor jika kemerahan tak hilang.
+```
+
+📘 *Versi FB latar warna* (70 / 130 aksara)
+
+```
+Pedih kuat atau ruam semasa pakai masker? Tanggalkan & bilas segera ⚠️
+```
+
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips pakai masker yang betul
+
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
+
+**Slaid 1**
+
+```
+💡 TIPS
+PAKAI MASKER YANG BETUL
+(Save untuk rujukan)
+```
+
+**Slaid 2**
+
+```
+TIPS 1
+Cuci muka & toner dulu
+```
+
+**Slaid 3**
+
+```
+TIPS 2
+Ikut tempoh dalam label, jangan biar lebih lama
+```
+
+**Slaid 4**
+
+```
+TIPS 3
+Lepas tanggal, tepuk baki & sapu pelembap
+```
+
+**Slaid 5**
+
+```
+TIPS 4
+Masker tidur: malam sahaja, langkah terakhir
+```
+
+**Slaid 6**
+
+```
+Masker helai yang Momyizz guna: 2–3 kali seminggu selepas toner. 🧖‍♀️
+
+Save & kongsi 💛
+Follow Momyizz untuk tips setiap hari
+```
+
+### 🚪 PINTU DM: komen MASKER
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak cara pakai masker yang betul? Komen MASKER, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Korang pakai masker… Komen 1 untuk Setiap minggu 🧖‍♀️, 2 untuk Jarang sekali 🙈 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak cara pakai masker yang betul? Komen MASKER, Momyizz balas 💛
+Korang pakai masker… 1️⃣ Setiap minggu 🧖‍♀️ · 2️⃣ Jarang sekali 🙈
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Korang pakai masker…
+Pilihan: Setiap minggu 🧖‍♀️ / Jarang sekali 🙈
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Masker muka'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal masker muka 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen MASKER! Ni cara pakai masker yang betul yang Momyizz janji:
+
+Tips pakai masker yang betul 💡
+
+✅ Cuci muka & toner dulu
+✅ Ikut tempoh dalam label, jangan biar lebih lama
+✅ Lepas tanggal, tepuk baki & sapu pelembap
+✅ Masker tidur: malam sahaja, langkah terakhir
+
+Masker helai yang Momyizz guna: 2–3 kali seminggu selepas toner. 🧖‍♀️
+
+Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi atau sensitif?
+```
+
+**Checklist hari ini**
+
+- [ ] 🎥 Video storytelling: TikTok · Reels
+- [ ] 🎞️ Motion grafik Tips: TikTok · Reels
+- [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
+- [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
+- [ ] 🖼️ Carousel: Instagram · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 
 ## Hari 35 (16 Dis) · 🔥 Siri trending: Tidur, Otak & Usus · Makanan untuk otak: omega-3 & ikan tempatan
 

@@ -276,3 +276,13 @@ SKRIP["facial"] = {'tajuk': 'Slot facial di rumah (ARTISTRY Skin Nutrition)',
              ('susulan', "Bila prospek kata 'nanti dulu'", ['Takpe 😊 Momyizz simpan nama [nama] dalam senarai, nanti Momyizz maklumkan bila ada slot baru.'])]}
 PADANAN_WA.insert(0, ("slot facial", "facial"))
 SOALAN_AWAM.update({"Toner: perlu ke tak?": ("keadaan", None), "Susunan skincare: dari nipis ke pekat": ("keadaan", None)})
+SOALAN_AWAM.update({'Kulit sensitif: patch test & bila perlu jumpa doktor kulit': ('keadaan', None),
+ 'Masker muka: berapa kerap & cara betul': ('keadaan', None),
+ 'Facial di rumah vs di spa: apa bezanya': ('halangan', None),
+ 'SPF setiap hari, termasuk selepas facial': ('keadaan', None),
+ 'Hadiah hujung tahun: sesi facial untuk ibu & kawan': ('emosi', None),
+ 'Rutin kulit 5 minit malam untuk ibu sibuk': ('keadaan', None),
+ 'Kulit dari dalam: tidur, air & pemakanan': ('halangan', None),
+ 'Kesilapan skincare paling biasa': ('keadaan', None),
+ 'Kulit untuk majlis & cuti sekolah: persediaan 7 hari': ('keadaan', None),
+ 'Azam kulit 2027 & refleksi akhir tahun': ('impian', None)})

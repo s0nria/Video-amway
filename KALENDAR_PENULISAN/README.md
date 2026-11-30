@@ -4,7 +4,7 @@ Satu kalendar berterusan: **Hari 1 = 12 Nov 2026**. November = Hari 1–19 (12�
 
 - **November:** fokus BodyKey Nutritious Meal Shake formula baharu (perisa pisang) + 🔥 siri trending Tidur, Otak & Usus (semakan podcast: `PODCAST_SEMAKAN.md`).
 - **Disember (selang-seli, disusun semula 30 Nov):** hari **ganjil** (1, 3, 5 … 31 Dis) = 💆‍♀️ Siri Kulit & Facial Spa di Rumah (promosi slot facial, produk ARTISTRY Skin Nutrition; pintu DM 'SLOT'). Hari **genap** = 🔥 siri trending, 🌿 Siri Usus Sihat, kemudian 🌸 Siri Wanita Sihat (22–30 Dis).
-- Facial: 1–11 Dis siap salin; 13–31 Dis rancangan (jana dengan Claude). Isi **[tempoh] [kawasan] [tarikh / masa]** dengan maklumat sebenar. Tiada janji cerah / hilang jerawat, tiada harga dalam teks awam.
+- Facial: semua 16 hari siap salin. Isi **[tempoh] [kawasan] [tarikh / masa]** dengan maklumat sebenar. Tiada janji cerah / hilang jerawat, tiada harga dalam teks awam.
 - Konten November yang belum digunakan dipindah ke Januari 2027 (`JANUARI_NANTI` dalam `kalendar_data.py`).
 - Konten November yang belum ditick: worksheet tab **Tulis** → **Disember** senaraikan, boleh ganti mana-mana hari Disember.
 
@@ -17,7 +17,7 @@ Satu kalendar berterusan: **Hari 1 = 12 Nov 2026**. November = Hari 1–19 (12�
 | `MINGGU_5.md` | Hari 29–35: skrip video, teks carousel, 4 teks, WhatsApp + checklist |
 | `MINGGU_6.md` | Hari 36–42: skrip video, teks carousel, 4 teks, WhatsApp + checklist |
 | `MINGGU_7.md` | Hari 43–49: skrip video, teks carousel, 4 teks, WhatsApp + checklist |
-| `HARI_32-50.md` | Hari 32–50: rancangan setiap konten |
+| `MINGGU_8.md` | Hari 50–56: skrip video, teks carousel, 4 teks, WhatsApp + checklist |
 | `PODCAST_SEMAKAN.md` | Semakan dakwaan podcast tidur & otak (sumber siri trending) |
 | `MASALAH_AUDIENS.md` | 20 masalah audiens: rasa, dah cuba, kenapa gagal, cara betul supplemen, cadangan Nutrilite |
 | `masalah_data.py` | Sumber data 20 masalah |
@@ -78,22 +78,22 @@ Setiap hari ada **satu produk penyelesai masalah** (key selling: `AMWAY_BRAND/KE
 | 29 | 10 Dis | 🔥 | Sarapan untuk otak: telur, oat & bijirin | BodyKey by Nutrilite Nutritious Meal Shake TERBARU (hero: perisa pisang baharu; juga Chocolate, Café Latte, Berry) |  | Siap salin |
 | 30 | 11 Dis | 💆‍♀️ | Soalan paling kerap tentang facial di rumah | Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) | ✓ | Siap salin |
 | 31 | 12 Dis | 🌿 | Pemakanan usus sihat: 30 jenis tumbuhan seminggu | NUTRILITE Mixed FOS with Grape Ferment (BAHARU) | ✓ | Siap salin |
-| 32 | 13 Dis | 💆‍♀️ | Kulit sensitif: patch test & bila perlu jumpa doktor kulit | Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) | ✓ | Rancangan |
+| 32 | 13 Dis | 💆‍♀️ | Kulit sensitif: patch test & bila perlu jumpa doktor kulit | Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) | ✓ | Siap salin |
 | 33 | 14 Dis | 🌿 | Dinding usus & 'leaky gut': fakta vs viral | NUTRILITE Botanical Beverage Mix Chicory Root Extract with Probiotics | ✓ | Siap salin |
-| 34 | 15 Dis | 💆‍♀️ | Masker muka: berapa kerap & cara betul | Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) | ✓ | Rancangan |
+| 34 | 15 Dis | 💆‍♀️ | Masker muka: berapa kerap & cara betul | Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) |  | Siap salin |
 | 35 | 16 Dis | 🔥 | Makanan untuk otak: omega-3 & ikan tempatan | NUTRILITE Salmon Omega Complex | ✓ | Siap salin |
-| 36 | 17 Dis | 💆‍♀️ | Facial di rumah vs di spa: apa bezanya | Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) | ✓ | Rancangan |
+| 36 | 17 Dis | 💆‍♀️ | Facial di rumah vs di spa: apa bezanya | Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) | ✓ | Siap salin |
 | 37 | 18 Dis | 🌿 | Protein tumbuhan & usus: soya, tempe, kekacang | NUTRILITE Soy Protein Drink (Original 450g) | ✓ | Siap salin |
-| 38 | 19 Dis | 💆‍♀️ | SPF setiap hari, termasuk selepas facial | ARTISTRY SKIN NUTRITION Multi-Defense UV Protect SPF50+/PA++++ | ✓ | Rancangan |
+| 38 | 19 Dis | 💆‍♀️ | SPF setiap hari, termasuk selepas facial | ARTISTRY SKIN NUTRITION Multi-Defense UV Protect SPF50+/PA++++ | ✓ | Siap salin |
 | 39 | 20 Dis | 🔥 | Jantung, otak & tidur: rumusan siri | BodyKey by Nutrilite Nutritious Meal Shake TERBARU (hero: perisa pisang baharu; juga Chocolate, Café Latte, Berry) |  | Siap salin |
-| 40 | 21 Dis | 💆‍♀️ | Hadiah hujung tahun: sesi facial untuk ibu & kawan | Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) | ✓ | Rancangan |
+| 40 | 21 Dis | 💆‍♀️ | Hadiah hujung tahun: sesi facial untuk ibu & kawan | Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) | ✓ | Siap salin |
 | 41 | 22 Dis | 🌸 | Flora intim wanita: bakteria baik yang jaga keseimbangan | NUTRILITE Cranberry Fruit Drink Base with Probiotic, Inulin & FOS | ✓ | Siap salin |
-| 42 | 23 Dis | 💆‍♀️ | Rutin kulit 5 minit malam untuk ibu sibuk | ARTISTRY SKIN NUTRITION Balancing Jelly Cleanser (yang Momyizz guna sekarang) | ✓ | Rancangan |
+| 42 | 23 Dis | 💆‍♀️ | Rutin kulit 5 minit malam untuk ibu sibuk | ARTISTRY SKIN NUTRITION Balancing Jelly Cleanser (yang Momyizz guna sekarang) |  | Siap salin |
 | 43 | 24 Dis | 🌸 | Kebersihan intim: kurang produk, lebih selesa | NUTRILITE Cranberry Fruit Drink Base with Probiotic, Inulin & FOS |  | Siap salin |
-| 44 | 25 Dis | 💆‍♀️ | Kulit dari dalam: tidur, air & pemakanan | Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) |  | Rancangan |
+| 44 | 25 Dis | 💆‍♀️ | Kulit dari dalam: tidur, air & pemakanan | Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) |  | Siap salin |
 | 45 | 26 Dis | 🌸 | Kranberi: fakta vs mitos | NUTRILITE Cranberry Fruit Drink Base with Probiotic, Inulin & FOS | ✓ | Siap salin |
-| 46 | 27 Dis | 💆‍♀️ | Kesilapan skincare paling biasa | Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) |  | Rancangan |
+| 46 | 27 Dis | 💆‍♀️ | Kesilapan skincare paling biasa | Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) |  | Siap salin |
 | 47 | 28 Dis | 🌸 | Bila wanita perlu jumpa doktor & saringan serviks | NUTRILITE Cranberry Fruit Drink Base with Probiotic, Inulin & FOS |  | Siap salin |
-| 48 | 29 Dis | 💆‍♀️ | Kulit untuk majlis & cuti sekolah: persediaan 7 hari | Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) | ✓ | Rancangan |
+| 48 | 29 Dis | 💆‍♀️ | Kulit untuk majlis & cuti sekolah: persediaan 7 hari | Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) | ✓ | Siap salin |
 | 49 | 30 Dis | 🌸 | Rutin harian wanita sihat: usus, tidur, air & gerak | NUTRILITE Cranberry Fruit Drink Base with Probiotic, Inulin & FOS | ✓ | Siap salin |
-| 50 | 31 Dis | 💆‍♀️ | Azam kulit 2027 & refleksi akhir tahun | Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) | ✓ | Rancangan |
+| 50 | 31 Dis | 💆‍♀️ | Azam kulit 2027 & refleksi akhir tahun | Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) | ✓ | Siap salin |

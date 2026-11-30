@@ -109,3 +109,7 @@ THREADS_KUNCI.update({
  "F4": ("Toner ni wajib ke? 💧", "Tuang toner ke tapak tangan, tepuk perlahan pada muka & leher.", "3 botol toner (label dipusing) + kapas", 2),
  "F5": ("Skincare berketul? ✨", "Susun botol skincare ikut tekstur di meja, tangan tunjuk susunan.", "Susunan skincare pagi vs malam, tulisan tangan", 2),
 })
+THREADS_KUNCI.update({'F8': ('Masker setiap hari, lagi bagus? 🧖\u200d♀️', 'Buka masker helai, letak pada muka selepas toner, close-up.', 'Masker helai + jam pasir 15 minit', 2),
+ 'F13': ('Skincare penuh rak, kulit kusam? 🥗', 'Potong jambu batu & betik, letak sebelah skincare.', 'Pinggan buah vitamin C + segelas air', 2),
+ 'F14': ('5 kesilapan skincare 🙈', 'Semak label notifikasi pada kotak produk, close-up.', 'Produk viral vs produk berlabel jelas', 1),
+ 'F15': ('Majlis minggu depan? 🎉', 'Tanda kalendar 7 hari, kemudian sapu SPF sebelum mekap.', 'Kalendar 7 hari + jemputan majlis', 2)})
