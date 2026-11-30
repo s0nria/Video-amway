@@ -248,3 +248,35 @@ Sumber: https://www.amway.my/Brands/Nutrilite/Nutrilite-Cranberry-Fruit-Drink-Ba
 
 ## NUTRILITE MIXED FIBER POWDER (4.5g x 30 paket, #102736)
 Halaman produk tiada maklumat ramuan / dakwaan semasa semakan 20 Nov 2026. ❌ PERLU SEMAK label sebelum digunakan. Untuk serat prebiotik, guna **Mixed FOS with Grape Ferment** (di atas).
+
+## ARTISTRY SKIN NUTRITION: toner, serum, pelembap, mata & masker (untuk Siri Kulit & Facial Spa, Disember 2026)
+Sumber: halaman rasmi `https://www.amway.my/pdpcontent/MYBN/<SKU>_en.html` (dibaca 30 Nov 2026). Status jualan semasa & harga tidak disemak.
+**PERLU SAHKAN pengguna:** produk mana yang benar-benar digunakan dalam sesi facial Momyizz. Konten awam: ciri sahaja, tanpa nama produk.
+Peratus ujian pengguna mesti ditulis tepat, dengan "dalam ujian pengguna", dan bukan sebagai janji hasil.
+
+| Produk (SKU) | Jenis kulit (rasmi) | ✅ Key selling (BM) |
+|---|---|---|
+| Renewing Softening Toner (123783, 200 ml) | Kulit matang kering | Tanpa alkohol · pH seimbang · tak keringkan kulit · tak menyumbat liang pori · diuji pakar dermatologi & alergi · **sesuai kulit sensitif** · sediakan kulit untuk langkah seterusnya · ujian pengguna: 97% setuju kulit lembut & licin |
+| Balancing Fresh Shake Toner (123794, 200 ml) | Berminyak, normal ke berminyak | Gel biji chia putih · witch hazel ganti alkohol, tak lemahkan lapisan kelembapan kulit · goncang dulu · ujian pengguna: 93% percaya bantu kawal minyak |
+| Hydrating Smoothing Toner (123795, 200 ml) | Kering, normal ke kering | Liposom chia putih bantu kunci kelembapan · likuoris bantu tenangkan kulit · ujian pengguna: 94% setuju terus terhidrat |
+| Cara guna toner (semua) | – | Selepas cuci muka, pada kapas atau jari, tepuk muka & leher, elak mata · pagi & malam |
+| Vitamin C+HA3 Daily Serum (125517) | Semua jenis kulit | 10% vitamin C & asid hialuronik (kepekatan tertinggi formula ARTISTRY) · 3 saiz HA · aktifkan dengan tekan penutup & goncang 60 saat · guna dalam 30 hari · 4–5 titis pagi & malam selepas toner |
+| Defying Serum (127019, 30 ml) | Kulit bawah 35 tahun; normal, kering, sensitif, kombinasi, berminyak | Phyto¹⁶ (16 ekstrak tumbuhan) · ujian pengguna: 95% setuju kulit terasa terhidrat sejurus selepas guna · 3 pam selepas toner |
+| Correcting Serum (127020, 30 ml) | Kulit matang atas 35 tahun | Phyto¹⁶ · ujian pengguna: 92% kata kulit nampak lebih tegang (8 minggu, 113 wanita) |
+| Omega Drops (128047) | Semua jenis kulit, tak menyumbat liang pori | Omega 3, 6, 7, 9 · 99% minyak tumbuhan · kunci kelembapan sehingga 24 jam · ⚠️ jangan guna pada kulit luka |
+| Balancing Matte Gel Lotion (123797, 50 ml) | Berminyak, normal ke berminyak | Ujian pengguna: 97% setuju hidrasi ringan tanpa berat · boleh simpan dalam peti untuk rasa sejuk |
+| Hydrating Gel Cream (123798, 50 ml) | Kering, normal ke kering | Blue agave & protein beras · ujian pengguna: 95% rasa kulit terhidrat sejurus selepas guna |
+| Balancing / Hydrating Day Lotion SPF 30 (123799 / 123800) | Ikut jenis kulit | SPF 30 spektrum luas · Carnosine: terbukti klinikal bantu cegah kesan nyata cahaya biru & inframerah · setiap pagi |
+| Renewing Reactivation Cream / Day Cream SPF 30 (123785 / 123787) | Kulit matang kering | Pelembap Renewing & Firming: tak menyumbat liang pori, diuji pakar dermatologi & alergi, **sesuai kulit sensitif** · hidrasi 24 jam |
+| Renewing Reactivation Eye Cream (123784, 15 ml) | Kulit matang kering | Tanpa pewangi · diuji pakar dermatologi & alergi · sesuai kulit sensitif · selamat untuk pemakai kanta lekap |
+| Sleeping Mask (127108, 80 ml) | Semua jenis kulit | Waktu malam sahaja, langkah terakhir · CICA ditapai · niasinamid · prebiotik akar chicory · diuji pakar dermatologi |
+| Moisturizing Omega+ Sheet Mask (128275, 5 helai) | Semua jenis kulit | Omega 3/6/7/9 · 2–3 kali seminggu selepas toner, 15–20 minit · bantu tenangkan kulit kering |
+| Brightening Vitamin C+ Gel Mask (128276, 5 helai) | Semua jenis kulit | 21 antioksidan · 2–3 kali seminggu selepas toner, 30–60 minit |
+
+**Susunan rasmi (halaman produk terbaharu):** cuci muka → toner → serum → Omega Drops → masker (pilihan) → krim mata → pelembap → Sleeping Mask (malam) → SPF waktu pagi jika pelembap tiada SPF. Rasmi: SPF tidak disyorkan waktu malam.
+
+| ❌ Dilarang | Sebab |
+|---|---|
+| "Pulihkan kulit 600%", "terbalikkan penuaan", "hilangkan kedutan / lingkaran gelap", "cerahkan kulit" sebagai janji | Dakwaan ex vivo / in vitro & janji hasil; tidak sesuai untuk konten awam |
+| Toner Balancing / Hydrating, pelembap Balancing / Hydrating "sesuai kulit sensitif" | Halaman itu tidak menyatakannya |
+| Peratus ujian tanpa "dalam ujian pengguna" | Mesti dinyatakan sebagai persepsi pengguna, bukan hasil pasti |

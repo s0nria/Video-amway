@@ -4,132 +4,130 @@ Setiap hari satu topik: **🎥 1 video storytelling · 🎞️ 2 video motion gr
 Dalam worksheet: tab **Tulis** untuk butang salin dan checklist.
 Sumber: `kalendar_data.py` (jangan edit fail ini terus; jalankan `python3 KALENDAR_PENULISAN/bina.py`).
 
-## Hari 37 (18 Dis) · 🔥 Siri trending: Tidur, Otak & Usus · Pewarna, pemanis & MSG: fakta vs viral
+## Hari 36 (17 Dis) · 💆‍♀️ Siri Kulit & Facial Spa di Rumah · Facial di rumah vs di spa: apa bezanya
 
-> 🧩 **Produk penyelesai masalah:** NUTRILITE Soy Protein Drink (Original 450g) · **Masalah:** Keliru label snek & minuman; nak pilihan tanpa pemanis tiruan
-> **Key selling:** protein tumbuhan · 8g protein, 9 asid amino perlu · bebas laktosa · tanpa pemanis & tanpa perisa tiruan · **Gambar:** `AMWAY_BRAND/PRODUK/soy-protein-drink-450g.png`
+> 🧩 **Produk penyelesai masalah:** Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) · **Masalah:** Ibu sibuk tiada masa ke spa, susah tinggalkan anak
+> **Key selling:** cleanser ikut jenis kulit: terbukti klinikal buang kekotoran termasuk PM2.5, tak keringkan kulit, pH seimbang · Renewing Foaming Cleanser rasmi sesuai kulit sensitif · ARTISTRY Clean: tanpa paraben, ftalat, minyak mineral, surfaktan sulfat · Multi-Defense UV Protect SPF50+/PA++++ langkah terakhir · sesi [tempoh] di rumah pelanggan, kawasan [kawasan] · **Gambar:** `AMWAY_BRAND/PRODUK/artistry-balancing-jelly-cleanser.png`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Momyizz baca label snek anak
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Tak sempat ke spa? Spa datang ke rumah
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
 > 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
 
-> Cerita peribadi mesti benar. Ubah butiran ikut kehidupan sebenar Momyizz sebelum rakam. Siri trending: guna podcast tidur & otak yang viral sebagai hook sahaja. Jangan petik nama penceramah atau dakwaan podcast yang belum disemak. Sticker: 14-blazer-tutup-mulut.
+> Cerita peribadi mesti benar. Ubah butiran ikut kehidupan sebenar Momyizz sebelum rakam. Siri Kulit & Facial Spa. Tiada janji cerah / hilang jerawat / anti-penuaan. Harga & slot dalam DM sahaja. Produk boleh kelihatan, nama tak disebut dalam teks awam. Rakam dengan izin pelanggan. Sticker: 16-blazer-tunjuk-kanan.
 
 | Masa | Visual | Teks atas skrin / suara |
 |---|---|---|
-| 0–3s | Momyizz terbalikkan paket snek warna-warni | Snek warna-warni ni… apa sebenarnya dalam dia? 🤔 |
-| 3–15s | Close-up label kod E (pewarna) | Kajian Southampton (2007): campuran pewarna tiruan tertentu dikaitkan dengan hiperaktif pada sesetengah kanak-kanak. |
-| 15–28s | Momyizz pegang minuman 'zero sugar' | Pemanis tiruan? WHO (2023) tak syorkan ia untuk kawal berat badan. |
-| 28–40s | Momyizz susun snek buah & kacang | MSG pula diklasifikasikan selamat oleh FDA pada jumlah biasa. Yang penting: kurangkan makanan ultra-proses. |
-| 40–45s | Momyizz ke kamera | Baca label, bukan panik 🌿 | Perkongsian ilmu umum. Bukan nasihat perubatan. |
+| 0–3s | Ibu dengan anak di riba, tengok jam, mengeluh | Nak facial, tapi siapa nak jaga anak? 🥲 |
+| 3–15s | Momyizz sampai di pintu rumah dengan beg kit | Facial di rumah: Momyizz datang dengan kit lengkap. Tak perlu memandu, tak perlu cari parkir. |
+| 15–28s | Ruang tamu: tuala bersih, bantal, cahaya tingkap | Cukup ruang kecil & cahaya. Anak boleh main dekat, korang rehat dengan tenang. |
+| 28–40s | Momyizz basuh tangan, susun alat yang disanitasi | Kebersihan tetap sama penting: tuala bersih setiap pelanggan, alat disanitasi. |
+| 40–45s | Pelanggan senyum rehat (dengan izin) | 'Me time' tanpa keluar rumah 💛 | Komen SLOT 👇 |
 
 **Caption video**
 
 ```
-Pewarna, pemanis, MSG: mana fakta, mana viral? 🌿
+Tak sempat ke spa? Spa datang ke rumah 🏡
 
-Sumber: McCann et al. (2007) Lancet; WHO (2023); FDA.
-Perkongsian ilmu umum. Bukan nasihat perubatan.
+Slot Disember: komen SLOT, Momyizz DM 💛
 
-#Momyizz #BacaLabel #FaktaBukanPanik
+#Momyizz #FacialDiRumah #MeTime
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): 3 tanda makanan sangat diproses pada label
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): Sediakan ruang facial di rumah
 
-> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 13-blazer-tunjuk-atas-kanan.
+> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 08-satin-thumbs-up.
 
 > 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
 
 | Masa | Komponen kit | Teks atas skrin | Animasi |
 |---|---|---|---|
-| 0–3s | HOOK | Kenal makanan sangat diproses dalam 10 saat 🛒 | Pop |
-| 3–9s | CHECKLIST baris 1 | ✓ Senarai ramuan sangat panjang | Baris muncul |
-| 9–15s | CHECKLIST baris 2 | ✓ Nama bahan susah disebut / kod E banyak | Baris muncul |
-| 15–22s | CHECKLIST baris 3 | ✓ Gula dalam 3 ramuan pertama | Baris muncul |
+| 0–3s | HOOK | Nak facial di rumah? Sediakan 3 benda ni 🏡 | Pop |
+| 3–9s | CHECKLIST baris 1 | ✓ Sudut dengan cahaya tingkap | Baris muncul |
+| 9–15s | CHECKLIST baris 2 | ✓ Bantal & tuala tambahan | Baris muncul |
+| 15–22s | CHECKLIST baris 3 + NOTA_TANGAN | ✓ 45 minit tanpa gangguan<br>Kit Momyizz bawa | Baris + tulisan tangan |
 | 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
 
 **Caption**
 
 ```
-3 tanda makanan sangat diproses. Save untuk shopping 🛒
+3 persediaan facial di rumah 🏡 Komen SLOT untuk slot Disember
 
-#Momyizz #BacaLabel
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #KulitSihat
 ```
 
-### 🎞️ 19:30 · UNTUK VIDEO MOTION GRAFIK (Masalah → penyelesaian): Mitos vs fakta: 'Gula kelapa tak apa, sebab sihat'
+### 🎞️ 19:30 · UNTUK VIDEO MOTION GRAFIK (Masalah → penyelesaian): Tak sempat ke spa?
 
-> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 14-blazer-tutup-mulut.
+> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 16-blazer-tunjuk-kanan.
 
 > 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
 
 | Masa | Komponen kit | Teks atas skrin | Animasi |
 |---|---|---|---|
-| 0–3s | HOOK | "Gula kelapa / madu tak apa, sebab sihat." 🤔 | Pop |
-| 3–8s | BIG_WORD | TETAP GULA 🍯 | Pop besar |
-| 8–15s | KAD_FAKTA | WHO: gula bebas (termasuk madu & sirap) dihadkan bawah 10% tenaga harian. | Kad naik |
-| 15–22s | NOTA_TANGAN | Tukar jenis gula tak sama dengan kurangkan gula 😉 | Tulisan tangan |
+| 0–3s | HOOK | Nak 'me time', tapi tak boleh tinggal anak? 🥲 | Pop |
+| 3–8s | BIG_WORD | SPA DATANG KE RUMAH | Pop besar |
+| 8–15s | KAD_FAKTA | Tak perlu memandu atau cari parkir. Anak dekat, korang rehat. | Kad naik |
+| 15–22s | NOTA_TANGAN | Komen SLOT 💛 | Tulisan tangan |
 | 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
 
 **Caption**
 
 ```
-Gula 'sihat' tetap gula 🍯
+Facial datang ke rumah 🏡 Komen SLOT
 
-Sumber: WHO.
 Perkongsian ilmu umum. Bukan nasihat perubatan.
 
-#Momyizz #MitosAtauFakta #KurangManis
+#Momyizz #Skincare
 ```
 
-### 🖼️ 12:30 · UNTUK CAROUSEL (Instagram / Facebook): 3 bahan tambahan: apa kata kajian
+### 🖼️ 12:30 · UNTUK CAROUSEL (Instagram / Facebook): Facial di rumah: 5 kelebihan untuk ibu sibuk
 
 > Salin teks setiap slaid ke Canva / CapCut untuk edit carousel.
 
 **Slaid 1**
 
 ```
-PEWARNA, PEMANIS & MSG 🧪
-Apa kata kajian?
+FACIAL DI RUMAH 🏡
+5 kelebihan untuk ibu sibuk
 ```
 
 **Slaid 2**
 
 ```
-PEWARNA TIRUAN
-Kajian 2007 (Lancet): campuran pewarna tertentu + pengawet dikaitkan dengan hiperaktif pada sesetengah kanak-kanak.
-🟠 Kajian
+1️⃣ TAK PERLU KELUAR
+Tiada memandu, tiada cari parkir.
 ```
 
 **Slaid 3**
 
 ```
-PEMANIS TIRUAN
-WHO (2023): tidak disyorkan untuk mengawal berat badan.
-Kesan pada bakteria usus: 🟠 Kajian awal
+2️⃣ ANAK DEKAT
+Anak boleh main di sebelah, hati lebih tenang.
 ```
 
 **Slaid 4**
 
 ```
-MSG
-FDA: diiktiraf selamat pada jumlah biasa. Dakwaan 'MSG rosakkan otak': 🔴 Bukti belum cukup
+3️⃣ MASA FLEKSIBEL
+Ikut slot yang sesuai dengan rutin keluarga.
 ```
 
 **Slaid 5**
 
 ```
-GULA 'SIHAT'?
-Gula kelapa, madu, gula perang tetap gula bebas. WHO: hadkan bawah 10% tenaga harian.
+4️⃣ RUANG SENDIRI
+Rehat dalam suasana yang korang biasa.
 ```
 
 **Slaid 6**
 
 ```
-PILIHAN TERBAIK
-Lebih banyak makanan sebenar, kurang makanan ultra-proses.
-Save 🌿
+5️⃣ KIT DIBAWA
+Tuala bersih & alat disanitasi.
+Komen SLOT 💛
 
 Perkongsian ilmu umum. Bukan nasihat perubatan.
 ```
@@ -137,80 +135,80 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 **Caption carousel**
 
 ```
-Fakta ringkas tentang pewarna, pemanis & MSG. Save sebelum shopping 🛒
+Facial di rumah: 5 kelebihan untuk ibu sibuk 🏡 Komen SLOT untuk slot Disember 💛
 
-Sumber: McCann et al. (2007); WHO (2023); FDA.
-Perkongsian ilmu umum. Bukan nasihat perubatan.
-
-#Momyizz #BacaLabel #MakananSihat
+#Momyizz #FacialDiRumah
 ```
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (145 / 500 aksara)
+**13:00 · Info ringkas** (137 / 500 aksara)
 
 ```
-Info ringkas: WHO (2023) tidak mengesyorkan pemanis tiruan untuk mengawal berat badan. Air kosong tetap pilihan terbaik untuk hilangkan dahaga. 💧
+Info ringkas: masa rehat untuk diri sendiri bukan kemewahan. Rehat yang cukup penting untuk kesihatan mental ibu yang menjaga keluarga. 💛
 ```
 
-📘 *Versi FB latar warna* (92 / 130 aksara)
+📘 *Versi FB latar warna* (68 / 130 aksara)
 
 ```
-WHO (2023) tidak syorkan pemanis tiruan untuk kawal berat badan 💧 Air kosong tetap terbaik.
+Masa rehat untuk diri sendiri bukan kemewahan, tapi keperluan ibu 💛
 ```
 
-**16:00 · Pertanyaan** (142 / 500 aksara)
+**15:00 · Pertanyaan** (142 / 500 aksara)
 
 ```
-Soalan jujur: korang baca label sebelum beli snek anak? 🛒
+Ibu-ibu, apa paling susah nak luangkan masa untuk diri sendiri? 🥲
 
-✅ Selalu
-🙂 Kadang-kadang
-❌ Tak pernah
+👶 Anak masih kecil
+⏰ Tiada masa
+🚗 Susah nak keluar
+😅 Rasa bersalah
 
-Momyizz baru mula minggu ni, dan terkejut! 😳
+Komen 👇
 ```
 
-📘 *Versi FB latar warna* (80 / 130 aksara)
+📘 *Versi FB latar warna* (66 / 130 aksara)
 
 ```
-Korang baca label sebelum beli snek anak? 🛒 Selalu / kadang-kadang / tak pernah
+Ibu-ibu, apa paling susah nak luangkan masa untuk diri sendiri? 👇
 ```
 
-**18:30 · Tips praktikal** (237 / 500 aksara)
+**17:30 · Tips praktikal** (235 / 500 aksara)
 
 ```
-Tips baca label dalam 10 saat 💡
+Tips sediakan ruang facial di rumah 💡
 
-✅ Senarai ramuan disusun dari paling banyak ke paling sedikit
-✅ Gula di 3 tempat pertama? Fikir dua kali
-✅ Senarai panjang dengan nama susah disebut = makanan sangat diproses
-✅ Pilih yang ramuannya pendek
+✅ Pilih sudut dengan cahaya tingkap
+✅ Sediakan bantal & tuala tambahan
+✅ Minta ahli keluarga jaga anak 45 minit
+✅ Matikan notifikasi telefon
+
+Kit, alat & produk, Momyizz bawa. Korang cuma rehat. 🏡
 ```
 
-**21:00 · Info penting / alert** (237 / 500 aksara)
+**21:00 · Info penting / alert** (163 / 500 aksara)
 
 ```
-Info penting untuk ibu bapa: kalau anak nampak lebih hiperaktif selepas makan snek berwarna terang, cuba kurangkan dan perhatikan. ⚠️
+Info penting: rasa letih, sedih atau tertekan yang berpanjangan selepas bersalin bukan perkara biasa. ⚠️
 
-Kesan berbeza pada setiap anak (Southampton, 2007). Rujuk doktor jika risau tentang tingkah laku anak.
+Ceritakan kepada doktor atau klinik kesihatan berdekatan.
 ```
 
-📘 *Versi FB latar warna* (96 / 130 aksara)
+📘 *Versi FB latar warna* (77 / 130 aksara)
 
 ```
-Anak lebih hiperaktif lepas snek berwarna terang? Kurangkan & perhatikan ⚠️ Risau? Rujuk doktor.
+Sedih atau tertekan berpanjangan selepas bersalin? Ceritakan kepada doktor ⚠️
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips baca label dalam 10 saat
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips sediakan ruang facial di rumah
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
 ```
 💡 TIPS
-BACA LABEL DALAM 10 SAAT
+SEDIAKAN RUANG FACIAL DI RUMAH
 (Save untuk rujukan)
 ```
 
@@ -218,35 +216,98 @@ BACA LABEL DALAM 10 SAAT
 
 ```
 TIPS 1
-Senarai ramuan disusun dari paling banyak ke paling sedikit
+Pilih sudut dengan cahaya tingkap
 ```
 
 **Slaid 3**
 
 ```
 TIPS 2
-Gula di 3 tempat pertama? Fikir dua kali
+Sediakan bantal & tuala tambahan
 ```
 
 **Slaid 4**
 
 ```
 TIPS 3
-Senarai panjang dengan nama susah disebut = makanan sangat diproses
+Minta ahli keluarga jaga anak 45 minit
 ```
 
 **Slaid 5**
 
 ```
 TIPS 4
-Pilih yang ramuannya pendek
+Matikan notifikasi telefon
 ```
 
 **Slaid 6**
 
 ```
+Kit, alat & produk, Momyizz bawa. Korang cuma rehat. 🏡
+
 Save & kongsi 💛
 Follow Momyizz untuk tips setiap hari
+```
+
+### 💬 WhatsApp / group tertutup: Slot facial di rumah: tawaran slot Disember (ARTISTRY Skin Nutrition)
+
+> Ruang tertutup. Tawar 2 pilihan slot. Harga dalam WhatsApp sahaja. Tiada janji hasil.
+
+```
+Hai [nama] 😊
+
+Slot facial di rumah Disember masih ada! Momyizz datang ke rumah [nama] di [kawasan] dengan kit lengkap, lebih kurang [tempoh].
+
+Produk dipilih ikut jenis kulit, dari rangkaian *ARTISTRY Skin Nutrition*: cleanser (terbukti klinikal buang kekotoran termasuk PM2.5), toner, pelembap dan *Multi-Defense UV Protect SPF50+/PA++++* untuk sesi siang.
+
+[nama] lebih senang [pilihan 1] atau [pilihan 2]? Harga terkini Momyizz maklumkan 💛
+```
+
+### 🚪 PINTU DM: komen SLOT
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak slot facial di rumah yang masih kosong? Komen SLOT, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Korang lebih suka… Komen 1 untuk Facial di spa 🏢, 2 untuk Facial di rumah 🏡 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak slot facial di rumah yang masih kosong? Komen SLOT, Momyizz balas 💛
+Korang lebih suka… 1️⃣ Facial di spa 🏢 · 2️⃣ Facial di rumah 🏡
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Korang lebih suka…
+Pilihan: Facial di spa 🏢 / Facial di rumah 🏡
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Facial di rumah vs di spa'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal facial di rumah vs di spa 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen SLOT! Ni slot facial di rumah yang masih kosong yang Momyizz janji:
+
+Tips sediakan ruang facial di rumah 💡
+
+✅ Pilih sudut dengan cahaya tingkap
+✅ Sediakan bantal & tuala tambahan
+✅ Minta ahli keluarga jaga anak 45 minit
+✅ Matikan notifikasi telefon
+
+Kit, alat & produk, Momyizz bawa. Korang cuma rehat. 🏡
+
+Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi atau sensitif?
 ```
 
 **Checklist hari ini**
@@ -256,64 +317,721 @@ Follow Momyizz untuk tips setiap hari
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
+- [ ] 💬 WhatsApp / group tertutup
 
-## Hari 41 (22 Dis) · 🔥 Siri trending: Tidur, Otak & Usus · Media sosial, notifikasi & anak
+## Hari 37 (18 Dis) · 🌿 Siri Usus Sihat · Protein tumbuhan & usus: soya, tempe, kekacang
 
-> 🧩 **Produk penyelesai masalah:** BodyKey by Nutrilite Nutritious Meal Shake TERBARU (hero: perisa pisang baharu; juga Chocolate, Café Latte, Berry) · **Masalah:** Snek manis depan skrin; nak snek petang yang kurang gula
-> **Key selling:** meal replacement terbaru untuk SEMUA gaya hidup (sarapan / bekal / on-the-go, sedar gula, urus berat) · 17g protein tumbuhan (soya & chia) · 5g serat prebiotik · 20 vitamin & mineral · hanya 6g gula, GI rendah · siap 1 minit · ada susu & soya · **Gambar:** `AMWAY_BRAND/PRODUK/bodykey-nutritious-meal-shake-banana.png · bodykey-banana-gaya-studio.jpg · bodykey-banana-gaya-beg.jpg`
+> 🧩 **Produk penyelesai masalah:** NUTRILITE Soy Protein Drink (Original 450g) · **Masalah:** Nak tambah protein tanpa terlalu banyak daging
+> **Key selling:** protein tumbuhan · 8g protein, 9 asid amino perlu · bebas laktosa · tanpa pemanis & tanpa perisa tiruan · **Gambar:** `AMWAY_BRAND/PRODUK/soy-protein-drink-450g.png`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Anak tiru apa kita buat, bukan apa kita cakap
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Tempe & soya: protein yang mesra usus
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
 > 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
 
-> Cerita peribadi mesti benar. Ubah butiran ikut kehidupan sebenar Momyizz sebelum rakam. Siri trending: guna podcast tidur & otak yang viral sebagai hook sahaja. Jangan petik nama penceramah atau dakwaan podcast yang belum disemak. Sticker: 04-satin-tutup-mulut.
+> Cerita peribadi mesti benar. Ubah butiran ikut kehidupan sebenar Momyizz sebelum rakam. Siri Usus Sihat. Guna istilah 'otak kedua'. Tiada dakwaan baiki leaky gut / rawat penyakit. Sticker: 19-blazer-thumbs-up. Akhir: teaser probiotik khas wanita.
 
 | Masa | Visual | Teks atas skrin / suara |
 |---|---|---|
-| 0–3s | Momyizz scroll telefon, anak di sebelah juga pegang tablet | "Jangan main telefon lama-lama!" kata Momyizz… sambil pegang telefon 😅 |
-| 3–15s | Momyizz letak telefon, tengok anak | Anak tak ikut apa kita cakap. Anak ikut apa kita buat. |
-| 15–28s | Notifikasi berbunyi berkali-kali (Flow) | Apps direka untuk tarik perhatian: setiap notifikasi buat kita nak tengok lagi. |
-| 28–40s | Keluarga makan tanpa telefon, 'bakul telefon' di tepi | Sekarang rumah Momyizz ada 'bakul telefon' waktu makan malam. |
-| 40–45s | Momyizz & anak ketawa bersama | Mula dari kita dulu 💛 |
+| 0–3s | Tempe goreng di kuali, bunyi mendesis | Protein tak semestinya daging je 🫘 |
+| 3–15s | Momyizz bercakap ke kamera | Soya ialah protein tumbuhan dengan 9 asid amino perlu. Tempe, tauhu dan kekacang pula datang bersama serat. |
+| 15–28s | Pinggan: tempe, dal, sayur, nasi perang | Gabungan protein + serat = kenyang lebih lama dan bakteria baik pun dapat 'makan'. |
+| 28–40s | Momyizz goncang minuman soya di pagi hari | Hari tak sempat masak? Momyizz ada pilihan protein soya yang cepat. |
+| 40–45s | Momyizz ke kamera | Episod seterusnya: probiotik khas untuk wanita 💗 | Perkongsian ilmu umum. Bukan nasihat perubatan. |
 
 **Caption video**
 
 ```
-Anak tiru apa kita buat. Siapa nak cuba 'bakul telefon' waktu makan? 🙋‍♀️
+Protein tumbuhan yang mesra usus: soya, tempe, kekacang 🫘
 
-#Momyizz #Parenting #DigitalDetox
+Sumber: NIH; KKM Pinggan Sihat Malaysia.
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #ProteinTumbuhan #UsusSihat
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): 4 setting telefon untuk keluarga
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): 4 protein tumbuhan bajet mesra
 
-> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 17-blazer-panggil.
+> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 08-satin-thumbs-up.
 
 > 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
 
 | Masa | Komponen kit | Teks atas skrin | Animasi |
 |---|---|---|---|
-| 0–3s | HOOK | 4 setting telefon untuk rumah lebih tenang 📱 | Pop |
-| 3–8s | CHECKLIST baris 1 | ✓ Matikan notifikasi apps media sosial | Baris muncul |
-| 8–13s | CHECKLIST baris 2 | ✓ Had masa harian (Screen Time / Digital Wellbeing) | Baris muncul |
-| 13–18s | CHECKLIST baris 3 | ✓ Mod 'Jangan ganggu' waktu makan malam | Baris muncul |
-| 18–22s | CHECKLIST baris 4 | ✓ Kawalan ibu bapa pada gajet anak | Baris muncul |
+| 0–3s | HOOK | 4 protein tumbuhan yang mesra poket 🫘 | Pop |
+| 3–9s | CHECKLIST baris 1–2 | ✓ Tempe<br>✓ Tauhu | Baris muncul |
+| 9–15s | CHECKLIST baris 3–4 | ✓ Dal<br>✓ Kacang merah | Baris muncul |
+| 15–22s | NOTA_TANGAN | Bonus: semua ada serat untuk usus 🌿 | Tulisan tangan |
 | 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
 
 **Caption**
 
 ```
-4 setting telefon untuk keluarga. Dah cuba? 📱
+4 protein tumbuhan bajet mesra 🫘 Save!
 
-#Momyizz #Parenting #DigitalDetox
+#Momyizz #ProteinTumbuhan
 ```
 
-### 🎞️ 19:30 · UNTUK VIDEO MOTION GRAFIK (Masalah → penyelesaian): Anak mengamuk bila gajet diambil?
+### 🎞️ 19:30 · UNTUK VIDEO MOTION GRAFIK (Masalah → penyelesaian): Mitos vs fakta: 'Protein tumbuhan tak lengkap'
+
+> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 03-satin-tunjuk-atas.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+| Masa | Komponen kit | Teks atas skrin | Animasi |
+|---|---|---|---|
+| 0–3s | HOOK | "Protein tumbuhan tak lengkap." Betul ke? 🤔 | Pop |
+| 3–8s | BIG_WORD | TAK SEMUA | Pop besar |
+| 8–15s | KAD_FAKTA | Soya ialah protein tumbuhan yang ada 9 asid amino perlu. | Kad naik |
+| 15–22s | NOTA_TANGAN | Pelbagaikan sumber protein setiap hari 💛 | Tulisan tangan |
+| 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
+
+**Caption**
+
+```
+Protein tumbuhan pun boleh lengkap 🫘
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #MitosAtauFakta #ProteinTumbuhan
+```
+
+### 🖼️ 12:30 · UNTUK CAROUSEL (Instagram / Facebook): Protein tumbuhan tempatan
+
+> Salin teks setiap slaid ke Canva / CapCut untuk edit carousel.
+
+**Slaid 1**
+
+```
+PROTEIN TUMBUHAN 🫘
+Mesra usus, mesra poket
+```
+
+**Slaid 2**
+
+```
+TEMPE
+Soya yang ditapai: protein + serat dalam satu.
+```
+
+**Slaid 3**
+
+```
+TAUHU
+Protein soya yang mudah dimasak dalam sup atau goreng.
+```
+
+**Slaid 4**
+
+```
+KEKACANG
+Dal, kacang merah, kacang kuda: protein + serat.
+```
+
+**Slaid 5**
+
+```
+PINGGAN SIHAT (KKM)
+¼ protein · ¼ bijirin penuh · ½ sayur & buah
+```
+
+**Slaid 6**
+
+```
+AKAN DATANG
+Probiotik khas untuk wanita 💗
+Save & follow 🌿
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+```
+
+**Caption carousel**
+
+```
+Protein tumbuhan tempatan untuk usus sihat. Save 🫘
+
+Sumber: KKM, Garis Panduan Diet Malaysia 2020.
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #ProteinTumbuhan #PingganSihat
+```
+
+### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
+
+**13:00 · Info ringkas** (131 / 500 aksara)
+
+```
+Info ringkas: tempe, tauhu dan kekacang memberi protein dan serat sekali gus. Serat itu jadi 'makanan' bakteria baik dalam usus. 🫘🌿
+```
+
+📘 *Versi FB latar warna* (92 / 130 aksara)
+
+```
+Tempe, tauhu & kekacang: protein dan serat sekali gus 🫘 Serat jadi 'makanan' bakteria baik.
+```
+
+**15:00 · Pertanyaan** (140 / 500 aksara)
+
+```
+Soalan: protein tumbuhan mana yang paling selalu ada dalam menu keluarga korang? 🍽️
+
+🫘 Tempe
+⬜ Tauhu
+🥣 Dal / kacang
+🙈 Jarang sangat
+
+Komen 👇
+```
+
+📘 *Versi FB latar warna* (71 / 130 aksara)
+
+```
+Protein tumbuhan mana paling selalu ada dalam menu keluarga korang? 🍽️
+```
+
+**17:30 · Tips praktikal** (239 / 500 aksara)
+
+```
+Tips masak tempe yang anak suka 💡
+
+✅ Potong nipis, goreng garing dengan sedikit garam & kunyit
+✅ Tempe masak kicap manis kurang manis
+✅ Tumis tempe dengan sayur & cili benggala
+✅ Hancurkan dalam nasi goreng
+
+Protein + serat, bajet mesra. 💛
+```
+
+**21:00 · Info penting / alert** (195 / 500 aksara)
+
+```
+Info penting: ada alahan soya? ⚠️
+
+Baca label setiap produk, termasuk minuman protein dan makanan diproses. Gatal, bengkak bibir atau sesak nafas selepas makan ialah kecemasan, terus ke hospital.
+```
+
+📘 *Versi FB latar warna* (84 / 130 aksara)
+
+```
+Alahan soya? Baca label setiap produk. Bengkak bibir atau sesak nafas = kecemasan ⚠️
+```
+
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips masak tempe yang anak suka
+
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
+
+**Slaid 1**
+
+```
+💡 TIPS
+MASAK TEMPE YANG ANAK SUKA
+(Save untuk rujukan)
+```
+
+**Slaid 2**
+
+```
+TIPS 1
+Potong nipis, goreng garing dengan sedikit garam & kunyit
+```
+
+**Slaid 3**
+
+```
+TIPS 2
+Tempe masak kicap manis kurang manis
+```
+
+**Slaid 4**
+
+```
+TIPS 3
+Tumis tempe dengan sayur & cili benggala
+```
+
+**Slaid 5**
+
+```
+TIPS 4
+Hancurkan dalam nasi goreng
+```
+
+**Slaid 6**
+
+```
+Protein + serat, bajet mesra. 💛
+
+Save & kongsi 💛
+Follow Momyizz untuk tips setiap hari
+```
+
+### 💬 WhatsApp / group tertutup: Nutrilite Soy Protein Drink
+
+> Ruang tertutup. Mula dengan skrip soalan protein. Jangan tulis harga. Alahan soya: elak.
+
+```
+Hai [nama] 😊
+
+Hari ni Momyizz kongsi pasal protein tumbuhan untuk usus. Ada yang tanya, macam mana nak tambah protein bila tak sempat masak?
+
+Momyizz guna *NUTRILITE Soy Protein Drink*:
+• Protein tumbuhan dengan 9 asid amino perlu
+• Bebas laktosa
+• Tanpa pemanis & perisa tiruan
+
+Makanan sebenar tetap utama, ini untuk hari kalut. Ada alahan soya, elakkan ya. Harga terkini Momyizz maklumkan bila [nama] berminat. 💛
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+```
+
+### 🚪 PINTU DM: komen TEMPE
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak 4 idea protein tumbuhan bajet mesra? Komen TEMPE, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Protein paling selalu di rumah korang? Komen 1 untuk Ayam 🍗, 2 untuk Tempe / tauhu 🫘 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak 4 idea protein tumbuhan bajet mesra? Komen TEMPE, Momyizz balas 💛
+Protein paling selalu di rumah korang? 1️⃣ Ayam 🍗 · 2️⃣ Tempe / tauhu 🫘
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Protein paling selalu di rumah korang?
+Pilihan: Ayam 🍗 / Tempe / tauhu 🫘
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Protein tumbuhan & usus'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal protein tumbuhan & usus 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen TEMPE! Ni 4 idea protein tumbuhan bajet mesra yang Momyizz janji:
+
+Tips masak tempe yang anak suka 💡
+
+✅ Potong nipis, goreng garing dengan sedikit garam & kunyit
+✅ Tempe masak kicap manis kurang manis
+✅ Tumis tempe dengan sayur & cili benggala
+✅ Hancurkan dalam nasi goreng
+
+Protein + serat, bajet mesra. 💛
+
+Boleh Momyizz tanya sikit: Dalam sehari, [nama] rasa protein cukup tak? Biasanya dari mana: ayam, ikan, telur, tauhu?
+```
+
+**Checklist hari ini**
+
+- [ ] 🎥 Video storytelling: TikTok · Reels
+- [ ] 🎞️ Motion grafik Tips: TikTok · Reels
+- [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
+- [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
+- [ ] 🖼️ Carousel: Instagram · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
+- [ ] 💬 WhatsApp / group tertutup
+
+## Hari 38 (19 Dis) · 💆‍♀️ Siri Kulit & Facial Spa di Rumah · SPF setiap hari, termasuk selepas facial
+
+> 🧩 **Produk penyelesai masalah:** ARTISTRY SKIN NUTRITION Multi-Defense UV Protect SPF50+/PA++++ · **Masalah:** Skip SPF sebab rasa berminyak, termasuk lepas facial
+> **Key selling:** SPF50+/PA++++ · spektrum luas · ringan, tak berminyak · sesuai semua jenis kulit · **Gambar:** `AMWAY_BRAND/PRODUK/artistry-uv-protect-spf50.png`
+
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Dalam rumah pun perlu SPF?
+
+> Salin skrip ini ke CapCut / Flow untuk edit video.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+> Cerita peribadi mesti benar. Ubah butiran ikut kehidupan sebenar Momyizz sebelum rakam. Siri Kulit & Facial Spa. Tiada janji cerah / hilang jerawat / anti-penuaan. Harga & slot dalam DM sahaja. Produk boleh kelihatan, nama tak disebut dalam teks awam. Sticker: 03-satin-tunjuk-atas.
+
+| Masa | Visual | Teks atas skrin / suara |
+|---|---|---|
+| 0–3s | Momyizz duduk tepi tingkap, cahaya matahari masuk | Duduk dalam rumah, tak perlu SPF kan? 🤔 |
+| 3–15s | Animasi sinar UVA menembusi kaca tingkap (Flow) | Sinar UVA boleh menembusi kaca tingkap. Sebab itu SPF disaran setiap hari. |
+| 15–28s | Momyizz sapu pelindung matahari dengan cukup banyak, muka & leher | Sapu dengan cukup banyak sebagai langkah terakhir pagi, sampai ke leher & telinga. |
+| 28–40s | Momyizz di luar, sapu semula | Di luar? Sapu semula setiap 2 jam, atau selepas berpeluh. SPF Momyizz: SPF50+/PA++++, ringan & tak berminyak. |
+| 40–45s | Momyizz ke kamera | Korang sapu SPF setiap hari? Komen 1 ya, 2 tak 👇 | Perkongsian ilmu umum. Bukan nasihat perubatan. |
+
+**Caption video**
+
+```
+SPF setiap hari, termasuk dalam rumah tepi tingkap ☀️
+
+Sumber: American Academy of Dermatology (AAD).
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #SPF #Skincare
+```
+
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): Cara sapu SPF yang cukup
+
+> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 03-satin-tunjuk-atas.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+| Masa | Komponen kit | Teks atas skrin | Animasi |
+|---|---|---|---|
+| 0–3s | HOOK | SPF: 3 perkara yang ramai terlepas ☀️ | Pop |
+| 3–9s | CHECKLIST baris 1 | ✓ Sapu cukup banyak | Baris muncul |
+| 9–15s | CHECKLIST baris 2 | ✓ Sampai leher & telinga | Baris muncul |
+| 15–22s | CHECKLIST baris 3 + NOTA_TANGAN | ✓ Sapu semula setiap 2 jam di luar<br>Langkah terakhir pagi | Baris + tulisan tangan |
+| 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
+
+**Caption**
+
+```
+3 perkara SPF yang ramai terlepas ☀️ Save!
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #KulitSihat
+```
+
+### 🎞️ 19:30 · UNTUK VIDEO MOTION GRAFIK (Masalah → penyelesaian): Dalam rumah tak perlu SPF?
+
+> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 09-kartun-terkejut-pipi.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+| Masa | Komponen kit | Teks atas skrin | Animasi |
+|---|---|---|---|
+| 0–3s | HOOK | "Dalam rumah tak perlu SPF." Betul ke? ☀️ | Pop |
+| 3–8s | BIG_WORD | TEPI TINGKAP? | Pop besar |
+| 8–15s | KAD_FAKTA | Sinar UVA boleh menembusi kaca tingkap. (AAD) | Kad naik |
+| 15–22s | NOTA_TANGAN | SPF setiap pagi, walaupun dalam rumah | Tulisan tangan |
+| 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
+
+**Caption**
+
+```
+Dalam rumah pun perlu SPF bila dekat tingkap ☀️
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #Skincare
+```
+
+### 🖼️ 12:30 · UNTUK CAROUSEL (Instagram / Facebook): SPF: 5 perkara yang ramai terlepas
+
+> Salin teks setiap slaid ke Canva / CapCut untuk edit carousel.
+
+**Slaid 1**
+
+```
+SPF ☀️
+5 perkara yang ramai terlepas
+```
+
+**Slaid 2**
+
+```
+1️⃣ SETIAP HARI
+UVA boleh menembusi kaca tingkap.
+🟢 (AAD)
+```
+
+**Slaid 3**
+
+```
+2️⃣ CUKUP BANYAK
+Lapisan terlalu nipis kurangkan perlindungan.
+```
+
+**Slaid 4**
+
+```
+3️⃣ LEHER & TELINGA
+Kawasan yang selalu tertinggal.
+```
+
+**Slaid 5**
+
+```
+4️⃣ SAPU SEMULA
+Setiap 2 jam di luar, atau selepas berpeluh.
+🟢 (AAD)
+```
+
+**Slaid 6**
+
+```
+5️⃣ LANGKAH TERAKHIR PAGI
+Selepas pelembap, sebelum mekap.
+Save ☀️
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+```
+
+**Caption carousel**
+
+```
+SPF: 5 perkara yang ramai terlepas. Save ☀️
+
+Sumber: AAD.
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #SPF
+```
+
+### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
+
+**13:00 · Info ringkas** (137 / 500 aksara)
+
+```
+Info ringkas: AAD saran pelindung matahari spektrum luas SPF 30 ke atas setiap hari, dan sapu semula setiap 2 jam bila berada di luar. ☀️
+```
+
+📘 *Versi FB latar warna* (76 / 130 aksara)
+
+```
+SPF 30+ spektrum luas setiap hari, sapu semula setiap 2 jam di luar ☀️ (AAD)
+```
+
+**15:00 · Pertanyaan** (106 / 500 aksara)
+
+```
+Jujur: korang sapu SPF setiap hari? ☀️
+
+✅ Setiap hari
+🙂 Bila keluar je
+🙈 Selalu lupa
+❌ Tak pernah
+
+Komen 👇
+```
+
+📘 *Versi FB latar warna* (72 / 130 aksara)
+
+```
+Jujur: korang sapu SPF setiap hari? Ya / bila keluar je / selalu lupa 👇
+```
+
+**17:30 · Tips praktikal** (264 / 500 aksara)
+
+```
+Tips SPF yang betul 💡
+
+✅ Langkah terakhir pagi, selepas pelembap
+✅ Sapu cukup banyak, sampai leher & telinga
+✅ Sapu semula setiap 2 jam bila di luar
+✅ Simpan botol kecil dalam beg
+
+SPF Momyizz: SPF50+/PA++++ spektrum luas, ringan, cepat meresap & tak berminyak. ☀️
+```
+
+**21:00 · Info penting / alert** (151 / 500 aksara)
+
+```
+Info penting: tahi lalat yang berubah saiz, warna atau bentuk, atau luka kulit yang tak sembuh perlu diperiksa doktor. ⚠️
+
+Pemeriksaan awal lebih baik.
+```
+
+📘 *Versi FB latar warna* (59 / 130 aksara)
+
+```
+Tahi lalat berubah saiz, warna atau bentuk? Jumpa doktor ⚠️
+```
+
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips SPF yang betul
+
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
+
+**Slaid 1**
+
+```
+💡 TIPS
+SPF YANG BETUL
+(Save untuk rujukan)
+```
+
+**Slaid 2**
+
+```
+TIPS 1
+Langkah terakhir pagi, selepas pelembap
+```
+
+**Slaid 3**
+
+```
+TIPS 2
+Sapu cukup banyak, sampai leher & telinga
+```
+
+**Slaid 4**
+
+```
+TIPS 3
+Sapu semula setiap 2 jam bila di luar
+```
+
+**Slaid 5**
+
+```
+TIPS 4
+Simpan botol kecil dalam beg
+```
+
+**Slaid 6**
+
+```
+SPF Momyizz: SPF50+/PA++++ spektrum luas, ringan, cepat meresap & tak berminyak. ☀️
+
+Save & kongsi 💛
+Follow Momyizz untuk tips setiap hari
+```
+
+### 💬 WhatsApp / group tertutup: ARTISTRY Skin Nutrition Multi-Defense UV Protect SPF50+/PA++++
+
+> Ruang tertutup. Key selling disahkan sahaja; tiada janji cegah penuaan / cerahkan. Harga dalam WhatsApp sahaja.
+
+```
+Hai [nama] 😊
+
+Ada yang tanya SPF apa Momyizz guna setiap hari & dalam sesi facial. Momyizz guna *ARTISTRY Skin Nutrition Multi-Defense UV Protect SPF50+/PA++++*:
+• Perlindungan matahari tertinggi ARTISTRY, spektrum luas
+• Losyen ringan, cepat meresap, melembapkan tapi tak berminyak
+• Boleh jadi asas sebelum mekap
+• Carnosine Peptide: terbukti klinikal bantu cegah kesan nyata cahaya biru & inframerah
+• Sesuai semua jenis kulit, 50 ml
+
+Harga terkini Momyizz maklumkan bila [nama] berminat 💛
+```
+
+### 🚪 PINTU DM: komen SPF
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak cara sapu SPF yang cukup? Komen SPF, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+SPF dalam rumah? Komen 1 untuk Tetap sapu ☀️, 2 untuk Tak perlu 🏠 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak cara sapu SPF yang cukup? Komen SPF, Momyizz balas 💛
+SPF dalam rumah? 1️⃣ Tetap sapu ☀️ · 2️⃣ Tak perlu 🏠
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: SPF dalam rumah?
+Pilihan: Tetap sapu ☀️ / Tak perlu 🏠
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'SPF setiap hari, termasuk selepas facial'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal spf setiap hari, termasuk selepas facial 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen SPF! Ni cara sapu SPF yang cukup yang Momyizz janji:
+
+Tips SPF yang betul 💡
+
+✅ Langkah terakhir pagi, selepas pelembap
+✅ Sapu cukup banyak, sampai leher & telinga
+✅ Sapu semula setiap 2 jam bila di luar
+✅ Simpan botol kecil dalam beg
+
+SPF Momyizz: SPF50+/PA++++ spektrum luas, ringan, cepat meresap & tak berminyak. ☀️
+
+Boleh Momyizz tanya sikit: [nama] pakai pelindung matahari setiap hari tak? Kalau tak, bila biasanya pakai?
+```
+
+**Checklist hari ini**
+
+- [ ] 🎥 Video storytelling: TikTok · Reels
+- [ ] 🎞️ Motion grafik Tips: TikTok · Reels
+- [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
+- [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
+- [ ] 🖼️ Carousel: Instagram · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
+- [ ] 💬 WhatsApp / group tertutup
+
+## Hari 39 (20 Dis) · 🔥 Siri trending: Tidur, Otak & Usus · Jantung, otak & tidur: rumusan siri
+
+> 🧩 **Produk penyelesai masalah:** BodyKey by Nutrilite Nutritious Meal Shake TERBARU (hero: perisa pisang baharu; juga Chocolate, Café Latte, Berry) · **Masalah:** Nak teruskan tabiat sihat; sarapan GI rendah bila kalut
+> **Key selling:** meal replacement terbaru untuk SEMUA gaya hidup (sarapan / bekal / on-the-go, sedar gula, urus berat) · 17g protein tumbuhan (soya & chia) · 5g serat prebiotik · 20 vitamin & mineral · hanya 6g gula, GI rendah · siap 1 minit · ada susu & soya · **Gambar:** `AMWAY_BRAND/PRODUK/bodykey-nutritious-meal-shake-banana.png · bodykey-banana-gaya-studio.jpg · bodykey-banana-gaya-beg.jpg`
+
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Apa yang baik untuk jantung, baik untuk otak
+
+> Salin skrip ini ke CapCut / Flow untuk edit video.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+> Cerita peribadi mesti benar. Ubah butiran ikut kehidupan sebenar Momyizz sebelum rakam. Siri trending: guna podcast tidur & otak yang viral sebagai hook sahaja. Jangan petik nama penceramah atau dakwaan podcast yang belum disemak. Sticker: 06-satin-lambai-dua-tangan.
+
+| Masa | Visual | Teks atas skrin / suara |
+|---|---|---|
+| 0–3s | Momyizz tunjuk nota-nota kecil di peti ais | Sebulan siri Tidur, Otak & Usus. Ini yang Momyizz belajar 🧠❤️ |
+| 3–15s | Nota: tidur, skrin, kafein | Tidur 7 jam+, skrin keluar bilik, kopi terakhir sebelum petang. |
+| 15–28s | Nota: serat, ikan, bergerak; shaker shake pisang di sebelah peti (BodyKey perisa pisang kelihatan) | Serat dari sayur & buah, ikan 2 kali seminggu, bergerak setiap hari. Pagi kalut: sarapan GI rendah. |
+| 28–40s | Momyizz ukur tekanan darah di klinik / rumah | Dan buat saringan: tekanan darah, gula, kolesterol. Banyak yang tak tahu mereka ada. |
+| 40–45s | Momyizz melambai | Terima kasih ikut siri ni 💛 Topik apa seterusnya? | Perkongsian ilmu umum. Bukan nasihat perubatan. |
+
+**Caption video**
+
+```
+Rumusan siri Tidur, Otak & Usus. Mana satu korang dah mula buat? 👇
+
+Sumber: AHA Life's Essential 8 (2022); NHMS 2023.
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #KesihatanJantung #KesihatanOtak
+```
+
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): Checklist saringan kesihatan tahunan
+
+> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 15-blazer-tunjuk-atas-kiri.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+| Masa | Komponen kit | Teks atas skrin | Animasi |
+|---|---|---|---|
+| 0–3s | HOOK | Bila kali terakhir korang buat saringan? 🩺 | Pop |
+| 3–9s | CHECKLIST baris 1–2 | ✓ Tekanan darah<br>✓ Gula darah | Baris muncul |
+| 9–15s | CHECKLIST baris 3–4 | ✓ Kolesterol<br>✓ Berat & ukur lilit pinggang | Baris muncul |
+| 15–22s | NOTA_TANGAN | Klinik kesihatan berdekatan boleh bantu 💛 | Tulisan tangan |
+| 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
+
+**Caption**
+
+```
+Checklist saringan tahunan. Save & tetapkan 'bulan saringan' korang 🩺
+
+#Momyizz #Saringan #KesihatanJantung
+```
+
+### 🎞️ 19:30 · UNTUK VIDEO MOTION GRAFIK (Masalah → penyelesaian): Nak ubah semua tabiat sekali gus? Ini kenapa selalu gagal
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 05-satin-semangat.
 
@@ -321,67 +1039,71 @@ Anak tiru apa kita buat. Siapa nak cuba 'bakul telefon' waktu makan? 🙋‍♀�
 
 | Masa | Komponen kit | Teks atas skrin | Animasi |
 |---|---|---|---|
-| 0–3s | HOOK | Anak mengamuk bila tablet diambil? 😩 | Pop |
-| 3–9s | KAD_FAKTA | Punca biasa: berhenti mengejut tanpa amaran | Kad naik |
-| 9–16s | CHECKLIST | Penyelesaian:<br>✓ Beri amaran '5 minit lagi'<br>✓ Tetapkan masa tamat bersama | Baris satu per satu |
-| 16–22s | CHECKLIST | ✓ Ganti dengan aktiviti seronok (luar rumah)<br>✓ Konsisten setiap hari | Baris satu per satu |
+| 0–3s | HOOK | Nak tidur awal, makan sihat, bersenam… semua serentak? 😵 | Pop |
+| 3–9s | KAD_FAKTA | Terlalu banyak perubahan serentak = cepat penat & berhenti | Kad naik |
+| 9–16s | BIG_WORD | SATU TABIAT SEMINGGU | Pop besar |
+| 16–22s | CHECKLIST | Minggu 1: tidur 15 min awal<br>Minggu 2: telefon luar bilik<br>Minggu 3: ikan 2x | Baris satu per satu |
 | 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
 
 **Caption**
 
 ```
-Cara Momyizz kurangkan drama gajet 😅 Korang buat apa?
+Satu tabiat seminggu. Perlahan tapi kekal 🌿 Korang mula dengan apa?
 
-#Momyizz #Parenting #AnakSihat
+#Momyizz #TabiatSihat #IbuBekerja
 ```
 
-### 🖼️ 12:30 · UNTUK CAROUSEL (Instagram / Facebook): Media sosial & kesihatan mental anak
+### 🖼️ 12:30 · UNTUK CAROUSEL (Instagram / Facebook): Life's Essential 8 (AHA) versi Momyizz
 
 > Salin teks setiap slaid ke Canva / CapCut untuk edit carousel.
 
 **Slaid 1**
 
 ```
-MEDIA SOSIAL & ANAK 📱
-Apa yang ibu bapa perlu tahu
+8 PERKARA UNTUK JANTUNG & OTAK ❤️🧠
+(AHA Life's Essential 8)
 ```
 
 **Slaid 2**
 
 ```
-AMARAN RASMI
-Surgeon General AS (2023): remaja yang guna media sosial lebih 3 jam sehari berdepan risiko 2 kali ganda simptom depresi & kebimbangan.
+4 TABIAT
+🥗 Makan sihat
+🚶 Bergerak
+🚭 Tiada nikotin
+😴 Tidur cukup
 ```
 
 **Slaid 3**
 
 ```
-DIREKA UNTUK TARIK PERHATIAN
-Notifikasi, scroll tanpa henti dan 'like' buat kita mahu kembali lagi.
+4 NOMBOR UNTUK DISEMAK
+⚖️ Berat badan
+🩸 Tekanan darah
+🍬 Gula darah
+🧈 Kolesterol
 ```
 
 **Slaid 4**
 
 ```
-PERBANDINGAN
-Melihat 'hidup sempurna' orang lain boleh buat rasa tak cukup.
+MALAYSIA (NHMS 2023)
+29.2% dewasa ada darah tinggi, 33.3% kolesterol tinggi, 15.6% diabetes. Ramai tak tahu.
 ```
 
 **Slaid 5**
 
 ```
-LANGKAH KELUARGA
-• Tiada telefon waktu makan & di bilik tidur
-• Matikan notifikasi tak penting
-• Aktiviti luar bersama
+TINDAKAN
+Buat saringan di klinik kesihatan, walaupun rasa sihat.
 ```
 
 **Slaid 6**
 
 ```
-MULA DENGAN KITA
-Anak ikut apa kita buat.
-Save 💛
+MULA DENGAN SATU
+Pilih satu tabiat minggu ni.
+Save & kongsi ❤️
 
 Perkongsian ilmu umum. Bukan nasihat perubatan.
 ```
@@ -389,81 +1111,83 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 **Caption carousel**
 
 ```
-Media sosial & kesihatan mental anak, panduan ringkas untuk ibu bapa 📱
+8 perkara untuk jantung & otak, versi ringkas. Save ❤️🧠
 
-Sumber: US Surgeon General Advisory (2023).
+Sumber: AHA Life's Essential 8 (2022); NHMS 2023 (KKM).
 Perkongsian ilmu umum. Bukan nasihat perubatan.
 
-#Momyizz #Parenting #KesihatanMental
+#Momyizz #KesihatanJantung #Saringan
 ```
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (182 / 500 aksara)
+**13:00 · Info ringkas** (191 / 500 aksara)
 
 ```
-Info ringkas: Surgeon General Amerika (2023) memberi amaran, remaja yang menggunakan media sosial lebih 3 jam sehari berdepan risiko dua kali ganda simptom depresi dan kebimbangan. 📱
+Info ringkas: AHA menyenaraikan 8 perkara utama untuk kesihatan jantung dan otak: makan sihat, bergerak, tiada nikotin, tidur cukup, berat badan, tekanan darah, gula darah dan kolesterol. ❤️🧠
 ```
 
-📘 *Versi FB latar warna* (104 / 130 aksara)
+📘 *Versi FB latar warna* (109 / 130 aksara)
 
 ```
-Remaja guna media sosial lebih 3 jam sehari: risiko simptom depresi 2 kali ganda 📱 (US Surgeon General)
+8 perkara jantung & otak (AHA): makan, gerak, tanpa rokok, tidur, berat, tekanan darah, gula, kolesterol ❤️🧠
 ```
 
-**16:00 · Pertanyaan** (154 / 500 aksara)
+**15:00 · Pertanyaan** (207 / 500 aksara)
 
 ```
-Soalan: berapa jam korang guna telefon semalam? (semak 'Screen Time' 👀)
+Daripada siri Tidur, Otak & Usus ni, mana satu korang dah cuba? 🙋‍♀️
 
-📱 Bawah 2 jam
-📱📱 2–4 jam
-📱📱📱 4–6 jam
-🙈 Lebih 6 jam
+😴 Tidur awal
+📱 Telefon luar bilik
+☕ Kopi sebelum petang
+🥦 Tambah serat
+🐟 Ikan 2x seminggu
+🍌 Sarapan GI rendah
 
-Momyizz semak… 5 jam. Malu! 😅
+Komen nombor emoji korang!
 ```
 
-📘 *Versi FB latar warna* (63 / 130 aksara)
+📘 *Versi FB latar warna* (73 / 130 aksara)
 
 ```
-Semak Screen Time: berapa jam korang guna telefon semalam? 📱👇
+Daripada siri Tidur, Otak & Usus, tabiat mana yang korang dah mula? 🙋‍♀️
 ```
 
-**18:30 · Tips praktikal** (207 / 500 aksara)
+**17:30 · Tips praktikal** (232 / 500 aksara)
 
 ```
-Tips bercakap supaya anak betul-betul dengar 💡
+Tips buat saringan kesihatan tanpa tangguh 💡
 
-✅ Turun separas mata anak
-✅ Panggil nama, tunggu dia pandang
-✅ Cakap ringkas dengan contoh visual ("macam semalam Amin kemas buku")
-✅ Bercerita, bukan berleter
+✅ Tetapkan bulan lahir sebagai 'bulan saringan' setiap tahun
+✅ Bawa sekali ibu bapa atau pasangan
+✅ Simpan keputusan dalam satu folder di telefon
+✅ Tanya doktor apa nombor sasaran korang
 ```
 
-**21:00 · Info penting / alert** (203 / 500 aksara)
+**21:00 · Info penting / alert** (193 / 500 aksara)
 
 ```
-Info penting: kalau anak sangat marah, murung atau tak boleh berfungsi tanpa gajet, dan ia berlarutan, dapatkan bantuan profesional. ⚠️
+Info penting: 1 dalam 2 dewasa Malaysia yang ada kolesterol tinggi tidak tahu mereka menghidapnya (NHMS 2023). ⚠️
 
-Klinik kesihatan dan kaunselor sekolah boleh jadi langkah pertama.
+Kolesterol tinggi biasanya tiada simptom. Satu ujian darah boleh beri jawapan.
 ```
 
-📘 *Versi FB latar warna* (86 / 130 aksara)
+📘 *Versi FB latar warna* (97 / 130 aksara)
 
 ```
-Anak sangat marah atau murung tanpa gajet, berlarutan? Dapatkan bantuan profesional ⚠️
+1 dalam 2 yang ada kolesterol tinggi tak tahu (NHMS 2023) ⚠️ Satu ujian darah boleh beri jawapan.
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips bercakap supaya anak betul-betul dengar
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips buat saringan kesihatan tanpa tangguh
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
 ```
 💡 TIPS
-BERCAKAP SUPAYA ANAK BETUL-BETUL DENGAR
+BUAT SARINGAN KESIHATAN TANPA TANGGUH
 (Save untuk rujukan)
 ```
 
@@ -471,28 +1195,28 @@ BERCAKAP SUPAYA ANAK BETUL-BETUL DENGAR
 
 ```
 TIPS 1
-Turun separas mata anak
+Tetapkan bulan lahir sebagai 'bulan saringan' setiap tahun
 ```
 
 **Slaid 3**
 
 ```
 TIPS 2
-Panggil nama, tunggu dia pandang
+Bawa sekali ibu bapa atau pasangan
 ```
 
 **Slaid 4**
 
 ```
 TIPS 3
-Cakap ringkas dengan contoh visual ("macam semalam Amin kemas buku")
+Simpan keputusan dalam satu folder di telefon
 ```
 
 **Slaid 5**
 
 ```
 TIPS 4
-Bercerita, bukan berleter
+Tanya doktor apa nombor sasaran korang
 ```
 
 **Slaid 6**
@@ -502,6 +1226,51 @@ Save & kongsi 💛
 Follow Momyizz untuk tips setiap hari
 ```
 
+### 🚪 PINTU DM: komen TABIAT
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak senarai semak 8 tabiat jantung & otak? Komen TABIAT, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Tabiat paling susah nak kekal? Komen 1 untuk Tidur awal 😴, 2 untuk Bergerak 🏃‍♀️ 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak senarai semak 8 tabiat jantung & otak? Komen TABIAT, Momyizz balas 💛
+Tabiat paling susah nak kekal? 1️⃣ Tidur awal 😴 · 2️⃣ Bergerak 🏃‍♀️
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Tabiat paling susah nak kekal?
+Pilihan: Tidur awal 😴 / Bergerak 🏃‍♀️
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Jantung, otak & tidur'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal jantung, otak & tidur 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen TABIAT! Ni senarai semak 8 tabiat jantung & otak yang Momyizz janji:
+
+Tips buat saringan kesihatan tanpa tangguh 💡
+
+✅ Tetapkan bulan lahir sebagai 'bulan saringan' setiap tahun
+✅ Bawa sekali ibu bapa atau pasangan
+✅ Simpan keputusan dalam satu folder di telefon
+✅ Tanya doktor apa nombor sasaran korang
+
+Boleh Momyizz tanya sikit: Biasanya pagi [nama] sempat sarapan tak? Selalu makan apa?
+```
+
 **Checklist hari ini**
 
 - [ ] 🎥 Video storytelling: TikTok · Reels
@@ -509,7 +1278,965 @@ Follow Momyizz untuk tips setiap hari
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
+
+## Hari 40 (21 Dis) · 💆‍♀️ Siri Kulit & Facial Spa di Rumah · Hadiah hujung tahun: sesi facial untuk ibu & kawan
+
+> 🧩 **Produk penyelesai masalah:** Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) · **Masalah:** Cari hadiah bermakna untuk ibu / kawan
+> **Key selling:** cleanser ikut jenis kulit: terbukti klinikal buang kekotoran termasuk PM2.5, tak keringkan kulit, pH seimbang · Renewing Foaming Cleanser rasmi sesuai kulit sensitif · ARTISTRY Clean: tanpa paraben, ftalat, minyak mineral, surfaktan sulfat · Multi-Defense UV Protect SPF50+/PA++++ langkah terakhir · sesi [tempoh] di rumah pelanggan, kawasan [kawasan] · **Gambar:** `AMWAY_BRAND/PRODUK/artistry-balancing-jelly-cleanser.png`
+
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Hadiah yang lebih diingati daripada barang
+
+> Salin skrip ini ke CapCut / Flow untuk edit video.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+> Cerita peribadi mesti benar. Ubah butiran ikut kehidupan sebenar Momyizz sebelum rakam. Siri Kulit & Facial Spa. Tiada janji cerah / hilang jerawat / anti-penuaan. Harga & slot dalam DM sahaja. Produk boleh kelihatan, nama tak disebut dalam teks awam. Sticker: 08-satin-thumbs-up.
+
+| Masa | Visual | Teks atas skrin / suara |
+|---|---|---|
+| 0–3s | Momyizz tengok troli belanja online penuh barang | Pening cari hadiah hujung tahun? 🎁 |
+| 3–15s | Montaj: keluarga ketawa, ibu rehat | Kajian awal dapati pengalaman biasanya lebih lama diingati berbanding barang. |
+| 15–28s | Momyizz tulis kad hadiah, ikat reben | Hadiah 'me time' untuk ibu, kakak atau kawan yang selalu sibuk jaga orang lain. |
+| 28–40s | Momyizz serah kad hadiah sesi facial di rumah | Kad hadiah sesi facial di rumah: penerima pilih slot yang sesuai. |
+| 40–45s | Momyizz ke kamera | Siapa korang nak belanja? Tag dia 👇 | Komen HADIAH |
+
+**Caption video**
+
+```
+Hadiah hujung tahun yang lebih bermakna 🎁 Tag siapa korang nak belanja 'me time'!
+
+Komen HADIAH untuk kad hadiah sesi facial 💛
+
+Sumber: Van Boven & Gilovich, 2003.
+
+#Momyizz #HadiahHujungTahun #MeTime
+```
+
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): 5 hadiah pengalaman
+
+> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 08-satin-thumbs-up.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+| Masa | Komponen kit | Teks atas skrin | Animasi |
+|---|---|---|---|
+| 0–3s | HOOK | Pening cari hadiah? 5 idea pengalaman 🎁 | Pop |
+| 3–9s | CHECKLIST baris 1 | ✓ Sesi 'me time'<br>✓ Piknik keluarga | Baris muncul |
+| 9–15s | CHECKLIST baris 2 | ✓ Kelas masak / kraf<br>✓ Album gambar | Baris muncul |
+| 15–22s | CHECKLIST baris 3 + NOTA_TANGAN | ✓ Jaga anak dia sehari<br>Komen HADIAH | Baris + tulisan tangan |
+| 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
+
+**Caption**
+
+```
+5 idea hadiah pengalaman hujung tahun 🎁
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #KulitSihat
+```
+
+### 🎞️ 19:30 · UNTUK VIDEO MOTION GRAFIK (Masalah → penyelesaian): Hadiah yang lebih diingati
+
+> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 16-blazer-tunjuk-kanan.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+| Masa | Komponen kit | Teks atas skrin | Animasi |
+|---|---|---|---|
+| 0–3s | HOOK | Barang cepat dilupa, pengalaman lebih lama diingati? 🎁 | Pop |
+| 3–8s | BIG_WORD | PENGALAMAN | Pop besar |
+| 8–15s | KAD_FAKTA | Kajian awal: pembelian pengalaman cenderung beri kegembiraan lebih lama. (Van Boven & Gilovich, 2003) | Kad naik |
+| 15–22s | NOTA_TANGAN | Kad hadiah facial: komen HADIAH | Tulisan tangan |
+| 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
+
+**Caption**
+
+```
+Hadiah pengalaman hujung tahun 🎁
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #Skincare
+```
+
+### 🖼️ 12:30 · UNTUK CAROUSEL (Instagram / Facebook): 5 idea hadiah pengalaman
+
+> Salin teks setiap slaid ke Canva / CapCut untuk edit carousel.
+
+**Slaid 1**
+
+```
+HADIAH HUJUNG TAHUN 🎁
+5 idea pengalaman
+```
+
+**Slaid 2**
+
+```
+1️⃣ 'ME TIME'
+Sesi facial di rumah untuk ibu atau kawan.
+```
+
+**Slaid 3**
+
+```
+2️⃣ MASA BERSAMA
+Piknik keluarga atau jalan pagi bersama.
+```
+
+**Slaid 4**
+
+```
+3️⃣ BELAJAR
+Kelas masak atau kelas kraf.
+```
+
+**Slaid 5**
+
+```
+4️⃣ KENANGAN
+Album gambar keluarga tahun ni.
+```
+
+**Slaid 6**
+
+```
+5️⃣ REHAT
+Jaga anak dia sehari supaya dia boleh rehat 💛
+Komen HADIAH
+```
+
+**Caption carousel**
+
+```
+5 idea hadiah pengalaman hujung tahun 🎁 Save!
+
+#Momyizz #HadiahHujungTahun
+```
+
+### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
+
+**13:00 · Info ringkas** (154 / 500 aksara)
+
+```
+Info ringkas: kajian awal (Van Boven & Gilovich, 2003) dapati pembelian berbentuk pengalaman cenderung memberi kegembiraan lebih lama berbanding barang. 🎁
+```
+
+📘 *Versi FB latar warna* (73 / 130 aksara)
+
+```
+Kajian awal: hadiah berbentuk pengalaman cenderung lebih lama diingati 🎁
+```
+
+**15:00 · Pertanyaan** (136 / 500 aksara)
+
+```
+Soalan: siapa yang korang paling nak belanja 'me time' hujung tahun ni? 💛
+
+👩 Mak
+👭 Kakak / adik
+👯 Kawan baik
+🙋‍♀️ Diri sendiri!
+
+Komen 👇
+```
+
+📘 *Versi FB latar warna* (62 / 130 aksara)
+
+```
+Siapa korang nak belanja 'me time' hujung tahun ni? Tag dia 👇
+```
+
+**17:30 · Tips praktikal** (265 / 500 aksara)
+
+```
+Tips pilih hadiah yang bermakna 💡
+
+✅ Fikir apa yang penerima paling perlukan: rehat, masa atau ilmu
+✅ Pilih pengalaman yang boleh dinikmati di masa yang dia pilih
+✅ Sertakan kad tulisan tangan
+
+Kad hadiah sesi facial di rumah Momyizz: penerima pilih slot sendiri. 🎁
+```
+
+**21:00 · Info penting / alert** (158 / 500 aksara)
+
+```
+Info penting: musim hujung tahun, banyak baucar & tawaran palsu di media sosial. ⚠️
+
+Beli dari sumber yang dikenali, dan jangan kongsi kod OTP dengan sesiapa.
+```
+
+📘 *Versi FB latar warna* (60 / 130 aksara)
+
+```
+Banyak baucar palsu musim hujung tahun. Jangan kongsi OTP ⚠️
+```
+
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips pilih hadiah yang bermakna
+
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
+
+**Slaid 1**
+
+```
+💡 TIPS
+PILIH HADIAH YANG BERMAKNA
+(Save untuk rujukan)
+```
+
+**Slaid 2**
+
+```
+TIPS 1
+Fikir apa yang penerima paling perlukan: rehat, masa atau ilmu
+```
+
+**Slaid 3**
+
+```
+TIPS 2
+Pilih pengalaman yang boleh dinikmati di masa yang dia pilih
+```
+
+**Slaid 4**
+
+```
+TIPS 3
+Sertakan kad tulisan tangan
+```
+
+**Slaid 5**
+
+```
+Kad hadiah sesi facial di rumah Momyizz: penerima pilih slot sendiri. 🎁
+
+Save & kongsi 💛
+Follow Momyizz untuk tips setiap hari
+```
+
+### 💬 WhatsApp / group tertutup: Slot facial di rumah: kad hadiah hujung tahun
+
+> Ruang tertutup. Kad hadiah sesi facial. Harga & syarat dalam WhatsApp sahaja.
+
+```
+Hai [nama] 😊
+
+Nak hadiahkan 'me time' untuk mak, kakak atau kawan? Momyizz sediakan kad hadiah sesi facial di rumah 🎁
+
+• Penerima pilih slot sendiri
+• Momyizz datang ke rumah di [kawasan], lebih kurang [tempoh]
+• Produk *ARTISTRY Skin Nutrition* dipilih ikut jenis kulit penerima
+
+Kad boleh diberi dalam bentuk digital atau bercetak. Harga terkini Momyizz maklumkan 💛
+```
+
+### 🚪 PINTU DM: komen HADIAH
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak kad hadiah sesi facial? Komen HADIAH, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Hadiah hujung tahun korang lebih suka… Komen 1 untuk Barang 🎁, 2 untuk Pengalaman 💆‍♀️ 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak kad hadiah sesi facial? Komen HADIAH, Momyizz balas 💛
+Hadiah hujung tahun korang lebih suka… 1️⃣ Barang 🎁 · 2️⃣ Pengalaman 💆‍♀️
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Hadiah hujung tahun korang lebih suka…
+Pilihan: Barang 🎁 / Pengalaman 💆‍♀️
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Hadiah hujung tahun'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal hadiah hujung tahun 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen HADIAH! Ni kad hadiah sesi facial yang Momyizz janji:
+
+Tips pilih hadiah yang bermakna 💡
+
+✅ Fikir apa yang penerima paling perlukan: rehat, masa atau ilmu
+✅ Pilih pengalaman yang boleh dinikmati di masa yang dia pilih
+✅ Sertakan kad tulisan tangan
+
+Kad hadiah sesi facial di rumah Momyizz: penerima pilih slot sendiri. 🎁
+
+Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi atau sensitif?
+```
+
+**Checklist hari ini**
+
+- [ ] 🎥 Video storytelling: TikTok · Reels
+- [ ] 🎞️ Motion grafik Tips: TikTok · Reels
+- [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
+- [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
+- [ ] 🖼️ Carousel: Instagram · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
+- [ ] 💬 WhatsApp / group tertutup
+
+## Hari 41 (22 Dis) · 🌸 Siri Wanita Sihat: Probiotik Kranberi · Flora intim wanita: bakteria baik yang jaga keseimbangan
+
+> 🧩 **Produk penyelesai masalah:** NUTRILITE Cranberry Fruit Drink Base with Probiotic, Inulin & FOS · **Masalah:** Malu nak tanya pasal kesihatan intim; nak rutin harian yang mudah
+> **Key selling:** 3 strain probiotik (L. acidophilus NCFM, L. acidophilus La-14, L. rhamnosus HN001) · prebiotik inulin 0.8g + FOS 0.13g sepaket · 150mg serbuk kranberi sepaket · 1 paket sehari, atas lidah atau air / jus sejuk (elak panas) · 30 paket, tak perlu peti sejuk · 12 tahun ke atas, ada susu · hamil / menyusu / ada masalah kesihatan: rujuk doktor · **Gambar:** ``
+
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Bakteria baik bukan di usus je
+
+> Salin skrip ini ke CapCut / Flow untuk edit video.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+> Cerita peribadi mesti benar. Ubah butiran ikut kehidupan sebenar Momyizz sebelum rakam. Siri Wanita Sihat. Tiada dakwaan cegah / rawat UTI, keputihan atau hormon, dan tiada dakwaan pH faraj. Produk: ciri label sahaja, sentiasa 'pelengkap, bukan ubat'. Sticker: 13-blazer-tunjuk-atas-kanan.
+
+| Masa | Visual | Teks atas skrin / suara |
+|---|---|---|
+| 0–3s | Momyizz depan cermin pagi, ikat rambut, senyum ke kamera | Korang tahu tak, bakteria baik bukan di usus je? 🌸 |
+| 3–15s | Animasi lembut bakteria Lactobacillus berbentuk rod, warna pastel (Flow) | Faraj yang sihat secara semula jadi ada bakteria baik, kebanyakannya Lactobacillus. |
+| 15–28s | Animasi titisan asid laktik membentuk perisai lembut | Bakteria ini hasilkan asid laktik, yang kekalkan persekitaran berasid. Cara semula jadi badan wanita jaga keseimbangan. |
+| 28–40s | Momyizz di meja: gelas air sejuk, paket kelihatan di tepi | Antibiotik, perubahan hormon & sabun berpewangi boleh ganggu keseimbangan ni. Momyizz mula dengan asas, dan 1 paket probiotik 3 strain + kranberi sebagai pelengkap, bukan ubat. |
+| 40–45s | Momyizz ke kamera | Esok: kebersihan intim, kurang lebih baik 😉 | Perkongsian ilmu umum. Bukan nasihat perubatan. |
+
+**Caption video**
+
+```
+Bakteria baik bukan di usus je 🌸 Siri Wanita Sihat Momyizz bermula hari ni.
+
+Sumber: Cleveland Clinic; NHS.
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #WanitaSihat #KesihatanWanita
+```
+
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): 4 tabiat kecil untuk wanita
+
+> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 16-blazer-tunjuk-kanan.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+| Masa | Komponen kit | Teks atas skrin | Animasi |
+|---|---|---|---|
+| 0–3s | HOOK | 4 tabiat kecil yang setiap wanita patut tahu 🌸 | Pop |
+| 3–9s | CHECKLIST baris 1–2 | ✓ Seluar dalam kapas<br>✓ Tukar pakaian basah segera | Baris muncul |
+| 9–15s | CHECKLIST baris 3–4 | ✓ Air cukup<br>✓ Elak sabun berpewangi di kawasan intim | Baris muncul |
+| 15–22s | NOTA_TANGAN | Ada perubahan? Jumpa doktor 💛 | Tulisan tangan |
+| 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
+
+**Caption**
+
+```
+4 tabiat kecil untuk wanita. Save & tag kawan 🌸
+
+Sumber: NHS.
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #WanitaSihat
+```
+
+### 🎞️ 19:30 · UNTUK VIDEO MOTION GRAFIK (Masalah → penyelesaian): Mitos vs fakta: 'Kawasan intim kena wangi'
+
+> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 04-satin-tutup-mulut.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+| Masa | Komponen kit | Teks atas skrin | Animasi |
+|---|---|---|---|
+| 0–3s | HOOK | "Kawasan intim kena wangi baru bersih." Betul ke? 🤔 | Pop |
+| 3–8s | BIG_WORD | TAK PERLU | Pop besar |
+| 8–15s | KAD_FAKTA + LABEL_BUKTI (Terbukti) | Faraj membersih diri secara semula jadi. Bakteria baik kekalkan persekitaran berasid. (NHS) | Kad naik |
+| 15–22s | NOTA_TANGAN | Air biasa / sabun lembut tanpa pewangi, bahagian luar sahaja | Tulisan tangan |
+| 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
+
+**Caption**
+
+```
+Wangi tak semestinya bersih 🌸
+
+Sumber: NHS; Cleveland Clinic.
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #MitosAtauFakta #WanitaSihat
+```
+
+### 🖼️ 12:30 · UNTUK CAROUSEL (Instagram / Facebook): Flora intim wanita: 5 fakta asas
+
+> Salin teks setiap slaid ke Canva / CapCut untuk edit carousel.
+
+**Slaid 1**
+
+```
+FLORA INTIM WANITA 🌸
+5 fakta yang jarang orang cakap
+```
+
+**Slaid 2**
+
+```
+BAKTERIA BAIK
+Faraj yang sihat didominasi bakteria baik, terutamanya Lactobacillus.
+🟢 Terbukti (Cleveland Clinic)
+```
+
+**Slaid 3**
+
+```
+PERSEKITARAN BERASID
+Bakteria baik hasilkan asid laktik. pH normal sekitar 3.8–4.5.
+🟢 Terbukti (Cleveland Clinic)
+```
+
+**Slaid 4**
+
+```
+MEMBERSIH SENDIRI
+Keputihan jernih / putih yang normal ialah cara semula jadi faraj membersih diri.
+🟢 (NHS)
+```
+
+**Slaid 5**
+
+```
+APA YANG GANGGU?
+Antibiotik, douching, sabun berpewangi & perubahan hormon.
+🟢 (NHS)
+```
+
+**Slaid 6**
+
+```
+ASAS DULU
+Seluar dalam kapas · air cukup · makan seimbang · ada perubahan? Jumpa doktor.
+Save 🌸
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+```
+
+**Caption carousel**
+
+```
+Flora intim wanita: 5 fakta asas. Save & kongsi dengan kawan perempuan korang 🌸
+
+Sumber: Cleveland Clinic; NHS.
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #WanitaSihat #FaktaKesihatan
+```
+
+### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
+
+**13:00 · Info ringkas** (199 / 500 aksara)
+
+```
+Info ringkas: faraj yang sihat secara semula jadi mempunyai bakteria baik, terutamanya Lactobacillus. Bakteria ini menghasilkan asid laktik yang mengekalkan persekitaran berasid. (Cleveland Clinic) 🌸
+```
+
+📘 *Versi FB latar warna* (107 / 130 aksara)
+
+```
+Faraj yang sihat ada bakteria baik (Lactobacillus) yang kekalkan persekitaran berasid 🌸 (Cleveland Clinic)
+```
+
+**15:00 · Pertanyaan** (213 / 500 aksara)
+
+```
+Soalan untuk wanita: bila ada soalan tentang kesihatan intim, korang biasanya… 🌸
+
+🙈 Simpan sendiri, malu nak tanya
+📱 Cari di internet
+👩‍⚕️ Terus tanya doktor
+💬 Kongsi dengan kawan rapat
+
+Komen emoji je pun boleh 👇
+```
+
+📘 *Versi FB latar warna* (95 / 130 aksara)
+
+```
+Ada soalan kesihatan intim, korang biasanya: simpan sendiri, Google atau terus tanya doktor? 🌸
+```
+
+**17:30 · Tips praktikal** (313 / 500 aksara)
+
+```
+Tips asas jaga keseimbangan flora intim 💡
+
+✅ Pakai seluar dalam kapas, tukar setiap hari
+✅ Tukar pakaian basah / berpeluh secepat mungkin
+✅ Minum air cukup sepanjang hari
+✅ Makan seimbang: sayur, buah & makanan fermentasi
+
+Momyizz tambah 1 paket probiotik 3 strain + kranberi setiap pagi. Pelengkap, bukan ubat. 🌸
+```
+
+**21:00 · Info penting / alert** (181 / 500 aksara)
+
+```
+Info penting: keputihan berubah warna atau berbau, gatal, pedih atau darah di luar waktu haid perlu diperiksa doktor. ⚠️
+
+Jangan rawat sendiri dengan produk atau ramuan viral. (NHS)
+```
+
+📘 *Versi FB latar warna* (86 / 130 aksara)
+
+```
+Keputihan berubah warna / bau, gatal atau pedih? Jumpa doktor, jangan rawat sendiri ⚠️
+```
+
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips asas jaga keseimbangan flora intim
+
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
+
+**Slaid 1**
+
+```
+💡 TIPS
+ASAS JAGA KESEIMBANGAN FLORA INTIM
+(Save untuk rujukan)
+```
+
+**Slaid 2**
+
+```
+TIPS 1
+Pakai seluar dalam kapas, tukar setiap hari
+```
+
+**Slaid 3**
+
+```
+TIPS 2
+Tukar pakaian basah / berpeluh secepat mungkin
+```
+
+**Slaid 4**
+
+```
+TIPS 3
+Minum air cukup sepanjang hari
+```
+
+**Slaid 5**
+
+```
+TIPS 4
+Makan seimbang: sayur, buah & makanan fermentasi
+```
+
+**Slaid 6**
+
+```
+Momyizz tambah 1 paket probiotik 3 strain + kranberi setiap pagi. Pelengkap, bukan ubat. 🌸
+
+Save & kongsi 💛
+Follow Momyizz untuk tips setiap hari
+```
+
+### 💬 WhatsApp / group tertutup: Nutrilite Cranberry Fruit Drink Base with Probiotic, Inulin & FOS
+
+> Ruang tertutup. Mula dengan skrip soalan prospek kranberi. Tiada dakwaan UTI / keputihan / hormon. Jangan tulis harga.
+
+```
+Hai [nama] 😊
+
+Minggu ni Momyizz mula Siri Wanita Sihat. Ada yang tanya probiotik kranberi yang Momyizz ambil setiap pagi.
+
+Momyizz guna *Nutrilite Cranberry Fruit Drink Base with Probiotic, Inulin & FOS*:
+• 3 strain probiotik (L. acidophilus NCFM, L. acidophilus La-14, L. rhamnosus HN001)
+• Prebiotik inulin 0.8g + FOS 0.13g sepaket
+• 150mg serbuk kranberi sepaket
+• 1 paket sehari: terus atas lidah atau campur air / jus sejuk (elak minuman panas)
+• 30 paket sekotak, tak perlu simpan dalam peti (bawah 25°C)
+
+Untuk 12 tahun ke atas, mengandungi susu. Hamil, menyusu atau ada masalah kesihatan: rujuk doktor dulu.
+
+Ini pelengkap kepada makanan seimbang, bukan ubat. Harga terkini Momyizz maklumkan bila [nama] berminat. 💛
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+```
+
+### 🚪 PINTU DM: komen WANITA
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak tips asas jaga keseimbangan flora intim? Komen WANITA, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Soalan kesihatan intim, korang biasanya… Komen 1 untuk Simpan sendiri 🙈, 2 untuk Tanya doktor 👩‍⚕️ 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak tips asas jaga keseimbangan flora intim? Komen WANITA, Momyizz balas 💛
+Soalan kesihatan intim, korang biasanya… 1️⃣ Simpan sendiri 🙈 · 2️⃣ Tanya doktor 👩‍⚕️
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Soalan kesihatan intim, korang biasanya…
+Pilihan: Simpan sendiri 🙈 / Tanya doktor 👩‍⚕️
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Flora intim wanita'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal flora intim wanita 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen WANITA! Ni tips asas jaga keseimbangan flora intim yang Momyizz janji:
+
+Tips asas jaga keseimbangan flora intim 💡
+
+✅ Pakai seluar dalam kapas, tukar setiap hari
+✅ Tukar pakaian basah / berpeluh secepat mungkin
+✅ Minum air cukup sepanjang hari
+✅ Makan seimbang: sayur, buah & makanan fermentasi
+
+Momyizz tambah 1 paket probiotik 3 strain + kranberi setiap pagi. Pelengkap, bukan ubat. 🌸
+
+Boleh Momyizz tanya sikit: Rutin pagi [nama] biasanya macam mana: sempat minum air dan sarapan, atau terus kejar masa?
+```
+
+**Checklist hari ini**
+
+- [ ] 🎥 Video storytelling: TikTok · Reels
+- [ ] 🎞️ Motion grafik Tips: TikTok · Reels
+- [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
+- [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
+- [ ] 🖼️ Carousel: Instagram · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
+- [ ] 💬 WhatsApp / group tertutup
+
+## Hari 42 (23 Dis) · 💆‍♀️ Siri Kulit & Facial Spa di Rumah · Rutin kulit 5 minit malam untuk ibu sibuk
+
+> 🧩 **Produk penyelesai masalah:** ARTISTRY SKIN NUTRITION Balancing Jelly Cleanser (yang Momyizz guna sekarang) · **Masalah:** Penat, tidur tanpa cuci muka
+> **Key selling:** buang pencemaran & kekotoran termasuk PM2.5 (terbukti klinikal) · Shiso Perilla & aloe vera · tidak menanggalkan minyak semula jadi & tidak mengeringkan · pH seimbang · vegan · JANGAN tulis 'untuk kulit kering' (rasmi: berminyak / normal ke berminyak) · **Gambar:** `AMWAY_BRAND/PRODUK/artistry-balancing-jelly-cleanser.png`
+
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Penat sangat, nak terus tidur?
+
+> Salin skrip ini ke CapCut / Flow untuk edit video.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+> Cerita peribadi mesti benar. Ubah butiran ikut kehidupan sebenar Momyizz sebelum rakam. Siri Kulit & Facial Spa. Tiada janji cerah / hilang jerawat / anti-penuaan. Harga & slot dalam DM sahaja. Produk boleh kelihatan, nama tak disebut dalam teks awam. Sticker: 09-kartun-terkejut-pipi.
+
+| Masa | Visual | Teks atas skrin / suara |
+|---|---|---|
+| 0–3s | Momyizz rebah di sofa pukul 11 malam, mekap masih ada | Penat sangat, nak terus tidur dengan mekap? 😴 |
+| 3–15s | Animasi liang pori tersumbat (Flow) | Tidur dengan mekap boleh sumbat liang pori. Pakar dermatologi saran tanggal mekap sebelum tidur. |
+| 15–28s | Timer 5 minit: tanggal mekap, cuci muka | Rutin 5 minit: tanggal mekap, cuci muka dengan pencuci lembut. |
+| 28–40s | Sapu pelembap, tutup lampu | Kemudian pelembap. Selesai. SPF tak perlu waktu malam. |
+| 40–45s | Momyizz baring, senyum | 5 minit je 🌙 | Perkongsian ilmu umum. Bukan nasihat perubatan. |
+
+**Caption video**
+
+```
+Rutin kulit 5 minit malam untuk ibu sibuk 🌙
+
+Sumber: American Academy of Dermatology (AAD).
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #RutinMalam #Skincare
+```
+
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): Rutin malam 3 langkah
+
+> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 16-blazer-tunjuk-kanan.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+| Masa | Komponen kit | Teks atas skrin | Animasi |
+|---|---|---|---|
+| 0–3s | HOOK | Rutin malam 5 minit untuk ibu sibuk 🌙 | Pop |
+| 3–9s | CHECKLIST baris 1 | ✓ Tanggal mekap | Baris muncul |
+| 9–15s | CHECKLIST baris 2 | ✓ Cuci muka lembut | Baris muncul |
+| 15–22s | CHECKLIST baris 3 + NOTA_TANGAN | ✓ Pelembap<br>SPF simpan untuk pagi | Baris + tulisan tangan |
+| 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
+
+**Caption**
+
+```
+Rutin malam 3 langkah 🌙 Save!
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #KulitSihat
+```
+
+### 🎞️ 19:30 · UNTUK VIDEO MOTION GRAFIK (Masalah → penyelesaian): Tidur dengan mekap?
+
+> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 09-kartun-terkejut-pipi.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+| Masa | Komponen kit | Teks atas skrin | Animasi |
+|---|---|---|---|
+| 0–3s | HOOK | Terlalu penat, tidur dengan mekap? 😴 | Pop |
+| 3–8s | BIG_WORD | LIANG PORI TERSUMBAT | Pop besar |
+| 8–15s | KAD_FAKTA | Mekap yang dibiar semalaman boleh sumbat liang pori. (AAD) | Kad naik |
+| 15–22s | NOTA_TANGAN | Dulang skincare siap sedia di sinki | Tulisan tangan |
+| 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
+
+**Caption**
+
+```
+Jangan tidur dengan mekap 😴
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #Skincare
+```
+
+### 🖼️ 12:30 · UNTUK CAROUSEL (Instagram / Facebook): Rutin malam 3 langkah
+
+> Salin teks setiap slaid ke Canva / CapCut untuk edit carousel.
+
+**Slaid 1**
+
+```
+RUTIN MALAM 🌙
+3 langkah, 5 minit
+```
+
+**Slaid 2**
+
+```
+1️⃣ TANGGAL MEKAP
+Jangan tidur dengan mekap.
+🟢 (AAD)
+```
+
+**Slaid 3**
+
+```
+2️⃣ CUCI MUKA
+Pencuci lembut ikut jenis kulit, air suam.
+```
+
+**Slaid 4**
+
+```
+3️⃣ PELEMBAP
+Kunci kelembapan sepanjang malam.
+```
+
+**Slaid 5**
+
+```
+TAK PERLU SPF WAKTU MALAM
+Simpan untuk pagi.
+```
+
+**Slaid 6**
+
+```
+PENAT? DULANG SIAP SEDIA
+Letak semua dekat sinki.
+Save 🌙
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+```
+
+**Caption carousel**
+
+```
+Rutin malam 3 langkah, 5 minit. Save 🌙
+
+Sumber: AAD.
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #RutinMalam
+```
+
+### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
+
+**13:00 · Info ringkas** (137 / 500 aksara)
+
+```
+Info ringkas: pakar dermatologi saran tanggal mekap sebelum tidur, kerana mekap yang dibiar semalaman boleh menyumbat liang pori. (AAD) 🌙
+```
+
+📘 *Versi FB latar warna* (62 / 130 aksara)
+
+```
+Jangan tidur dengan mekap: ia boleh sumbat liang pori 🌙 (AAD)
+```
+
+**15:00 · Pertanyaan** (113 / 500 aksara)
+
+```
+Jujur: malam semalam korang… 🌙
+
+🧼 Cuci muka dulu
+😴 Terus tidur
+🙈 Tidur dengan mekap
+
+Tiada jawapan salah, komen 👇
+```
+
+📘 *Versi FB latar warna* (71 / 130 aksara)
+
+```
+Malam semalam: cuci muka dulu, terus tidur, atau tidur dengan mekap? 🙈
+```
+
+**17:30 · Tips praktikal** (261 / 500 aksara)
+
+```
+Tips rutin malam bila terlalu penat 💡
+
+✅ Letak dulang skincare sebelah sinki
+✅ Set penggera 'cuci muka' pukul 10 malam
+✅ 3 langkah sahaja: tanggal mekap, cuci, lembapkan
+✅ Tukar sarung bantal selalu
+
+Pencuci Momyizz: lembut, pH seimbang & tak keringkan kulit. 🌙
+```
+
+**21:00 · Info penting / alert** (148 / 500 aksara)
+
+```
+Info penting: mata merah, gatal atau bengkak selepas guna mekap mata? Berhenti guna produk itu. ⚠️
+
+Jumpa doktor jika tak pulih dalam beberapa hari.
+```
+
+📘 *Versi FB latar warna* (70 / 130 aksara)
+
+```
+Mata merah, gatal atau bengkak lepas guna mekap mata? Berhenti guna ⚠️
+```
+
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips rutin malam bila terlalu penat
+
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
+
+**Slaid 1**
+
+```
+💡 TIPS
+RUTIN MALAM BILA TERLALU PENAT
+(Save untuk rujukan)
+```
+
+**Slaid 2**
+
+```
+TIPS 1
+Letak dulang skincare sebelah sinki
+```
+
+**Slaid 3**
+
+```
+TIPS 2
+Set penggera 'cuci muka' pukul 10 malam
+```
+
+**Slaid 4**
+
+```
+TIPS 3
+3 langkah sahaja: tanggal mekap, cuci, lembapkan
+```
+
+**Slaid 5**
+
+```
+TIPS 4
+Tukar sarung bantal selalu
+```
+
+**Slaid 6**
+
+```
+Pencuci Momyizz: lembut, pH seimbang & tak keringkan kulit. 🌙
+
+Save & kongsi 💛
+Follow Momyizz untuk tips setiap hari
+```
+
+### 🚪 PINTU DM: komen MALAM
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak rutin malam 3 langkah? Komen MALAM, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Malam, korang… Komen 1 untuk Cuci muka dulu 🧼, 2 untuk Terus tidur 😴 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak rutin malam 3 langkah? Komen MALAM, Momyizz balas 💛
+Malam, korang… 1️⃣ Cuci muka dulu 🧼 · 2️⃣ Terus tidur 😴
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Malam, korang…
+Pilihan: Cuci muka dulu 🧼 / Terus tidur 😴
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Rutin kulit 5 minit malam untuk ibu sibuk'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal rutin kulit 5 minit malam untuk ibu sibuk 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen MALAM! Ni rutin malam 3 langkah yang Momyizz janji:
+
+Tips rutin malam bila terlalu penat 💡
+
+✅ Letak dulang skincare sebelah sinki
+✅ Set penggera 'cuci muka' pukul 10 malam
+✅ 3 langkah sahaja: tanggal mekap, cuci, lembapkan
+✅ Tukar sarung bantal selalu
+
+Pencuci Momyizz: lembut, pH seimbang & tak keringkan kulit. 🌙
+
+Boleh Momyizz tanya sikit: Kulit [nama] macam mana sekarang: berminyak, kering, kombinasi atau sensitif?
+```
+
+**Checklist hari ini**
+
+- [ ] 🎥 Video storytelling: TikTok · Reels
+- [ ] 🎞️ Motion grafik Tips: TikTok · Reels
+- [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
+- [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
+- [ ] 🖼️ Carousel: Instagram · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook

@@ -9,7 +9,7 @@ Sumber: `kalendar_data.py` (jangan edit fail ini terus; jalankan `python3 KALEND
 > 🧩 **Produk penyelesai masalah:** eSpring Water Purifier (model baharu) · **Masalah:** Risau air minuman di rumah bila baca berita mikroplastik
 > **Key selling:** 4 standard NSF/ANSI · kurangkan 170+ bahan cemar · UV-C LED 99.9% bakteria & virus · terbukti kurangkan mikroplastik · **Gambar:** `AMWAY_BRAND/PRODUK/espring-baharu.png`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Pagi-pagi isi botol air
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Pagi-pagi isi botol air
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -33,7 +33,7 @@ Mikroplastik: fakta, bukan panik 🌿 Siri baharu Momyizz bermula hari ni. Follo
 #Momyizz #Mikroplastik #FaktaBukanPanik #IbuBekerja
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): 3 tanda botol plastik patut ditukar
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): 3 tanda botol plastik patut ditukar
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 13-blazer-tunjuk-atas-kanan.
 
@@ -153,7 +153,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (200 / 500 aksara)
+**13:00 · Info ringkas** (200 / 500 aksara)
 
 ```
 Info ringkas: mikroplastik ialah zarah plastik yang lebih kecil daripada 5 mm. Lebih kecil daripada sebutir beras. 🍚
@@ -161,7 +161,7 @@ Info ringkas: mikroplastik ialah zarah plastik yang lebih kecil daripada 5 mm. L
 Ia datang dari plastik yang terurai, serat baju sintetik dan geseran tayar. (UNEP)
 ```
 
-**16:00 · Pertanyaan** (172 / 500 aksara)
+**15:00 · Pertanyaan** (172 / 500 aksara)
 
 ```
 Soalan jujur: botol air yang korang bawa hari-hari, jenis apa?
@@ -174,7 +174,7 @@ D. Beli air botol je
 Momyizz dulu A, sekarang tengah tukar ke C. 😄
 ```
 
-**18:30 · Tips praktikal** (371 / 500 aksara)
+**17:30 · Tips praktikal** (371 / 500 aksara)
 
 ```
 Tips pilih botol air guna semula 💡
@@ -195,9 +195,9 @@ Info penting: botol air plastik sekali guna direka untuk SEKALI guna. ⚠️
 Jangan isi air panas ke dalamnya, dan jangan guna berulang kali sampai calar. Kajian tentang kesan haba pada pelepasan zarah masih awal, tapi langkah ni mudah dan tak rugi apa-apa. 🌿
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips pilih botol air guna semula
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips pilih botol air guna semula
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -251,9 +251,9 @@ Follow Momyizz untuk tips setiap hari
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 
 ## Hari 2 (13 Nov) · Episod 1 · 3 langkah kecil kurangkan pendedahan plastik
@@ -261,7 +261,7 @@ Follow Momyizz untuk tips setiap hari
 > 🧩 **Produk penyelesai masalah:** eSpring Water Purifier (model baharu) · **Masalah:** Asyik beli air botol plastik; nak isi botol keluli dari rumah
 > **Key selling:** 4 standard NSF/ANSI · kurangkan 170+ bahan cemar · UV-C LED 99.9% bakteria & virus · terbukti kurangkan mikroplastik · **Gambar:** `AMWAY_BRAND/PRODUK/espring-baharu.png`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): 3 benda kecil yang Momyizz ubah
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): 3 benda kecil yang Momyizz ubah
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -285,7 +285,7 @@ Follow Momyizz untuk tips setiap hari
 #Momyizz #Mikroplastik #TipsRumah #GayaHidupSihat
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): 3 tips supaya tak lupa bawa tumbler
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): 3 tips supaya tak lupa bawa tumbler
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 18-blazer-semangat.
 
@@ -394,7 +394,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (223 / 500 aksara)
+**13:00 · Info ringkas** (223 / 500 aksara)
 
 ```
 Info ringkas: perubahan yang bertahan biasanya yang kecil. 🌱
@@ -402,7 +402,7 @@ Info ringkas: perubahan yang bertahan biasanya yang kecil. 🌱
 Momyizz mula dengan satu je minggu ni: botol air keluli, isi dari penapis air di rumah, tak beli air botol lagi. Bila dah jadi tabiat, baru tambah langkah kedua.
 ```
 
-**16:00 · Pertanyaan** (174 / 500 aksara)
+**15:00 · Pertanyaan** (174 / 500 aksara)
 
 ```
 Soalan: dalam rumah korang, barang plastik apa yang paling banyak?
@@ -415,7 +415,7 @@ Soalan: dalam rumah korang, barang plastik apa yang paling banyak?
 Momyizz? Bekas makanan. Bertimbun dalam kabinet! 😅
 ```
 
-**18:30 · Tips praktikal** (297 / 500 aksara)
+**17:30 · Tips praktikal** (297 / 500 aksara)
 
 ```
 Tips jaga bekas plastik yang masih elok 💡
@@ -434,9 +434,9 @@ Info penting musim tengkujuh: selepas banjir atau bila air paip keruh, didihkan 
 Ini panduan asas kesihatan awam semasa banjir. Kongsi dengan keluarga di kawasan yang terjejas. 🙏
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips jaga bekas plastik yang masih elok
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips jaga bekas plastik yang masih elok
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -510,9 +510,9 @@ Kalau nak tahu lebih atau nak demo, reply "NAK", Momyizz uruskan. 💛
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 - [ ] 💬 WhatsApp / group tertutup
 
@@ -521,7 +521,7 @@ Kalau nak tahu lebih atau nak demo, reply "NAK", Momyizz uruskan. 💛
 > 🧩 **Produk penyelesai masalah:** eSpring Water Purifier (model baharu) · **Masalah:** Susah percaya dakwaan produk; nak bukti pensijilan bebas
 > **Key selling:** 4 standard NSF/ANSI · kurangkan 170+ bahan cemar · UV-C LED 99.9% bakteria & virus · terbukti kurangkan mikroplastik · **Gambar:** `AMWAY_BRAND/PRODUK/espring-baharu.png`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Kenapa Momyizz tak terus kongsi berita viral
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Kenapa Momyizz tak terus kongsi berita viral
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -545,7 +545,7 @@ Kalau nak tahu lebih atau nak demo, reply "NAK", Momyizz uruskan. 💛
 #Momyizz #FaktaBukanPanik #BeritaPalsu
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): 4 tanda berita kesihatan palsu
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): 4 tanda berita kesihatan palsu
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 14-blazer-tutup-mulut.
 
@@ -647,7 +647,7 @@ Save supaya senang faham post Momyizz akan datang 🔍
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (228 / 500 aksara)
+**13:00 · Info ringkas** (228 / 500 aksara)
 
 ```
 Info ringkas: "kajian makmal" tak sama dengan "terbukti pada manusia". 🔬
@@ -655,7 +655,7 @@ Info ringkas: "kajian makmal" tak sama dengan "terbukti pada manusia". 🔬
 Kajian sel atau haiwan ialah langkah awal. Banyak hasil makmal tak sama bila diuji pada manusia. Jadi bila baca tajuk viral, tengok dulu kajian jenis apa.
 ```
 
-**16:00 · Pertanyaan** (238 / 500 aksara)
+**15:00 · Pertanyaan** (238 / 500 aksara)
 
 ```
 Mitos atau fakta? 🤔
@@ -667,7 +667,7 @@ Jawapan: MITOS. Kesan jangka panjang masih dikaji, belum ada bukti yang mengesah
 Berapa ramai yang teka betul?
 ```
 
-**18:30 · Tips praktikal** (344 / 500 aksara)
+**17:30 · Tips praktikal** (344 / 500 aksara)
 
 ```
 Tips semak berita kesihatan dalam 30 saat 💡
@@ -688,9 +688,9 @@ Info penting: sebelum forward berita kesihatan, semak dulu di portal semakan fak
 Satu forward yang salah boleh buat orang tersayang panik atau ambil keputusan kesihatan yang silap.
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips semak berita kesihatan dalam 30 saat
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips semak berita kesihatan dalam 30 saat
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -744,9 +744,9 @@ Follow Momyizz untuk tips setiap hari
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 
 ## Hari 4 (15 Nov) · Episod 2 · Sarapan ibu yang selalu tertinggal
@@ -754,7 +754,7 @@ Follow Momyizz untuk tips setiap hari
 > 🧩 **Produk penyelesai masalah:** BodyKey by Nutrilite Nutritious Meal Shake TERBARU (hero: perisa pisang baharu; juga Chocolate, Café Latte, Berry) · **Masalah:** Ibu skip sarapan; perlukan hidangan lengkap yang cepat
 > **Key selling:** meal replacement terbaru untuk SEMUA gaya hidup (sarapan / bekal / on-the-go, sedar gula, urus berat) · 17g protein tumbuhan (soya & chia) · 5g serat prebiotik · 20 vitamin & mineral · hanya 6g gula, GI rendah · siap 1 minit · ada susu & soya · **Gambar:** `AMWAY_BRAND/PRODUK/bodykey-nutritious-meal-shake-banana.png · bodykey-banana-gaya-studio.jpg · bodykey-banana-gaya-beg.jpg`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Semua dah makan, kecuali ibu
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Semua dah makan, kecuali ibu
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -778,7 +778,7 @@ Ibu-ibu, korang pun selalu jadi orang terakhir makan? 🙋‍♀️
 #Momyizz #SarapanIbu #IbuBekerja #MomLife
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): Sarapan di kedai? Formula 1+1+1
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): Sarapan di kedai? Formula 1+1+1
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 16-blazer-tunjuk-kanan.
 
@@ -889,7 +889,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (188 / 500 aksara)
+**13:00 · Info ringkas** (188 / 500 aksara)
 
 ```
 Info ringkas: gabungan protein + karbohidrat kompleks + serat pada waktu pagi biasanya buat kita kenyang lebih lama, berbanding minuman manis sahaja. 🍳
@@ -897,7 +897,7 @@ Info ringkas: gabungan protein + karbohidrat kompleks + serat pada waktu pagi bi
 Contoh: telur + roti gandum + buah.
 ```
 
-**16:00 · Pertanyaan** (173 / 500 aksara)
+**15:00 · Pertanyaan** (173 / 500 aksara)
 
 ```
 Ibu-ibu, jujur sikit: pagi tadi korang sarapan apa? 🙈
@@ -910,7 +910,7 @@ Ibu-ibu, jujur sikit: pagi tadi korang sarapan apa? 🙈
 Momyizz: roti sambil drive. Esok cuba lagi!
 ```
 
-**18:30 · Tips praktikal** (367 / 500 aksara)
+**17:30 · Tips praktikal** (367 / 500 aksara)
 
 ```
 Tips pastikan ibu tak tertinggal sarapan 💡
@@ -931,9 +931,9 @@ Info penting: WHO anggarkan hampir 1 dalam 3 wanita berumur 15–49 tahun di dun
 Selalu letih, pucat, pening atau sesak nafas bila naik tangga? Buat ujian darah di klinik kesihatan. Jangan anggap penat ibu tu biasa. 🩸
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips pastikan ibu tak tertinggal sarapan
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips pastikan ibu tak tertinggal sarapan
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -1016,9 +1016,9 @@ Nak cuba? Reply "PISANG", Momyizz uruskan. 💛
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 - [ ] 💬 WhatsApp / group tertutup
 
@@ -1027,7 +1027,7 @@ Nak cuba? Reply "PISANG", Momyizz uruskan. 💛
 > 🧩 **Produk penyelesai masalah:** NUTRILITE Soy Protein Drink (Original 450g) · **Masalah:** Pagi kelam-kabut, perlukan pelan B yang ada protein
 > **Key selling:** protein tumbuhan · 8g protein, 9 asid amino perlu · bebas laktosa · tanpa pemanis & tanpa perisa tiruan · **Gambar:** `AMWAY_BRAND/PRODUK/soy-protein-drink-450g.png`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): 10 minit malam untuk pagi yang tenang
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): 10 minit malam untuk pagi yang tenang
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -1051,7 +1051,7 @@ Self-care tak semestinya spa. Kadang dia cuma sarapan sambil duduk 💛
 #Momyizz #RutinMalam #SarapanIbu #SelfCare
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): Oat rendam semalaman: 3 bahan
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): Oat rendam semalaman: 3 bahan
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 08-satin-thumbs-up.
 
@@ -1159,7 +1159,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (207 / 500 aksara)
+**13:00 · Info ringkas** (207 / 500 aksara)
 
 ```
 Info ringkas: protein bukan dari daging sahaja. 🌱
@@ -1167,7 +1167,7 @@ Info ringkas: protein bukan dari daging sahaja. 🌱
 Telur, ikan, tauhu, tempe, kekacang dan susu semuanya sumber protein. Tauhu dan tempe antara pilihan protein yang mudah didapati dan berpatutan di Malaysia.
 ```
 
-**16:00 · Pertanyaan** (171 / 500 aksara)
+**15:00 · Pertanyaan** (171 / 500 aksara)
 
 ```
 Soalan: semalam pukul berapa korang makan makanan pertama? ⏰
@@ -1180,7 +1180,7 @@ Soalan: semalam pukul berapa korang makan makanan pertama? ⏰
 Momyizz: 7:30 pagi, sambil duduk! 🎉
 ```
 
-**18:30 · Tips praktikal** (266 / 500 aksara)
+**17:30 · Tips praktikal** (266 / 500 aksara)
 
 ```
 Tips telur rebus untuk seminggu 💡
@@ -1201,9 +1201,9 @@ Info penting: sebelum beli apa-apa supplemen atau minuman kesihatan, semak nombo
 Produk berdaftar dengan KKM boleh disemak melalui laman NPRA. Elak produk yang janji kurus cepat atau tiada maklumat pendaftaran.
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips telur rebus untuk seminggu
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips telur rebus untuk seminggu
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -1283,9 +1283,9 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 - [ ] 💬 WhatsApp / group tertutup
 
@@ -1294,7 +1294,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 > 🧩 **Produk penyelesai masalah:** BodyKey by Nutrilite Nutritious Meal Shake TERBARU (hero: perisa pisang baharu; juga Chocolate, Café Latte, Berry) · **Masalah:** Nak ganti minuman manis pagi dengan pilihan GI rendah, kurang gula
 > **Key selling:** meal replacement terbaru untuk SEMUA gaya hidup (sarapan / bekal / on-the-go, sedar gula, urus berat) · 17g protein tumbuhan (soya & chia) · 5g serat prebiotik · 20 vitamin & mineral · hanya 6g gula, GI rendah · siap 1 minit · ada susu & soya · **Gambar:** `AMWAY_BRAND/PRODUK/bodykey-nutritious-meal-shake-banana.png · bodykey-banana-gaya-studio.jpg · bodykey-banana-gaya-beg.jpg`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Gula paling banyak bukan dalam pinggan
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Gula paling banyak bukan dalam pinggan
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -1318,7 +1318,7 @@ Minuman manis mana paling susah korang nak kurangkan? 👇
 #Momyizz #KurangManis #GayaHidupSihat
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): Tukar minuman manis kepada pilihan lebih baik
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): Tukar minuman manis kepada pilihan lebih baik
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 19-blazer-thumbs-up.
 
@@ -1428,7 +1428,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (183 / 500 aksara)
+**13:00 · Info ringkas** (183 / 500 aksara)
 
 ```
 Info ringkas: Garis Panduan Diet Malaysia (KKM) galakkan kita hadkan gula tambahan, termasuk dalam minuman. ☕
@@ -1436,7 +1436,7 @@ Info ringkas: Garis Panduan Diet Malaysia (KKM) galakkan kita hadkan gula tambah
 Trick paling mudah Momyizz: segelas air kosong dulu, baru kopi atau teh.
 ```
 
-**16:00 · Pertanyaan** (229 / 500 aksara)
+**15:00 · Pertanyaan** (229 / 500 aksara)
 
 ```
 Jujur: minuman manis mana paling susah korang tinggal? 🧋
@@ -1449,7 +1449,7 @@ Jujur: minuman manis mana paling susah korang tinggal? 🧋
 Momyizz: teh tarik pagi. Sekarang selang-seli dengan shake pisang GI rendah, hanya 6g gula. Rasa macam milkshake pisang! 🍌
 ```
 
-**18:30 · Tips praktikal** (329 / 500 aksara)
+**17:30 · Tips praktikal** (329 / 500 aksara)
 
 ```
 Tips kurangkan manis tanpa rasa terseksa 💡
@@ -1470,9 +1470,9 @@ Info penting: ada sejarah diabetes dalam keluarga? ⚠️
 NHMS 2023: 15.6% dewasa Malaysia ada diabetes, dan ramai tak tahu. Saringan gula darah boleh dibuat di klinik kesihatan. Jangan tunggu ada simptom. 🩸
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips kurangkan manis tanpa rasa terseksa
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips kurangkan manis tanpa rasa terseksa
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -1538,9 +1538,9 @@ Kalau [nama] izinkan, Momyizz nak kongsi dalam group tertutup Momyizz (nama bole
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 - [ ] 💬 WhatsApp / group tertutup
 
@@ -1549,7 +1549,7 @@ Kalau [nama] izinkan, Momyizz nak kongsi dalam group tertutup Momyizz (nama bole
 > 🧩 **Produk penyelesai masalah:** Amway Home DISH DROPS (1L) · **Masalah:** Picit sabun banyak-banyak; nak sabun pekat yang jimat & lembut di tangan
 > **Key selling:** sangat pekat · sikit je buih banyak & tahan lama · aloe vera · diuji pakar dermatologi · biodegradable · **Gambar:** `AMWAY_BRAND/PRODUK/dish-drops-1l.png`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Span yang Momyizz pegang setiap malam
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Span yang Momyizz pegang setiap malam
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -1579,7 +1579,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #DapurBersih #TipsRumah
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): Jadual bersih dapur: harian, mingguan, bulanan
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): Jadual bersih dapur: harian, mingguan, bulanan
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 15-blazer-tunjuk-atas-kiri.
 
@@ -1685,7 +1685,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (268 / 500 aksara)
+**13:00 · Info ringkas** (268 / 500 aksara)
 
 ```
 Info ringkas: span yang "dibersihkan" dengan cara rumah (contohnya dipanaskan dalam microwave atau dibilas dengan air sabun panas) tak semestinya kurang bakteria. 🧽
@@ -1693,7 +1693,7 @@ Info ringkas: span yang "dibersihkan" dengan cara rumah (contohnya dipanaskan da
 Penulis kajian Cardinale et al. (2017) cadangkan span ditukar secara berkala, contohnya setiap minggu.
 ```
 
-**16:00 · Pertanyaan** (249 / 500 aksara)
+**15:00 · Pertanyaan** (249 / 500 aksara)
 
 ```
 Soalan jujur: korang guna sabun basuh pinggan macam mana? 🧽
@@ -1704,7 +1704,7 @@ B. Cairkan dulu dalam botol picit / mangkuk air
 Momyizz dulu A. Sekarang B. Sabun pekat, sikit je dah berbuih banyak, buih pun tahan lama. Jimat! 🫧
 ```
 
-**18:30 · Tips praktikal** (385 / 500 aksara)
+**17:30 · Tips praktikal** (385 / 500 aksara)
 
 ```
 Tips span tahan lebih bersih 💡
@@ -1727,9 +1727,9 @@ Info penting musim banjir: leptospirosis merebak melalui air atau tanah yang ter
 Elak meredah air banjir tanpa kasut, tutup makanan di dapur, dan dapatkan rawatan jika demam selepas terdedah kepada air banjir. 🙏
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips span tahan lebih bersih
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips span tahan lebih bersih
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -1821,8 +1821,8 @@ Kalau berminat, reply "NAK", Momyizz uruskan. 💛
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 - [ ] 💬 WhatsApp / group tertutup

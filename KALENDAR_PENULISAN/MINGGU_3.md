@@ -9,7 +9,7 @@ Sumber: `kalendar_data.py` (jangan edit fail ini terus; jalankan `python3 KALEND
 > 🧩 **Produk penyelesai masalah:** ARTISTRY SKIN NUTRITION Balancing Jelly Cleanser (yang Momyizz guna sekarang) · **Masalah:** Rutin sebelum tidur; cuci muka tanpa kulit rasa ketat
 > **Key selling:** buang pencemaran & kekotoran termasuk PM2.5 (terbukti klinikal) · Shiso Perilla & aloe vera · tidak menanggalkan minyak semula jadi & tidak mengeringkan · pH seimbang · vegan · JANGAN tulis 'untuk kulit kering' (rasmi: berminyak / normal ke berminyak) · **Gambar:** `AMWAY_BRAND/PRODUK/artistry-balancing-jelly-cleanser.png`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): 5 benda yang Momyizz ubah dalam bilik tidur
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): 5 benda yang Momyizz ubah dalam bilik tidur
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -36,7 +36,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #Tidur #BilikTidur
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): 4 penganggu tidur dalam bilik
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): 4 penganggu tidur dalam bilik
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 16-blazer-tunjuk-kanan.
 
@@ -151,7 +151,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (160 / 500 aksara)
+**13:00 · Info ringkas** (160 / 500 aksara)
 
 ```
 Info ringkas: CDC menyarankan bilik tidur yang senyap, gelap, tenang dan suhu yang selesa. Empat perkara ini nampak mudah, tapi ramai terlepas satu atau dua. 🛏️
@@ -163,7 +163,7 @@ Info ringkas: CDC menyarankan bilik tidur yang senyap, gelap, tenang dan suhu ya
 Bilik tidur ideal: senyap, gelap, tenang & suhu selesa 🛏️ (CDC) Bilik korang dah cukup berapa?
 ```
 
-**16:00 · Pertanyaan** (159 / 500 aksara)
+**15:00 · Pertanyaan** (159 / 500 aksara)
 
 ```
 Soalan: korang tidur posisi apa? 😴
@@ -182,7 +182,7 @@ Momyizz mengiring kanan, tapi selalu bangun dah telentang. 😂
 Korang tidur posisi apa? 😴 Telentang / mengiring kiri / mengiring kanan / meniarap
 ```
 
-**18:30 · Tips praktikal** (321 / 500 aksara)
+**17:30 · Tips praktikal** (321 / 500 aksara)
 
 ```
 Tips bilik lebih gelap tanpa belanja besar 💡
@@ -208,9 +208,9 @@ Kajian ulasan 2025 dapati buktinya sedikit, dan ia boleh berbahaya jika hidung t
 Plaster mulut waktu tidur tengah viral ⚠️ Bukti masih sedikit & berisiko jika hidung tersumbat.
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips bilik lebih gelap tanpa belanja besar
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips bilik lebih gelap tanpa belanja besar
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -262,6 +262,52 @@ Save & kongsi 💛
 Follow Momyizz untuk tips setiap hari
 ```
 
+### 🚪 PINTU DM: komen LENA
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak senarai semak bilik tidur yang bantu lena? Komen LENA, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Korang tidur dalam bilik yang… Komen 1 untuk Gelap gelita 🌑, 2 untuk Ada lampu tidur 💡 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak senarai semak bilik tidur yang bantu lena? Komen LENA, Momyizz balas 💛
+Korang tidur dalam bilik yang… 1️⃣ Gelap gelita 🌑 · 2️⃣ Ada lampu tidur 💡
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Korang tidur dalam bilik yang…
+Pilihan: Gelap gelita 🌑 / Ada lampu tidur 💡
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Bilik tidur & posisi tidur yang bantu lena'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal bilik tidur & posisi tidur yang bantu lena 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen LENA! Ni senarai semak bilik tidur yang bantu lena yang Momyizz janji:
+
+Tips bilik lebih gelap tanpa belanja besar 💡
+
+✅ Tutup lampu tidur, guna lampu kecil di koridor jika perlu
+✅ Langsir tebal atau tampal kertas gelap di tingkap
+✅ Tutup cahaya LED dari charger & TV
+✅ Penutup mata pun boleh
+✅ Rutin sebelum tidur: cuci muka dengan pencuci lembut yang tak mengeringkan kulit, terus tutup lampu
+
+Boleh Momyizz tanya sikit: Kulit [nama] macam mana sekarang: berminyak, kering, kombinasi atau sensitif?
+```
+
 **Checklist hari ini**
 
 - [ ] 🎥 Video storytelling: TikTok · Reels
@@ -269,9 +315,9 @@ Follow Momyizz untuk tips setiap hari
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 
 ## Hari 16 (27 Nov) · Episod 4 · Cara baca berita kesihatan (bahagian 2)
@@ -279,7 +325,7 @@ Follow Momyizz untuk tips setiap hari
 > 🧩 **Produk penyelesai masalah:** BodyKey by Nutrilite Nutritious Meal Shake TERBARU (hero: perisa pisang baharu; juga Chocolate, Café Latte, Berry) · **Masalah:** Keliru iklan 'kurus cepat'; nak produk yang labelnya jelas tanpa janji kosong
 > **Key selling:** meal replacement terbaru untuk SEMUA gaya hidup (sarapan / bekal / on-the-go, sedar gula, urus berat) · 17g protein tumbuhan (soya & chia) · 5g serat prebiotik · 20 vitamin & mineral · hanya 6g gula, GI rendah · siap 1 minit · ada susu & soya · **Gambar:** `AMWAY_BRAND/PRODUK/bodykey-nutritious-meal-shake-banana.png · bodykey-banana-gaya-studio.jpg · bodykey-banana-gaya-beg.jpg`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): 3 tanda merah iklan kurus cepat
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): 3 tanda merah iklan kurus cepat
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -306,7 +352,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #FaktaBukanPanik #BacaLabel
 ```
 
-### 🎞️ 13:30 · VIDEO MOTION GRAFIK (Tips): idea
+### 🎞️ 11:00 · VIDEO MOTION GRAFIK (Tips): idea
 
 > Testimoni vs kajian: bezanya (skrip dijana dengan Claude: tab **Tulis** → **Salin arahan untuk Claude**)
 
@@ -379,7 +425,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (267 / 500 aksara)
+**13:00 · Info ringkas** (267 / 500 aksara)
 
 ```
 Info ringkas: FDA (Amerika Syarikat) menyatakan bukti saintifik semasa belum menunjukkan tahap mikroplastik yang dikesan dalam makanan berisiko kepada kesihatan manusia. 🔬
@@ -393,7 +439,7 @@ Penyelidikan dan pemantauan masih diteruskan. Jadi: ambil langkah mudah, tapi ta
 FDA: belum ada bukti tahap mikroplastik dalam makanan berisiko kepada manusia 🔬 Kajian diteruskan. Tak perlu panik.
 ```
 
-**16:00 · Pertanyaan** (223 / 500 aksara)
+**15:00 · Pertanyaan** (223 / 500 aksara)
 
 ```
 Bila dapat berita kesihatan yang menakutkan dalam group keluarga, apa perasaan pertama korang? 📱
@@ -412,7 +458,7 @@ Momyizz dulu nombor 1. Sekarang cuba jadi nombor 4. 😄
 Dapat berita kesihatan menakutkan dalam group keluarga, apa perasaan pertama korang? 📱
 ```
 
-**18:30 · Tips praktikal** (295 / 500 aksara)
+**17:30 · Tips praktikal** (295 / 500 aksara)
 
 ```
 Tips baca label nutrisi dalam 30 saat 💡
@@ -439,9 +485,9 @@ Jangan anggap rezeki. Penurunan berat yang tak dijangka boleh jadi tanda masalah
 Berat turun tanpa sebab? Jangan anggap rezeki ⚠️ Jumpa doktor untuk pemeriksaan. (NHS)
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips baca label nutrisi dalam 30 saat
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips baca label nutrisi dalam 30 saat
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -488,6 +534,53 @@ Save & kongsi 💛
 Follow Momyizz untuk tips setiap hari
 ```
 
+### 🚪 PINTU DM: komen SEMAK
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak senarai semak berita kesihatan sebelum share? Komen SEMAK, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Dapat berita kesihatan dalam group, korang… Komen 1 untuk Terus share 📲, 2 untuk Semak dulu 🔍 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak senarai semak berita kesihatan sebelum share? Komen SEMAK, Momyizz balas 💛
+Dapat berita kesihatan dalam group, korang… 1️⃣ Terus share 📲 · 2️⃣ Semak dulu 🔍
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Dapat berita kesihatan dalam group, korang…
+Pilihan: Terus share 📲 / Semak dulu 🔍
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Cara baca berita kesihatan (bahagian 2)'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal cara baca berita kesihatan (bahagian 2) 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen SEMAK! Ni senarai semak berita kesihatan sebelum share yang Momyizz janji:
+
+Tips baca label nutrisi dalam 30 saat 💡
+
+1️⃣ Saiz hidangan dulu: satu bungkus mungkin 2 hidangan
+2️⃣ Gula: makin rendah makin baik
+3️⃣ Protein & serat: makin tinggi makin kenyang
+4️⃣ Senarai ramuan: ramuan pertama paling banyak
+
+Contoh shake Momyizz: 6g gula, 17g protein, 5g serat sehidangan. 🍌
+
+Boleh Momyizz tanya sikit: Biasanya pagi [nama] sempat sarapan tak? Selalu makan apa?
+```
+
 **Checklist hari ini**
 
 - [ ] 🎥 Video storytelling: TikTok · Reels
@@ -495,9 +588,9 @@ Follow Momyizz untuk tips setiap hari
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 
 ## Hari 17 (28 Nov) · Episod 5 · Minum air cukup
@@ -505,7 +598,7 @@ Follow Momyizz untuk tips setiap hari
 > 🧩 **Produk penyelesai masalah:** eSpring Water Purifier (model baharu) · **Masalah:** Botol air tak berusik; nak air minuman yang sentiasa sedia di rumah
 > **Key selling:** 4 standard NSF/ANSI · kurangkan 170+ bahan cemar · UV-C LED 99.9% bakteria & virus · terbukti kurangkan mikroplastik · **Gambar:** `AMWAY_BRAND/PRODUK/espring-baharu.png`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Botol air masih penuh sampai petang
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Botol air masih penuh sampai petang
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -532,7 +625,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #MinumAir #GayaHidupSihat
 ```
 
-### 🎞️ 13:30 · VIDEO MOTION GRAFIK (Tips): idea
+### 🎞️ 11:00 · VIDEO MOTION GRAFIK (Tips): idea
 
 > Botol air ideal: saiz, bahan & cara basuh (skrip dijana dengan Claude: tab **Tulis** → **Salin arahan untuk Claude**)
 
@@ -606,7 +699,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (200 / 500 aksara)
+**13:00 · Info ringkas** (200 / 500 aksara)
 
 ```
 Info ringkas: makin berumur, rasa dahaga makin kurang. 👵🏻
@@ -620,7 +713,7 @@ Sebab tu warga emas lebih mudah kurang minum tanpa sedar. Ingatkan mak ayah minu
 Makin berumur, rasa dahaga makin kurang 👵🏻 Ingatkan mak ayah minum sedikit-sedikit sepanjang hari. (NHS)
 ```
 
-**16:00 · Pertanyaan** (219 / 500 aksara)
+**15:00 · Pertanyaan** (219 / 500 aksara)
 
 ```
 Soalan: kalau korang dapat minum air cukup setiap hari, perubahan apa yang korang paling harap rasa? 💧
@@ -639,7 +732,7 @@ Momyizz: nombor 1! Korang?
 Kalau minum air cukup setiap hari, perubahan apa yang korang paling harap rasa? 💧
 ```
 
-**18:30 · Tips praktikal** (213 / 500 aksara)
+**17:30 · Tips praktikal** (213 / 500 aksara)
 
 ```
 Tips habiskan air tanpa sedar 💡
@@ -665,9 +758,9 @@ Pening, loya, keliru atau berhenti berpeluh semasa cuaca panas boleh jadi tanda 
 Cuaca panas: pening, loya atau keliru boleh jadi tanda strok haba ⚠️ Dapatkan rawatan segera.
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips habiskan air tanpa sedar
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips habiskan air tanpa sedar
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -707,6 +800,52 @@ Save & kongsi 💛
 Follow Momyizz untuk tips setiap hari
 ```
 
+### 🚪 PINTU DM: komen AIR
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak jadual minum air untuk ibu sibuk? Komen AIR, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Air kosong korang sehari lebih kurang… Komen 1 untuk Bawah 4 gelas 🥤, 2 untuk 6 gelas ke atas 💧 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak jadual minum air untuk ibu sibuk? Komen AIR, Momyizz balas 💛
+Air kosong korang sehari lebih kurang… 1️⃣ Bawah 4 gelas 🥤 · 2️⃣ 6 gelas ke atas 💧
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Air kosong korang sehari lebih kurang…
+Pilihan: Bawah 4 gelas 🥤 / 6 gelas ke atas 💧
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Minum air cukup'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal minum air cukup 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen AIR! Ni jadual minum air untuk ibu sibuk yang Momyizz janji:
+
+Tips habiskan air tanpa sedar 💡
+
+✅ Tanda masa pada botol: 10 pg, 12 tgh, 3 ptg
+✅ Segelas air sebelum setiap kali makan
+✅ Letak botol dalam pandangan mata, bukan dalam beg
+
+Botol yang nampak = botol yang diminum. 😉
+
+Boleh Momyizz tanya sikit: Sekarang air minuman di rumah dari mana? Masak air paip, beli air botol, atau ada penapis?
+```
+
 **Checklist hari ini**
 
 - [ ] 🎥 Video storytelling: TikTok · Reels
@@ -714,9 +853,9 @@ Follow Momyizz untuk tips setiap hari
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 
 ## Hari 18 (29 Nov) · 🔥 Siri trending: Tidur, Otak & Usus · Tidur sekejap (nap) 20–30 minit
@@ -724,7 +863,7 @@ Follow Momyizz untuk tips setiap hari
 > 🧩 **Produk penyelesai masalah:** eSpring Water Purifier (model baharu) · **Masalah:** Lepas nap mamai; segelas air yang sentiasa sedia di rumah
 > **Key selling:** 4 standard NSF/ANSI · kurangkan 170+ bahan cemar · UV-C LED 99.9% bakteria & virus · terbukti kurangkan mikroplastik · **Gambar:** `AMWAY_BRAND/PRODUK/espring-baharu.png`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Ganti 'lunch berat' dengan nap 20 minit
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Ganti 'lunch berat' dengan nap 20 minit
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -749,7 +888,7 @@ Sumber: NASA (Rosekind et al.).
 #Momyizz #Nap #IbuBekerja
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): Formula nap 20 minit
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): Formula nap 20 minit
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 19-blazer-thumbs-up.
 
@@ -856,7 +995,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (160 / 500 aksara)
+**13:00 · Info ringkas** (160 / 500 aksara)
 
 ```
 Info ringkas: kajian NASA dapati juruterbang yang tidur sekejap kira-kira 26 minit menunjukkan kewaspadaan meningkat sehingga 54% berbanding yang tak tidur. 😴✈️
@@ -868,7 +1007,7 @@ Info ringkas: kajian NASA dapati juruterbang yang tidur sekejap kira-kira 26 min
 Kajian NASA: nap kira-kira 26 minit, kewaspadaan juruterbang naik sehingga 54% 😴✈️
 ```
 
-**16:00 · Pertanyaan** (217 / 500 aksara)
+**15:00 · Pertanyaan** (217 / 500 aksara)
 
 ```
 Jujur: apa yang halang korang nak nap 20 minit masa rehat kerja? 😪
@@ -887,7 +1026,7 @@ Momyizz: takut terlajak, jadi set penggera 20 minit! ⏰
 Apa yang halang korang nak nap 20 minit masa rehat kerja? 😪
 ```
 
-**18:30 · Tips praktikal** (251 / 500 aksara)
+**17:30 · Tips praktikal** (251 / 500 aksara)
 
 ```
 Tips nap di pejabat 💡
@@ -912,9 +1051,9 @@ Jangan terus tambah kopi. Jumpa doktor; klinik tidur di hospital boleh buat kaji
 Mengantuk teruk setiap hari walaupun tidur cukup? Jumpa doktor, jangan terus tambah kopi ⚠️
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips nap di pejabat
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips nap di pejabat
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -959,6 +1098,51 @@ Save & kongsi 💛
 Follow Momyizz untuk tips setiap hari
 ```
 
+### 🚪 PINTU DM: komen NAP
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak cara nap 20 minit tanpa mamai? Komen NAP, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Lepas nap, korang biasanya… Komen 1 untuk Segar ⚡, 2 untuk Lagi mamai 😵 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak cara nap 20 minit tanpa mamai? Komen NAP, Momyizz balas 💛
+Lepas nap, korang biasanya… 1️⃣ Segar ⚡ · 2️⃣ Lagi mamai 😵
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Lepas nap, korang biasanya…
+Pilihan: Segar ⚡ / Lagi mamai 😵
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Tidur sekejap (nap) 20–30 minit'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal tidur sekejap (nap) 20–30 minit 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen NAP! Ni cara nap 20 minit tanpa mamai yang Momyizz janji:
+
+Tips nap di pejabat 💡
+
+✅ Set penggera 20 minit
+✅ Guna penutup mata atau kain gelap
+✅ Kalau minum kopi, minum sebelum nap (kopi ambil masa untuk berkesan)
+✅ Bangun, segelas air & gerak sikit (Momyizz isi dari penapis yang diperakui 4 standard NSF/ANSI)
+
+Boleh Momyizz tanya sikit: Sekarang air minuman di rumah dari mana? Masak air paip, beli air botol, atau ada penapis?
+```
+
 **Checklist hari ini**
 
 - [ ] 🎥 Video storytelling: TikTok · Reels
@@ -966,9 +1150,9 @@ Follow Momyizz untuk tips setiap hari
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 
 ## Hari 19 (30 Nov) · Episod 5 · Cabaran Air 7 hari
@@ -976,7 +1160,7 @@ Follow Momyizz untuk tips setiap hari
 > 🧩 **Produk penyelesai masalah:** eSpring Water Purifier (model baharu) · **Masalah:** Nak air minuman yang mudah diisi setiap hari untuk cabaran
 > **Key selling:** 4 standard NSF/ANSI · kurangkan 170+ bahan cemar · UV-C LED 99.9% bakteria & virus · terbukti kurangkan mikroplastik · **Gambar:** `AMWAY_BRAND/PRODUK/espring-baharu.png`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Jom #CabaranAirMomyizz 7 hari
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Jom #CabaranAirMomyizz 7 hari
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -1003,7 +1187,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #CabaranAirMomyizz #MinumAir
 ```
 
-### 🎞️ 13:30 · VIDEO MOTION GRAFIK (Tips): idea
+### 🎞️ 11:00 · VIDEO MOTION GRAFIK (Tips): idea
 
 > Cara jejak cabaran 7 hari: tick kalendar, app atau gelang getah (skrip dijana dengan Claude: tab **Tulis** → **Salin arahan untuk Claude**)
 
@@ -1073,7 +1257,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (240 / 500 aksara)
+**13:00 · Info ringkas** (240 / 500 aksara)
 
 ```
 Info ringkas: tabiat baharu ambil masa. Kajian Lally et al. (2010) dapati purata 66 hari untuk tabiat jadi automatik, antara 18 hingga 254 hari. 🗓️
@@ -1087,7 +1271,7 @@ Jadi cabaran 7 hari ni cuma permulaan. Tak sempurna pun tak apa, yang penting sa
 Purata 66 hari untuk tabiat baharu jadi automatik (Lally 2010) 🗓️ Tak sempurna tak apa, sambung esok.
 ```
 
-**16:00 · Pertanyaan** (226 / 500 aksara)
+**15:00 · Pertanyaan** (226 / 500 aksara)
 
 ```
 Siapa nak join #CabaranAirMomyizz 7 hari? 💧
@@ -1103,7 +1287,7 @@ Peraturan senang: 7 gelas air kosong sehari selama 7 hari. Setiap malam, kongsi 
 Siapa nak join #CabaranAirMomyizz 7 hari? 💧 Komen JOIN 🙋‍♀️
 ```
 
-**18:30 · Tips praktikal** (262 / 500 aksara)
+**17:30 · Tips praktikal** (262 / 500 aksara)
 
 ```
 Tips berjaya cabaran air 7 hari 💡
@@ -1129,9 +1313,9 @@ Simpan air dalam bekas bersih yang bertutup, guna dalam masa 1–2 hari, dan did
 Gangguan bekalan air? Simpan dalam bekas bersih bertutup & didihkan sebelum minum jika ragu ⚠️
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips berjaya cabaran air 7 hari
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips berjaya cabaran air 7 hari
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -1195,6 +1379,52 @@ Momyizz guna *eSpring Water Purifier* (model baharu) dari Amway 💧
 Air sentiasa sedia di rumah = lebih senang cukupkan minum setiap hari. Nak tahu lebih atau nak demo? Reply "NAK". 💛
 ```
 
+### 🚪 PINTU DM: komen JOIN
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak kertas cabaran air 7 hari? Komen JOIN, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Cabaran air 7 hari: korang… Komen 1 untuk Nak join 🙋‍♀️, 2 untuk Tengok dulu 👀 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak kertas cabaran air 7 hari? Komen JOIN, Momyizz balas 💛
+Cabaran air 7 hari: korang… 1️⃣ Nak join 🙋‍♀️ · 2️⃣ Tengok dulu 👀
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Cabaran air 7 hari: korang…
+Pilihan: Nak join 🙋‍♀️ / Tengok dulu 👀
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Cabaran Air 7 hari'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal cabaran air 7 hari 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen JOIN! Ni kertas cabaran air 7 hari yang Momyizz janji:
+
+Tips berjaya cabaran air 7 hari 💡
+
+✅ Letak botol di tempat yang selalu nampak: meja kerja, kereta, sebelah sejadah
+✅ Isi semula terus bila kosong, jangan tunggu dahaga
+✅ Penapis air di rumah = air sentiasa sedia, tak perlu beli air botol
+
+Senang = jadi tabiat. 😉
+
+Boleh Momyizz tanya sikit: Sekarang air minuman di rumah dari mana? Masak air paip, beli air botol, atau ada penapis?
+```
+
 **Checklist hari ini**
 
 - [ ] 🎥 Video storytelling: TikTok · Reels
@@ -1202,18 +1432,364 @@ Air sentiasa sedia di rumah = lebih senang cukupkan minum setiap hari. Nak tahu 
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 - [ ] 💬 WhatsApp / group tertutup
 
-## Hari 20 (1 Dis) · 🔥 Siri trending: Tidur, Otak & Usus · Kafein & tidur
+## Hari 20 (1 Dis) · 💆‍♀️ Siri Kulit & Facial Spa di Rumah · Kulit kusam hujung tahun: aircond, tidur lewat & stres
+
+> 🧩 **Produk penyelesai masalah:** Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) · **Masalah:** Kulit kusam & penat hujung tahun; tiada masa ke spa
+> **Key selling:** cleanser ikut jenis kulit: terbukti klinikal buang kekotoran termasuk PM2.5, tak keringkan kulit, pH seimbang · Renewing Foaming Cleanser rasmi sesuai kulit sensitif · ARTISTRY Clean: tanpa paraben, ftalat, minyak mineral, surfaktan sulfat · Multi-Defense UV Protect SPF50+/PA++++ langkah terakhir · sesi [tempoh] di rumah pelanggan, kawasan [kawasan] · **Gambar:** `AMWAY_BRAND/PRODUK/artistry-balancing-jelly-cleanser.png`
+
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Kenapa kulit nampak penat hujung tahun?
+
+> Salin skrip ini ke CapCut / Flow untuk edit video.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+> Cerita peribadi mesti benar. Ubah butiran ikut kehidupan sebenar Momyizz sebelum rakam. Siri Kulit & Facial Spa. Tiada janji cerah / hilang jerawat / anti-penuaan. Harga & slot dalam DM sahaja. Produk boleh kelihatan, nama tak disebut dalam teks awam. Sticker: 09-kartun-terkejut-pipi.
+
+| Masa | Visual | Teks atas skrin / suara |
+|---|---|---|
+| 0–3s | Momyizz tengok cermin pagi, sentuh pipi, muka penat | Hujung tahun, kulit pun rasa penat? 😮‍💨 |
+| 3–15s | Animasi lembut: udara aircond, kulit kering (Flow) | Udara aircond yang kering boleh buat kulit rasa ketat dan kering, terutama kalau kurang minum air. |
+| 15–28s | Momyizz di meja, jam tunjuk pukul 1 pagi | Tidur lewat & stres kerja hujung tahun pun terpancar di muka. Kajian dapati orang kurang tidur dinilai nampak lebih letih. |
+| 28–40s | Momyizz cuci muka dengan cleanser, kemudian sapu pelembap | Mula dengan asas: cuci muka lembut pagi & malam, air cukup, tidur awal sikit. Cleanser Momyizz terbukti klinikal buang kekotoran termasuk PM2.5, tanpa keringkan kulit. |
+| 40–45s | Momyizz ke kamera, senyum | Disember ni Momyizz buka slot facial di rumah 🌿 | Komen SLOT 👇 |
+
+**Caption video**
+
+```
+Kulit nampak penat hujung tahun? Mula dengan asas 🌿
+
+Disember ni Momyizz buka slot facial di rumah. Komen SLOT, Momyizz DM 💛
+
+Sumber: American Academy of Dermatology (AAD); Sundelin et al., 2013.
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #KulitSihat #FacialDiRumah
+```
+
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): 3 tabiat kulit segar hujung tahun
+
+> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 16-blazer-tunjuk-kanan.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+| Masa | Komponen kit | Teks atas skrin | Animasi |
+|---|---|---|---|
+| 0–3s | HOOK | Kulit penat hujung tahun? 3 tabiat ni dulu 🌿 | Pop |
+| 3–9s | CHECKLIST baris 1 | ✓ Cuci muka air suam, bukan panas | Baris muncul |
+| 9–15s | CHECKLIST baris 2 | ✓ Pelembap dalam 3 minit lepas cuci muka | Baris muncul |
+| 15–22s | CHECKLIST baris 3 | ✓ SPF setiap pagi, walaupun dalam pejabat | Baris muncul |
+| 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
+
+**Caption**
+
+```
+3 tabiat kulit segar hujung tahun. Save 🌿
+
+Sumber: AAD.
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #KulitSihat
+```
+
+### 🎞️ 19:30 · UNTUK VIDEO MOTION GRAFIK (Masalah → penyelesaian): Kulit ketat dalam pejabat beraircond
+
+> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 09-kartun-terkejut-pipi.
+
+> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
+
+| Masa | Komponen kit | Teks atas skrin | Animasi |
+|---|---|---|---|
+| 0–3s | HOOK | Kulit rasa ketat bila duduk dalam aircond? 🥶 | Pop |
+| 3–8s | BIG_WORD | UDARA KERING | Pop besar |
+| 8–15s | KAD_FAKTA + LABEL_BUKTI (Terbukti) | Udara kering boleh tarik kelembapan kulit. (AAD) | Kad naik |
+| 15–22s | CHECKLIST | ✓ Pelembap pagi<br>✓ Botol air atas meja<br>✓ Elak air panas masa cuci muka | Baris satu per satu |
+| 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
+
+**Caption**
+
+```
+Kulit ketat dalam aircond? Ini sebabnya 🥶
+
+Sumber: AAD.
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #Skincare
+```
+
+### 🖼️ 12:30 · UNTUK CAROUSEL (Instagram / Facebook): 4 sebab kulit kusam hujung tahun
+
+> Salin teks setiap slaid ke Canva / CapCut untuk edit carousel.
+
+**Slaid 1**
+
+```
+KULIT KUSAM HUJUNG TAHUN? 😮‍💨
+4 sebab yang jarang kita sedar
+```
+
+**Slaid 2**
+
+```
+1️⃣ UDARA AIRCOND
+Udara kering boleh buat kulit rasa ketat & kering.
+🟢 (AAD)
+```
+
+**Slaid 3**
+
+```
+2️⃣ TIDUR LEWAT
+Orang kurang tidur dinilai nampak lebih letih.
+🟠 Kajian awal (Sundelin 2013)
+```
+
+**Slaid 4**
+
+```
+3️⃣ KURANG MINUM AIR
+Sibuk kerja, botol air tak berusik.
+```
+
+**Slaid 5**
+
+```
+4️⃣ CUCI MUKA TERLALU KASAR
+Gosok kuat & air panas boleh keringkan kulit.
+🟢 (AAD)
+```
+
+**Slaid 6**
+
+```
+MULA DENGAN ASAS 🌿
+Cuci lembut · lembapkan · SPF · tidur cukup
+Slot facial Disember: komen SLOT
+
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+```
+
+**Caption carousel**
+
+```
+4 sebab kulit kusam hujung tahun. Save 🌿
+
+Slot facial di rumah Disember: komen SLOT, Momyizz DM.
+
+Sumber: AAD; Sundelin et al., 2013.
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#Momyizz #KulitSihat #Skincare
+```
+
+### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
+
+**13:00 · Info ringkas** (164 / 500 aksara)
+
+```
+Info ringkas: udara dalam bilik beraircond biasanya kering, dan ini boleh buat kulit rasa ketat & kering. Pelembap selepas cuci muka bantu kunci kelembapan. (AAD) 🌿
+```
+
+📘 *Versi FB latar warna* (111 / 130 aksara)
+
+```
+Udara aircond yang kering boleh buat kulit rasa ketat 🥶 Pelembap lepas cuci muka bantu kunci kelembapan. (AAD)
+```
+
+**15:00 · Pertanyaan** (142 / 500 aksara)
+
+```
+Jujur: kulit korang hujung tahun ni rasa macam mana? 🤔
+
+😮‍💨 Kusam & penat
+🏜️ Kering & ketat
+🛢️ Lebih berminyak
+😌 Okay je
+
+Komen emoji korang 👇
+```
+
+📘 *Versi FB latar warna* (71 / 130 aksara)
+
+```
+Kulit korang hujung tahun ni: kusam, kering, berminyak atau okay je? 👇
+```
+
+**17:30 · Tips praktikal** (288 / 500 aksara)
+
+```
+Tips kulit segar walaupun hujung tahun sibuk 💡
+
+✅ Cuci muka dengan air suam, bukan panas
+✅ Sapu pelembap dalam 3 minit lepas cuci muka
+✅ Letak botol air atas meja kerja
+✅ Tidur 30 minit lebih awal minggu ni
+✅ SPF setiap pagi, walaupun dalam pejabat
+
+Asas dulu, baru tambah langkah lain. 🌿
+```
+
+**21:00 · Info penting / alert** (195 / 500 aksara)
+
+```
+Info penting: kulit tiba-tiba kering teruk, merekah, berdarah atau gatal yang berpanjangan boleh jadi ekzema atau masalah kulit lain. ⚠️
+
+Jumpa doktor kulit, jangan cuba banyak produk sekali gus.
+```
+
+📘 *Versi FB latar warna* (70 / 130 aksara)
+
+```
+Kulit merekah, berdarah atau gatal berpanjangan? Jumpa doktor kulit ⚠️
+```
+
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips kulit segar walaupun hujung tahun sibuk
+
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
+
+**Slaid 1**
+
+```
+💡 TIPS
+KULIT SEGAR WALAUPUN HUJUNG TAHUN SIBUK
+(Save untuk rujukan)
+```
+
+**Slaid 2**
+
+```
+TIPS 1
+Cuci muka dengan air suam, bukan panas
+```
+
+**Slaid 3**
+
+```
+TIPS 2
+Sapu pelembap dalam 3 minit lepas cuci muka
+```
+
+**Slaid 4**
+
+```
+TIPS 3
+Letak botol air atas meja kerja
+```
+
+**Slaid 5**
+
+```
+TIPS 4
+Tidur 30 minit lebih awal minggu ni
+```
+
+**Slaid 6**
+
+```
+TIPS 5
+SPF setiap pagi, walaupun dalam pejabat
+```
+
+**Slaid 7**
+
+```
+Asas dulu, baru tambah langkah lain. 🌿
+
+Save & kongsi 💛
+Follow Momyizz untuk tips setiap hari
+```
+
+### 💬 WhatsApp / group tertutup: Slot facial di rumah Disember (ARTISTRY Skin Nutrition cleanser)
+
+> Ruang tertutup. Mula dengan skrip soalan prospek facial. Harga & slot dalam WhatsApp sahaja, tiada harga dalam teks awam. Tiada janji hasil (cerah / hilang jerawat).
+
+```
+Hai [nama] 😊
+
+Disember ni Momyizz buka slot facial di rumah [kawasan]. Sesi lebih kurang [tempoh], Momyizz datang dengan kit lengkap.
+
+Antara produk dalam sesi: *ARTISTRY Skin Nutrition cleanser* ikut jenis kulit:
+• Terbukti klinikal buang pencemaran & kekotoran termasuk PM2.5
+• Tidak keringkan kulit, pH seimbang
+• ARTISTRY Clean: tanpa paraben, ftalat, minyak mineral & surfaktan sulfat
+
+Dan *ARTISTRY Multi-Defense UV Protect SPF50+/PA++++* sebagai langkah terakhir.
+
+Slot masih ada: [tarikh / masa]. Harga terkini Momyizz maklumkan bila [nama] berminat 💛
+```
+
+### 🚪 PINTU DM: komen SLOT
+
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
+
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
+
+```
+Nak slot facial di rumah Disember + tips kulit segar? Komen SLOT, Momyizz DM 💛
+```
+
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
+
+```
+Kulit korang hujung tahun ni… Komen 1 untuk Kusam & penat 😮‍💨, 2 untuk Okay je 😌 👇
+```
+
+**Komen pin TikTok** (komen sendiri, kemudian pin)
+
+```
+📌 Nak slot facial di rumah Disember + tips kulit segar? Komen SLOT, Momyizz balas 💛
+Kulit korang hujung tahun ni… 1️⃣ Kusam & penat 😮‍💨 · 2️⃣ Okay je 😌
+```
+
+**IG / FB Stories 20:30 (3 bingkai)**
+
+1. POLL: Kulit korang hujung tahun ni…
+Pilihan: Kusam & penat 😮‍💨 / Okay je 😌
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Kulit kusam hujung tahun'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal kulit kusam hujung tahun 👇
+
+**Templat balasan DM**
+
+```
+Hai [nama] 😊 Terima kasih komen SLOT! Ni slot facial di rumah Disember + tips kulit segar yang Momyizz janji:
+
+Tips kulit segar walaupun hujung tahun sibuk 💡
+
+✅ Cuci muka dengan air suam, bukan panas
+✅ Sapu pelembap dalam 3 minit lepas cuci muka
+✅ Letak botol air atas meja kerja
+✅ Tidur 30 minit lebih awal minggu ni
+✅ SPF setiap pagi, walaupun dalam pejabat
+
+Asas dulu, baru tambah langkah lain. 🌿
+
+Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi atau sensitif?
+```
+
+**Checklist hari ini**
+
+- [ ] 🎥 Video storytelling: TikTok · Reels
+- [ ] 🎞️ Motion grafik Tips: TikTok · Reels
+- [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
+- [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
+- [ ] 🖼️ Carousel: Instagram · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
+- [ ] 💬 WhatsApp / group tertutup
+
+## Hari 21 (2 Dis) · 🔥 Siri trending: Tidur, Otak & Usus · Kafein & tidur
 
 > 🧩 **Produk penyelesai masalah:** BodyKey by Nutrilite Nutritious Meal Shake TERBARU (hero: perisa pisang baharu; juga Chocolate, Café Latte, Berry) · **Masalah:** Kopi petang ganggu tidur; perlukan snek petang tanpa kopi
 > **Key selling:** meal replacement terbaru untuk SEMUA gaya hidup (sarapan / bekal / on-the-go, sedar gula, urus berat) · 17g protein tumbuhan (soya & chia) · 5g serat prebiotik · 20 vitamin & mineral · hanya 6g gula, GI rendah · siap 1 minit · ada susu & soya · **Gambar:** `AMWAY_BRAND/PRODUK/bodykey-nutritious-meal-shake-banana.png · bodykey-banana-gaya-studio.jpg · bodykey-banana-gaya-beg.jpg`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Kopi petang yang curi tidur malam
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Kopi petang yang curi tidur malam
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -1238,7 +1814,7 @@ Sumber: Drake et al. (2013), J Clin Sleep Med.
 #Momyizz #Kafein #Tidur
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): Ganti kopi petang dengan ini
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): Ganti kopi petang dengan ini
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 19-blazer-thumbs-up.
 
@@ -1348,7 +1924,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (175 / 500 aksara)
+**13:00 · Info ringkas** (175 / 500 aksara)
 
 ```
 Info ringkas: kesan kafein boleh bertahan berjam-jam. Kajian 2013 mendapati kafein yang diambil 6 jam sebelum tidur masih mengurangkan tidur, dan peserta sendiri tak sedar. ☕🌙
@@ -1360,7 +1936,7 @@ Info ringkas: kesan kafein boleh bertahan berjam-jam. Kajian 2013 mendapati kafe
 Kafein 6 jam sebelum tidur masih boleh kurangkan tidur, dan kita tak sedar ☕🌙 (kajian 2013)
 ```
 
-**16:00 · Pertanyaan** (224 / 500 aksara)
+**15:00 · Pertanyaan** (224 / 500 aksara)
 
 ```
 Soalan: kalau tidur korang selalu terganggu, apa yang paling cepat terjejas? 😴
@@ -1379,7 +1955,7 @@ Momyizz: nombor 2. Tidur tak cukup = sumbu pendek! 😅
 Bila tidur selalu terganggu, apa paling cepat terjejas: fokus, sabar atau selera? 😴
 ```
 
-**18:30 · Tips praktikal** (307 / 500 aksara)
+**17:30 · Tips praktikal** (307 / 500 aksara)
 
 ```
 Tips kurangkan kafein petang tanpa sakit kepala 💡
@@ -1405,9 +1981,9 @@ Periksa label sebelum minum, dan berhati-hati jika hamil, menyusu atau ada masal
 Minuman tenaga tinggi kafein & gula ⚠️ Hamil, menyusu atau ada masalah jantung? Rujuk doktor dulu.
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips kurangkan kafein petang tanpa sakit kepala
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips kurangkan kafein petang tanpa sakit kepala
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -1447,289 +2023,50 @@ Save & kongsi 💛
 Follow Momyizz untuk tips setiap hari
 ```
 
-**Checklist hari ini**
+### 🚪 PINTU DM: komen KOPI
 
-- [ ] 🎥 Video storytelling: TikTok · Reels
-- [ ] 🎞️ Motion grafik Tips: TikTok · Reels
-- [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
-- [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
-- [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
-- [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
+> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
 
-## Hari 21 (2 Dis) · 🌿 Siri Usus Sihat · Usus: 'otak kedua' & tempat nutrien diserap
-
-> 🧩 **Produk penyelesai masalah:** BodyKey by Nutrilite Nutritious Meal Shake TERBARU (hero: perisa pisang baharu; juga Chocolate, Café Latte, Berry) · **Masalah:** Makan sihat tapi rasa tak bermaya; nak nutrien cukup bila sibuk
-> **Key selling:** meal replacement terbaru untuk SEMUA gaya hidup (sarapan / bekal / on-the-go, sedar gula, urus berat) · 17g protein tumbuhan (soya & chia) · 5g serat prebiotik · 20 vitamin & mineral · hanya 6g gula, GI rendah · siap 1 minit · ada susu & soya · **Gambar:** `AMWAY_BRAND/PRODUK/bodykey-nutritious-meal-shake-banana.png · bodykey-banana-gaya-studio.jpg · bodykey-banana-gaya-beg.jpg`
-
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Makan sihat, tapi masih letih?
-
-> Salin skrip ini ke CapCut / Flow untuk edit video.
-
-> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
-
-> Cerita peribadi mesti benar. Ubah butiran ikut kehidupan sebenar Momyizz sebelum rakam. Siri Usus Sihat. Guna istilah 'otak kedua'. Tiada dakwaan baiki leaky gut / rawat penyakit. Sticker: 09-kartun-terkejut-pipi.
-
-| Masa | Visual | Teks atas skrin / suara |
-|---|---|---|
-| 0–3s | Momyizz makan salad di meja kerja, muka penat | Dah makan sihat, tapi kenapa masih rasa tak bermaya? 🤔 |
-| 3–15s | Animasi sistem penghadaman (Flow) | Makanan yang kita makan perlu dicerna dan diserap dulu. Kebanyakan nutrien diserap dalam usus kecil. |
-| 15–28s | Animasi rangkaian saraf di usus | Usus juga digelar 'otak kedua': ada lebih 100 juta sel saraf yang berhubung dengan otak. |
-| 28–40s | Momyizz susun pinggan: sayur, kekacang, ikan, buah | Jadi jaga usus = jaga cara badan dapat nutrien. Mula dengan serat, air dan makan perlahan. |
-| 40–45s | Momyizz ke kamera | Siri Usus Sihat bermula hari ni 🌿 | Perkongsian ilmu umum. Bukan nasihat perubatan. |
-
-**Caption video**
+**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
 
 ```
-Usus: 'otak kedua' dan tempat nutrien diserap 🌿 Siri Usus Sihat Momyizz bermula.
-
-Sumber: NIDDK; Johns Hopkins Medicine.
-Perkongsian ilmu umum. Bukan nasihat perubatan.
-
-#Momyizz #UsusSihat #OtakKedua
+Nak jadual kopi mesra tidur? Komen KOPI, Momyizz DM 💛
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): 3 tanda usus perlukan perhatian
-
-> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 13-blazer-tunjuk-atas-kanan.
-
-> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
-
-| Masa | Komponen kit | Teks atas skrin | Animasi |
-|---|---|---|---|
-| 0–3s | HOOK | Usus korang 'bercakap'. Dengar tak? 👂 | Pop |
-| 3–9s | CHECKLIST baris 1 | ✓ Kerap kembung lepas makan | Baris muncul |
-| 9–15s | CHECKLIST baris 2 | ✓ Tabiat buang air tak menentu | Baris muncul |
-| 15–22s | CHECKLIST baris 3 + NOTA_TANGAN | ✓ Cepat lapar walaupun dah makan<br>Berpanjangan? Jumpa doktor | Baris + tulisan tangan |
-| 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
-
-**Caption**
+**Hujung video TikTok (3 saat terakhir) + poll IG Stories**
 
 ```
-3 tanda usus perlukan perhatian. Korang ada yang mana? 👇
-
-Perkongsian ilmu umum. Bukan nasihat perubatan.
-
-#Momyizz #UsusSihat
+Kopi terakhir korang selalunya pukul… Komen 1 untuk Sebelum 2 petang ☕, 2 untuk Lepas 4 petang 🌙 👇
 ```
 
-### 🎞️ 19:30 · UNTUK VIDEO MOTION GRAFIK (Masalah → penyelesaian): Mitos vs fakta: 'Makan banyak = nutrien banyak'
-
-> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 04-satin-tutup-mulut.
-
-> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
-
-| Masa | Komponen kit | Teks atas skrin | Animasi |
-|---|---|---|---|
-| 0–3s | HOOK | "Makan banyak, mesti nutrien cukup." Betul ke? 🤔 | Pop |
-| 3–8s | BIG_WORD | BELUM TENTU | Pop besar |
-| 8–15s | KAD_FAKTA + LABEL_BUKTI (Terbukti) | Nutrien perlu dicerna & diserap dulu, kebanyakannya di usus kecil. (NIDDK) | Kad naik |
-| 15–22s | CHECKLIST | Bantu usus:<br>✓ Kunyah perlahan<br>✓ Serat & air cukup | Baris satu per satu |
-| 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
-
-**Caption**
+**Komen pin TikTok** (komen sendiri, kemudian pin)
 
 ```
-Bukan berapa banyak, tapi berapa yang diserap 🌿
-
-Sumber: NIDDK.
-Perkongsian ilmu umum. Bukan nasihat perubatan.
-
-#Momyizz #MitosAtauFakta #UsusSihat
+📌 Nak jadual kopi mesra tidur? Komen KOPI, Momyizz balas 💛
+Kopi terakhir korang selalunya pukul… 1️⃣ Sebelum 2 petang ☕ · 2️⃣ Lepas 4 petang 🌙
 ```
 
-### 🖼️ 12:30 · UNTUK CAROUSEL (Instagram / Facebook): Perjalanan makanan dalam badan
+**IG / FB Stories 20:30 (3 bingkai)**
 
-> Salin teks setiap slaid ke Canva / CapCut untuk edit carousel.
+1. POLL: Kopi terakhir korang selalunya pukul…
+Pilihan: Sebelum 2 petang ☕ / Lepas 4 petang 🌙
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Kafein & tidur'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal kafein & tidur 👇
 
-**Slaid 1**
-
-```
-PERJALANAN MAKANAN 🍽️
-Dari pinggan ke sel badan
-```
-
-**Slaid 2**
+**Templat balasan DM**
 
 ```
-MULUT & PERUT
-Makanan dikunyah dan dicampur dengan jus pencernaan.
-```
+Hai [nama] 😊 Terima kasih komen KOPI! Ni jadual kopi mesra tidur yang Momyizz janji:
 
-**Slaid 3**
+Tips kurangkan kafein petang tanpa sakit kepala 💡
 
-```
-USUS KECIL
-Kebanyakan nutrien diserap di sini ke dalam darah.
-🟢 Terbukti (NIDDK)
-```
+✅ Kurangkan perlahan-lahan, contohnya setengah cawan dulu
+✅ Ganti cawan petang dengan air kosong, teh herba tanpa kafein, atau shake pisang (6g gula)
+✅ Minum air kosong cukup sepanjang hari
 
-**Slaid 4**
+Terus berhenti mengejut boleh buat sesetengah orang sakit kepala.
 
-```
-USUS BESAR
-Bakteria usus bantu pecahkan baki makanan dan menghasilkan vitamin K.
-🟢 Terbukti (NIDDK)
-```
-
-**Slaid 5**
-
-```
-'OTAK KEDUA'
-Usus ada lebih 100 juta sel saraf yang berhubung dengan otak.
-🟢 (Johns Hopkins)
-```
-
-**Slaid 6**
-
-```
-MULA DI SINI
-Serat · air kosong · makan perlahan · tidur cukup.
-Save & follow siri ni 🌿
-
-Perkongsian ilmu umum. Bukan nasihat perubatan.
-```
-
-**Caption carousel**
-
-```
-Perjalanan makanan dalam badan, versi ringkas. Save 🍽️
-
-Sumber: NIDDK; Johns Hopkins Medicine.
-Perkongsian ilmu umum. Bukan nasihat perubatan.
-
-#Momyizz #UsusSihat #Pemakanan
-```
-
-### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
-
-**10:00 · Info ringkas** (127 / 500 aksara)
-
-```
-Info ringkas: kebanyakan nutrien daripada makanan diserap di usus kecil, sebelum dibawa oleh darah ke seluruh badan. (NIDDK) 🍽️
-```
-
-📘 *Versi FB latar warna* (108 / 130 aksara)
-
-```
-Kebanyakan nutrien dari makanan diserap di usus kecil 🍽️ Jaga usus = jaga cara badan dapat nutrien. (NIDDK)
-```
-
-**16:00 · Pertanyaan** (147 / 500 aksara)
-
-```
-Soalan jujur: perut korang selalu rasa macam mana lepas makan? 🤔
-
-😌 Selesa
-🎈 Kembung
-😴 Mengantuk teruk
-🔥 Pedih / panas
-
-Komen nombor emoji korang 👇
-```
-
-📘 *Versi FB latar warna* (83 / 130 aksara)
-
-```
-Perut korang selalu rasa macam mana lepas makan: selesa, kembung atau mengantuk? 🤔
-```
-
-**18:30 · Tips praktikal** (215 / 500 aksara)
-
-```
-Tips bantu penghadaman setiap hari 💡
-
-✅ Kunyah perlahan, letak sudu antara suapan
-✅ Minum air kosong sepanjang hari
-✅ Tambah sayur dalam setiap hidangan
-✅ Jalan 10 minit lepas makan
-
-Kecil, tapi usus rasa bezanya. 🌿
-```
-
-**21:00 · Info penting / alert** (191 / 500 aksara)
-
-```
-Info penting: sakit perut berulang, perubahan tabiat buang air yang berpanjangan, darah dalam najis atau berat turun tanpa sebab perlu diperiksa doktor. ⚠️
-
-Jangan teka sendiri dengan produk.
-```
-
-📘 *Versi FB latar warna* (81 / 130 aksara)
-
-```
-Sakit perut berulang atau darah dalam najis? Jumpa doktor, jangan teka sendiri ⚠️
-```
-
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips bantu penghadaman setiap hari
-
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
-
-**Slaid 1**
-
-```
-💡 TIPS
-BANTU PENGHADAMAN SETIAP HARI
-(Save untuk rujukan)
-```
-
-**Slaid 2**
-
-```
-TIPS 1
-Kunyah perlahan, letak sudu antara suapan
-```
-
-**Slaid 3**
-
-```
-TIPS 2
-Minum air kosong sepanjang hari
-```
-
-**Slaid 4**
-
-```
-TIPS 3
-Tambah sayur dalam setiap hidangan
-```
-
-**Slaid 5**
-
-```
-TIPS 4
-Jalan 10 minit lepas makan
-```
-
-**Slaid 6**
-
-```
-Kecil, tapi usus rasa bezanya. 🌿
-
-Save & kongsi 💛
-Follow Momyizz untuk tips setiap hari
-```
-
-### 💬 WhatsApp / group tertutup: BodyKey Nutritious Meal Shake (5g serat prebiotik)
-
-> Ruang tertutup. Mula dengan skrip soalan prospek BodyKey. Jangan tulis harga. Keputusan berbeza mengikut individu.
-
-```
-Hai [nama] 😊
-
-Minggu ni Momyizz mula Siri Usus Sihat. Ramai tanya macam mana nak pastikan dapat nutrien cukup bila sibuk.
-
-Untuk hari yang tak sempat makan dengan lengkap, Momyizz guna *BodyKey by Nutrilite Nutritious Meal Shake* (perisa pisang):
-• 5g serat prebiotik sehidangan
-• 17g protein tumbuhan dari soya & chia
-• 20 vitamin & mineral
-• Hanya 6g gula, GI rendah
-
-Ini pelengkap, bukan pengganti makanan sebenar. Keputusan berbeza mengikut individu. Harga terkini Momyizz maklumkan bila [nama] berminat. 💛
-
-Perkongsian ilmu umum. Bukan nasihat perubatan.
+Boleh Momyizz tanya sikit: Biasanya pagi [nama] sempat sarapan tak? Selalu makan apa?
 ```
 
 **Checklist hari ini**
@@ -1739,8 +2076,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
-- [ ] 💬 WhatsApp / group tertutup

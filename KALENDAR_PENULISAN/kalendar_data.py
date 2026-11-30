@@ -4,11 +4,11 @@
 Edit fail ini, kemudian jalankan:  python3 KALENDAR_PENULISAN/bina.py
 
 Format setiap hari (DISAHKAN pengguna, pilihan A): SATU topik, isi berbeza untuk setiap konten.
-  video     08:30  🎥 Video STORYTELLING (TikTok / Reels, Flow AI) -> skrip babak + teks atas skrin + caption
-  MG_FULL   13:30 / 19:30  🎞️ 2 video MOTION GRAFIK (tips; masalah -> penyelesaian) -> lihat bawah fail
+  video     09:00 TikTok / 18:30 Reels & FB  🎥 Video STORYTELLING (TikTok / Reels, Flow AI) -> skrip babak + teks atas skrin + caption
+  MG_FULL   11:00 / 19:30  🎞️ 2 video MOTION GRAFIK (tips; masalah -> penyelesaian) -> lihat bawah fail
   carousel  12:30  🖼️ Untuk CAROUSEL (Instagram / Facebook) -> teks setiap slaid + caption
   teks      4 post ✍️ TEKS SAHAJA (Threads / Facebook) -> salin & post terus (<= 500 aksara)
-            10:00 Info ringkas · 16:00 Pertanyaan · 18:30 Tips praktikal · 21:00 Info penting / alert
+            13:00 Info ringkas · 15:00 Pertanyaan · 17:30 Tips praktikal · 21:00 Info penting / alert
   wa        💬 WhatsApp / group tertutup (hard-sell, bila sesuai)
 
 Peraturan: Momyizz & korang sahaja. Produk BOLEH kelihatan dalam video / gambar carousel (botol & jenama,
@@ -26,7 +26,7 @@ DISC = "Perkongsian ilmu umum. Bukan nasihat perubatan."
 CERITA = "Cerita peribadi mesti benar. Ubah butiran ikut kehidupan sebenar Momyizz sebelum rakam."
 
 # Produk penyelesai masalah (DISAHKAN pengguna 18 Nov 2026): setiap hari SATU produk.
-# Muncul dalam video (kelihatan + 1 key selling), 16:00 atau 18:30, dan WhatsApp bila hari hard-sell.
+# Muncul dalam video (kelihatan + 1 key selling), 15:00 atau 17:30, dan WhatsApp bila hari hard-sell.
 # 21:00 alert dan konten bencana / saringan penyakit kekal tanpa produk. Key selling: AMWAY_BRAND/KEY_SELLING.md
 PRODUK = {
  "bodykey": ("BodyKey by Nutrilite Nutritious Meal Shake TERBARU (hero: perisa pisang baharu; juga Chocolate, Café Latte, Berry)", "AMWAY_BRAND/PRODUK/bodykey-nutritious-meal-shake-banana.png · bodykey-banana-gaya-studio.jpg · bodykey-banana-gaya-beg.jpg",
@@ -47,7 +47,8 @@ PRODUK = {
            "330.93mg omega-3 (EPA + DHA) sebiji · salmon, ikan bilis & sardin · 1 biji sehari"),
 }
 
-JENIS_TEKS = [("10:00", "Info ringkas"), ("16:00", "Pertanyaan"), ("18:30", "Tips praktikal"), ("21:00", "Info penting / alert")]
+# Masa dikemas kini 26 Nov 2026 ikut insight platform (INSIGHT_PLATFORM.md)
+JENIS_TEKS = [("13:00", "Info ringkas"), ("15:00", "Pertanyaan"), ("17:30", "Tips praktikal"), ("21:00", "Info penting / alert")]
 
 DAYS = [
 # ================================================================ HARI 1
@@ -521,7 +522,7 @@ DAYS = [
 # ================================================================ VIDEO MOTION GRAFIK (2 sehari)
 # Dibina dalam CapCut guna komponen TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md. Tiada rakaman diperlukan.
 # Babak: (masa, komponen kit, teks atas skrin, animasi)
-MG_INFO = [("13:30", "Tips"), ("19:30", "Masalah → penyelesaian")]
+MG_INFO = [("11:00", "Tips"), ("19:30", "Masalah → penyelesaian")]
 MG_END = ("22–25s", "PENAFIAN + STICKER", "Save & follow Momyizz 🌿\n" + DISC, "Fade masuk, sticker pop")
 
 MG_FULL = {
@@ -1274,7 +1275,10 @@ def _susun30():
     for n, k in enumerate(SUSUNAN, 1):
         if isinstance(k, str):
             baru.append(dict(trend[k], d=n, produk=PRODUK_TREND[k], kunci=k))
-            mgf2[n] = MG_TREND[k]
+            if k in MG_TREND:
+                mgf2[n] = MG_TREND[k]
+            if k in mgp:
+                mgp2[n] = mgp[k]
         else:
             baru.append(dict(asal[k], d=n, kunci=k))
             if k in mgf:
@@ -1809,6 +1813,684 @@ for _d in DAYS:
         _d["plan"] = ("Terima kasih kerana bersama Momyizz sepanjang 2026", "10 perkara Momyizz kongsi 2 bulan ni",
                       ["1 tabiat paling mudah untuk mula 2027", "Tahun depan nak Momyizz kupas apa?", "Senarai semak 10 tabiat untuk 2027", "cara betul ambil supplemen (6 perkara)"],
                       _w.replace("rutin bulan depan", "rutin tahun baharu"))
+
+
+
+# ================================================================ SIRI KULIT & FACIAL SPA DI RUMAH (DISAHKAN pengguna 30 Nov 2026)
+# Promosi mobile facial spa Momyizz (produk ARTISTRY Skin Nutrition) untuk Disember. Selang-seli: hari ganjil Disember = facial,
+# hari genap = siri sedia ada (trending, usus, wanita). Key selling: AMWAY_BRAND/KEY_SELLING.md sahaja.
+# DILARANG: janji cerah / hilang jerawat / anti-penuaan, harga dalam teks awam. [tempoh] [kawasan] [tarikh / masa] = isi maklumat sebenar.
+FACIAL_NOTA = ("Siri Kulit & Facial Spa. Tiada janji cerah / hilang jerawat / anti-penuaan. Harga & slot dalam DM sahaja. "
+               "Produk boleh kelihatan, nama tak disebut dalam teks awam.")
+SIRI_FACIAL = "Siri Kulit & Facial Spa di Rumah"
+PRODUK["facial"] = ("Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION)", "AMWAY_BRAND/PRODUK/artistry-balancing-jelly-cleanser.png",
+  "cleanser ikut jenis kulit: terbukti klinikal buang kekotoran termasuk PM2.5, tak keringkan kulit, pH seimbang · "
+  "Renewing Foaming Cleanser rasmi sesuai kulit sensitif · ARTISTRY Clean: tanpa paraben, ftalat, minyak mineral, surfaktan sulfat · "
+  "Multi-Defense UV Protect SPF50+/PA++++ langkah terakhir · sesi [tempoh] di rumah pelanggan, kawasan [kawasan]")
+
+FACIAL_FULL_1 = [
+{"d": "F1", "ep": None, "siri": SIRI_FACIAL, "tema": "Kulit kusam hujung tahun: aircond, tidur lewat & stres",
+ "video": {"tajuk": "Kenapa kulit nampak penat hujung tahun?", "nota": CERITA + " " + FACIAL_NOTA + " Sticker: 09-kartun-terkejut-pipi.",
+  "babak": [
+   ("0–3s", "Momyizz tengok cermin pagi, sentuh pipi, muka penat", "Hujung tahun, kulit pun rasa penat? 😮‍💨"),
+   ("3–15s", "Animasi lembut: udara aircond, kulit kering (Flow)", "Udara aircond yang kering boleh buat kulit rasa ketat dan kering, terutama kalau kurang minum air."),
+   ("15–28s", "Momyizz di meja, jam tunjuk pukul 1 pagi", "Tidur lewat & stres kerja hujung tahun pun terpancar di muka. Kajian dapati orang kurang tidur dinilai nampak lebih letih."),
+   ("28–40s", "Momyizz cuci muka dengan cleanser, kemudian sapu pelembap", "Mula dengan asas: cuci muka lembut pagi & malam, air cukup, tidur awal sikit. Cleanser Momyizz terbukti klinikal buang kekotoran termasuk PM2.5, tanpa keringkan kulit."),
+   ("40–45s", "Momyizz ke kamera, senyum", "Disember ni Momyizz buka slot facial di rumah 🌿 | Komen SLOT 👇"),
+  ],
+  "caption": "Kulit nampak penat hujung tahun? Mula dengan asas 🌿\n\nDisember ni Momyizz buka slot facial di rumah. Komen SLOT, Momyizz DM 💛\n\nSumber: American Academy of Dermatology (AAD); Sundelin et al., 2013.\n" + DISC + "\n\n#Momyizz #KulitSihat #FacialDiRumah"},
+ "carousel": {"tajuk": "4 sebab kulit kusam hujung tahun",
+  "slaid": [
+   "KULIT KUSAM HUJUNG TAHUN? 😮‍💨\n4 sebab yang jarang kita sedar",
+   "1️⃣ UDARA AIRCOND\nUdara kering boleh buat kulit rasa ketat & kering.\n🟢 (AAD)",
+   "2️⃣ TIDUR LEWAT\nOrang kurang tidur dinilai nampak lebih letih.\n🟠 Kajian awal (Sundelin 2013)",
+   "3️⃣ KURANG MINUM AIR\nSibuk kerja, botol air tak berusik.",
+   "4️⃣ CUCI MUKA TERLALU KASAR\nGosok kuat & air panas boleh keringkan kulit.\n🟢 (AAD)",
+   "MULA DENGAN ASAS 🌿\nCuci lembut · lembapkan · SPF · tidur cukup\nSlot facial Disember: komen SLOT\n\n" + DISC,
+  ],
+  "caption": "4 sebab kulit kusam hujung tahun. Save 🌿\n\nSlot facial di rumah Disember: komen SLOT, Momyizz DM.\n\nSumber: AAD; Sundelin et al., 2013.\n" + DISC + "\n\n#Momyizz #KulitSihat #Skincare"},
+ "teks": [
+  "Info ringkas: udara dalam bilik beraircond biasanya kering, dan ini boleh buat kulit rasa ketat & kering. Pelembap selepas cuci muka bantu kunci kelembapan. (AAD) 🌿",
+  "Jujur: kulit korang hujung tahun ni rasa macam mana? 🤔\n\n😮‍💨 Kusam & penat\n🏜️ Kering & ketat\n🛢️ Lebih berminyak\n😌 Okay je\n\nKomen emoji korang 👇",
+  "Tips kulit segar walaupun hujung tahun sibuk 💡\n\n✅ Cuci muka dengan air suam, bukan panas\n✅ Sapu pelembap dalam 3 minit lepas cuci muka\n✅ Letak botol air atas meja kerja\n✅ Tidur 30 minit lebih awal minggu ni\n✅ SPF setiap pagi, walaupun dalam pejabat\n\nAsas dulu, baru tambah langkah lain. 🌿",
+  "Info penting: kulit tiba-tiba kering teruk, merekah, berdarah atau gatal yang berpanjangan boleh jadi ekzema atau masalah kulit lain. ⚠️\n\nJumpa doktor kulit, jangan cuba banyak produk sekali gus.",
+ ],
+ "wa": {"tajuk": "Slot facial di rumah Disember (ARTISTRY Skin Nutrition cleanser)", "nota": "Ruang tertutup. Mula dengan skrip soalan prospek facial. Harga & slot dalam WhatsApp sahaja, tiada harga dalam teks awam. Tiada janji hasil (cerah / hilang jerawat).",
+  "t": "Hai [nama] 😊\n\nDisember ni Momyizz buka slot facial di rumah [kawasan]. Sesi lebih kurang [tempoh], Momyizz datang dengan kit lengkap.\n\nAntara produk dalam sesi: *ARTISTRY Skin Nutrition cleanser* ikut jenis kulit:\n• Terbukti klinikal buang pencemaran & kekotoran termasuk PM2.5\n• Tidak keringkan kulit, pH seimbang\n• ARTISTRY Clean: tanpa paraben, ftalat, minyak mineral & surfaktan sulfat\n\nDan *ARTISTRY Multi-Defense UV Protect SPF50+/PA++++* sebagai langkah terakhir.\n\nSlot masih ada: [tarikh / masa]. Harga terkini Momyizz maklumkan bila [nama] berminat 💛"}},
+
+{"d": "F2", "ep": None, "siri": SIRI_FACIAL, "tema": "Cara cuci muka yang betul: 60 saat & air suam",
+ "video": {"tajuk": "Korang cuci muka berapa saat?", "nota": CERITA + " " + FACIAL_NOTA + " Sticker: 03-satin-tunjuk-atas.",
+  "babak": [
+   ("0–3s", "Momyizz percik air ke muka 5 saat, terus lap", "Cuci muka 5 saat je? Tak cukup tu 😅"),
+   ("3–15s", "Close-up: air suam, cleanser di hujung jari", "Guna air suam, bukan panas. Sapu cleanser dengan hujung jari, gerakan bulat lembut."),
+   ("15–28s", "Timer telefon 60 saat berjalan", "Cuba urut cleanser sekitar 60 saat sebelum bilas, supaya kekotoran sempat larut."),
+   ("28–40s", "Momyizz tepuk muka dengan tuala bersih, sapu pelembap", "Tepuk, jangan gosok. Terus sapu pelembap. Cleanser Momyizz pH seimbang & tak keringkan kulit."),
+   ("40–45s", "Momyizz ke kamera", "Pagi & malam, dan lepas berpeluh ✅ | " + DISC),
+  ],
+  "caption": "Cara cuci muka yang betul, versi 60 saat ⏱️ Save!\n\nSumber: American Academy of Dermatology (AAD).\n" + DISC + "\n\n#Momyizz #CuciMuka #Skincare"},
+ "carousel": {"tajuk": "Cuci muka betul dalam 5 langkah",
+  "slaid": [
+   "CUCI MUKA BETUL ✅\n5 langkah, 1 minit",
+   "1️⃣ AIR SUAM\nBukan air panas. Air panas boleh keringkan kulit.\n🟢 (AAD)",
+   "2️⃣ HUJUNG JARI\nSapu cleanser dengan hujung jari, gerakan bulat lembut. Jangan gosok kuat.\n🟢 (AAD)",
+   "3️⃣ 60 SAAT\nUrut perlahan sekitar seminit sebelum bilas.",
+   "4️⃣ TEPUK KERING\nGuna tuala lembut & bersih. Tepuk, jangan gosok.\n🟢 (AAD)",
+   "5️⃣ PELEMBAP\nSapu terus lepas cuci muka. Pagi tambah SPF.\nSave 🌿\n\n" + DISC,
+  ],
+  "caption": "Cuci muka betul dalam 5 langkah. Save & kongsi ✅\n\nSumber: AAD.\n" + DISC + "\n\n#Momyizz #CuciMuka #KulitSihat"},
+ "teks": [
+  "Info ringkas: AAD saran cuci muka 2 kali sehari dan selepas berpeluh, guna air suam & hujung jari, bukan berus kasar atau air panas. 🧼",
+  "Soalan: apa yang paling buat korang malas cuci muka malam? 🌙\n\n😴 Terlalu penat\n⏰ Rasa makan masa\n🧴 Tak tahu produk sesuai\n✅ Tak pernah skip!\n\nKomen 👇",
+  "Tips cuci muka yang selalu orang terlepas 💡\n\n✅ Basuh tangan dulu sebelum sentuh muka\n✅ Urut cleanser sekitar 60 saat\n✅ Bilas garis rambut & bawah dagu\n✅ Tukar tuala muka selalu\n\nCleanser Momyizz: surfaktan asid amino yang lembut, tak tanggalkan minyak semula jadi kulit. 🌿",
+  "Info penting: pedih, merah atau bengkak setiap kali guna produk pencuci tertentu boleh jadi tindak balas alahan. ⚠️\n\nBerhenti guna, dan jumpa doktor jika berterusan.",
+ ],
+ "wa": None},
+
+{"d": "F3", "ep": None, "siri": SIRI_FACIAL, "tema": "Di sebalik tabir: sesi facial di rumah Momyizz",
+ "video": {"tajuk": "Apa jadi dalam sesi facial Momyizz?", "nota": CERITA + " " + FACIAL_NOTA + " Rakam sesi sebenar dengan izin pelanggan (atau Momyizz sendiri sebagai model). Ubah langkah ikut sesi sebenar. Sticker: 08-satin-thumbs-up.",
+  "babak": [
+   ("0–3s", "Momyizz buka beg kit facial yang tersusun kemas", "Jom tengok apa ada dalam sesi facial di rumah Momyizz 🌿"),
+   ("3–15s", "Momyizz basuh tangan, susun tuala bersih, sanitasi alat", "Mula dengan kebersihan: tangan dibasuh, tuala bersih untuk setiap pelanggan, alat disanitasi."),
+   ("15–28s", "Momyizz bertanya pelanggan sambil tulis nota", "Momyizz tanya dulu jenis kulit & sejarah alahan. Produk baharu? Uji di kawasan kecil dulu."),
+   ("28–40s", "Montaj: cuci muka, [langkah sebenar], pelembap, SPF", "Kemudian: cuci muka ikut jenis kulit → [langkah sebenar sesi Momyizz] → pelembap → SPF50+ untuk siang."),
+   ("40–45s", "Pelanggan senyum, rehat (dengan izin)", "Rehat 'me time' tanpa keluar rumah 💛 | Komen SLOT 👇"),
+  ],
+  "caption": "Di sebalik tabir sesi facial di rumah Momyizz 🌿 Kebersihan dulu, kulit kemudian.\n\nSlot Disember: komen SLOT, Momyizz DM 💛\n\n" + DISC + "\n\n#Momyizz #FacialDiRumah #MeTime"},
+ "carousel": {"tajuk": "5 langkah sesi facial di rumah",
+  "slaid": [
+   "SESI FACIAL DI RUMAH 🌿\nApa yang Momyizz buat?",
+   "1️⃣ KEBERSIHAN\nTangan dibasuh, tuala bersih setiap pelanggan, alat disanitasi.",
+   "2️⃣ KENAL KULIT\nTanya jenis kulit & alahan. Produk baharu diuji di kawasan kecil dulu.",
+   "3️⃣ CUCI MUKA\nCleanser ikut jenis kulit: berminyak, kering atau sensitif.",
+   "4️⃣ [LANGKAH SEBENAR]\n[Contoh: toner, masker, urutan muka, pelembap]",
+   "5️⃣ LINDUNG\nSPF50+/PA++++ sebagai langkah terakhir siang hari.\nKomen SLOT untuk slot Disember 💛\n\n" + DISC,
+  ],
+  "caption": "5 langkah sesi facial di rumah Momyizz 🌿 Save!\n\nSlot Disember: komen SLOT 💛\n\n" + DISC + "\n\n#Momyizz #FacialDiRumah"},
+ "teks": [
+  "Info ringkas: sebelum cuba produk penjagaan kulit baharu, AAD saran uji dulu pada kawasan kecil kulit untuk lihat sama ada ada tindak balas. 🧴",
+  "Soalan untuk ibu-ibu: bila kali terakhir korang betul-betul ada 'me time' untuk diri sendiri? 💛\n\n📅 Minggu ni\n🗓️ Bulan lepas\n🙈 Tak ingat langsung\n\nKomen 👇",
+  "Tips pilih servis facial yang selamat 💡\n\n✅ Tanya tentang kebersihan alat & tuala\n✅ Beritahu sejarah alahan & ubat kulit yang sedang diguna\n✅ Minta uji produk baharu di kawasan kecil dulu\n✅ Elak facial bila kulit luka atau baru buat prosedur\n\nDalam sesi Momyizz, cleanser dipilih ikut jenis kulit korang. 🌿",
+  "Info penting: kulit luka, ruam aktif, jangkitan atau baru lepas prosedur (laser, peel) perlu tunggu nasihat doktor sebelum buat facial. ⚠️\n\nKeselamatan kulit dulu.",
+ ],
+ "wa": {"tajuk": "Slot facial di rumah: langkah sesi (ARTISTRY Skin Nutrition)", "nota": "Ruang tertutup. Kongsi langkah sebenar sesi. Harga & slot dalam WhatsApp sahaja. Tiada janji hasil.",
+  "t": "Hai [nama] 😊\n\nAda yang tanya apa sebenarnya dalam sesi facial Momyizz. Ni langkahnya:\n\n1. Kebersihan: tuala bersih & alat disanitasi\n2. Kenal kulit: jenis kulit & sejarah alahan\n3. Cuci muka dengan *ARTISTRY Skin Nutrition cleanser* ikut jenis kulit (terbukti klinikal buang kekotoran termasuk PM2.5, tak keringkan kulit)\n4. [Langkah sebenar sesi Momyizz]\n5. *ARTISTRY Multi-Defense UV Protect SPF50+/PA++++* untuk sesi siang\n\nTempoh lebih kurang [tempoh], di rumah [nama]. Slot Disember: [tarikh / masa]. Harga terkini Momyizz maklumkan 💛"}},
+]
+
+FACIAL_FULL_2 = [
+{"d": "F6", "ep": None, "siri": SIRI_FACIAL, "tema": "Soalan paling kerap tentang facial di rumah",
+ "video": {"tajuk": "5 soalan paling kerap pasal facial di rumah", "nota": CERITA + " " + FACIAL_NOTA + " Isi [tempoh] & [kawasan] dengan maklumat sebenar. Sticker: 14-blazer-tutup-mulut.",
+  "babak": [
+   ("0–3s", "Momyizz pegang telefon penuh mesej, senyum", "Ni 5 soalan paling kerap orang tanya pasal facial di rumah Momyizz 📩"),
+   ("3–12s", "Momyizz tunjuk jam", "1. Berapa lama? Lebih kurang [tempoh]. 2. Kawasan mana? [kawasan]."),
+   ("12–24s", "Momyizz tunjuk 3 botol cleanser berbeza", "3. Kulit sensitif boleh? Momyizz tanya sejarah alahan dulu, dan ada cleanser yang rasmi sesuai untuk kulit sensitif."),
+   ("24–36s", "Momyizz susun bantal & tuala di ruang tamu", "4. Perlu sediakan apa? Ruang kecil, bantal & cahaya yang cukup. Kit lain Momyizz bawa."),
+   ("36–42s", "Momyizz tulis nota 'tanya doktor'", "5. Hamil atau ada masalah kulit? Beritahu Momyizz dulu, dan tanya doktor jika ragu."),
+   ("42–45s", "Momyizz ke kamera", "Ada soalan lain? Komen SLOT 👇"),
+  ],
+  "caption": "5 soalan paling kerap pasal facial di rumah 📩 Ada soalan lain? Komen SLOT, Momyizz DM 💛\n\n" + DISC + "\n\n#Momyizz #FacialDiRumah"},
+ "carousel": {"tajuk": "FAQ facial di rumah",
+  "slaid": [
+   "FACIAL DI RUMAH 📩\n5 soalan paling kerap",
+   "1️⃣ BERAPA LAMA?\nLebih kurang [tempoh], di rumah korang sendiri.",
+   "2️⃣ KAWASAN MANA?\n[Kawasan yang Momyizz liputi]",
+   "3️⃣ KULIT SENSITIF BOLEH?\nMomyizz tanya sejarah alahan dulu. Ada cleanser yang rasmi sesuai untuk kulit sensitif.",
+   "4️⃣ PERLU SEDIAKAN APA?\nRuang kecil, bantal & cahaya cukup. Kit lain Momyizz bawa.",
+   "5️⃣ HAMIL / MASALAH KULIT?\nBeritahu Momyizz & tanya doktor jika ragu.\nKomen SLOT untuk tempah 💛\n\n" + DISC,
+  ],
+  "caption": "FAQ facial di rumah Momyizz. Save untuk rujukan 📩\n\nKomen SLOT untuk slot Disember 💛\n\n" + DISC + "\n\n#Momyizz #FacialDiRumah"},
+ "teks": [
+  "Info ringkas: kulit sensitif bukan halangan untuk penjagaan kulit, tapi produk perlu dipilih dengan teliti & diuji dulu pada kawasan kecil. (AAD) 🌸",
+  "Kalau nak cuba facial di rumah, apa yang korang paling risau? 🤔\n\n🧼 Kebersihan\n🌸 Kulit sensitif\n⏰ Masa\n🏠 Rumah tak kemas 😅\n\nKomen 👇 Momyizz jawab satu-satu!",
+  "Tips sebelum sesi facial di rumah 💡\n\n✅ Sediakan ruang kecil dengan cahaya cukup\n✅ Datang tanpa mekap jika boleh\n✅ Beritahu alahan, ubat kulit atau kehamilan\n✅ Senaraikan soalan tentang kulit korang\n\nKit, tuala & produk Momyizz bawa. Korang cuma rehat. 💛",
+  "Info penting: krim muka 'cerah segera' tanpa nombor notifikasi KKM boleh mengandungi bahan terlarang seperti merkuri. ⚠️\n\nSemak status notifikasi produk kosmetik sebelum beli.",
+ ],
+ "wa": {"tajuk": "Slot facial di rumah: FAQ & tempahan (ARTISTRY Skin Nutrition)", "nota": "Ruang tertutup. Jawab FAQ, sahkan jenis kulit, tawar 2 pilihan slot. Harga dalam WhatsApp sahaja.",
+  "t": "Hai [nama] 😊\n\nTerima kasih bertanya pasal facial di rumah Momyizz! Ringkasnya:\n\n⏰ Tempoh: [tempoh]\n📍 Kawasan: [kawasan]\n🌸 Kulit sensitif: Momyizz pilih *ARTISTRY Skin Nutrition Renewing Foaming Cleanser* (rasmi sesuai untuk kulit sensitif, diuji pakar dermatologi & alergi)\n☀️ Sesi siang ditutup dengan *ARTISTRY Multi-Defense UV Protect SPF50+/PA++++*\n\nBoleh Momyizz tahu kulit [nama] jenis apa? Slot yang ada: [pilihan 1] atau [pilihan 2]. Harga terkini Momyizz maklumkan 💛"}},
+]
+MG_FACIAL_2 = {
+"F6": [
+ {"tajuk": "Persediaan sebelum facial di rumah", "sticker": "08-satin-thumbs-up", "babak": [
+   ("0–3s", "HOOK", "Nak buat facial di rumah? Sediakan 4 benda ni 🏡", "Pop"),
+   ("3–9s", "CHECKLIST baris 1–2", "✓ Ruang kecil, cahaya cukup\n✓ Muka tanpa mekap", "Baris muncul"),
+   ("9–15s", "CHECKLIST baris 3–4", "✓ Senarai alahan & ubat kulit\n✓ Soalan tentang kulit", "Baris muncul"),
+   ("15–22s", "NOTA_TANGAN", "Kit & tuala, Momyizz bawa 💛", "Tulisan tangan"),
+   MG_END],
+  "caption": "4 persediaan sebelum facial di rumah 🏡\n\n" + DISC + "\n\n#Momyizz #FacialDiRumah"},
+ {"tajuk": "Krim 'cerah segera' viral?", "sticker": "09-kartun-terkejut-pipi", "babak": [
+   ("0–3s", "HOOK", "Krim 'cerah dalam 3 hari' tengah viral? 😳", "Pop"),
+   ("3–8s", "BIG_WORD", "SEMAK DULU", "Pop besar"),
+   ("8–15s", "KAD_FAKTA", "Kosmetik tanpa notifikasi KKM boleh mengandungi merkuri. (KKM)", "Kad naik"),
+   ("15–22s", "NOTA_TANGAN", "Semak notifikasi produk sebelum beli", "Tulisan tangan"),
+   MG_END],
+  "caption": "Viral tak semestinya selamat. Semak notifikasi KKM dulu 🔍\n\n" + DISC + "\n\n#Momyizz #KulitSihat"}],
+}
+
+MG_FACIAL_1 = {
+"F1": [
+ {"tajuk": "3 tabiat kulit segar hujung tahun", "sticker": "16-blazer-tunjuk-kanan", "babak": [
+   ("0–3s", "HOOK", "Kulit penat hujung tahun? 3 tabiat ni dulu 🌿", "Pop"),
+   ("3–9s", "CHECKLIST baris 1", "✓ Cuci muka air suam, bukan panas", "Baris muncul"),
+   ("9–15s", "CHECKLIST baris 2", "✓ Pelembap dalam 3 minit lepas cuci muka", "Baris muncul"),
+   ("15–22s", "CHECKLIST baris 3", "✓ SPF setiap pagi, walaupun dalam pejabat", "Baris muncul"),
+   MG_END],
+  "caption": "3 tabiat kulit segar hujung tahun. Save 🌿\n\nSumber: AAD.\n" + DISC + "\n\n#Momyizz #KulitSihat"},
+ {"tajuk": "Kulit ketat dalam pejabat beraircond", "sticker": "09-kartun-terkejut-pipi", "babak": [
+   ("0–3s", "HOOK", "Kulit rasa ketat bila duduk dalam aircond? 🥶", "Pop"),
+   ("3–8s", "BIG_WORD", "UDARA KERING", "Pop besar"),
+   ("8–15s", "KAD_FAKTA + LABEL_BUKTI (Terbukti)", "Udara kering boleh tarik kelembapan kulit. (AAD)", "Kad naik"),
+   ("15–22s", "CHECKLIST", "✓ Pelembap pagi\n✓ Botol air atas meja\n✓ Elak air panas masa cuci muka", "Baris satu per satu"),
+   MG_END],
+  "caption": "Kulit ketat dalam aircond? Ini sebabnya 🥶\n\nSumber: AAD.\n" + DISC + "\n\n#Momyizz #Skincare"}],
+"F2": [
+ {"tajuk": "Cuci muka 60 saat", "sticker": "08-satin-thumbs-up", "babak": [
+   ("0–3s", "HOOK", "Cuci muka 5 saat? Cuba 60 saat ⏱️", "Pop"),
+   ("3–9s", "CHECKLIST baris 1–2", "✓ Air suam\n✓ Hujung jari, gerakan bulat", "Baris muncul"),
+   ("9–15s", "CHECKLIST baris 3–4", "✓ Urut 60 saat\n✓ Tepuk kering, jangan gosok", "Baris muncul"),
+   ("15–22s", "NOTA_TANGAN", "Terus sapu pelembap 💧", "Tulisan tangan"),
+   MG_END],
+  "caption": "Cuci muka 60 saat. Korang biasa berapa saat? 👇\n\nSumber: AAD.\n" + DISC + "\n\n#Momyizz #CuciMuka"},
+ {"tajuk": "Mitos: 'Makin berbuih, makin bersih'", "sticker": "04-satin-tutup-mulut", "babak": [
+   ("0–3s", "HOOK", "\"Makin banyak buih, makin bersih.\" Betul ke? 🫧", "Pop"),
+   ("3–8s", "BIG_WORD", "BELUM TENTU", "Pop besar"),
+   ("8–15s", "KAD_FAKTA", "Pencuci terlalu kuat boleh tanggalkan minyak semula jadi & buat kulit rasa ketat.", "Kad naik"),
+   ("15–22s", "NOTA_TANGAN", "Pilih pencuci lembut ikut jenis kulit", "Tulisan tangan"),
+   MG_END],
+  "caption": "Buih banyak tak semestinya lebih bersih 🫧\n\n" + DISC + "\n\n#Momyizz #MitosAtauFakta #Skincare"}],
+"F3": [
+ {"tajuk": "4 soalan sebelum pilih servis facial", "sticker": "13-blazer-tunjuk-atas-kanan", "babak": [
+   ("0–3s", "HOOK", "Nak buat facial? Tanya 4 soalan ni dulu 🌿", "Pop"),
+   ("3–9s", "CHECKLIST baris 1–2", "✓ Alat & tuala bersih?\n✓ Produk ikut jenis kulit?", "Baris muncul"),
+   ("9–15s", "CHECKLIST baris 3–4", "✓ Ada tanya sejarah alahan?\n✓ Produk ada notifikasi sah?", "Baris muncul"),
+   ("15–22s", "NOTA_TANGAN", "Kulit luka / baru prosedur? Tunggu nasihat doktor", "Tulisan tangan"),
+   MG_END],
+  "caption": "4 soalan sebelum pilih servis facial. Save & tag kawan 🌿\n\n" + DISC + "\n\n#Momyizz #FacialDiRumah"},
+ {"tajuk": "Tak sempat ke spa? Facial datang ke rumah", "sticker": "16-blazer-tunjuk-kanan", "babak": [
+   ("0–3s", "HOOK", "Nak 'me time' tapi tak boleh tinggal anak? 🥲", "Pop"),
+   ("3–8s", "BIG_WORD", "FACIAL DI RUMAH", "Pop besar"),
+   ("8–15s", "KAD_FAKTA", "Sesi di rumah sendiri: tak perlu memandu, anak dekat, rehat lebih tenang.", "Kad naik"),
+   ("15–22s", "NOTA_TANGAN", "Slot Disember: komen SLOT 💛", "Tulisan tangan"),
+   MG_END],
+  "caption": "Facial datang ke rumah 🏡 Slot Disember: komen SLOT, Momyizz DM 💛\n\n#Momyizz #FacialDiRumah #MeTime"}],
+}
+
+FACIAL_PLAN = []  # 30 Nov 2026: semua hari facial kini siap salin (F7-F16 dalam FACIAL_FULL_4)
+
+for _k, _tema, _pk, _mas, _plan, _mg in FACIAL_PLAN:
+    TRENDING_BARU.append({"d": _k, "ep": None, "siri": SIRI_FACIAL, "tema": _tema, "plan": _plan})
+    MG_PLAN[_k] = _mg
+    PRODUK_TREND[_k] = (_pk, _mas)
+TRENDING_BARU += FACIAL_FULL_1 + FACIAL_FULL_2
+MG_TREND.update(MG_FACIAL_1)
+MG_TREND.update(MG_FACIAL_2)
+PRODUK_TREND.update({
+ "F1": ("facial", "Kulit kusam & penat hujung tahun; tiada masa ke spa"),
+ "F2": ("cleanser", "Cuci muka tergesa-gesa, kulit rasa ketat"),
+ "F3": ("facial", "Nak 'me time' tapi risau kebersihan servis facial"),
+ "F6": ("facial", "Banyak soalan sebelum cuba facial di rumah"),
+})
+
+FACIAL_FULL_3 = [
+{"d": "F4", "ep": None, "siri": SIRI_FACIAL, "tema": "Toner: perlu ke tak?",
+ "video": {"tajuk": "Toner ni wajib ke?", "nota": CERITA + " " + FACIAL_NOTA + " Sticker: 14-blazer-tutup-mulut.",
+  "babak": [
+   ("0–3s", "Momyizz pegang kapas & botol toner, angkat kening", "Toner ni wajib ke, atau buang duit? 🤔"),
+   ("3–15s", "Animasi lembut: titisan air atas kulit (Flow)", "Toner digunakan selepas cuci muka, untuk sediakan kulit sebelum serum & pelembap."),
+   ("15–28s", "Momyizz tunjuk 3 botol berbeza (label dipusing ke belakang)", "Pilih ikut jenis kulit: kulit berminyak, kering atau sensitif. Kulit sensitif? Cari yang tanpa alkohol & diuji pakar dermatologi."),
+   ("28–40s", "Momyizz tuang toner pada tapak tangan, tepuk muka & leher", "Cara guna: tepuk perlahan pada muka & leher, elak mata. Jangan gosok kuat dengan kapas."),
+   ("40–45s", "Momyizz ke kamera", "Korang pasukan toner atau tak? Komen 1 atau 2 👇 | " + DISC),
+  ],
+  "caption": "Toner: perlu ke tak? Pilih ikut jenis kulit, tepuk jangan gosok 💧\n\nKorang pasukan toner atau tak? Komen 👇\n\n" + DISC + "\n\n#Momyizz #Toner #Skincare"},
+ "carousel": {"tajuk": "Toner: fungsi, pilih & cara guna",
+  "slaid": [
+   "TONER 💧\nPerlu ke tak?",
+   "FUNGSI\nLangkah selepas cuci muka, sediakan kulit untuk serum & pelembap.",
+   "KULIT BERMINYAK\nPilih toner yang ringan & tanpa alkohol yang menyengat.",
+   "KULIT KERING\nPilih toner yang bantu kunci kelembapan.",
+   "KULIT SENSITIF\nCari 'tanpa alkohol', 'diuji pakar dermatologi', dan uji dulu di kawasan kecil.",
+   "CARA GUNA\nKapas atau tapak tangan → tepuk muka & leher → elak mata. Pagi & malam.\nSave 💧\n\n" + DISC,
+  ],
+  "caption": "Toner: fungsi, cara pilih & cara guna. Save 💧\n\n" + DISC + "\n\n#Momyizz #Toner #KulitSihat"},
+ "teks": [
+  "Info ringkas: toner digunakan selepas cuci muka dan sebelum serum atau pelembap. Ia bukan pengganti cuci muka, dan perlu dipilih ikut jenis kulit. 💧",
+  "Jujur: korang guna toner? 🤔\n\n💧 Setiap hari\n🙂 Kadang-kadang\n🙅 Tak pernah\n❓ Tak tahu fungsi dia\n\nKomen 👇",
+  "Tips guna toner yang betul 💡\n\n✅ Guna selepas cuci muka, sebelum serum\n✅ Tepuk perlahan dengan tapak tangan atau kapas, jangan gosok\n✅ Sapu sampai ke leher, elak kawasan mata\n✅ Kulit sensitif: pilih tanpa alkohol\n\nToner Momyizz: tanpa alkohol, pH seimbang & diuji pakar dermatologi. 💧",
+  "Info penting: rasa pedih, panas atau kemerahan setiap kali guna toner baharu boleh jadi tanda kulit tak serasi. ⚠️\n\nBerhenti guna, dan jumpa doktor kulit jika berterusan.",
+ ],
+ "wa": {"tajuk": "Slot facial di rumah: toner ikut jenis kulit (ARTISTRY Skin Nutrition)", "nota": "Ruang tertutup. Cadang toner ikut jenis kulit prospek. Peratus ujian pengguna mesti ditulis 'dalam ujian pengguna'. Harga dalam WhatsApp sahaja.",
+  "t": "Hai [nama] 😊\n\nLepas post toner tadi, ada yang tanya toner apa sesuai. Dalam sesi facial, Momyizz pilih ikut jenis kulit:\n\n🌸 Kulit matang kering / sensitif: *ARTISTRY Skin Nutrition Renewing Softening Toner*: tanpa alkohol, pH seimbang, diuji pakar dermatologi & alergi, sesuai kulit sensitif\n🛢️ Berminyak: *Balancing Fresh Shake Toner*: witch hazel ganti alkohol (dalam ujian pengguna, 93% percaya ia bantu kawal minyak)\n🏜️ Kering: *Hydrating Smoothing Toner*: bantu kunci kelembapan\n\nKulit [nama] jenis apa? Slot facial Disember: [tarikh / masa]. Harga terkini Momyizz maklumkan 💛"}},
+
+{"d": "F5", "ep": None, "siri": SIRI_FACIAL, "tema": "Susunan skincare: dari nipis ke pekat",
+ "video": {"tajuk": "Skincare berketul? Susunan salah!", "nota": CERITA + " " + FACIAL_NOTA + " Sticker: 03-satin-tunjuk-atas.",
+  "babak": [
+   ("0–3s", "Momyizz sapu krim, kemudian serum, muka berkerut", "Skincare jadi berketul & tak meresap? Mungkin susunan salah 😅"),
+   ("3–15s", "Botol disusun ikut tekstur di meja (label dipusing)", "Umumnya: dari tekstur paling nipis ke paling pekat. Cuci muka, toner, serum, kemudian pelembap."),
+   ("15–28s", "Momyizz sapu pelindung matahari, cahaya pagi", "Waktu pagi, SPF jadi langkah terakhir. Waktu malam, tak perlu SPF."),
+   ("28–40s", "Momyizz tunggu sekejap antara langkah, minum air", "Beri setiap lapisan sedikit masa untuk meresap. Produk baharu? Tambah satu-satu."),
+   ("40–45s", "Momyizz ke kamera", "Rutin korang berapa langkah? Komen 👇 | " + DISC),
+  ],
+  "caption": "Susunan skincare: nipis ke pekat, SPF terakhir waktu pagi ✨ Save!\n\n" + DISC + "\n\n#Momyizz #Skincare #SusunanSkincare"},
+ "carousel": {"tajuk": "Susunan skincare pagi vs malam",
+  "slaid": [
+   "SUSUNAN SKINCARE ✨\nPagi vs malam",
+   "PERATURAN ASAS\nDari tekstur paling nipis ke paling pekat.",
+   "☀️ PAGI\nCuci muka → toner → serum → pelembap → SPF",
+   "🌙 MALAM\nCuci muka (tanggal mekap dulu) → toner → serum → pelembap → masker tidur (pilihan)",
+   "INGAT\nSPF waktu pagi sahaja. Produk baharu: tambah satu-satu.",
+   "TAK PERLU SEMUA LANGKAH\nAsas: cuci, lembap, lindung.\nSave ✨\n\n" + DISC,
+  ],
+  "caption": "Susunan skincare pagi vs malam. Save & kongsi ✨\n\n" + DISC + "\n\n#Momyizz #Skincare"},
+ "teks": [
+  "Info ringkas: susunan skincare umumnya dari tekstur paling nipis ke paling pekat. Waktu pagi, pelindung matahari jadi langkah terakhir. ✨",
+  "Soalan: rutin skincare korang sekarang berapa langkah? 🧴\n\n1️⃣ 1–2 langkah\n3️⃣ 3–4 langkah\n5️⃣ 5 langkah ke atas\n🙈 Tak tentu\n\nKomen 👇",
+  "Tips susun skincare tanpa pening 💡\n\n✅ Pagi: cuci → toner → serum → pelembap → SPF\n✅ Malam: tanggal mekap → cuci → toner → serum → pelembap\n✅ Beri setiap lapisan masa meresap\n✅ Produk baharu: tambah satu setiap 2 minggu\n\nDalam sesi facial, Momyizz susun ikut jenis kulit korang. ✨",
+  "Info penting: guna terlalu banyak produk aktif serentak boleh buat kulit pedih & merah. ⚠️\n\nKurangkan langkah, dan jumpa doktor kulit jika kerengsaan berterusan.",
+ ],
+ "wa": None},
+]
+MG_FACIAL_3 = {
+"F4": [
+ {"tajuk": "Cara guna toner betul", "sticker": "08-satin-thumbs-up", "babak": [
+   ("0–3s", "HOOK", "Guna toner? Pastikan buat cara ni 💧", "Pop"),
+   ("3–9s", "CHECKLIST baris 1–2", "✓ Selepas cuci muka\n✓ Tepuk, jangan gosok", "Baris muncul"),
+   ("9–15s", "CHECKLIST baris 3–4", "✓ Sampai ke leher\n✓ Elak kawasan mata", "Baris muncul"),
+   ("15–22s", "NOTA_TANGAN", "Kulit sensitif: pilih tanpa alkohol", "Tulisan tangan"),
+   MG_END],
+  "caption": "Cara guna toner betul 💧 Save!\n\n" + DISC + "\n\n#Momyizz #Toner"},
+ {"tajuk": "Toner pedih?", "sticker": "09-kartun-terkejut-pipi", "babak": [
+   ("0–3s", "HOOK", "Toner rasa pedih setiap kali sapu? 😣", "Pop"),
+   ("3–8s", "BIG_WORD", "SEMAK LABEL", "Pop besar"),
+   ("8–15s", "KAD_FAKTA", "Alkohol tinggi & pewangi boleh pedihkan kulit sensitif.", "Kad naik"),
+   ("15–22s", "CHECKLIST", "✓ Pilih tanpa alkohol\n✓ Uji di kawasan kecil\n✓ Berterusan? Jumpa doktor", "Baris satu per satu"),
+   MG_END],
+  "caption": "Toner pedih? Semak label dulu 😣\n\n" + DISC + "\n\n#Momyizz #KulitSensitif"}],
+"F5": [
+ {"tajuk": "Susunan skincare pagi", "sticker": "16-blazer-tunjuk-kanan", "babak": [
+   ("0–3s", "HOOK", "Susunan skincare pagi dalam 10 saat ☀️", "Pop"),
+   ("3–9s", "CHECKLIST baris 1–2", "✓ Cuci muka\n✓ Toner", "Baris muncul"),
+   ("9–15s", "CHECKLIST baris 3–4", "✓ Serum\n✓ Pelembap", "Baris muncul"),
+   ("15–22s", "BIG_WORD", "SPF TERAKHIR ☀️", "Pop besar"),
+   MG_END],
+  "caption": "Susunan skincare pagi ☀️ Save!\n\n" + DISC + "\n\n#Momyizz #Skincare"},
+ {"tajuk": "Skincare berketul?", "sticker": "04-satin-tutup-mulut", "babak": [
+   ("0–3s", "HOOK", "Skincare berketul & tak meresap? 😅", "Pop"),
+   ("3–8s", "BIG_WORD", "SUSUNAN", "Pop besar"),
+   ("8–15s", "KAD_FAKTA", "Sapu dari tekstur paling nipis ke paling pekat, beri masa setiap lapisan.", "Kad naik"),
+   ("15–22s", "NOTA_TANGAN", "Kurang produk pun tak apa 💛", "Tulisan tangan"),
+   MG_END],
+  "caption": "Skincare berketul? Semak susunan ✨\n\n" + DISC + "\n\n#Momyizz #Skincare"}],
+}
+TRENDING_BARU += FACIAL_FULL_3
+MG_TREND.update(MG_FACIAL_3)
+PRODUK_TREND.update({"F4": ("facial", "Keliru perlu toner atau tak"), "F5": ("facial", "Keliru susunan skincare, produk jadi berketul")})
+
+FACIAL_FULL_4 = [
+{"d": "F7", "ep": None, "siri": SIRI_FACIAL, "tema": "Kulit sensitif: patch test & bila perlu jumpa doktor kulit",
+ "video": {"tajuk": "Kulit sensitif? Uji dulu sebelum sapu satu muka", "nota": CERITA + " " + FACIAL_NOTA + " Sticker: 13-blazer-tunjuk-atas-kanan.",
+  "babak": [
+   ("0–3s", "Momyizz pegang pipi yang kemerahan (solekan efek / gambar ilustrasi)", "Pernah sapu produk baharu, terus pedih satu muka? 😣"),
+   ("3–15s", "Momyizz sapu sedikit produk di lengan bawah, tampal label tarikh", "Sebelum guna produk baharu, uji dulu di kawasan kecil seperti lengan bawah, 2 kali sehari selama 7–10 hari."),
+   ("15–28s", "Close-up lengan: tiada kemerahan → tanda ✓", "Tiada merah, gatal atau bengkak? Baru cuba di kawasan kecil muka."),
+   ("28–40s", "Momyizz tulis nota alahan pelanggan sebelum sesi facial", "Dalam sesi facial, Momyizz tanya sejarah alahan dulu, dan guna produk yang diuji pakar dermatologi untuk kulit sensitif."),
+   ("40–45s", "Momyizz ke kamera", "Kulit korang sensitif? Komen 1 ya, 2 tak 👇 | " + DISC),
+  ],
+  "caption": "Kulit sensitif? Uji dulu di kawasan kecil sebelum sapu satu muka 🌸\n\nSumber: American Academy of Dermatology (AAD).\n" + DISC + "\n\n#Momyizz #KulitSensitif #Skincare"},
+ "carousel": {"tajuk": "Cara patch test produk baharu",
+  "slaid": [
+   "KULIT SENSITIF? 🌸\nCara uji produk baharu",
+   "1️⃣ PILIH KAWASAN\nLengan bawah bahagian dalam.\n🟢 (AAD)",
+   "2️⃣ SAPU SEDIKIT\n2 kali sehari, selama 7–10 hari.\n🟢 (AAD)",
+   "3️⃣ PERHATIKAN\nMerah, gatal, bengkak atau pedih? Berhenti.",
+   "4️⃣ TIADA REAKSI?\nCuba di kawasan kecil muka dulu sebelum satu muka.",
+   "JUMPA DOKTOR\nRuam teruk, bengkak, lepuh atau sesak nafas.\nSave 🌸\n\n" + DISC,
+  ],
+  "caption": "Cara patch test produk baharu. Save & kongsi 🌸\n\nSumber: AAD.\n" + DISC + "\n\n#Momyizz #KulitSensitif"},
+ "teks": [
+  "Info ringkas: AAD saran uji produk penjagaan kulit baharu di lengan bawah, 2 kali sehari selama 7–10 hari, sebelum guna pada muka. 🌸",
+  "Soalan: kulit korang jenis apa? 🤔\n\n🌸 Sensitif, cepat pedih\n🛢️ Berminyak\n🏜️ Kering\n🎭 Kombinasi\n\nKomen emoji korang 👇",
+  "Tips untuk kulit sensitif 💡\n\n✅ Uji produk baharu dulu di lengan bawah\n✅ Tambah satu produk baharu pada satu masa\n✅ Pilih label 'diuji pakar dermatologi' & tanpa pewangi\n✅ Cuci muka dengan air suam, jangan gosok\n\nPencuci & toner Momyizz untuk kulit sensitif: diuji pakar dermatologi & alergi. 🌸",
+  "Info penting: bengkak pada bibir atau mata, ruam merebak atau sesak nafas selepas guna produk ialah kecemasan. ⚠️\n\nDapatkan rawatan segera.",
+ ],
+ "wa": {"tajuk": "Slot facial di rumah: kulit sensitif (ARTISTRY Skin Nutrition Renewing)", "nota": "Ruang tertutup. Hanya produk Renewing (toner, cleanser, pelembap) & krim mata Renewing ditulis rasmi 'sesuai kulit sensitif'. Harga dalam WhatsApp sahaja.",
+  "t": "Hai [nama] 😊\n\nRamai tanya: kulit sensitif boleh buat facial? Boleh, dengan berhati-hati.\n\nUntuk kulit sensitif, Momyizz guna rangkaian *ARTISTRY Skin Nutrition Renewing*:\n• Renewing Foaming Cleanser: sesuai kulit sensitif, bebas sabun, diuji pakar dermatologi & alergi\n• Renewing Softening Toner: tanpa alkohol, pH seimbang, sesuai kulit sensitif\n• Pelembap Renewing: tak menyumbat liang pori, sesuai kulit sensitif\n\nMomyizz tanya sejarah alahan dulu sebelum mula. Slot: [tarikh / masa]. Harga terkini Momyizz maklumkan 💛"}},
+
+{"d": "F8", "ep": None, "siri": SIRI_FACIAL, "tema": "Masker muka: berapa kerap & cara betul",
+ "video": {"tajuk": "Masker setiap hari, lagi bagus?", "nota": CERITA + " " + FACIAL_NOTA + " Sticker: 04-satin-tutup-mulut.",
+  "babak": [
+   ("0–3s", "Momyizz pegang hirisan lemon & ubat gigi, muka ragu", "Masker lemon & ubat gigi viral… selamat ke? 🍋"),
+   ("3–15s", "Animasi kulit merah pedih (Flow)", "Jus lemon & ubat gigi boleh pedihkan kulit. AAD tak syorkan sapu terus pada muka."),
+   ("15–28s", "Momyizz buka masker helai, letak pada muka selepas toner", "Masker helai biasanya 2–3 kali seminggu selepas toner. Ikut arahan label, bukan ikut trend."),
+   ("28–40s", "Momyizz sapu masker tidur sebagai langkah terakhir malam", "Masker tidur pula untuk waktu malam, langkah terakhir selepas pelembap."),
+   ("40–45s", "Momyizz ke kamera", "Korang pakai masker berapa kerap? Komen 👇 | " + DISC),
+  ],
+  "caption": "Masker muka: ikut label, bukan ikut trend 🧖‍♀️\n\nSumber: American Academy of Dermatology (AAD).\n" + DISC + "\n\n#Momyizz #MaskerMuka #Skincare"},
+ "carousel": {"tajuk": "Masker muka: 4 peraturan",
+  "slaid": [
+   "MASKER MUKA 🧖‍♀️\n4 peraturan mudah",
+   "1️⃣ IKUT LABEL\nKebanyakan masker helai: 2–3 kali seminggu.",
+   "2️⃣ SELEPAS TONER\nCuci muka → toner → masker → pelembap.",
+   "3️⃣ MASKER TIDUR\nWaktu malam sahaja, langkah terakhir.",
+   "4️⃣ ELAK DIY VIRAL\nLemon & ubat gigi boleh pedihkan kulit.\n🟢 (AAD)",
+   "LEBIH KERAP ≠ LEBIH BAIK\nSave 🧖‍♀️\n\n" + DISC,
+  ],
+  "caption": "Masker muka: 4 peraturan mudah. Save 🧖‍♀️\n\nSumber: AAD.\n" + DISC + "\n\n#Momyizz #MaskerMuka"},
+ "teks": [
+  "Info ringkas: masker DIY seperti jus lemon atau ubat gigi boleh menyebabkan kulit pedih & kemerahan. Pakar dermatologi tak syorkan sapu terus pada muka. (AAD) 🍋",
+  "Jujur: korang pakai masker muka berapa kerap? 🧖‍♀️\n\n📅 Setiap hari\n🗓️ 1–3 kali seminggu\n🙈 Bila teringat je\n❌ Tak pernah\n\nKomen 👇",
+  "Tips pakai masker yang betul 💡\n\n✅ Cuci muka & toner dulu\n✅ Ikut tempoh dalam label, jangan biar lebih lama\n✅ Lepas tanggal, tepuk baki & sapu pelembap\n✅ Masker tidur: malam sahaja, langkah terakhir\n\nMasker helai yang Momyizz guna: 2–3 kali seminggu selepas toner. 🧖‍♀️",
+  "Info penting: pedih kuat, panas atau ruam semasa pakai masker? Tanggalkan segera & bilas dengan air. ⚠️\n\nJumpa doktor jika kemerahan tak hilang.",
+ ],
+ "wa": None},
+
+{"d": "F9", "ep": None, "siri": SIRI_FACIAL, "tema": "Facial di rumah vs di spa: apa bezanya",
+ "video": {"tajuk": "Tak sempat ke spa? Spa datang ke rumah", "nota": CERITA + " " + FACIAL_NOTA + " Rakam dengan izin pelanggan. Sticker: 16-blazer-tunjuk-kanan.",
+  "babak": [
+   ("0–3s", "Ibu dengan anak di riba, tengok jam, mengeluh", "Nak facial, tapi siapa nak jaga anak? 🥲"),
+   ("3–15s", "Momyizz sampai di pintu rumah dengan beg kit", "Facial di rumah: Momyizz datang dengan kit lengkap. Tak perlu memandu, tak perlu cari parkir."),
+   ("15–28s", "Ruang tamu: tuala bersih, bantal, cahaya tingkap", "Cukup ruang kecil & cahaya. Anak boleh main dekat, korang rehat dengan tenang."),
+   ("28–40s", "Momyizz basuh tangan, susun alat yang disanitasi", "Kebersihan tetap sama penting: tuala bersih setiap pelanggan, alat disanitasi."),
+   ("40–45s", "Pelanggan senyum rehat (dengan izin)", "'Me time' tanpa keluar rumah 💛 | Komen SLOT 👇"),
+  ],
+  "caption": "Tak sempat ke spa? Spa datang ke rumah 🏡\n\nSlot Disember: komen SLOT, Momyizz DM 💛\n\n#Momyizz #FacialDiRumah #MeTime"},
+ "carousel": {"tajuk": "Facial di rumah: 5 kelebihan untuk ibu sibuk",
+  "slaid": [
+   "FACIAL DI RUMAH 🏡\n5 kelebihan untuk ibu sibuk",
+   "1️⃣ TAK PERLU KELUAR\nTiada memandu, tiada cari parkir.",
+   "2️⃣ ANAK DEKAT\nAnak boleh main di sebelah, hati lebih tenang.",
+   "3️⃣ MASA FLEKSIBEL\nIkut slot yang sesuai dengan rutin keluarga.",
+   "4️⃣ RUANG SENDIRI\nRehat dalam suasana yang korang biasa.",
+   "5️⃣ KIT DIBAWA\nTuala bersih & alat disanitasi.\nKomen SLOT 💛\n\n" + DISC,
+  ],
+  "caption": "Facial di rumah: 5 kelebihan untuk ibu sibuk 🏡 Komen SLOT untuk slot Disember 💛\n\n#Momyizz #FacialDiRumah"},
+ "teks": [
+  "Info ringkas: masa rehat untuk diri sendiri bukan kemewahan. Rehat yang cukup penting untuk kesihatan mental ibu yang menjaga keluarga. 💛",
+  "Ibu-ibu, apa paling susah nak luangkan masa untuk diri sendiri? 🥲\n\n👶 Anak masih kecil\n⏰ Tiada masa\n🚗 Susah nak keluar\n😅 Rasa bersalah\n\nKomen 👇",
+  "Tips sediakan ruang facial di rumah 💡\n\n✅ Pilih sudut dengan cahaya tingkap\n✅ Sediakan bantal & tuala tambahan\n✅ Minta ahli keluarga jaga anak 45 minit\n✅ Matikan notifikasi telefon\n\nKit, alat & produk, Momyizz bawa. Korang cuma rehat. 🏡",
+  "Info penting: rasa letih, sedih atau tertekan yang berpanjangan selepas bersalin bukan perkara biasa. ⚠️\n\nCeritakan kepada doktor atau klinik kesihatan berdekatan.",
+ ],
+ "wa": {"tajuk": "Slot facial di rumah: tawaran slot Disember (ARTISTRY Skin Nutrition)", "nota": "Ruang tertutup. Tawar 2 pilihan slot. Harga dalam WhatsApp sahaja. Tiada janji hasil.",
+  "t": "Hai [nama] 😊\n\nSlot facial di rumah Disember masih ada! Momyizz datang ke rumah [nama] di [kawasan] dengan kit lengkap, lebih kurang [tempoh].\n\nProduk dipilih ikut jenis kulit, dari rangkaian *ARTISTRY Skin Nutrition*: cleanser (terbukti klinikal buang kekotoran termasuk PM2.5), toner, pelembap dan *Multi-Defense UV Protect SPF50+/PA++++* untuk sesi siang.\n\n[nama] lebih senang [pilihan 1] atau [pilihan 2]? Harga terkini Momyizz maklumkan 💛"}},
+
+{"d": "F10", "ep": None, "siri": SIRI_FACIAL, "tema": "SPF setiap hari, termasuk selepas facial",
+ "video": {"tajuk": "Dalam rumah pun perlu SPF?", "nota": CERITA + " " + FACIAL_NOTA + " Sticker: 03-satin-tunjuk-atas.",
+  "babak": [
+   ("0–3s", "Momyizz duduk tepi tingkap, cahaya matahari masuk", "Duduk dalam rumah, tak perlu SPF kan? 🤔"),
+   ("3–15s", "Animasi sinar UVA menembusi kaca tingkap (Flow)", "Sinar UVA boleh menembusi kaca tingkap. Sebab itu SPF disaran setiap hari."),
+   ("15–28s", "Momyizz sapu pelindung matahari dengan cukup banyak, muka & leher", "Sapu dengan cukup banyak sebagai langkah terakhir pagi, sampai ke leher & telinga."),
+   ("28–40s", "Momyizz di luar, sapu semula", "Di luar? Sapu semula setiap 2 jam, atau selepas berpeluh. SPF Momyizz: SPF50+/PA++++, ringan & tak berminyak."),
+   ("40–45s", "Momyizz ke kamera", "Korang sapu SPF setiap hari? Komen 1 ya, 2 tak 👇 | " + DISC),
+  ],
+  "caption": "SPF setiap hari, termasuk dalam rumah tepi tingkap ☀️\n\nSumber: American Academy of Dermatology (AAD).\n" + DISC + "\n\n#Momyizz #SPF #Skincare"},
+ "carousel": {"tajuk": "SPF: 5 perkara yang ramai terlepas",
+  "slaid": [
+   "SPF ☀️\n5 perkara yang ramai terlepas",
+   "1️⃣ SETIAP HARI\nUVA boleh menembusi kaca tingkap.\n🟢 (AAD)",
+   "2️⃣ CUKUP BANYAK\nLapisan terlalu nipis kurangkan perlindungan.",
+   "3️⃣ LEHER & TELINGA\nKawasan yang selalu tertinggal.",
+   "4️⃣ SAPU SEMULA\nSetiap 2 jam di luar, atau selepas berpeluh.\n🟢 (AAD)",
+   "5️⃣ LANGKAH TERAKHIR PAGI\nSelepas pelembap, sebelum mekap.\nSave ☀️\n\n" + DISC,
+  ],
+  "caption": "SPF: 5 perkara yang ramai terlepas. Save ☀️\n\nSumber: AAD.\n" + DISC + "\n\n#Momyizz #SPF"},
+ "teks": [
+  "Info ringkas: AAD saran pelindung matahari spektrum luas SPF 30 ke atas setiap hari, dan sapu semula setiap 2 jam bila berada di luar. ☀️",
+  "Jujur: korang sapu SPF setiap hari? ☀️\n\n✅ Setiap hari\n🙂 Bila keluar je\n🙈 Selalu lupa\n❌ Tak pernah\n\nKomen 👇",
+  "Tips SPF yang betul 💡\n\n✅ Langkah terakhir pagi, selepas pelembap\n✅ Sapu cukup banyak, sampai leher & telinga\n✅ Sapu semula setiap 2 jam bila di luar\n✅ Simpan botol kecil dalam beg\n\nSPF Momyizz: SPF50+/PA++++ spektrum luas, ringan, cepat meresap & tak berminyak. ☀️",
+  "Info penting: tahi lalat yang berubah saiz, warna atau bentuk, atau luka kulit yang tak sembuh perlu diperiksa doktor. ⚠️\n\nPemeriksaan awal lebih baik.",
+ ],
+ "wa": {"tajuk": "ARTISTRY Skin Nutrition Multi-Defense UV Protect SPF50+/PA++++", "nota": "Ruang tertutup. Key selling disahkan sahaja; tiada janji cegah penuaan / cerahkan. Harga dalam WhatsApp sahaja.",
+  "t": "Hai [nama] 😊\n\nAda yang tanya SPF apa Momyizz guna setiap hari & dalam sesi facial. Momyizz guna *ARTISTRY Skin Nutrition Multi-Defense UV Protect SPF50+/PA++++*:\n• Perlindungan matahari tertinggi ARTISTRY, spektrum luas\n• Losyen ringan, cepat meresap, melembapkan tapi tak berminyak\n• Boleh jadi asas sebelum mekap\n• Carnosine Peptide: terbukti klinikal bantu cegah kesan nyata cahaya biru & inframerah\n• Sesuai semua jenis kulit, 50 ml\n\nHarga terkini Momyizz maklumkan bila [nama] berminat 💛"}},
+
+{"d": "F11", "ep": None, "siri": SIRI_FACIAL, "tema": "Hadiah hujung tahun: sesi facial untuk ibu & kawan",
+ "video": {"tajuk": "Hadiah yang lebih diingati daripada barang", "nota": CERITA + " " + FACIAL_NOTA + " Sticker: 08-satin-thumbs-up.",
+  "babak": [
+   ("0–3s", "Momyizz tengok troli belanja online penuh barang", "Pening cari hadiah hujung tahun? 🎁"),
+   ("3–15s", "Montaj: keluarga ketawa, ibu rehat", "Kajian awal dapati pengalaman biasanya lebih lama diingati berbanding barang."),
+   ("15–28s", "Momyizz tulis kad hadiah, ikat reben", "Hadiah 'me time' untuk ibu, kakak atau kawan yang selalu sibuk jaga orang lain."),
+   ("28–40s", "Momyizz serah kad hadiah sesi facial di rumah", "Kad hadiah sesi facial di rumah: penerima pilih slot yang sesuai."),
+   ("40–45s", "Momyizz ke kamera", "Siapa korang nak belanja? Tag dia 👇 | Komen HADIAH"),
+  ],
+  "caption": "Hadiah hujung tahun yang lebih bermakna 🎁 Tag siapa korang nak belanja 'me time'!\n\nKomen HADIAH untuk kad hadiah sesi facial 💛\n\nSumber: Van Boven & Gilovich, 2003.\n\n#Momyizz #HadiahHujungTahun #MeTime"},
+ "carousel": {"tajuk": "5 idea hadiah pengalaman",
+  "slaid": [
+   "HADIAH HUJUNG TAHUN 🎁\n5 idea pengalaman",
+   "1️⃣ 'ME TIME'\nSesi facial di rumah untuk ibu atau kawan.",
+   "2️⃣ MASA BERSAMA\nPiknik keluarga atau jalan pagi bersama.",
+   "3️⃣ BELAJAR\nKelas masak atau kelas kraf.",
+   "4️⃣ KENANGAN\nAlbum gambar keluarga tahun ni.",
+   "5️⃣ REHAT\nJaga anak dia sehari supaya dia boleh rehat 💛\nKomen HADIAH",
+  ],
+  "caption": "5 idea hadiah pengalaman hujung tahun 🎁 Save!\n\n#Momyizz #HadiahHujungTahun"},
+ "teks": [
+  "Info ringkas: kajian awal (Van Boven & Gilovich, 2003) dapati pembelian berbentuk pengalaman cenderung memberi kegembiraan lebih lama berbanding barang. 🎁",
+  "Soalan: siapa yang korang paling nak belanja 'me time' hujung tahun ni? 💛\n\n👩 Mak\n👭 Kakak / adik\n👯 Kawan baik\n🙋‍♀️ Diri sendiri!\n\nKomen 👇",
+  "Tips pilih hadiah yang bermakna 💡\n\n✅ Fikir apa yang penerima paling perlukan: rehat, masa atau ilmu\n✅ Pilih pengalaman yang boleh dinikmati di masa yang dia pilih\n✅ Sertakan kad tulisan tangan\n\nKad hadiah sesi facial di rumah Momyizz: penerima pilih slot sendiri. 🎁",
+  "Info penting: musim hujung tahun, banyak baucar & tawaran palsu di media sosial. ⚠️\n\nBeli dari sumber yang dikenali, dan jangan kongsi kod OTP dengan sesiapa.",
+ ],
+ "wa": {"tajuk": "Slot facial di rumah: kad hadiah hujung tahun", "nota": "Ruang tertutup. Kad hadiah sesi facial. Harga & syarat dalam WhatsApp sahaja.",
+  "t": "Hai [nama] 😊\n\nNak hadiahkan 'me time' untuk mak, kakak atau kawan? Momyizz sediakan kad hadiah sesi facial di rumah 🎁\n\n• Penerima pilih slot sendiri\n• Momyizz datang ke rumah di [kawasan], lebih kurang [tempoh]\n• Produk *ARTISTRY Skin Nutrition* dipilih ikut jenis kulit penerima\n\nKad boleh diberi dalam bentuk digital atau bercetak. Harga terkini Momyizz maklumkan 💛"}},
+
+{"d": "F12", "ep": None, "siri": SIRI_FACIAL, "tema": "Rutin kulit 5 minit malam untuk ibu sibuk",
+ "video": {"tajuk": "Penat sangat, nak terus tidur?", "nota": CERITA + " " + FACIAL_NOTA + " Sticker: 09-kartun-terkejut-pipi.",
+  "babak": [
+   ("0–3s", "Momyizz rebah di sofa pukul 11 malam, mekap masih ada", "Penat sangat, nak terus tidur dengan mekap? 😴"),
+   ("3–15s", "Animasi liang pori tersumbat (Flow)", "Tidur dengan mekap boleh sumbat liang pori. Pakar dermatologi saran tanggal mekap sebelum tidur."),
+   ("15–28s", "Timer 5 minit: tanggal mekap, cuci muka", "Rutin 5 minit: tanggal mekap, cuci muka dengan pencuci lembut."),
+   ("28–40s", "Sapu pelembap, tutup lampu", "Kemudian pelembap. Selesai. SPF tak perlu waktu malam."),
+   ("40–45s", "Momyizz baring, senyum", "5 minit je 🌙 | " + DISC),
+  ],
+  "caption": "Rutin kulit 5 minit malam untuk ibu sibuk 🌙\n\nSumber: American Academy of Dermatology (AAD).\n" + DISC + "\n\n#Momyizz #RutinMalam #Skincare"},
+ "carousel": {"tajuk": "Rutin malam 3 langkah",
+  "slaid": [
+   "RUTIN MALAM 🌙\n3 langkah, 5 minit",
+   "1️⃣ TANGGAL MEKAP\nJangan tidur dengan mekap.\n🟢 (AAD)",
+   "2️⃣ CUCI MUKA\nPencuci lembut ikut jenis kulit, air suam.",
+   "3️⃣ PELEMBAP\nKunci kelembapan sepanjang malam.",
+   "TAK PERLU SPF WAKTU MALAM\nSimpan untuk pagi.",
+   "PENAT? DULANG SIAP SEDIA\nLetak semua dekat sinki.\nSave 🌙\n\n" + DISC,
+  ],
+  "caption": "Rutin malam 3 langkah, 5 minit. Save 🌙\n\nSumber: AAD.\n" + DISC + "\n\n#Momyizz #RutinMalam"},
+ "teks": [
+  "Info ringkas: pakar dermatologi saran tanggal mekap sebelum tidur, kerana mekap yang dibiar semalaman boleh menyumbat liang pori. (AAD) 🌙",
+  "Jujur: malam semalam korang… 🌙\n\n🧼 Cuci muka dulu\n😴 Terus tidur\n🙈 Tidur dengan mekap\n\nTiada jawapan salah, komen 👇",
+  "Tips rutin malam bila terlalu penat 💡\n\n✅ Letak dulang skincare sebelah sinki\n✅ Set penggera 'cuci muka' pukul 10 malam\n✅ 3 langkah sahaja: tanggal mekap, cuci, lembapkan\n✅ Tukar sarung bantal selalu\n\nPencuci Momyizz: lembut, pH seimbang & tak keringkan kulit. 🌙",
+  "Info penting: mata merah, gatal atau bengkak selepas guna mekap mata? Berhenti guna produk itu. ⚠️\n\nJumpa doktor jika tak pulih dalam beberapa hari.",
+ ],
+ "wa": None},
+
+{"d": "F13", "ep": None, "siri": SIRI_FACIAL, "tema": "Kulit dari dalam: tidur, air & pemakanan",
+ "video": {"tajuk": "Skincare penuh rak, kulit tetap kusam?", "nota": CERITA + " " + FACIAL_NOTA + " Sticker: 14-blazer-tutup-mulut.",
+  "babak": [
+   ("0–3s", "Rak skincare penuh, Momyizz tengok cermin, mengeluh", "Rak skincare penuh, tapi kulit tetap nampak penat? 😮‍💨"),
+   ("3–15s", "Momyizz potong jambu batu & betik", "Badan perlukan vitamin C untuk hasilkan kolagen. Sumber tempatan: jambu batu, betik, oren."),
+   ("15–28s", "Momyizz tutup lampu awal, telefon di luar bilik", "Tidur pun penting. Kajian awal dapati orang kurang tidur dinilai nampak lebih letih."),
+   ("28–40s", "Momyizz minum air, makan ikan & sayur", "Air cukup, protein & sayur. Kulit dijaga dari luar dan dari dalam."),
+   ("40–45s", "Momyizz ke kamera", "Mana paling susah: tidur, air atau makan? Komen 👇 | " + DISC),
+  ],
+  "caption": "Kulit dijaga dari luar & dari dalam 🥗\n\nSumber: NIH Office of Dietary Supplements; Sundelin et al., 2013.\n" + DISC + "\n\n#Momyizz #KulitSihat #Pemakanan"},
+ "carousel": {"tajuk": "Pinggan 'glowing' 5 komponen",
+  "slaid": [
+   "PINGGAN 'GLOWING' 🥗\n5 komponen",
+   "1️⃣ BUAH VITAMIN C\nJambu batu, betik, oren. Perlu untuk kolagen.\n🟢 (NIH)",
+   "2️⃣ PROTEIN\nIkan, telur, tempe, kekacang.",
+   "3️⃣ SAYUR BERWARNA\nSeparuh pinggan.",
+   "4️⃣ LEMAK BAIK\nIkan berlemak, kacang.",
+   "5️⃣ AIR KOSONG\nBukan minuman manis.\nSave 🥗\n\n" + DISC,
+  ],
+  "caption": "Pinggan 'glowing' 5 komponen. Save 🥗\n\nSumber: NIH ODS.\n" + DISC + "\n\n#Momyizz #KulitSihat"},
+ "teks": [
+  "Info ringkas: badan tak boleh menghasilkan vitamin C sendiri, sedangkan ia diperlukan untuk penghasilan kolagen. Dapatkan dari buah & sayur setiap hari. (NIH) 🍊",
+  "Soalan: antara 3 ni, mana paling susah untuk korang? 🤔\n\n😴 Tidur cukup\n💧 Minum air cukup\n🥦 Makan sayur & buah\n\nKomen 👇",
+  "Tips kulit dari dalam 💡\n\n✅ Sehidang buah tinggi vitamin C setiap hari\n✅ Separuh pinggan sayur\n✅ Tidur 30 minit lebih awal\n✅ Air kosong ganti minuman manis\n\nSkincare dari luar, tabiat dari dalam. Dua-dua penting. 🥗",
+  "Info penting: jerawat teruk yang meninggalkan parut, atau jerawat yang tiba-tiba muncul bersama haid tak teratur, perlu diperiksa doktor. ⚠️",
+ ],
+ "wa": None},
+
+{"d": "F14", "ep": None, "siri": SIRI_FACIAL, "tema": "Kesilapan skincare paling biasa",
+ "video": {"tajuk": "5 kesilapan skincare yang Momyizz pun pernah buat", "nota": CERITA + " " + FACIAL_NOTA + " Sticker: 04-satin-tutup-mulut.",
+  "babak": [
+   ("0–3s", "Momyizz susun banyak produk viral di meja", "5 kesilapan skincare yang Momyizz pun pernah buat 🙈"),
+   ("3–15s", "Momyizz sapu 3 produk baharu serentak, muka merah (efek)", "1. Cuba banyak produk baharu serentak. 2. Gosok muka kuat-kuat."),
+   ("15–28s", "Momyizz picit jerawat di cermin, kemudian geleng kepala", "3. Picit jerawat. 4. Skip SPF sebab duduk dalam rumah."),
+   ("28–40s", "Momyizz semak label notifikasi di kotak produk", "5. Beli krim viral tanpa semak notifikasi KKM."),
+   ("40–45s", "Momyizz ke kamera", "Korang pernah buat yang mana? Komen nombor 👇 | " + DISC),
+  ],
+  "caption": "5 kesilapan skincare paling biasa 🙈 Korang pernah buat yang mana?\n\nSumber: AAD; KKM.\n" + DISC + "\n\n#Momyizz #Skincare #KesilapanSkincare"},
+ "carousel": {"tajuk": "5 kesilapan skincare",
+  "slaid": [
+   "5 KESILAPAN SKINCARE 🙈\nMomyizz pun pernah",
+   "1️⃣ BANYAK PRODUK SERENTAK\nTambah satu produk baharu pada satu masa.",
+   "2️⃣ GOSOK KUAT\nSapu lembut dengan hujung jari.\n🟢 (AAD)",
+   "3️⃣ PICIT JERAWAT\nBoleh tinggal parut & jangkitan.\n🟢 (AAD)",
+   "4️⃣ SKIP SPF\nUVA boleh menembusi kaca tingkap.",
+   "5️⃣ KRIM VIRAL TANPA NOTIFIKASI\nSemak status notifikasi KKM dulu.\nSave 🙈\n\n" + DISC,
+  ],
+  "caption": "5 kesilapan skincare paling biasa. Save & tag kawan 🙈\n\nSumber: AAD; KKM.\n" + DISC + "\n\n#Momyizz #Skincare"},
+ "teks": [
+  "Info ringkas: memicit jerawat boleh menolak bakteria lebih dalam dan meninggalkan parut. Pakar dermatologi saran jangan picit. (AAD) 🙈",
+  "Jujur: kesilapan skincare mana korang pernah buat? 🙈\n\n1️⃣ Banyak produk serentak\n2️⃣ Gosok kuat\n3️⃣ Picit jerawat\n4️⃣ Skip SPF\n5️⃣ Beli krim viral\n\nKomen nombor 👇",
+  "Tips elak kesilapan skincare 💡\n\n✅ Tambah satu produk baharu setiap 2–4 minggu\n✅ Sapu produk dengan hujung jari, gerakan lembut\n✅ Tangan jauh dari jerawat\n✅ SPF setiap pagi\n✅ Semak notifikasi KKM sebelum beli kosmetik\n\nKurang tapi konsisten. 🌿",
+  "Info penting: kosmetik tanpa notifikasi KKM boleh mengandungi bahan terlarang seperti merkuri atau hidrokuinon. ⚠️\n\nSemak status produk sebelum beli, dan hentikan jika kulit bertindak balas.",
+ ],
+ "wa": None},
+
+{"d": "F15", "ep": None, "siri": SIRI_FACIAL, "tema": "Kulit untuk majlis & cuti sekolah: persediaan 7 hari",
+ "video": {"tajuk": "Ada majlis minggu depan? Pelan kulit 7 hari", "nota": CERITA + " " + FACIAL_NOTA + " Sticker: 16-blazer-tunjuk-kanan.",
+  "babak": [
+   ("0–3s", "Momyizz tengok jemputan kahwin di telefon, panik", "Majlis minggu depan, kulit tengah penat? 😱"),
+   ("3–15s", "Kalendar 7 hari ditanda", "Pelan 7 hari: jangan cuba produk baharu minggu ni. Kekal dengan yang kulit dah biasa."),
+   ("15–28s", "Momyizz minum air, tidur awal, sapu SPF", "Tidur cukup, air cukup, cuci muka lembut pagi & malam, SPF setiap pagi."),
+   ("28–40s", "Momyizz buat sesi facial 2–3 hari sebelum majlis", "Nak facial? Buat beberapa hari lebih awal, bukan pada hari majlis."),
+   ("40–45s", "Momyizz ke kamera", "Ada majlis bulan ni? Komen MAJLIS 👇 | " + DISC),
+  ],
+  "caption": "Pelan kulit 7 hari sebelum majlis 🎉 Save!\n\nSlot facial sebelum majlis: komen MAJLIS, Momyizz DM 💛\n\n" + DISC + "\n\n#Momyizz #Majlis #Skincare"},
+ "carousel": {"tajuk": "Pelan kulit 7 hari sebelum majlis",
+  "slaid": [
+   "PELAN KULIT 7 HARI 🎉\nSebelum majlis",
+   "HARI 7–5\nJangan cuba produk baharu. Tidur 7 jam.",
+   "HARI 4–3\nAir cukup, kurangkan makanan sangat masin & manis.",
+   "HARI 3–2\nSesi facial (jika mahu), bukan pada hari majlis.",
+   "HARI 1\nCuci muka lembut, pelembap, tidur awal.",
+   "HARI MAJLIS\nPelembap → SPF → mekap ✨\nKomen MAJLIS 💛\n\n" + DISC,
+  ],
+  "caption": "Pelan kulit 7 hari sebelum majlis. Save & tag kawan 🎉\n\nKomen MAJLIS untuk slot facial 💛\n\n#Momyizz #Majlis"},
+ "teks": [
+  "Info ringkas: seminggu sebelum majlis bukan masa untuk cuba produk penjagaan kulit baharu. Kekal dengan produk yang kulit dah biasa untuk elak reaksi mengejut. 🎉",
+  "Soalan: majlis apa korang ada bulan ni? 🎉\n\n💍 Kenduri kahwin\n🎓 Majlis sekolah anak\n🏢 Majlis pejabat\n🙂 Tiada, nak rehat je\n\nKomen 👇",
+  "Tips kulit segar sebelum majlis 💡\n\n✅ Jangan cuba produk baharu seminggu sebelum\n✅ Tidur 7 jam, terutama 3 malam terakhir\n✅ Buat facial 2–3 hari sebelum, bukan pada hari majlis\n✅ Hari majlis: pelembap → SPF → mekap\n\nSlot facial sebelum majlis: Momyizz bantu susun tarikh yang sesuai. 🎉",
+  "Info penting: jerawat besar yang sakit tiba-tiba sebelum majlis? Jangan picit atau cucuk. ⚠️\n\nJumpa doktor jika bengkak, panas atau bernanah.",
+ ],
+ "wa": {"tajuk": "Slot facial di rumah: sebelum majlis (ARTISTRY Skin Nutrition)", "nota": "Ruang tertutup. Cadang slot 2–3 hari sebelum majlis. Tiada janji hasil. Harga dalam WhatsApp sahaja.",
+  "t": "Hai [nama] 😊\n\nAda majlis bulan ni? Momyizz cadang sesi facial di rumah 2–3 hari sebelum majlis, supaya kulit sempat rehat.\n\nSesi lebih kurang [tempoh] di [kawasan], dengan produk *ARTISTRY Skin Nutrition* ikut jenis kulit dan *Multi-Defense UV Protect SPF50+/PA++++* untuk sesi siang.\n\nTarikh majlis [nama] bila? Momyizz semak slot yang sesuai. Harga terkini Momyizz maklumkan 💛"}},
+
+{"d": "F16", "ep": None, "siri": SIRI_FACIAL, "tema": "Azam kulit 2027 & refleksi akhir tahun",
+ "video": {"tajuk": "Terima kasih 2026 💛", "nota": CERITA + " " + FACIAL_NOTA + " Guna klip sebenar sepanjang tahun (dengan izin pelanggan). Sticker: 08-satin-thumbs-up.",
+  "babak": [
+   ("0–3s", "Momyizz duduk dengan buku nota & kalendar 2027", "Hari terakhir 2026. Terima kasih korang 💛"),
+   ("3–15s", "Montaj klip konten & sesi facial tahun ni", "Tahun ni kita belajar sama-sama: sarapan, usus, tidur, rutin wanita & kulit."),
+   ("15–28s", "Momyizz tulis 'azam kulit 2027' di buku nota", "Azam kulit 2027 Momyizz: cuci muka setiap malam, SPF setiap pagi, tidur lebih awal."),
+   ("28–40s", "Momyizz susun kit facial untuk Januari", "Slot facial di rumah Januari 2027 dah dibuka."),
+   ("40–45s", "Momyizz ke kamera, senyum", "Azam kulit korang 2027 apa? Komen 👇 | Komen 2027"),
+  ],
+  "caption": "Terima kasih 2026 💛 Azam kulit 2027 korang apa? Komen 👇\n\nSlot facial Januari: komen 2027, Momyizz DM.\n\n#Momyizz #Azam2027 #KulitSihat"},
+ "carousel": {"tajuk": "Azam kulit 2027: 1 tabiat sebulan",
+  "slaid": [
+   "AZAM KULIT 2027 ✨\n1 tabiat sebulan",
+   "JANUARI\nCuci muka setiap malam, walaupun penat.",
+   "FEBRUARI\nSPF setiap pagi.",
+   "MAC\nTidur 30 minit lebih awal.",
+   "APRIL\nSehidang buah vitamin C setiap hari.",
+   "KONSISTEN > SEMPURNA\nTerima kasih 2026 💛\nKomen 2027 untuk slot Januari",
+  ],
+  "caption": "Azam kulit 2027: 1 tabiat sebulan ✨ Save!\n\n#Momyizz #Azam2027"},
+ "teks": [
+  "Info ringkas: tabiat baharu mengambil masa purata 66 hari untuk jadi automatik (Lally, 2010). Pilih satu tabiat kulit, dan ulang setiap hari. ✨",
+  "Soalan akhir tahun: tahun depan korang nak Momyizz kupas topik apa lebih banyak? 💛\n\n🍳 Pemakanan\n🦠 Usus\n✨ Kulit\n🌸 Rutin wanita\n\nKomen 👇",
+  "Tips azam kulit yang betul-betul kekal 💡\n\n✅ Pilih SATU tabiat, bukan sepuluh\n✅ Gandingkan dengan tabiat sedia ada (lepas gosok gigi, terus cuci muka)\n✅ Tanda ✓ di kalendar setiap hari\n✅ Terlepas sehari? Sambung esok\n\nTerima kasih belajar sama-sama sepanjang 2026. 💛",
+  "Info penting: ambil supplemen dengan betul. Ikut dos label, beritahu doktor tentang ubat lain, dan tanya dulu jika hamil atau menyusu. ⚠️",
+ ],
+ "wa": {"tajuk": "Slot facial di rumah: Januari 2027 dibuka (ARTISTRY Skin Nutrition)", "nota": "Ruang tertutup. Ucapan terima kasih + slot Januari. Ikuti pelanggan Disember (tanya pengalaman). Harga dalam WhatsApp sahaja.",
+  "t": "Hai [nama] 😊\n\nTerima kasih sudi bersama Momyizz sepanjang 2026 💛\n\nSlot facial di rumah Januari 2027 dah dibuka. Sesi lebih kurang [tempoh] di [kawasan], dengan produk *ARTISTRY Skin Nutrition* ikut jenis kulit.\n\n[Untuk pelanggan Disember: Macam mana kulit [nama] lepas sesi hari tu? Ada soalan tentang rutin di rumah?]\n\nSlot Januari: [tarikh / masa]. Harga terkini Momyizz maklumkan 💛"}},
+]
+
+def _mg_list(tajuk, sticker, hook, b1, b2, b3, cap):
+    return {"tajuk": tajuk, "sticker": sticker, "babak": [
+        ("0–3s", "HOOK", hook, "Pop"), ("3–9s", "CHECKLIST baris 1", b1, "Baris muncul"),
+        ("9–15s", "CHECKLIST baris 2", b2, "Baris muncul"), ("15–22s", "CHECKLIST baris 3 + NOTA_TANGAN", b3, "Baris + tulisan tangan"),
+        MG_END], "caption": cap + "\n\n" + DISC + "\n\n#Momyizz #KulitSihat"}
+
+
+def _mg_masalah(tajuk, sticker, hook, big, fakta, nota, cap):
+    return {"tajuk": tajuk, "sticker": sticker, "babak": [
+        ("0–3s", "HOOK", hook, "Pop"), ("3–8s", "BIG_WORD", big, "Pop besar"),
+        ("8–15s", "KAD_FAKTA", fakta, "Kad naik"), ("15–22s", "NOTA_TANGAN", nota, "Tulisan tangan"),
+        MG_END], "caption": cap + "\n\n" + DISC + "\n\n#Momyizz #Skincare"}
+
+
+MG_FACIAL_4 = {
+ "F7": [_mg_list("4 tanda kulit sensitif", "13-blazer-tunjuk-atas-kanan", "4 tanda kulit korang mungkin sensitif 🌸",
+                 "✓ Cepat pedih bila cuba produk baharu", "✓ Mudah merah selepas cuci muka", "✓ Gatal dengan pewangi\nUji produk dulu di lengan", "4 tanda kulit sensitif. Korang ada berapa? 👇"),
+        _mg_masalah("Pedih lepas cuba produk baharu", "09-kartun-terkejut-pipi", "Sapu produk baharu, terus pedih? 😣", "BERHENTI DULU",
+                    "Bilas dengan air. Lain kali uji di lengan bawah 7–10 hari. (AAD)", "Bengkak / sesak nafas → kecemasan", "Pedih lepas cuba produk baharu? Ini langkahnya 🌸")],
+ "F8": [_mg_list("3 kesilapan pakai masker", "04-satin-tutup-mulut", "3 kesilapan pakai masker muka 🧖‍♀️",
+                 "✓ Biar lebih lama dari label", "✓ Pakai setiap hari tanpa sebab", "✓ Sapu DIY lemon / ubat gigi\nIkut label, bukan trend", "3 kesilapan pakai masker. Pernah buat? 🙈"),
+        _mg_masalah("Masker DIY viral", "14-blazer-tutup-mulut", "Masker lemon viral? 🍋", "TAK DISYORKAN",
+                    "Jus lemon boleh pedihkan kulit & buat kulit lebih sensitif pada matahari. (AAD)", "Pilih masker berlabel, ikut arahan", "Masker DIY viral tak semestinya selamat 🍋")],
+ "F9": [_mg_list("Sediakan ruang facial di rumah", "08-satin-thumbs-up", "Nak facial di rumah? Sediakan 3 benda ni 🏡",
+                 "✓ Sudut dengan cahaya tingkap", "✓ Bantal & tuala tambahan", "✓ 45 minit tanpa gangguan\nKit Momyizz bawa", "3 persediaan facial di rumah 🏡 Komen SLOT untuk slot Disember"),
+        _mg_masalah("Tak sempat ke spa?", "16-blazer-tunjuk-kanan", "Nak 'me time', tapi tak boleh tinggal anak? 🥲", "SPA DATANG KE RUMAH",
+                    "Tak perlu memandu atau cari parkir. Anak dekat, korang rehat.", "Komen SLOT 💛", "Facial datang ke rumah 🏡 Komen SLOT")],
+ "F10": [_mg_list("Cara sapu SPF yang cukup", "03-satin-tunjuk-atas", "SPF: 3 perkara yang ramai terlepas ☀️",
+                  "✓ Sapu cukup banyak", "✓ Sampai leher & telinga", "✓ Sapu semula setiap 2 jam di luar\nLangkah terakhir pagi", "3 perkara SPF yang ramai terlepas ☀️ Save!"),
+         _mg_masalah("Dalam rumah tak perlu SPF?", "09-kartun-terkejut-pipi", "\"Dalam rumah tak perlu SPF.\" Betul ke? ☀️", "TEPI TINGKAP?",
+                     "Sinar UVA boleh menembusi kaca tingkap. (AAD)", "SPF setiap pagi, walaupun dalam rumah", "Dalam rumah pun perlu SPF bila dekat tingkap ☀️")],
+ "F11": [_mg_list("5 hadiah pengalaman", "08-satin-thumbs-up", "Pening cari hadiah? 5 idea pengalaman 🎁",
+                  "✓ Sesi 'me time'\n✓ Piknik keluarga", "✓ Kelas masak / kraf\n✓ Album gambar", "✓ Jaga anak dia sehari\nKomen HADIAH", "5 idea hadiah pengalaman hujung tahun 🎁"),
+         _mg_masalah("Hadiah yang lebih diingati", "16-blazer-tunjuk-kanan", "Barang cepat dilupa, pengalaman lebih lama diingati? 🎁", "PENGALAMAN",
+                     "Kajian awal: pembelian pengalaman cenderung beri kegembiraan lebih lama. (Van Boven & Gilovich, 2003)", "Kad hadiah facial: komen HADIAH", "Hadiah pengalaman hujung tahun 🎁")],
+ "F12": [_mg_list("Rutin malam 3 langkah", "16-blazer-tunjuk-kanan", "Rutin malam 5 minit untuk ibu sibuk 🌙",
+                  "✓ Tanggal mekap", "✓ Cuci muka lembut", "✓ Pelembap\nSPF simpan untuk pagi", "Rutin malam 3 langkah 🌙 Save!"),
+         _mg_masalah("Tidur dengan mekap?", "09-kartun-terkejut-pipi", "Terlalu penat, tidur dengan mekap? 😴", "LIANG PORI TERSUMBAT",
+                     "Mekap yang dibiar semalaman boleh sumbat liang pori. (AAD)", "Dulang skincare siap sedia di sinki", "Jangan tidur dengan mekap 😴")],
+ "F13": [_mg_list("5 buah tempatan kaya vitamin C", "08-satin-thumbs-up", "5 buah tempatan kaya vitamin C 🍊",
+                  "✓ Jambu batu\n✓ Betik", "✓ Oren\n✓ Nanas", "✓ Mangga\nVitamin C perlu untuk kolagen", "5 buah tempatan kaya vitamin C 🍊 Save!"),
+         _mg_masalah("Skincare mahal, kulit kusam", "14-blazer-tutup-mulut", "Skincare mahal, kulit tetap kusam? 😮‍💨", "SEMAK TABIAT",
+                     "Tidur, pemakanan & air turut mempengaruhi rupa kulit.", "Luar + dalam = dua-dua penting", "Kulit dari luar & dari dalam 🥗")],
+ "F14": [_mg_list("Kesilapan skincare", "04-satin-tutup-mulut", "3 kesilapan skincare paling biasa 🙈",
+                  "✓ Banyak produk baharu serentak", "✓ Picit jerawat", "✓ Skip SPF\nKurang tapi konsisten", "3 kesilapan skincare. Korang pernah? 🙈"),
+         _mg_masalah("Krim viral pedih", "09-kartun-terkejut-pipi", "Krim 'cerah 3 hari' viral, kulit jadi pedih? 😳", "SEMAK NOTIFIKASI",
+                     "Kosmetik tanpa notifikasi KKM boleh mengandungi merkuri atau hidrokuinon. (KKM)", "Berhenti guna & jumpa doktor", "Semak notifikasi KKM sebelum beli 🔍")],
+ "F15": [_mg_list("Pelan kulit 7 hari sebelum majlis", "16-blazer-tunjuk-kanan", "Majlis minggu depan? Pelan 7 hari 🎉",
+                  "✓ Jangan cuba produk baharu", "✓ Tidur 7 jam & air cukup", "✓ Facial 2–3 hari sebelum\nKomen MAJLIS", "Pelan kulit 7 hari sebelum majlis 🎉 Save!"),
+         _mg_masalah("Facial pada hari majlis?", "04-satin-tutup-mulut", "Buat facial pagi majlis? 😬", "LEBIH AWAL",
+                     "Beri kulit masa rehat: buat sesi beberapa hari sebelum majlis.", "Komen MAJLIS untuk slot 💛", "Facial lebih awal, bukan pada hari majlis 🎉")],
+ "F16": [_mg_list("Azam kulit 2027", "08-satin-thumbs-up", "Azam kulit 2027: 1 tabiat sebulan ✨",
+                  "✓ Januari: cuci muka setiap malam", "✓ Februari: SPF setiap pagi", "✓ Mac: tidur lebih awal\nKonsisten > sempurna", "Azam kulit 2027 ✨ Korang mula yang mana?"),
+         _mg_masalah("Azam yang tak kekal", "14-blazer-tutup-mulut", "Azam tahun lepas tak kekal? 😅", "SATU DULU",
+                     "Tabiat baharu ambil purata 66 hari untuk jadi automatik. (Lally, 2010)", "Satu tabiat, ulang setiap hari", "Azam kulit 2027: satu tabiat dulu ✨")],
+}
+
+TRENDING_BARU += FACIAL_FULL_4
+MG_TREND.update(MG_FACIAL_4)
+PRODUK_TREND.update({
+ "F7": ("facial", "Kulit sensitif, takut cuba facial atau produk baharu"),
+ "F8": ("facial", "Pakai masker ikut trend, kulit jadi pedih"),
+ "F9": ("facial", "Ibu sibuk tiada masa ke spa, susah tinggalkan anak"),
+ "F10": ("uv", "Skip SPF sebab rasa berminyak, termasuk lepas facial"),
+ "F11": ("facial", "Cari hadiah bermakna untuk ibu / kawan"),
+ "F12": ("cleanser", "Penat, tidur tanpa cuci muka"),
+ "F13": ("facial", "Banyak produk tapi kulit tetap kusam"),
+ "F14": ("facial", "Ikut trend skincare, kulit jadi teruk"),
+ "F15": ("facial", "Ada majlis, nak kulit nampak segar"),
+ "F16": ("facial", "Nak rutin kulit yang konsisten tahun depan"),
+})
+
+# Disember disusun semula (30 Nov 2026, pilihan pengguna: selang-seli). Hari ganjil = facial (F1-F16), hari genap = siri sedia ada.
+# Konten November yang belum digunakan (asal 15, 19, 20, 16, 17, 28, 22-27, N3, N5, N6, refleksi 30) dipindah ke Januari 2027.
+_FAC = ["F%d" % i for i in range(1, 17)]
+_SEDIA = ["T4", "U1", "T5", "U2", "N4", "U3", "U4", "T6", "U5", "T7", "C1", "C2", "C3", "C4", "C5"]
+SUSUNAN_DIS = [x for pair in zip(_FAC, _SEDIA + [None]) for x in pair if x]
+assert len(SUSUNAN_DIS) == 31
+SUSUNAN = SUSUNAN_NOV + SUSUNAN_DIS
+JANUARI_NANTI = [15, 19, "N3", 20, 16, 17, "N5", 28, 22, 23, "N6", 24, 25, 26, 27, 30]
 
 _susun30()
 ASAL_KE_HARI = {}

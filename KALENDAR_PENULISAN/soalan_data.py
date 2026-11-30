@@ -22,10 +22,10 @@ JENIS_SOALAN = {
  "komitmen": ("6", "Komitmen", "Bawa kepada langkah seterusnya dengan pilihan, bukan desakan"),
 }
 
-# Gilir jenis soalan untuk teks 16:00 hari rancangan (hari tanpa teks penuh)
+# Gilir jenis soalan untuk teks 15:00 hari rancangan (hari tanpa teks penuh)
 GILIR_AWAM = ["keadaan", "impian", "halangan", "emosi"]
 
-# Teks 16:00 hari siap salin: (jenis, teks baharu atau None = kekal). Dikunci ikut tema supaya selamat jika susunan hari berubah.
+# Teks 15:00 hari siap salin: (jenis, teks baharu atau None = kekal). Dikunci ikut tema supaya selamat jika susunan hari berubah.
 # Hari 1-7 tidak diubah kerana sudah dipost.
 SOALAN_AWAM = {
  "Tidur: masa otak 'membersihkan diri'": ("keadaan", None),
@@ -253,3 +253,36 @@ SKRIP = {
 PADANAN_WA = [("cranberry", "kranberi"), ("probiotic", "probiotik"), ("fos with grape", "fos"), ("bodykey", "bodykey"), ("espring", "espring"), ("soy", "soy"), ("dish", "dish"),
               ("bio c", "bioc"), ("cleanser", "cleanser"), ("uv protect", "uv"), ("spf", "uv"),
               ("omega", "omega"), ("salmon", "omega"), ("serat", "bodykey")]
+
+# Siri Kulit & Facial Spa (Disember 2026)
+SOALAN_AWAM.update({'Kulit kusam hujung tahun: aircond, tidur lewat & stres': ('keadaan', None),
+ 'Cara cuci muka yang betul: 60 saat & air suam': ('halangan', None),
+ 'Di sebalik tabir: sesi facial di rumah Momyizz': ('emosi', None),
+ 'Soalan paling kerap tentang facial di rumah': ('halangan', None)})
+SKRIP["facial"] = {'tajuk': 'Slot facial di rumah (ARTISTRY Skin Nutrition)',
+ 'produk': 'facial',
+ 'amalan': 'Cuci muka lembut pagi & malam, pelembap, SPF setiap pagi, tidur & air cukup.',
+ 'doktor': 'Kulit luka, ruam aktif, jangkitan, jerawat meradang teruk atau baru buat prosedur (laser / peel): rujuk doktor kulit dulu. Tiada janji cerah / hilang jerawat. Harga & slot dalam DM / '
+           'WhatsApp sahaja.',
+ 'langkah': [('pembuka', 'Sapa & minta izin', ['Hai [nama] 😊 Terima kasih komen SLOT! Sebelum Momyizz kongsi slot, boleh Momyizz tanya sikit pasal kulit [nama]?']),
+             ('keadaan', 'Keadaan sekarang', ['Kulit [nama] jenis apa: berminyak, kering, kombinasi atau sensitif?', 'Rutin skincare [nama] sekarang berapa langkah?']),
+             ('impian', 'Impian', ['Lepas sesi facial, apa yang [nama] paling nak rasa?']),
+             ('halangan', 'Halangan', ['Selama ni apa yang buat [nama] susah nak buat facial: masa, anak, atau risau kulit tak sesuai?']),
+             ('emosi', 'Emosi', ['Bila kali terakhir [nama] betul-betul rehat untuk diri sendiri?']),
+             ('kesan', 'Kesan (lembut)', ['Ada alahan, ruam atau baru buat prosedur kulit? Kalau ada, Momyizz cadang tanya doktor dulu ya.']),
+             ('ringkas', 'Ringkaskan semula', ["Jadi [nama] nak 'me time' di rumah dan kulit rasa segar, tapi susah keluar ke spa. Betul?"]),
+             ('cadang', 'Cadangan', ['Sesi facial di rumah Momyizz guna [produk], lebih kurang [tempoh]. Asasnya di rumah: [amalan]']),
+             ('komitmen', 'Komitmen', ['[nama] lebih senang hujung minggu atau hari biasa? Slot yang ada: [tarikh / masa].']),
+             ('susulan', "Bila prospek kata 'nanti dulu'", ['Takpe 😊 Momyizz simpan nama [nama] dalam senarai, nanti Momyizz maklumkan bila ada slot baru.'])]}
+PADANAN_WA.insert(0, ("slot facial", "facial"))
+SOALAN_AWAM.update({"Toner: perlu ke tak?": ("keadaan", None), "Susunan skincare: dari nipis ke pekat": ("keadaan", None)})
+SOALAN_AWAM.update({'Kulit sensitif: patch test & bila perlu jumpa doktor kulit': ('keadaan', None),
+ 'Masker muka: berapa kerap & cara betul': ('keadaan', None),
+ 'Facial di rumah vs di spa: apa bezanya': ('halangan', None),
+ 'SPF setiap hari, termasuk selepas facial': ('keadaan', None),
+ 'Hadiah hujung tahun: sesi facial untuk ibu & kawan': ('emosi', None),
+ 'Rutin kulit 5 minit malam untuk ibu sibuk': ('keadaan', None),
+ 'Kulit dari dalam: tidur, air & pemakanan': ('halangan', None),
+ 'Kesilapan skincare paling biasa': ('keadaan', None),
+ 'Kulit untuk majlis & cuti sekolah: persediaan 7 hari': ('keadaan', None),
+ 'Azam kulit 2027 & refleksi akhir tahun': ('impian', None)})

@@ -2,8 +2,8 @@
 """Versi pendek teks untuk post Facebook berlatar warna.
 
 Facebook hanya membenarkan latar warna untuk teks pendek (lebih kurang 130 aksara atau kurang).
-Setiap entri: tema hari -> (10:00 info ringkas, 16:00 pertanyaan, 21:00 info penting / alert).
-Tips 18:30 tidak perlu: di Facebook ia dipost sebagai carousel tips.
+Setiap entri: tema hari -> (13:00 info ringkas, 15:00 pertanyaan, 21:00 info penting / alert).
+Tips 17:30 tidak perlu: di Facebook ia dipost sebagai carousel tips.
 Hari 1-8 tiada versi pendek kerana sudah dipost. Jalankan bina.py selepas edit (had 130 aksara disemak).
 """
 
@@ -127,3 +127,57 @@ FB_PENDEK = {
   "Bila kali terakhir ibu bapa korang periksa pendengaran atau mata? 👂👀",
   "Lupa makin kerap sampai ganggu harian bukan sekadar 'faktor umur' ⚠️ Bawa jumpa doktor."),
 }
+
+# Siri Kulit & Facial Spa (Disember 2026)
+FB_PENDEK.update({'Kulit kusam hujung tahun: aircond, tidur lewat & stres': ('Udara aircond yang kering boleh buat kulit rasa ketat 🥶 Pelembap lepas cuci muka bantu kunci kelembapan. (AAD)',
+                                                            'Kulit korang hujung tahun ni: kusam, kering, berminyak atau okay je? 👇',
+                                                            'Kulit merekah, berdarah atau gatal berpanjangan? Jumpa doktor kulit ⚠️'),
+ 'Cara cuci muka yang betul: 60 saat & air suam': ('Cuci muka 2 kali sehari & lepas berpeluh. Air suam, hujung jari, tepuk kering 🧼 (AAD)',
+                                                   'Apa paling buat korang malas cuci muka malam? 😴 Komen jujur 👇',
+                                                   'Pedih atau merah setiap kali guna pencuci tertentu? Berhenti & jumpa doktor ⚠️'),
+ 'Di sebalik tabir: sesi facial di rumah Momyizz': ('Produk kulit baharu? Uji dulu di kawasan kecil sebelum sapu satu muka 🧴 (AAD)',
+                                                    "Ibu-ibu, bila kali terakhir korang ada 'me time'? 💛",
+                                                    'Kulit luka atau baru buat laser / peel? Tunggu nasihat doktor sebelum facial ⚠️'),
+ 'Soalan paling kerap tentang facial di rumah': ('Kulit sensitif pun boleh dijaga, cuma pilih produk teliti & uji dulu di kawasan kecil 🌸 (AAD)',
+                                                 'Nak cuba facial di rumah, apa paling korang risau: kebersihan, kulit sensitif atau masa? 👇',
+                                                 "Krim 'cerah segera' tanpa notifikasi KKM boleh mengandungi merkuri. Semak dulu ⚠️")})
+FB_PENDEK.update({
+ "Toner: perlu ke tak?": (
+  "Toner digunakan selepas cuci muka, sebelum serum & pelembap. Pilih ikut jenis kulit 💧",
+  "Jujur: korang guna toner? Setiap hari / kadang-kadang / tak pernah 👇",
+  "Pedih, panas atau merah setiap kali guna toner baharu? Berhenti & jumpa doktor kulit ⚠️"),
+ "Susunan skincare: dari nipis ke pekat": (
+  "Susunan skincare: nipis ke pekat. Pagi, SPF jadi langkah terakhir ✨",
+  "Rutin skincare korang berapa langkah? 1–2 / 3–4 / 5 ke atas 👇",
+  "Terlalu banyak produk aktif serentak boleh pedihkan kulit. Kurangkan langkah ⚠️"),
+})
+FB_PENDEK.update({'Kulit sensitif: patch test & bila perlu jumpa doktor kulit': ('Produk baharu? Uji di lengan bawah 2 kali sehari selama 7–10 hari dulu 🌸 (AAD)',
+                                                                'Kulit korang jenis apa: sensitif, berminyak, kering atau kombinasi? 👇',
+                                                                'Bengkak bibir / mata atau sesak nafas lepas guna produk? Kecemasan, dapatkan rawatan ⚠️'),
+ 'Masker muka: berapa kerap & cara betul': ('Masker DIY lemon atau ubat gigi boleh pedihkan kulit. Ikut label, bukan trend 🍋 (AAD)',
+                                            'Korang pakai masker berapa kerap? Setiap hari / seminggu sekali / jarang 👇',
+                                            'Pedih kuat atau ruam semasa pakai masker? Tanggalkan & bilas segera ⚠️'),
+ 'Facial di rumah vs di spa: apa bezanya': ('Masa rehat untuk diri sendiri bukan kemewahan, tapi keperluan ibu 💛',
+                                            'Ibu-ibu, apa paling susah nak luangkan masa untuk diri sendiri? 👇',
+                                            'Sedih atau tertekan berpanjangan selepas bersalin? Ceritakan kepada doktor ⚠️'),
+ 'SPF setiap hari, termasuk selepas facial': ('SPF 30+ spektrum luas setiap hari, sapu semula setiap 2 jam di luar ☀️ (AAD)',
+                                              'Jujur: korang sapu SPF setiap hari? Ya / bila keluar je / selalu lupa 👇',
+                                              'Tahi lalat berubah saiz, warna atau bentuk? Jumpa doktor ⚠️'),
+ 'Hadiah hujung tahun: sesi facial untuk ibu & kawan': ('Kajian awal: hadiah berbentuk pengalaman cenderung lebih lama diingati 🎁',
+                                                        "Siapa korang nak belanja 'me time' hujung tahun ni? Tag dia 👇",
+                                                        'Banyak baucar palsu musim hujung tahun. Jangan kongsi OTP ⚠️'),
+ 'Rutin kulit 5 minit malam untuk ibu sibuk': ('Jangan tidur dengan mekap: ia boleh sumbat liang pori 🌙 (AAD)',
+                                               'Malam semalam: cuci muka dulu, terus tidur, atau tidur dengan mekap? 🙈',
+                                               'Mata merah, gatal atau bengkak lepas guna mekap mata? Berhenti guna ⚠️'),
+ 'Kulit dari dalam: tidur, air & pemakanan': ('Badan tak boleh hasilkan vitamin C sendiri, sedangkan ia perlu untuk kolagen 🍊 (NIH)',
+                                              'Mana paling susah: tidur cukup, air cukup atau makan sayur? 👇',
+                                              'Jerawat teruk berparut? Jumpa doktor kulit ⚠️'),
+ 'Kesilapan skincare paling biasa': ('Picit jerawat boleh tolak bakteria lebih dalam & tinggal parut 🙈 (AAD)',
+                                     'Kesilapan skincare mana korang pernah buat? Komen nombor 1–5 👇',
+                                     'Kosmetik tanpa notifikasi KKM boleh mengandungi merkuri. Semak dulu ⚠️'),
+ 'Kulit untuk majlis & cuti sekolah: persediaan 7 hari': ('Seminggu sebelum majlis: jangan cuba produk baharu. Kekal dengan yang biasa 🎉',
+                                                          'Majlis apa korang ada bulan ni? Kenduri, sekolah, pejabat? 👇',
+                                                          'Jerawat bengkak & bernanah? Jangan picit, jumpa doktor ⚠️'),
+ 'Azam kulit 2027 & refleksi akhir tahun': ('Tabiat baharu ambil purata 66 hari untuk jadi automatik (Lally, 2010) ✨',
+                                            'Tahun depan nak Momyizz kupas apa lebih banyak? Pemakanan, usus, kulit, rutin wanita? 👇',
+                                            'Ambil supplemen ikut dos label & beritahu doktor tentang ubat lain ⚠️')})

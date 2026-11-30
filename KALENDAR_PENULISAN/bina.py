@@ -29,7 +29,40 @@ def bulan_hari(n):
     raise SystemExit(f"Hari {n} di luar BULAN")
 from soalan_data import JENIS_SOALAN, GILIR_AWAM, SOALAN_AWAM, SKRIP, PADANAN_WA  # noqa: E402
 from fb_pendek_data import FB_PENDEK, HAD_FB  # noqa: E402
-from threads_data import THREADS, CHIPS, GAMBAR_PRODUK  # noqa: E402
+from threads_data import THREADS as _TH_HARI, THREADS_KUNCI, CHIPS, GAMBAR_PRODUK  # noqa: E402
+# Threads: Hari 1-19 ikut nombor hari, Hari 20+ ikut kunci kalendar
+THREADS = dict(_TH_HARI)
+for _d in DAYS:
+    if _d["d"] >= 20 and _d.get("kunci") in THREADS_KUNCI:
+        THREADS[_d["d"]] = THREADS_KUNCI[_d["kunci"]]
+from pintu_data import PINTU, TANPA_PRODUK, BIO, KENALKAN, CERITA  # noqa: E402
+HARI_PINTU = 15  # Hari 1-14 sudah dipost
+
+
+def soalan_keadaan(pk):
+    s = SKRIP.get(pk)
+    if not s:
+        return "[nama] paling nak tahu apa pasal topik ni?"
+    return next(m[0] for k, _, m in s["langkah"] if k == "keadaan")
+
+
+def pintu_json(day, tips):
+    if day["d"] < HARI_PINTU or day["tema"] not in PINTU:
+        return None
+    kata, bahan, soalan, a, b = PINTU[day["tema"]]
+    topik = day["tema"].split(":")[0]
+    tanya = ("Boleh Momyizz tanya sikit: [nama] paling nak tahu apa pasal topik ni?" if day["tema"] in TANPA_PRODUK
+             else "Boleh Momyizz tanya sikit: " + soalan_keadaan(day["produk"][0]))
+    return {
+        "kata": kata, "bahan": bahan, "soalan": soalan, "a": a, "b": b,
+        "baris": f"Nak {bahan}? Komen {kata}, Momyizz DM 💛",
+        "akhir": f"{soalan} Komen 1 untuk {a}, 2 untuk {b} 👇",
+        "pin": f"📌 Nak {bahan}? Komen {kata}, Momyizz balas 💛\n{soalan} 1️⃣ {a} · 2️⃣ {b}",
+        "stories": [f"POLL: {soalan}\nPilihan: {a} / {b}",
+                    f"DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan '{topik}'. Produk boleh kelihatan, nama tak disebut.",
+                    f"KOTAK SOALAN: Tanya Momyizz apa-apa pasal {topik.lower()} 👇"],
+        "dm": f"Hai [nama] 😊 Terima kasih komen {kata}! Ni {bahan} yang Momyizz janji:\n\n{tips}\n\n{tanya}",
+    }
 REPO_URL = "https://github.com/s0nria/Video-amway/blob/main/"
 
 
@@ -53,7 +86,7 @@ def tulis_threads10():
             out[str(day["d"])] = {"hook": THREADS[day["d"]][0], "chips": CHIPS[pk], "img": GAMBAR_PRODUK[pk]}
     open(os.path.join(ROOT, "VIDEO_3D", "threads10_data.js"), "w", encoding="utf-8").write(
         "window.T10=" + json.dumps(out, ensure_ascii=False) + ";\n")
-FB_INDEKS = (0, 1, 3)  # 10:00, 16:00, 21:00
+FB_INDEKS = (0, 1, 3)  # 13:00, 15:00, 21:00
 
 
 def panjang_fb(t):
@@ -137,8 +170,6 @@ def check():
             if nama_produk.search(c) or len(c) > 28:
                 errs.append(f"CHIPS {pk}: '{c}' ada nama produk atau terlalu panjang")
     for tema, teks3 in FB_PENDEK.items():
-        if not any(d["tema"] == tema for d in DAYS):
-            errs.append(f"FB_PENDEK: tema '{tema}' tiada dalam kalendar")
         if len(teks3) != 3:
             errs.append(f"FB_PENDEK '{tema}': perlu 3 teks")
         for t in teks3:
@@ -148,7 +179,7 @@ def check():
                 errs.append(f"FB_PENDEK '{tema}': kata ganti nama dilarang")
     for day in DAYS:
         if "video" in day and not carousel_tips(day["teks"][2])["cukup"]:
-            errs.append(f"Hari {day['d']}: teks tips 18:30 perlu sekurang-kurangnya 2 baris ✅ / 1️⃣ untuk carousel tips")
+            errs.append(f"Hari {day['d']}: teks tips 17:30 perlu sekurang-kurangnya 2 baris ✅ / 1️⃣ untuk carousel tips")
     for tema, (jenis, teks) in SOALAN_AWAM.items():
         if jenis not in JENIS_SOALAN:
             errs.append(f"SOALAN_AWAM '{tema}': jenis '{jenis}' tidak sah")
@@ -158,8 +189,6 @@ def check():
             errs.append(f"SOALAN_AWAM '{tema}': {len(teks)} aksara (> {LIMIT_TH})")
         if teks and BANNED.search(teks):
             errs.append(f"SOALAN_AWAM '{tema}': kata ganti nama dilarang")
-        if not any(d["tema"] == tema for d in DAYS):
-            errs.append(f"SOALAN_AWAM: tema '{tema}' tiada dalam kalendar")
     for k, s in SKRIP.items():
         if s["produk"] and s["produk"] not in PRODUK:
             errs.append(f"SKRIP {k}: produk '{s['produk']}' tiada dalam PRODUK")
@@ -167,6 +196,28 @@ def check():
             for m in mesej:
                 if BANNED.search(m):
                     errs.append(f"SKRIP {k}: kata ganti nama dilarang dalam '{m[:40]}'")
+    for tema, (kata, bahan, soalan, a, b) in PINTU.items():
+        if not re.fullmatch(r"[A-Z0-9]+", kata):
+            errs.append(f"PINTU '{tema}': kata kunci '{kata}' mesti satu perkataan huruf besar")
+        for t in (bahan, soalan, a, b):
+            if BANNED.search(t) or re.search(r"bodykey|nutrilite|artistry|espring|amway", t, re.I):
+                errs.append(f"PINTU '{tema}': kata ganti dilarang / nama produk: '{t}'")
+    for day in DAYS:
+        if day["d"] >= HARI_PINTU and day["tema"] not in PINTU:
+            errs.append(f"Hari {day['d']}: tiada PINTU untuk tema '{day['tema']}'")
+    for t in list(_strings(BIO)) + list(_strings(KENALKAN)) + list(_strings(CERITA)):
+        if BANNED.search(t):
+            errs.append(f"PROFIL / CERITA: kata ganti dilarang dalam '{t[:40]}'")
+    for c in CERITA:
+        if len(c["teks"]) > LIMIT_TH:
+            errs.append(f"CERITA {c['n']}: teks {len(c['teks'])} aksara (> {LIMIT_TH})")
+        for i, t in enumerate(c["slaid"], 1):
+            if len(t) > LIMIT_SLAID:
+                errs.append(f"CERITA {c['n']}: slaid {i} terlalu panjang")
+        if len(c["caption"]) > LIMIT_IG:
+            errs.append(f"CERITA {c['n']}: caption terlalu panjang")
+        if re.search(r"bodykey|nutrilite|artistry|espring|amway|RM ?\d|pendapatan|bebas kewangan|pencen", c["teks"] + c["caption"] + " ".join(c["slaid"]) + " ".join(b[2] for b in c["video"]), re.I):
+            errs.append(f"CERITA {c['n']}: nama produk / syarikat atau dakwaan pendapatan dalam konten awam")
     for day in DAYS:
         tag = f"Hari {day['d']}"
         if day.get("produk", ("",))[0] not in PRODUK:
@@ -250,7 +301,7 @@ TIPS_BULLET = re.compile(r"^\s*(✅|✓|•|🔹|[1-9]\ufe0f?\u20e3|Minggu \d+:)
 
 
 def carousel_tips(teks):
-    """Jana carousel tips daripada teks 18:30: tajuk -> 1 tips 1 slaid -> penutup."""
+    """Jana carousel tips daripada teks 17:30: tajuk -> 1 tips 1 slaid -> penutup."""
     baris = [x.strip() for x in teks.split("\n") if x.strip()]
     tajuk = baris[0].replace("💡", "").strip()
     tips, penutup = [], []
@@ -308,6 +359,10 @@ def to_json():
             d["plan"] = {"mg": mg, "video": vid, "carousel": car, "teks": [{"masa": m, "jenis": j, "idea": t} for (m, j), t in zip(JENIS_TEKS, teks)], "wa": wa,
                          "wa_skrip": skrip_untuk(wa)}
             d["plan"]["teks"][1]["soalan"] = GILIR_AWAM[day["d"] % len(GILIR_AWAM)]
+        tips = d["teks"][2]["t"] if "teks" in d else "[tampal teks tips 17:30 yang dijana Claude]"
+        pt = pintu_json(day, tips)
+        if pt:
+            d["pintu"] = pt
         th = threads_json(day)
         if th:
             d["threads"] = th
@@ -327,7 +382,7 @@ def carousel_text(c):
 
 def judul(day):
     siri = day.get("siri", "Siri trending")
-    ikon = "🌸" if "Wanita" in siri else "🌿" if "Usus Sihat" in siri else "🔥"
+    ikon = "💆‍♀️" if "Facial" in siri else "🌸" if "Wanita" in siri else "🌿" if "Usus Sihat" in siri else "🔥"
     label = ("Episod " + str(day["ep"])) if day["ep"] else ikon + " " + siri
     return f"## Hari {day['d']} ({day['tarikh']}) · {label} · {day['tema']}"
 
@@ -362,7 +417,7 @@ def md_week1(days, minggu=1):
             continue
         v, c = day["video"], day["carousel"]
         L += [judul(day), ""] + produk_md(day) + [
-              f"### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): {v['tajuk']}", "",
+              f"### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): {v['tajuk']}", "",
               "> Salin skrip ini ke CapCut / Flow untuk edit video.", "", "> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).", ""]
         if v["nota"]:
             L += [f"> {v['nota']}", ""]
@@ -384,13 +439,14 @@ def md_week1(days, minggu=1):
                 L += [f"📘 *Versi FB latar warna* ({panjang_fb(t['fb'])} / {HAD_FB} aksara)", "", "```", t["fb"], "```", ""]
         if day.get("ctips"):
             ct = day["ctips"]
-            L += [f"### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): {ct['tajuk']}", "",
-                  "> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.", ""]
+            L += [f"### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): {ct['tajuk']}", "",
+                  "> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.", ""]
             for i, t in enumerate(ct["slaid"], 1):
                 L += [f"**Slaid {i}**", "", "```", t, "```", ""]
         if day.get("wa"):
             w = day["wa"]
             L += [f"### 💬 WhatsApp / group tertutup: {w['tajuk']}", "", f"> {w['nota']}", "", "```", w["t"], "```", ""]
+        L += pintu_md(day)
         L += ["**Checklist hari ini**", "",
               "- [ ] 🎥 Video storytelling: TikTok · Reels"] + [f"- [ ] 🎞️ Motion grafik {g['jenis']}: TikTok · Reels" for g in day["mg"]] + (["- [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook"] if day.get("ctips") else []) + [
               "- [ ] 🖼️ Carousel: Instagram · Facebook"]
@@ -398,6 +454,49 @@ def md_week1(days, minggu=1):
         if day.get("wa"):
             L += ["- [ ] 💬 WhatsApp / group tertutup"]
         L += [""]
+    return "\n".join(L)
+
+
+def pintu_md(day):
+    pt = day.get("pintu")
+    if not pt:
+        return []
+    L = [f"### 🚪 PINTU DM: komen {pt['kata']}", "",
+         "> Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.", "",
+         "**Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)", "", "```", pt["baris"], "```", "",
+         "**Hujung video TikTok (3 saat terakhir) + poll IG Stories**", "", "```", pt["akhir"], "```", "",
+         "**Komen pin TikTok** (komen sendiri, kemudian pin)", "", "```", pt["pin"], "```", "",
+         "**IG / FB Stories 20:30 (3 bingkai)**", ""]
+    L += [f"{i}. {x}" for i, x in enumerate(pt["stories"], 1)]
+    return L + ["", "**Templat balasan DM**", "", "```", pt["dm"], "```", ""]
+
+
+def profil_json():
+    cerita = []
+    for c in CERITA:
+        kata, bahan = c["pintu"]
+        cerita.append(dict(c, video=[list(b) for b in c["video"]], kata=kata, bahan=bahan,
+                           baris=f"Nak {bahan}? Komen {kata}, Momyizz DM 💛"))
+    return {"bio": BIO, "cerita": cerita}
+
+
+def md_cerita():
+    L = ["# Siri Cerita Momyizz (personal branding, 5 post)", "",
+         "Formula: satu misi jelas · kehidupan dulu, bisnes kemudian · 'kenapa mula' dari masalah sebenar · tiada dakwaan pendapatan / gaya hidup.",
+         "Isi setiap **[ ... ]** dengan fakta sebenar sebelum post. Post 5: Threads / IG / FB sahaja (bukan TikTok). Worksheet: tab **Tulis → Profil & bio**.", "",
+         "## Bio", ""]
+    for k, v in BIO.items():
+        L += [f"**{k}**", "", "```", v, "```", ""]
+    for c in CERITA:
+        kata, bahan = c["pintu"]
+        L += [f"## Post {c['n']}: {c['tajuk']}", "", f"> 📅 {c['bila']} · {c['platform']}", "", f"> {c['nota']}", "",
+              "### 🎥 Video", "", "| Masa | Visual | Teks atas skrin / suara |", "|---|---|---|"]
+        L += [f"| {b[0]} | {b[1]} | {b[2]} |" for b in c["video"]]
+        L += ["", "### 🖼️ Carousel", ""]
+        for i, t in enumerate(c["slaid"], 1):
+            L += [f"**Slaid {i}**", "", "```", t, "```", ""]
+        L += ["### ✍️ Teks Threads / Facebook", "", "```", c["teks"], "```", "", "### Caption (TikTok / Reels / IG / FB)", "", "```", c["caption"], "```", "",
+              f"### 🚪 Pintu DM: komen {kata}", "", "```", f"Nak {bahan}? Komen {kata}, Momyizz DM 💛", "```", "", "**Templat balasan DM**", "", "```", c["dm"], "```", ""]
     return "\n".join(L)
 
 
@@ -416,13 +515,16 @@ def md_plan(days):
             continue
         p = day["plan"]
         L += [judul(day), ""] + produk_md(day) + [
-              f"- 🎥 **Video storytelling (08:30, Flow AI):** {p['video']}"]
+              f"- 🎥 **Video storytelling (09:00 TikTok · 18:30 Reels & FB, Flow AI):** {p['video']}"]
         L += [f"- 🎞️ **Motion grafik {g['masa']} · {g['jenis']}:** {g['idea']}" for g in p["mg"]]
         L += [
               f"- 🖼️ **Carousel (12:30):** {p['carousel']}"]
         L += [f"- ✍️ **Teks {t['masa']} · {t['jenis']}:** {t['idea']}" for t in p["teks"]]
         if p["wa"]:
             L += [f"- 💬 **WhatsApp tertutup:** {p['wa']}"]
+        if day.get("pintu"):
+            pt = day["pintu"]
+            L += [f"- 🚪 **Pintu DM:** komen **{pt['kata']}** → {pt['bahan']} · soalan A/B: {pt['akhir']}"]
         L += [""]
     return "\n".join(L)
 
@@ -435,9 +537,9 @@ def md_index(days):
     L = ["# Kalendar Konten Momyizz: November & Disember 2026", "",
          "Satu kalendar berterusan: **Hari 1 = 12 Nov 2026**. November = Hari 1–19 (12–30 Nov). **Disember = Hari 20–50 (1–31 Dis).**", "",
          "- **November:** fokus BodyKey Nutritious Meal Shake formula baharu (perisa pisang) + 🔥 siri trending Tidur, Otak & Usus (semakan podcast: `PODCAST_SEMAKAN.md`).",
-         "- **1–10 Dis:** sambungan 🔥 siri trending + 🌿 Siri Usus Sihat (usus = 'otak kedua', probiotik, prebiotik, protein soya).",
-         "- **11–15 Dis:** 🌸 Siri Wanita Sihat: Probiotik Kranberi (flora intim, kebersihan, mitos kranberi, saringan serviks, rutin harian). Tiada dakwaan UTI / keputihan / hormon.",
-         "- **16–30 Dis:** konten November yang belum digunakan. **31 Dis:** refleksi akhir tahun & azam 2027.",
+         "- **Disember (selang-seli, disusun semula 30 Nov):** hari **ganjil** (1, 3, 5 … 31 Dis) = 💆‍♀️ Siri Kulit & Facial Spa di Rumah (promosi slot facial, produk ARTISTRY Skin Nutrition; pintu DM 'SLOT'). Hari **genap** = 🔥 siri trending, 🌿 Siri Usus Sihat, kemudian 🌸 Siri Wanita Sihat (22–30 Dis).",
+         "- Facial: semua 16 hari siap salin. Isi **[tempoh] [kawasan] [tarikh / masa]** dengan maklumat sebenar. Tiada janji cerah / hilang jerawat, tiada harga dalam teks awam.",
+         "- Konten November yang belum digunakan dipindah ke Januari 2027 (`JANUARI_NANTI` dalam `kalendar_data.py`).",
          "- Konten November yang belum ditick: worksheet tab **Tulis** → **Disember** senaraikan, boleh ganti mana-mana hari Disember.", "",
          "| Fail | Isi |", "|---|---|",
          *[f"| `MINGGU_{w}.md` | Hari {(w-1)*7+1}–{w*7}: skrip video, teks carousel, 4 teks, WhatsApp + checklist |" for w in weeks_full(days)],
@@ -449,21 +551,24 @@ def md_index(days):
          "| `bina.py` | Semak had aksara dan gaya, jana Markdown, kemas kini worksheet |", "",
          "## Agihan sehari (satu topik, isi berbeza)", "",
          "| Masa | Konten | Untuk | Salin ke |", "|---|---|---|---|",
-         "| 08:30 | 🎥 Video storytelling | TikTok · Reels | Flow (video AI) + CapCut |",
-         "| 13:30 | 🎞️ Video motion grafik: tips | TikTok · Reels | CapCut + Motion Graphics Kit |",
-         "| 19:30 | 🎞️ Video motion grafik: masalah → penyelesaian | TikTok · Reels | CapCut + Motion Graphics Kit |",
-         "| 12:30 | 🖼️ Carousel | Instagram · Facebook | Canva / CapCut (edit carousel) |",
-         "| 10:00 | ✍️ Teks: info ringkas | Threads · Facebook | Post terus |",
-         "| 16:00 | ✍️ Teks: pertanyaan | Threads · Facebook | Post terus |",
-         "| 18:30 | ✍️ Teks: tips praktikal | Threads · Facebook | Post terus |",
+         "| 09:00 · 18:30 | 🎥 Video storytelling | TikTok pagi · Reels & FB malam | Flow (video AI) + CapCut |",
+         "| 11:00 | 🎞️ Video motion grafik: tips | TikTok · Reels · FB | CapCut + Motion Graphics Kit |",
+         "| 19:30 | 🎞️ Video motion grafik: masalah → penyelesaian | TikTok · Reels · FB | CapCut + Motion Graphics Kit |",
+         "| 12:30 | 🖼️ Carousel | TikTok (photo mode) · Instagram · Facebook | Canva / CapCut (edit carousel) |",
+         "| 13:00 | ✍️ Teks: info ringkas | Threads · Facebook | Post terus |",
+         "| 15:00 | ✍️ Teks: pertanyaan + pintu DM | Threads · Facebook | Post terus |",
+         "| 17:30 | ✍️ Teks: tips praktikal | Threads · Facebook | Post terus |",
          "| 21:00 | ✍️ Teks: info penting / alert | Threads · Facebook | Post terus |",
+         "| 20:30 | 📱 IG / FB Stories 3 bingkai (poll · di sebalik tabir · kotak soalan) | Instagram · Facebook | Sticker dalam app |",
          "| Bila sesuai | 💬 Hard-sell | WhatsApp / group tertutup | Hantar terus |", "",
+         "**🚪 Pintu DM (mulai Hari 15):** setiap hari ada kata kunci komen, komen pin TikTok, soalan A/B hujung video, 3 bingkai Stories dan templat balasan DM. "
+         "Insight & jadual setiap platform: `INSIGHT_PLATFORM.md`.", "",
          "Produk boleh kelihatan dalam video / gambar, tetapi nama produk tidak disebut dalam sari kata, voiceover, caption atau teks awam (`AMWAY_BRAND/BRAND.md`).", "",
          "Setiap hari ada **satu produk penyelesai masalah** (key selling: `AMWAY_BRAND/KEY_SELLING.md`).", "",
          "| Hari | Tarikh | Episod | Tema | Produk | WhatsApp | Status |", "|---|---|---|---|---|---|---|"]
     for day in days:
         wa = "✓" if (day.get("wa") or (day.get("plan") or {}).get("wa")) else ""
-        ikon = "🌸" if "Wanita" in day.get("siri", "") else "🌿" if "Usus Sihat" in day.get("siri", "") else "🔥"
+        ikon = "💆‍♀️" if "Facial" in day.get("siri", "") else "🌸" if "Wanita" in day.get("siri", "") else "🌿" if "Usus Sihat" in day.get("siri", "") else "🔥"
         L += [f"| {day['d']} | {day['tarikh']} | {day['ep'] or ikon} | {day['tema']} | {day['produk']['nama']} | {wa} | {'Siap salin' if 'video' in day else 'Rancangan'} |"]
     return "\n".join(L) + "\n"
 
@@ -473,6 +578,7 @@ def inject(data):
         "WRITE_PLAN": "const WRITE_PLAN=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";",
         "MASALAH": "const MASALAH=" + json.dumps(masalah_json(), ensure_ascii=False, separators=(",", ":")) + ";",
         "SOALAN": "const SOALAN=" + json.dumps(soalan_json(), ensure_ascii=False, separators=(",", ":")) + ";",
+        "PROFIL": "const PROFIL=" + json.dumps(profil_json(), ensure_ascii=False, separators=(",", ":")) + ";",
     }
     for name in ("momyizz-planner.html", "index.html"):
         p = os.path.join(ROOT, name)
@@ -509,6 +615,7 @@ if __name__ == "__main__":
         semak_larangan(d, f"Hari {d['d']}", errs)
     semak_larangan(soalan_json(), "SKRIP", errs)
     semak_larangan(masalah_json(), "MASALAH", errs)
+    semak_larangan(profil_json(), "PROFIL", errs)
     if errs:
         print("RALAT:\n  " + "\n  ".join(errs))
         sys.exit(1)
@@ -524,6 +631,7 @@ if __name__ == "__main__":
     open(os.path.join(HERE, "README.md"), "w", encoding="utf-8").write(md_index(data))
     open(os.path.join(HERE, "MASALAH_AUDIENS.md"), "w", encoding="utf-8").write(md_masalah())
     open(os.path.join(HERE, "SKRIP_PROSPEK.md"), "w", encoding="utf-8").write(md_skrip())
+    open(os.path.join(HERE, "CERITA_MOMYIZZ.md"), "w", encoding="utf-8").write(md_cerita())
     tulis_threads10()
     inject(data)
     # Ujian sintaks JavaScript worksheet (jika Node ada)

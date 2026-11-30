@@ -9,7 +9,7 @@ Sumber: `kalendar_data.py` (jangan edit fail ini terus; jalankan `python3 KALEND
 > 🧩 **Produk penyelesai masalah:** BodyKey by Nutrilite Nutritious Meal Shake TERBARU (hero: perisa pisang baharu; juga Chocolate, Café Latte, Berry) · **Masalah:** Makan malam lewat & berat; nak makan malam ringan sebelum tidur
 > **Key selling:** meal replacement terbaru untuk SEMUA gaya hidup (sarapan / bekal / on-the-go, sedar gula, urus berat) · 17g protein tumbuhan (soya & chia) · 5g serat prebiotik · 20 vitamin & mineral · hanya 6g gula, GI rendah · siap 1 minit · ada susu & soya · **Gambar:** `AMWAY_BRAND/PRODUK/bodykey-nutritious-meal-shake-banana.png · bodykey-banana-gaya-studio.jpg · bodykey-banana-gaya-beg.jpg`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Ramai share podcast tidur & otak, ini yang Momyizz semak
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Ramai share podcast tidur & otak, ini yang Momyizz semak
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -36,7 +36,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #Tidur #KesihatanOtak #FaktaBukanPanik
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): 4 tanda korang kurang tidur
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): 4 tanda korang kurang tidur
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 20-blazer-terkejut-pipi.
 
@@ -150,7 +150,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (182 / 500 aksara)
+**13:00 · Info ringkas** (182 / 500 aksara)
 
 ```
 Info ringkas: pakar tidur (AASM) menyarankan orang dewasa tidur 7 jam atau lebih setiap malam secara konsisten. 🌙
@@ -158,7 +158,7 @@ Info ringkas: pakar tidur (AASM) menyarankan orang dewasa tidur 7 jam atau lebih
 Bukan sekali-sekala tidur panjang hujung minggu, tapi setiap malam.
 ```
 
-**16:00 · Pertanyaan** (123 / 500 aksara)
+**15:00 · Pertanyaan** (123 / 500 aksara)
 
 ```
 Jujur: semalam korang tidur berapa jam? 😴
@@ -171,7 +171,7 @@ Jujur: semalam korang tidur berapa jam? 😴
 Momyizz… 6 jam. Masih belajar!
 ```
 
-**18:30 · Tips praktikal** (325 / 500 aksara)
+**17:30 · Tips praktikal** (325 / 500 aksara)
 
 ```
 Tips mula tidur awal 15 minit 💡
@@ -192,9 +192,9 @@ Info penting: kalau korang selalu berdengkur kuat, tercungap waktu tidur, atau s
 Ini boleh jadi tanda masalah tidur seperti apnea tidur yang perlukan pemeriksaan.
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips mula tidur awal 15 minit
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips mula tidur awal 15 minit
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -248,9 +248,9 @@ Follow Momyizz untuk tips setiap hari
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 
 ## Hari 9 (20 Nov) · Episod 3 · Papan pemotong & kain lap
@@ -258,7 +258,7 @@ Follow Momyizz untuk tips setiap hari
 > 🧩 **Produk penyelesai masalah:** Amway Home DISH DROPS (1L) · **Masalah:** Papan pemotong & kain lap berminyak susah bersih
 > **Key selling:** sangat pekat · sikit je buih banyak & tahan lama · aloe vera · diuji pakar dermatologi · biodegradable · **Gambar:** `AMWAY_BRAND/PRODUK/dish-drops-1l.png`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Dua papan pemotong di dapur Momyizz
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Dua papan pemotong di dapur Momyizz
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -285,7 +285,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #DapurBersih #KeselamatanMakanan
 ```
 
-### 🎞️ 13:30 · VIDEO MOTION GRAFIK (Tips): idea
+### 🎞️ 11:00 · VIDEO MOTION GRAFIK (Tips): idea
 
 > 4 tempat paling kotor di dapur & cara bersihkan (skrip dijana dengan Claude: tab **Tulis** → **Salin arahan untuk Claude**)
 
@@ -359,7 +359,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (267 / 500 aksara)
+**13:00 · Info ringkas** (267 / 500 aksara)
 
 ```
 Info ringkas: papan pemotong kayu atau plastik? Dua-dua boleh. 🔪
@@ -373,7 +373,7 @@ USDA kata permukaan tak berliang macam plastik lebih senang dibersihkan, tapi ya
 Papan pemotong kayu atau plastik? Dua-dua ok 🔪 Yang penting: basuh dengan air panas & sabun lepas setiap guna.
 ```
 
-**16:00 · Pertanyaan** (237 / 500 aksara)
+**15:00 · Pertanyaan** (237 / 500 aksara)
 
 ```
 Soalan jujur: apa yang paling susah nak jaga kebersihan dapur bila balik kerja dah penat? 🧽
@@ -392,7 +392,7 @@ Momyizz: A, hampir setiap hari. 😅
 Apa paling susah nak jaga dapur bersih bila balik kerja dah penat? 🧽 Komen jujur 👇
 ```
 
-**18:30 · Tips praktikal** (328 / 500 aksara)
+**17:30 · Tips praktikal** (328 / 500 aksara)
 
 ```
 Tips basuh papan pemotong 💡
@@ -420,9 +420,9 @@ Bibir atau muka bengkak, sesak nafas atau pening selepas makan ialah kecemasan. 
 Ada alahan makanan dalam keluarga? Guna papan & pisau berasingan untuk kacang, makanan laut & telur ⚠️
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips basuh papan pemotong
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips basuh papan pemotong
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -513,9 +513,9 @@ Ada soalan lain? Reply je, Momyizz jawab. Nak order, reply "NAK". 💛
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 - [ ] 💬 WhatsApp / group tertutup
 
@@ -524,7 +524,7 @@ Ada soalan lain? Reply je, Momyizz jawab. Nak order, reply "NAK". 💛
 > 🧩 **Produk penyelesai masalah:** BodyKey by Nutrilite Nutritious Meal Shake TERBARU (hero: perisa pisang baharu; juga Chocolate, Café Latte, Berry) · **Masalah:** Kurang tidur, esoknya mengidam manis
 > **Key selling:** meal replacement terbaru untuk SEMUA gaya hidup (sarapan / bekal / on-the-go, sedar gula, urus berat) · 17g protein tumbuhan (soya & chia) · 5g serat prebiotik · 20 vitamin & mineral · hanya 6g gula, GI rendah · siap 1 minit · ada susu & soya · **Gambar:** `AMWAY_BRAND/PRODUK/bodykey-nutritious-meal-shake-banana.png · bodykey-banana-gaya-studio.jpg · bodykey-banana-gaya-beg.jpg`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Revenge bedtime: masa untuk diri sendiri yang dicuri dari tidur
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Revenge bedtime: masa untuk diri sendiri yang dicuri dari tidur
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -548,7 +548,7 @@ Siapa selalu 'revenge bedtime'? 🙋‍♀️ Jom cari cara lebih seimbang.
 #Momyizz #IbuBekerja #Tidur #SelfCare
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): Rutin 30 minit sebelum tidur
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): Rutin 30 minit sebelum tidur
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 08-satin-thumbs-up.
 
@@ -660,7 +660,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (192 / 500 aksara)
+**13:00 · Info ringkas** (192 / 500 aksara)
 
 ```
 Info ringkas: American Heart Association (2022) memasukkan tidur sebagai salah satu daripada 8 perkara utama untuk kesihatan jantung, sama penting dengan makan, bergerak dan tekanan darah. ❤️🌙
@@ -672,7 +672,7 @@ Info ringkas: American Heart Association (2022) memasukkan tidur sebagai salah s
 Tidur kini antara 8 perkara utama kesihatan jantung (AHA 2022) ❤️🌙 Sama penting dengan makan & bergerak.
 ```
 
-**16:00 · Pertanyaan** (225 / 500 aksara)
+**15:00 · Pertanyaan** (225 / 500 aksara)
 
 ```
 Ibu-ibu, bila anak tidur lewat malam sekolah, apa yang paling korang risau? 🌙
@@ -691,7 +691,7 @@ Momyizz: yang last tu. Selalu! 😅
 Ibu-ibu, bila anak tidur lewat malam sekolah, apa yang paling korang risau? 🌙
 ```
 
-**18:30 · Tips praktikal** (343 / 500 aksara)
+**17:30 · Tips praktikal** (343 / 500 aksara)
 
 ```
 Tips rutin tidur anak (dan ibu sekali) 💡
@@ -717,9 +717,9 @@ Kalau mata berat semasa memandu, berhenti di tempat selamat dan rehat. Tingkap t
 Mata berat masa memandu? Berhenti di tempat selamat & rehat ⚠️ Tingkap terbuka atau radio kuat tak membantu.
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips rutin tidur anak (dan ibu sekali)
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips rutin tidur anak (dan ibu sekali)
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -778,9 +778,9 @@ Follow Momyizz untuk tips setiap hari
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 
 ## Hari 11 (22 Nov) · Episod 3 · Kesilapan dapur yang biasa
@@ -788,7 +788,7 @@ Follow Momyizz untuk tips setiap hari
 > 🧩 **Produk penyelesai masalah:** Amway Home DISH DROPS (1L) · **Masalah:** Sinki & alatan tercemar lepas sentuh ayam mentah
 > **Key selling:** sangat pekat · sikit je buih banyak & tahan lama · aloe vera · diuji pakar dermatologi · biodegradable · **Gambar:** `AMWAY_BRAND/PRODUK/dish-drops-1l.png`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): 3 kesilapan dapur Momyizz dulu
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): 3 kesilapan dapur Momyizz dulu
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -815,7 +815,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #DapurBersih #KeselamatanMakanan
 ```
 
-### 🎞️ 13:30 · VIDEO MOTION GRAFIK (Tips): idea
+### 🎞️ 11:00 · VIDEO MOTION GRAFIK (Tips): idea
 
 > Susun peti sejuk ikut rak: mentah di bawah, siap makan di atas (skrip dijana dengan Claude: tab **Tulis** → **Salin arahan untuk Claude**)
 
@@ -889,7 +889,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (209 / 500 aksara)
+**13:00 · Info ringkas** (209 / 500 aksara)
 
 ```
 Info ringkas: USDA tak galakkan kita basuh ayam mentah di sinki. 🍗
@@ -903,7 +903,7 @@ Percikan air boleh membawa bakteria ke sinki, pinggan dan permukaan sekeliling. 
 Jangan basuh ayam mentah di sinki 🍗 Percikan air bawa bakteria ke sekeliling. Masak sampai masak sempurna. (USDA)
 ```
 
-**16:00 · Pertanyaan** (260 / 500 aksara)
+**15:00 · Pertanyaan** (260 / 500 aksara)
 
 ```
 Jujur sikit: korang basuh ayam mentah dalam sinki? 🙈
@@ -922,7 +922,7 @@ Momyizz dulu A. Sekarang C, dan lepas pegang ayam mentah terus basuh tangan & si
 Jujur: korang masih basuh ayam mentah dalam sinki? 🙈 Ya / Kadang-kadang / Dah berhenti
 ```
 
-**18:30 · Tips praktikal** (246 / 500 aksara)
+**17:30 · Tips praktikal** (246 / 500 aksara)
 
 ```
 Tips simpan lauk lebihan 💡
@@ -949,9 +949,9 @@ Cirit-birit berdarah, demam tinggi, muntah sampai tak boleh minum, cirit-birit l
 Cirit-birit berdarah, demam tinggi atau muntah sampai tak boleh minum? Terus ke klinik ⚠️ (CDC)
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips simpan lauk lebihan
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips simpan lauk lebihan
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -1005,9 +1005,9 @@ Follow Momyizz untuk tips setiap hari
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 
 ## Hari 12 (23 Nov) · Episod 4 · Panaskan bekal dalam bekas plastik
@@ -1015,7 +1015,7 @@ Follow Momyizz untuk tips setiap hari
 > 🧩 **Produk penyelesai masalah:** BodyKey by Nutrilite Nutritious Meal Shake TERBARU (hero: perisa pisang baharu; juga Chocolate, Café Latte, Berry) · **Masalah:** Beratur panaskan bekal; perlukan pilihan makan tengah hari yang tak perlu dipanaskan
 > **Key selling:** meal replacement terbaru untuk SEMUA gaya hidup (sarapan / bekal / on-the-go, sedar gula, urus berat) · 17g protein tumbuhan (soya & chia) · 5g serat prebiotik · 20 vitamin & mineral · hanya 6g gula, GI rendah · siap 1 minit · ada susu & soya · **Gambar:** `AMWAY_BRAND/PRODUK/bodykey-nutritious-meal-shake-banana.png · bodykey-banana-gaya-studio.jpg · bodykey-banana-gaya-beg.jpg`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Beratur depan microwave pantri
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Beratur depan microwave pantri
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -1042,7 +1042,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #Mikroplastik #BekalPejabat #FaktaBukanPanik
 ```
 
-### 🎞️ 13:30 · VIDEO MOTION GRAFIK (Tips): idea
+### 🎞️ 11:00 · VIDEO MOTION GRAFIK (Tips): idea
 
 > Cara panaskan lauk dalam microwave sampai panas sekata (skrip dijana dengan Claude: tab **Tulis** → **Salin arahan untuk Claude**)
 
@@ -1118,7 +1118,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (238 / 500 aksara)
+**13:00 · Info ringkas** (238 / 500 aksara)
 
 ```
 Info ringkas: label "microwave safe" bermaksud bekas itu direka untuk digunakan dalam microwave. 🍱
@@ -1132,7 +1132,7 @@ Tapi tetap ikut arahan pada label: tempoh, suhu, dan sama ada penutupnya boleh d
 'Microwave safe' bermaksud bekas direka untuk microwave 🍱 Tiada label? Pindah dulu ke pinggan kaca.
 ```
 
-**16:00 · Pertanyaan** (206 / 500 aksara)
+**15:00 · Pertanyaan** (206 / 500 aksara)
 
 ```
 Soalan: apa yang buat korang masih guna bekas plastik untuk panaskan bekal? 🍱
@@ -1151,7 +1151,7 @@ Tak ada jawapan salah. Momyizz pun dulu 'dah biasa'. 😄
 Apa yang buat korang masih panaskan bekal dalam bekas plastik? 🍱 Komen 👇
 ```
 
-**18:30 · Tips praktikal** (350 / 500 aksara)
+**17:30 · Tips praktikal** (350 / 500 aksara)
 
 ```
 Tips makan tengah hari tanpa beratur microwave 💡
@@ -1177,9 +1177,9 @@ Jangan panaskan makanan dalam bekas tanpa label "microwave safe", dan elak meman
 Bekas plastik retak, melengkung, berubah warna atau berbau? Masa untuk tukar ⚠️
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips makan tengah hari tanpa beratur microwave
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips makan tengah hari tanpa beratur microwave
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -1226,9 +1226,9 @@ Follow Momyizz untuk tips setiap hari
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 
 ## Hari 13 (24 Nov) · 🔥 Siri trending: Tidur, Otak & Usus · Skrin & cahaya malam
@@ -1236,7 +1236,7 @@ Follow Momyizz untuk tips setiap hari
 > 🧩 **Produk penyelesai masalah:** ARTISTRY SKIN NUTRITION Multi-Defense UV Protect SPF50+/PA++++ · **Masalah:** Depan skrin sepanjang hari; perlukan perlindungan kulit termasuk cahaya biru
 > **Key selling:** SPF50+/PA++++ · spektrum luas · ringan, tak berminyak · sesuai semua jenis kulit · **Gambar:** `AMWAY_BRAND/PRODUK/artistry-uv-protect-spf50.png`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Telefon tidur di luar bilik
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Telefon tidur di luar bilik
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -1261,7 +1261,7 @@ Sumber: Harvard Health Publishing.
 #Momyizz #Tidur #DigitalDetox
 ```
 
-### 🎞️ 13:30 · UNTUK VIDEO MOTION GRAFIK (Tips): Setting telefon untuk malam
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): Setting telefon untuk malam
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 16-blazer-tunjuk-kanan.
 
@@ -1370,7 +1370,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (163 / 500 aksara)
+**13:00 · Info ringkas** (163 / 500 aksara)
 
 ```
 Info ringkas: cahaya terang pada waktu malam, termasuk dari skrin, boleh menekan hormon melatonin yang membantu kita rasa mengantuk. (Harvard Health Publishing) 📱🌙
@@ -1382,7 +1382,7 @@ Info ringkas: cahaya terang pada waktu malam, termasuk dari skrin, boleh menekan
 Cahaya skrin waktu malam boleh tekan melatonin, hormon yang buat kita mengantuk 📱🌙 (Harvard Health)
 ```
 
-**16:00 · Pertanyaan** (223 / 500 aksara)
+**15:00 · Pertanyaan** (223 / 500 aksara)
 
 ```
 Jujur: apa yang paling susah bila nak letak telefon di luar bilik waktu tidur? 📱
@@ -1401,7 +1401,7 @@ Momyizz: nombor 3. Korang?
 Apa paling susah bila nak letak telefon di luar bilik waktu tidur? 📱
 ```
 
-**18:30 · Tips praktikal** (296 / 500 aksara)
+**17:30 · Tips praktikal** (296 / 500 aksara)
 
 ```
 Tips kalau telefon perlu ada di bilik (contoh: anak kecil, kerja) 💡
@@ -1426,9 +1426,9 @@ Skrin di bilik tidur boleh melambatkan waktu tidur anak. Pertimbangkan 'stesen c
 Anak 6–12 tahun perlukan 9–12 jam tidur sehari (AASM) ⚠️ Cuba 'stesen cas keluarga' di ruang tamu.
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips kalau telefon perlu ada di bilik (contoh: anak kecil, kerja)
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips kalau telefon perlu ada di bilik (contoh: anak kecil, kerja)
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -1480,9 +1480,9 @@ Follow Momyizz untuk tips setiap hari
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 
 ## Hari 14 (25 Nov) · Episod 4 · Bekal sihat ke pejabat
@@ -1490,7 +1490,7 @@ Follow Momyizz untuk tips setiap hari
 > 🧩 **Produk penyelesai masalah:** BodyKey by Nutrilite Nutritious Meal Shake TERBARU (hero: perisa pisang baharu; juga Chocolate, Café Latte, Berry) · **Masalah:** Bekal tak seimbang; hari kalut tiada bekal langsung
 > **Key selling:** meal replacement terbaru untuk SEMUA gaya hidup (sarapan / bekal / on-the-go, sedar gula, urus berat) · 17g protein tumbuhan (soya & chia) · 5g serat prebiotik · 20 vitamin & mineral · hanya 6g gula, GI rendah · siap 1 minit · ada susu & soya · **Gambar:** `AMWAY_BRAND/PRODUK/bodykey-nutritious-meal-shake-banana.png · bodykey-banana-gaya-studio.jpg · bodykey-banana-gaya-beg.jpg`
 
-### 🎥 08:30 · UNTUK VIDEO STORYTELLING (TikTok / Reels, Flow AI): Bekal 20 minit, siap sampai Rabu
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Bekal 20 minit, siap sampai Rabu
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
@@ -1517,7 +1517,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #BekalSihat #PingganSihat #IbuBekerja
 ```
 
-### 🎞️ 13:30 · VIDEO MOTION GRAFIK (Tips): idea
+### 🎞️ 11:00 · VIDEO MOTION GRAFIK (Tips): idea
 
 > Cara simpan sayur potong supaya segar 3 hari (skrip dijana dengan Claude: tab **Tulis** → **Salin arahan untuk Claude**)
 
@@ -1588,7 +1588,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**10:00 · Info ringkas** (196 / 500 aksara)
+**13:00 · Info ringkas** (196 / 500 aksara)
 
 ```
 Info ringkas: nasi perang ada lebih banyak serat berbanding nasi putih. 🍚
@@ -1602,7 +1602,7 @@ Tak biasa? Mula dengan campur separuh nasi putih, separuh nasi perang. Lama-lama
 Nasi perang lebih tinggi serat daripada nasi putih 🍚 Tak biasa? Mula dengan campur separuh-separuh.
 ```
 
-**16:00 · Pertanyaan** (211 / 500 aksara)
+**15:00 · Pertanyaan** (211 / 500 aksara)
 
 ```
 Soalan: kalau ada bekal sihat yang boleh siap dalam 1 minit, korang paling nak guna waktu bila? 🍱
@@ -1621,7 +1621,7 @@ Komen pilihan korang! 👇
 Kalau ada bekal sihat siap dalam 1 minit, korang nak guna waktu bila? 🍱
 ```
 
-**18:30 · Tips praktikal** (274 / 500 aksara)
+**17:30 · Tips praktikal** (274 / 500 aksara)
 
 ```
 Tips bekal tanpa pening 💡
@@ -1648,9 +1648,9 @@ Simpan dalam peti pejabat atau beg bertebat dengan ice pack. Ragu-ragu? Buang. (
 Bekal berkuah jangan dibiar lebih 2 jam di suhu bilik ⚠️ Ragu-ragu? Buang. (USDA)
 ```
 
-### 🖼️ 18:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips bekal tanpa pening
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips bekal tanpa pening
 
-> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 18:30 di atas.
+> Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
 **Slaid 1**
 
@@ -1728,8 +1728,8 @@ Nak simpan sekotak untuk hari kalut? Reply "PISANG". 💛
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 10:00 Info ringkas: Threads · Facebook
-- [ ] ✍️ 16:00 Pertanyaan: Threads · Facebook
-- [ ] ✍️ 18:30 Tips praktikal: Threads · Facebook
+- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
+- [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 - [ ] 💬 WhatsApp / group tertutup
