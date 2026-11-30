@@ -15,6 +15,9 @@ Untuk hasilkan 3–5 konten sehari dari telefon (claude.ai atau app Claude).
    - `PRODUCTION_STANDARD.md`
    - `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`
    - `TEMPLATES/TEKNIK_PENULISAN.md`
+   - `TEMPLATES/GAYA_EDIT_RUJUKAN.md` (gaya edit video A, B, C)
+   - `TEMPLATES/PROMPT_EDIT.md` (prompt edit video siap guna)
+   - `.claude/skills/edit-video/SKILL.md` (alat + aliran kerja edit video)
    - `KALENDAR_PENULISAN/MINGGU_1.md` (contoh gaya penulisan Momyizz)
    - `KALENDAR_PENULISAN/MINGGU_2.md` hingga `MINGGU_5.md` (hari siap salin)
    - `KALENDAR_PENULISAN/HARI_21-30.md` (rancangan)
@@ -25,6 +28,12 @@ Untuk hasilkan 3–5 konten sehari dari telefon (claude.ai atau app Claude).
    - **Contoh post sebenar Momyizz** (lihat bahagian di bawah)
 4. Setiap hari: worksheet → tab **Tulis** → pilih hari. Hari 1–7 terus salin teks. Hari 8–30: tekan **Salin arahan untuk Claude**, buka chat baharu dalam Project, tampal.
 5. Bila fail dalam repo dikemas kini, muat naik semula fail itu ke Project (padam versi lama).
+
+## Skill edit video untuk semua projek & sesi
+Supaya gaya edit (Gaya A, B, C) dan alat FFmpeg / HyperFrames / yt-dlp diguna di mana-mana chat, Project atau sesi Claude Code, termasuk di luar repo ini:
+1. Muat turun `CLAUDE_PROJECT/edit-video.zip` dari repo GitHub.
+2. claude.ai → **Settings** → **Capabilities** → **Skills** → **Upload skill** → pilih `edit-video.zip`, kemudian hidupkan.
+3. Bila nota gaya dikemas kini: jalankan `bash CLAUDE_PROJECT/bina_skill_edit_video.sh` (atau minta Claude), muat turun zip baharu dan muat naik semula (padam versi lama).
 
 ## Cara muat turun fail dari GitHub (telefon)
 1. Buka `github.com/s0nria/Video-amway` dalam pelayar dan log masuk.
