@@ -28,11 +28,13 @@ Satu kalendar berterusan: **Hari 1 = 12 Nov 2026**. November = Hari 1–19 (12�
 
 | Masa | Konten | Untuk | Salin ke |
 |---|---|---|---|
+| 07:30 | 🌅 Sapaan pagi (semangat, tanpa jualan) | Threads · Facebook (latar warna) | Post terus |
+| 10:00 | ❓ Kuiz pagi (jawapan dalam teks 13:00) | Threads · Facebook | Post terus |
 | 09:00 · 18:30 | 🎥 Video storytelling | TikTok pagi · Reels & FB malam | Flow (video AI) + CapCut |
 | 11:00 | 🎞️ Video motion grafik: tips | TikTok · Reels · FB | CapCut + Motion Graphics Kit |
 | 19:30 | 🎞️ Video motion grafik: masalah → penyelesaian | TikTok · Reels · FB | CapCut + Motion Graphics Kit |
 | 12:30 | 🖼️ Carousel | TikTok (photo mode) · Instagram · Facebook | Canva / CapCut (edit carousel) |
-| 13:00 | ✍️ Teks: info ringkas | Threads · Facebook | Post terus |
+| 13:00 | ✍️ Teks: info ringkas (Disember: mula dengan jawapan kuiz 10:00) | Threads · Facebook | Post terus |
 | 15:00 | ✍️ Teks: pertanyaan + pintu DM | Threads · Facebook | Post terus |
 | 17:30 | ✍️ Teks: tips praktikal | Threads · Facebook | Post terus |
 | 21:00 | ✍️ Teks: info penting / alert | Threads · Facebook | Post terus |

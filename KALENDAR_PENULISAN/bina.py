@@ -36,6 +36,17 @@ for _d in DAYS:
     if _d["d"] >= 20 and _d.get("kunci") in THREADS_KUNCI:
         THREADS[_d["d"]] = THREADS_KUNCI[_d["kunci"]]
 from pintu_data import PINTU, TANPA_PRODUK, BIO, KENALKAN, CERITA  # noqa: E402
+from pagi_data import PAGI  # noqa: E402
+HURUF = "ABC"
+
+
+def kuiz_teks(soalan, pilihan):
+    return (f"Kuiz pagi 🤔 {soalan}\n\n" + "\n".join(f"{HURUF[i]}) {o}" for i, o in enumerate(pilihan))
+            + "\n\nKomen jawapan korang 👇 Jawapan pukul 1 petang!")
+
+
+def jawapan_awal(pilihan, huruf):
+    return f"Jawapan kuiz pagi tadi: {huruf}) {pilihan[HURUF.index(huruf)]} ✅\n\n"
 HARI_PINTU = 15  # Hari 1-14 sudah dipost
 
 
@@ -202,7 +213,19 @@ def check():
         for t in (bahan, soalan, a, b):
             if BANNED.search(t) or re.search(r"bodykey|nutrilite|artistry|espring|amway", t, re.I):
                 errs.append(f"PINTU '{tema}': kata ganti dilarang / nama produk: '{t}'")
+    for tema, (sapa, soalan, pilihan, huruf) in PAGI.items():
+        if panjang_fb(sapa) > HAD_FB:
+            errs.append(f"PAGI '{tema}': sapaan {panjang_fb(sapa)} aksara (> {HAD_FB})")
+        if huruf not in HURUF[:len(pilihan)] or not 2 <= len(pilihan) <= 3:
+            errs.append(f"PAGI '{tema}': jawapan / pilihan tidak sah")
+        if len(kuiz_teks(soalan, pilihan)) > LIMIT_TH:
+            errs.append(f"PAGI '{tema}': kuiz terlalu panjang")
+        for t in [sapa, soalan] + pilihan:
+            if BANNED.search(t) or re.search(r"bodykey|nutrilite|artistry|espring|amway", t, re.I):
+                errs.append(f"PAGI '{tema}': kata ganti dilarang / nama produk: '{t[:40]}'")
     for day in DAYS:
+        if day["d"] >= 20 and day["tema"] not in PAGI:
+            errs.append(f"Hari {day['d']}: tiada sapaan & kuiz pagi (PAGI)")
         if day["d"] >= HARI_PINTU and day["tema"] not in PINTU:
             errs.append(f"Hari {day['d']}: tiada PINTU untuk tema '{day['tema']}'")
     for t in list(_strings(BIO)) + list(_strings(KENALKAN)) + list(_strings(CERITA)):
@@ -347,6 +370,12 @@ def to_json():
             if jenis_s:
                 d["teks"][1]["soalan"] = jenis_s
             d["ctips"] = carousel_tips(teks[2])
+            if day["tema"] in PAGI and day["d"] >= 20:
+                sapa, soalan, pilihan, huruf = PAGI[day["tema"]]
+                d["pagi"] = {"sapaan": sapa, "kuiz": kuiz_teks(soalan, pilihan)}
+                info = re.sub(r"^Info ringkas:\s*", "", d["teks"][0]["t"])
+                d["teks"][0]["t"] = jawapan_awal(pilihan, huruf) + info[:1].upper() + info[1:]
+                d["teks"][0]["jenis"] = "Info: jawapan kuiz 10:00"
             if day["tema"] in FB_PENDEK:
                 for i, t in zip(FB_INDEKS, FB_PENDEK[day["tema"]]):
                     d["teks"][i]["fb"] = t
@@ -416,7 +445,11 @@ def md_week1(days, minggu=1):
         if "video" not in day:
             continue
         v, c = day["video"], day["carousel"]
-        L += [judul(day), ""] + produk_md(day) + [
+        L += [judul(day), ""] + produk_md(day)
+        if day.get("pagi"):
+            L += ["### 🌅 07:30 · SAPAAN PAGI (Threads / Facebook latar warna)", "", "```", day["pagi"]["sapaan"], "```", "",
+                  "### ❓ 10:00 · KUIZ PAGI (Threads / Facebook) · jawapan dalam teks 13:00", "", "```", day["pagi"]["kuiz"], "```", ""]
+        L += [
               f"### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): {v['tajuk']}", "",
               "> Salin skrip ini ke CapCut / Flow untuk edit video.", "", "> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).", ""]
         if v["nota"]:
@@ -450,6 +483,8 @@ def md_week1(days, minggu=1):
         L += ["**Checklist hari ini**", "",
               "- [ ] 🎥 Video storytelling: TikTok · Reels"] + [f"- [ ] 🎞️ Motion grafik {g['jenis']}: TikTok · Reels" for g in day["mg"]] + (["- [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook"] if day.get("ctips") else []) + [
               "- [ ] 🖼️ Carousel: Instagram · Facebook"]
+        if day.get("pagi"):
+            L += ["- [ ] 🌅 07:30 Sapaan pagi: Threads · Facebook", "- [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook"]
         L += [f"- [ ] ✍️ {t['masa']} {t['jenis']}: Threads · Facebook" for t in day["teks"]]
         if day.get("wa"):
             L += ["- [ ] 💬 WhatsApp / group tertutup"]
@@ -551,11 +586,13 @@ def md_index(days):
          "| `bina.py` | Semak had aksara dan gaya, jana Markdown, kemas kini worksheet |", "",
          "## Agihan sehari (satu topik, isi berbeza)", "",
          "| Masa | Konten | Untuk | Salin ke |", "|---|---|---|---|",
+         "| 07:30 | 🌅 Sapaan pagi (semangat, tanpa jualan) | Threads · Facebook (latar warna) | Post terus |",
+         "| 10:00 | ❓ Kuiz pagi (jawapan dalam teks 13:00) | Threads · Facebook | Post terus |",
          "| 09:00 · 18:30 | 🎥 Video storytelling | TikTok pagi · Reels & FB malam | Flow (video AI) + CapCut |",
          "| 11:00 | 🎞️ Video motion grafik: tips | TikTok · Reels · FB | CapCut + Motion Graphics Kit |",
          "| 19:30 | 🎞️ Video motion grafik: masalah → penyelesaian | TikTok · Reels · FB | CapCut + Motion Graphics Kit |",
          "| 12:30 | 🖼️ Carousel | TikTok (photo mode) · Instagram · Facebook | Canva / CapCut (edit carousel) |",
-         "| 13:00 | ✍️ Teks: info ringkas | Threads · Facebook | Post terus |",
+         "| 13:00 | ✍️ Teks: info ringkas (Disember: mula dengan jawapan kuiz 10:00) | Threads · Facebook | Post terus |",
          "| 15:00 | ✍️ Teks: pertanyaan + pintu DM | Threads · Facebook | Post terus |",
          "| 17:30 | ✍️ Teks: tips praktikal | Threads · Facebook | Post terus |",
          "| 21:00 | ✍️ Teks: info penting / alert | Threads · Facebook | Post terus |",

@@ -9,6 +9,24 @@ Sumber: `kalendar_data.py` (jangan edit fail ini terus; jalankan `python3 KALEND
 > 🧩 **Produk penyelesai masalah:** Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) · **Masalah:** Nak rutin kulit yang konsisten tahun depan
 > **Key selling:** cleanser ikut jenis kulit: terbukti klinikal buang kekotoran termasuk PM2.5, tak keringkan kulit, pH seimbang · Renewing Foaming Cleanser rasmi sesuai kulit sensitif · ARTISTRY Clean: tanpa paraben, ftalat, minyak mineral, surfaktan sulfat · Multi-Defense UV Protect SPF50+/PA++++ langkah terakhir · sesi [tempoh] di rumah pelanggan, kawasan [kawasan] · **Gambar:** `AMWAY_BRAND/PRODUK/artistry-balancing-jelly-cleanser.png`
 
+### 🌅 07:30 · SAPAAN PAGI (Threads / Facebook latar warna)
+
+```
+Selamat pagi, hari terakhir 2026 ✨ Terima kasih sudi bersama Momyizz. Semoga 2027 lebih sihat & bahagia 💛
+```
+
+### ❓ 10:00 · KUIZ PAGI (Threads / Facebook) · jawapan dalam teks 13:00
+
+```
+Kuiz pagi 🤔 Purata berapa hari untuk tabiat baharu jadi automatik (Lally, 2010)?
+
+A) 7 hari
+B) 21 hari
+C) 66 hari
+
+Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Terima kasih 2026 💛
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
@@ -140,10 +158,12 @@ Azam kulit 2027: 1 tabiat sebulan ✨ Save!
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**13:00 · Info ringkas** (143 / 500 aksara)
+**13:00 · Info: jawapan kuiz 10:00** (167 / 500 aksara)
 
 ```
-Info ringkas: tabiat baharu mengambil masa purata 66 hari untuk jadi automatik (Lally, 2010). Pilih satu tabiat kulit, dan ulang setiap hari. ✨
+Jawapan kuiz pagi tadi: C) 66 hari ✅
+
+Tabiat baharu mengambil masa purata 66 hari untuk jadi automatik (Lally, 2010). Pilih satu tabiat kulit, dan ulang setiap hari. ✨
 ```
 
 📘 *Versi FB latar warna* (71 / 130 aksara)
@@ -315,7 +335,9 @@ Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi 
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] ✍️ 13:00 Info ringkas: Threads · Facebook
+- [ ] 🌅 07:30 Sapaan pagi: Threads · Facebook
+- [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
+- [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook
 - [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
 - [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
