@@ -9,10 +9,10 @@ Sumber: `kalendar_data.py` (jangan edit fail ini terus; jalankan `python3 KALEND
 > 🧩 **Produk penyelesai masalah:** NUTRILITE Cranberry Fruit Drink Base with Probiotic, Inulin & FOS · **Masalah:** Keliru produk pencuci intim; nak rutin ringkas
 > **Key selling:** 3 strain probiotik (L. acidophilus NCFM, L. acidophilus La-14, L. rhamnosus HN001) · prebiotik inulin 0.8g + FOS 0.13g sepaket · 150mg serbuk kranberi sepaket · 1 paket sehari, atas lidah atau air / jus sejuk (elak panas) · 30 paket, tak perlu peti sejuk · 12 tahun ke atas, ada susu · hamil / menyusu / ada masalah kesihatan: rujuk doktor · **Gambar:** ``
 
-### 🌅 07:30 · SAPAAN PAGI (Threads / Facebook latar warna)
+### 🌅 07:30 · AYAT POSITIF PAGI (Threads / Facebook latar warna + poster)
 
 ```
-Selamat pagi 🌸 Badan wanita sangat bijak menjaga dirinya. Hari ni, dengar badan korang & rehat bila perlu 💛
+Dengar badan, rehat bila perlu, teruskan bila bersedia. Itu bukan lemah, itu bijak 🌿
 ```
 
 ### ❓ 10:00 · KUIZ PAGI (Threads / Facebook) · jawapan dalam teks 13:00
@@ -26,7 +26,7 @@ B) Salah
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster sapaan pagi](../poster/pagi-24.jpg)
+![Poster ayat pagi](../poster/pagi-24.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Makin wangi, makin bersih?
 
@@ -290,13 +290,9 @@ Follow Momyizz untuk tips setiap hari
 ### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
 
 ```
-Selamat malam 🌸
+Kurang risau, kurang bandingkan diri. Esok hati lebih ringan.
 
-Kadang-kadang kurang itu lebih: kurang risau, kurang bandingkan diri, kurang skrin sebelum tidur.
-
-Malam ni, lepaskan satu perkara yang buat korang rasa berat.
-
-Esok, mulakan dengan hati yang lebih ringan 💛
+Lepaskan satu perkara yang buat kita rasa berat malam ni 💛
 ```
 
 ![Poster penutup malam](../poster/malam-24.jpg)
@@ -356,7 +352,7 @@ Boleh Momyizz tanya sikit: Rutin pagi [nama] biasanya macam mana: sempat minum a
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] 🌅 07:30 Sapaan pagi + poster: Threads · Facebook
+- [ ] 🌅 07:30 Ayat positif pagi + poster: Threads · Facebook
 - [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
 - [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook
 - [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook
@@ -369,10 +365,10 @@ Boleh Momyizz tanya sikit: Rutin pagi [nama] biasanya macam mana: sempat minum a
 > 🧩 **Produk penyelesai masalah:** Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) · **Masalah:** Banyak produk tapi kulit tetap kusam
 > **Key selling:** cleanser ikut jenis kulit: terbukti klinikal buang kekotoran termasuk PM2.5, tak keringkan kulit, pH seimbang · Renewing Foaming Cleanser rasmi sesuai kulit sensitif · ARTISTRY Clean: tanpa paraben, ftalat, minyak mineral, surfaktan sulfat · Multi-Defense UV Protect SPF50+/PA++++ langkah terakhir · sesi [tempoh] di rumah pelanggan, kawasan [kawasan] · **Gambar:** `AMWAY_BRAND/PRODUK/artistry-balancing-jelly-cleanser.png`
 
-### 🌅 07:30 · SAPAAN PAGI (Threads / Facebook latar warna)
+### 🌅 07:30 · AYAT POSITIF PAGI (Threads / Facebook latar warna + poster)
 
 ```
-Selamat pagi 🍊 Cuti umum hari ni? Masa yang baik untuk sarapan perlahan bersama keluarga. Nikmati hari korang 💛
+Hari cuti pun boleh jadi hari yang bermakna: masa bersama orang tersayang 💛
 ```
 
 ### ❓ 10:00 · KUIZ PAGI (Threads / Facebook) · jawapan dalam teks 13:00
@@ -387,7 +383,7 @@ C) Gula
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster sapaan pagi](../poster/pagi-25.jpg)
+![Poster ayat pagi](../poster/pagi-25.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Skincare penuh rak, kulit tetap kusam?
 
@@ -636,13 +632,9 @@ Follow Momyizz untuk tips setiap hari
 ### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
 
 ```
-Selamat malam 🌙
+Tidur yang cukup ialah rehat terbaik untuk badan pulih.
 
-Cuti umum hari ni dah dinikmati? Semoga ada masa rehat dan gelak ketawa bersama keluarga.
-
-Tidur cukup malam ni ialah 'skincare' paling murah dan paling berkesan untuk badan pulih.
-
-Esok, bangun dengan tenaga yang penuh 🍊
+Semoga hari ni penuh gelak ketawa bersama orang tersayang 🌙
 ```
 
 ![Poster penutup malam](../poster/malam-25.jpg)
@@ -701,7 +693,7 @@ Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi 
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] 🌅 07:30 Sapaan pagi + poster: Threads · Facebook
+- [ ] 🌅 07:30 Ayat positif pagi + poster: Threads · Facebook
 - [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
 - [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook
 - [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook
@@ -714,10 +706,10 @@ Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi 
 > 🧩 **Produk penyelesai masalah:** NUTRILITE Cranberry Fruit Drink Base with Probiotic, Inulin & FOS · **Masalah:** Jus kranberi kotak tinggi gula; nak pilihan yang label jelas
 > **Key selling:** 3 strain probiotik (L. acidophilus NCFM, L. acidophilus La-14, L. rhamnosus HN001) · prebiotik inulin 0.8g + FOS 0.13g sepaket · 150mg serbuk kranberi sepaket · 1 paket sehari, atas lidah atau air / jus sejuk (elak panas) · 30 paket, tak perlu peti sejuk · 12 tahun ke atas, ada susu · hamil / menyusu / ada masalah kesihatan: rujuk doktor · **Gambar:** ``
 
-### 🌅 07:30 · SAPAAN PAGI (Threads / Facebook latar warna)
+### 🌅 07:30 · AYAT POSITIF PAGI (Threads / Facebook latar warna + poster)
 
 ```
-Selamat pagi Sabtu 🍒 Baca label sebelum beli, tapi jangan lupa nikmati makanan dengan tenang juga 💛
+Tak semua perlu laju. Ada perkara terbaik yang datang bila kita tenang 🍃
 ```
 
 ### ❓ 10:00 · KUIZ PAGI (Threads / Facebook) · jawapan dalam teks 13:00
@@ -732,7 +724,7 @@ C) Supaya tahan lama
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster sapaan pagi](../poster/pagi-26.jpg)
+![Poster ayat pagi](../poster/pagi-26.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Jus kranberi kotak, sihat ke?
 
@@ -1002,13 +994,9 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 ### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
 
 ```
-Selamat malam Sabtu 🌙
+Perlahan pun tetap maju. Teruskan perjalanan dengan tenang.
 
-Tak semua yang viral itu betul, dan tak semua yang perlahan itu salah.
-
-Teruskan perjalanan sihat korang dengan tenang, ikut fakta dan ikut keselesaan badan sendiri.
-
-Semoga Ahad esok penuh rehat & bahagia 💛
+Semoga esok penuh rehat & bahagia 💛
 ```
 
 ![Poster penutup malam](../poster/malam-26.jpg)
@@ -1066,7 +1054,7 @@ Boleh Momyizz tanya sikit: Rutin pagi [nama] biasanya macam mana: sempat minum a
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] 🌅 07:30 Sapaan pagi + poster: Threads · Facebook
+- [ ] 🌅 07:30 Ayat positif pagi + poster: Threads · Facebook
 - [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
 - [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook
 - [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook
@@ -1080,10 +1068,10 @@ Boleh Momyizz tanya sikit: Rutin pagi [nama] biasanya macam mana: sempat minum a
 > 🧩 **Produk penyelesai masalah:** Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) · **Masalah:** Ikut trend skincare, kulit jadi teruk
 > **Key selling:** cleanser ikut jenis kulit: terbukti klinikal buang kekotoran termasuk PM2.5, tak keringkan kulit, pH seimbang · Renewing Foaming Cleanser rasmi sesuai kulit sensitif · ARTISTRY Clean: tanpa paraben, ftalat, minyak mineral, surfaktan sulfat · Multi-Defense UV Protect SPF50+/PA++++ langkah terakhir · sesi [tempoh] di rumah pelanggan, kawasan [kawasan] · **Gambar:** `AMWAY_BRAND/PRODUK/artistry-balancing-jelly-cleanser.png`
 
-### 🌅 07:30 · SAPAAN PAGI (Threads / Facebook latar warna)
+### 🌅 07:30 · AYAT POSITIF PAGI (Threads / Facebook latar warna + poster)
 
 ```
-Selamat pagi Ahad 🌿 Semua orang pernah buat silap, termasuk Momyizz. Yang penting kita belajar & terus cuba 💛
+Silap semalam ialah guru hari ini. Belajar, maafkan, dan teruskan ✨
 ```
 
 ### ❓ 10:00 · KUIZ PAGI (Threads / Facebook) · jawapan dalam teks 13:00
@@ -1097,7 +1085,7 @@ B) Jerawat cepat hilang
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster sapaan pagi](../poster/pagi-27.jpg)
+![Poster ayat pagi](../poster/pagi-27.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): 5 kesilapan skincare yang Momyizz pun pernah buat
 
@@ -1359,13 +1347,9 @@ Follow Momyizz untuk tips setiap hari
 ### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
 
 ```
-Selamat malam Ahad 🌙
+Silap itu sebahagian daripada belajar. Esok cuba lagi.
 
-Silap itu sebahagian dari belajar. Momyizz pun banyak kali silap sebelum jumpa rutin yang sesuai.
-
-Jangan marah diri sendiri. Esok cuba lagi, dengan ilmu yang lebih.
-
-Minggu terakhir 2026 bermula esok. Jom habiskan dengan baik 💛
+Jangan marah diri sendiri. Minggu terakhir 2026 bermula esok, jom habiskan dengan baik 💛
 ```
 
 ![Poster penutup malam](../poster/malam-27.jpg)
@@ -1425,7 +1409,7 @@ Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi 
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] 🌅 07:30 Sapaan pagi + poster: Threads · Facebook
+- [ ] 🌅 07:30 Ayat positif pagi + poster: Threads · Facebook
 - [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
 - [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook
 - [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook
@@ -1438,10 +1422,10 @@ Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi 
 > 🧩 **Produk penyelesai masalah:** NUTRILITE Cranberry Fruit Drink Base with Probiotic, Inulin & FOS · **Masalah:** Tangguh saringan; konten saringan tanpa produk (produk hanya bila ditanya)
 > **Key selling:** 3 strain probiotik (L. acidophilus NCFM, L. acidophilus La-14, L. rhamnosus HN001) · prebiotik inulin 0.8g + FOS 0.13g sepaket · 150mg serbuk kranberi sepaket · 1 paket sehari, atas lidah atau air / jus sejuk (elak panas) · 30 paket, tak perlu peti sejuk · 12 tahun ke atas, ada susu · hamil / menyusu / ada masalah kesihatan: rujuk doktor · **Gambar:** ``
 
-### 🌅 07:30 · SAPAAN PAGI (Threads / Facebook latar warna)
+### 🌅 07:30 · AYAT POSITIF PAGI (Threads / Facebook latar warna + poster)
 
 ```
-Selamat pagi 🩺 Sayang diri termasuk buat pemeriksaan kesihatan tepat pada masanya. Korang berbaloi dijaga 💛
+Menjaga kesihatan ialah pelaburan yang pulangannya kita rasa setiap hari 🌿
 ```
 
 ### ❓ 10:00 · KUIZ PAGI (Threads / Facebook) · jawapan dalam teks 13:00
@@ -1456,7 +1440,7 @@ C) X-ray dada
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster sapaan pagi](../poster/pagi-28.jpg)
+![Poster ayat pagi](../poster/pagi-28.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Bila kali terakhir korang buat Pap smear?
 
@@ -1706,13 +1690,9 @@ Follow Momyizz untuk tips setiap hari
 ### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
 
 ```
-Selamat malam 🩺
+Menjaga diri bukan pentingkan diri. Kita penting.
 
-Menjaga diri bukan pentingkan diri. Bila korang sihat, keluarga pun lebih bahagia.
-
-Kalau ada pemeriksaan yang tertangguh, tulis dalam kalendar malam ni.
-
-Tidur lena, esok kita teruskan menjaga diri 💛
+Kalau ada pemeriksaan kesihatan yang tertangguh, tulis dalam kalendar malam ni 🌙
 ```
 
 ![Poster penutup malam](../poster/malam-28.jpg)
@@ -1771,7 +1751,7 @@ Boleh Momyizz tanya sikit: [nama] paling nak tahu apa pasal topik ni?
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] 🌅 07:30 Sapaan pagi + poster: Threads · Facebook
+- [ ] 🌅 07:30 Ayat positif pagi + poster: Threads · Facebook
 - [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
 - [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook
 - [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook
@@ -1784,10 +1764,10 @@ Boleh Momyizz tanya sikit: [nama] paling nak tahu apa pasal topik ni?
 > 🧩 **Produk penyelesai masalah:** Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) · **Masalah:** Ada majlis, nak kulit nampak segar
 > **Key selling:** cleanser ikut jenis kulit: terbukti klinikal buang kekotoran termasuk PM2.5, tak keringkan kulit, pH seimbang · Renewing Foaming Cleanser rasmi sesuai kulit sensitif · ARTISTRY Clean: tanpa paraben, ftalat, minyak mineral, surfaktan sulfat · Multi-Defense UV Protect SPF50+/PA++++ langkah terakhir · sesi [tempoh] di rumah pelanggan, kawasan [kawasan] · **Gambar:** `AMWAY_BRAND/PRODUK/artistry-balancing-jelly-cleanser.png`
 
-### 🌅 07:30 · SAPAAN PAGI (Threads / Facebook latar warna)
+### 🌅 07:30 · AYAT POSITIF PAGI (Threads / Facebook latar warna + poster)
 
 ```
-Selamat pagi 🎉 Ada majlis minggu ni? Senyuman korang aksesori paling cantik. Semoga hari ni menyeronokkan 💛
+Senyuman ialah aksesori paling cantik yang boleh dipakai setiap hari 😊
 ```
 
 ### ❓ 10:00 · KUIZ PAGI (Threads / Facebook) · jawapan dalam teks 13:00
@@ -1801,7 +1781,7 @@ B) Tak, kekal dengan produk biasa
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster sapaan pagi](../poster/pagi-29.jpg)
+![Poster ayat pagi](../poster/pagi-29.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Ada majlis minggu depan? Pelan kulit 7 hari
 
@@ -2066,13 +2046,9 @@ Tarikh majlis [nama] bila? Momyizz semak slot yang sesuai. Harga terkini Momyizz
 ### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
 
 ```
-Selamat malam 🎉
+Senyuman paling cantik datang dari badan yang cukup rehat.
 
-Hujung tahun memang penuh majlis dan jemputan. Seronok, tapi penat juga.
-
-Malam ni, rehatkan kaki dan minda. Senyuman korang esok lebih cantik bila badan cukup rehat.
-
-Tidur lena, semoga esok menyeronokkan 💛
+Rehatkan kaki dan minda. Semoga esok menyeronokkan 💛
 ```
 
 ![Poster penutup malam](../poster/malam-29.jpg)
@@ -2131,7 +2107,7 @@ Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi 
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] 🌅 07:30 Sapaan pagi + poster: Threads · Facebook
+- [ ] 🌅 07:30 Ayat positif pagi + poster: Threads · Facebook
 - [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
 - [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook
 - [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook
@@ -2145,10 +2121,10 @@ Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi 
 > 🧩 **Produk penyelesai masalah:** NUTRILITE Cranberry Fruit Drink Base with Probiotic, Inulin & FOS · **Masalah:** Nak rutin wanita sihat yang konsisten; keliru pilih probiotik
 > **Key selling:** 3 strain probiotik (L. acidophilus NCFM, L. acidophilus La-14, L. rhamnosus HN001) · prebiotik inulin 0.8g + FOS 0.13g sepaket · 150mg serbuk kranberi sepaket · 1 paket sehari, atas lidah atau air / jus sejuk (elak panas) · 30 paket, tak perlu peti sejuk · 12 tahun ke atas, ada susu · hamil / menyusu / ada masalah kesihatan: rujuk doktor · **Gambar:** ``
 
-### 🌅 07:30 · SAPAAN PAGI (Threads / Facebook latar warna)
+### 🌅 07:30 · AYAT POSITIF PAGI (Threads / Facebook latar warna + poster)
 
 ```
-Selamat pagi 🌸 Esok hari terakhir 2026. Terima kasih badan, sebab bawa korang sejauh ni 💛
+Esok tahun berganti. Terima kasih diri, sebab terus bertahan sejauh ni 💛
 ```
 
 ### ❓ 10:00 · KUIZ PAGI (Threads / Facebook) · jawapan dalam teks 13:00
@@ -2163,7 +2139,7 @@ C) Saiz paket
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster sapaan pagi](../poster/pagi-30.jpg)
+![Poster ayat pagi](../poster/pagi-30.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Rutin wanita sihat versi Momyizz
 
@@ -2429,13 +2405,9 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 ### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
 
 ```
-Selamat malam 🌸
+Apa satu perkara yang kita bangga capai tahun ni?
 
-Esok hari terakhir 2026. Apa satu perkara yang korang bangga capai tahun ni?
-
-Kecil pun tak apa: lebih kerap minum air, tidur lebih awal, atau lebih sayang diri sendiri.
-
-Tidur lena, esok kita tutup tahun dengan senyuman 💛
+Kecil pun tak apa. Tidur lena, esok kita tutup tahun dengan senyuman 🌙
 ```
 
 ![Poster penutup malam](../poster/malam-30.jpg)
@@ -2493,7 +2465,7 @@ Boleh Momyizz tanya sikit: Rutin pagi [nama] biasanya macam mana: sempat minum a
 - [ ] 🎞️ Motion grafik Masalah → penyelesaian: TikTok · Reels
 - [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook
 - [ ] 🖼️ Carousel: Instagram · Facebook
-- [ ] 🌅 07:30 Sapaan pagi + poster: Threads · Facebook
+- [ ] 🌅 07:30 Ayat positif pagi + poster: Threads · Facebook
 - [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook
 - [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook
 - [ ] ✍️ 13:00 Info: jawapan kuiz 10:00: Threads · Facebook

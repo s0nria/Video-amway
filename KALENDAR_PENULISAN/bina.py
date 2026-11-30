@@ -54,11 +54,11 @@ def poster_data(days):
         n = day["d"] - 19
         t = datetime.date.fromisoformat(MULA) + datetime.timedelta(days=day["d"] - 1)
         label = f"{HARI_MINGGU[t.weekday()]} · {t.day} {BLN_PENDEK[t.month - 1]}"
-        sapa = PAGI[day["tema"]][0]
-        m = EMOJI.search(sapa)
-        tajuk, isi = (sapa[:m.start()].strip().rstrip(","), sapa[m.end():].strip()) if m else ("Selamat pagi", sapa)
-        out[f"pagi-{n:02d}"] = {"jenis": "pagi", "v": n % 4, "label": label, "tajuk": tajuk, "teks": isi}
-        out[f"malam-{n:02d}"] = {"jenis": "malam", "v": n % 4, "label": label, "tajuk": "Selamat malam", "teks": MALAM[day["tema"]][1]}
+        isi = PAGI[day["tema"]][0]  # ayat penuh, tanpa 'selamat pagi' (permintaan pengguna 30 Nov 2026)
+        img = (n - 1) % 6 + 1  # latar CC0 berefek (VIDEO_3D/latar, latar_efek.py)
+        pos_p = {1: "bawah", 2: "bawah", 3: "atas", 4: "atas", 5: "bawah", 6: "bawah"}[img]  # elak tutup subjek gambar
+        out[f"pagi-{n:02d}"] = {"jenis": "pagi", "v": n % 4, "img": f"pagi-{img}", "pos": pos_p, "label": label, "tajuk": "", "teks": isi}
+        out[f"malam-{n:02d}"] = {"jenis": "malam", "v": n % 4, "img": f"malam-{img}", "pos": "bawah", "label": label, "tajuk": "", "teks": MALAM[day["tema"]][1]}
     open(os.path.join(ROOT, "VIDEO_3D", "poster_data.js"), "w", encoding="utf-8").write(
         "window.POSTER=" + json.dumps(out, ensure_ascii=False) + ";\n")
     return out
@@ -261,6 +261,9 @@ def check():
             errs.append(f"Hari {day['d']}: tiada sapaan & kuiz pagi (PAGI)")
         if day["d"] >= HARI_PINTU and day["tema"] not in PINTU:
             errs.append(f"Hari {day['d']}: tiada PINTU untuk tema '{day['tema']}'")
+    for t in [x for v in PAGI.values() for x in v[:1]] + [x for v in MALAM.values() for x in v]:
+        if re.search(r"selamat (pagi|malam)", t, re.I):
+            errs.append(f"PAGI / MALAM: jangan tulis 'selamat pagi / malam': '{t[:40]}'")
     for t in list(_strings(BIO)) + list(_strings(KENALKAN)) + list(_strings(CERITA)):
         if BANNED.search(t):
             errs.append(f"PROFIL / CERITA: kata ganti dilarang dalam '{t[:40]}'")
@@ -481,10 +484,10 @@ def md_week1(days, minggu=1):
         v, c = day["video"], day["carousel"]
         L += [judul(day), ""] + produk_md(day)
         if day.get("pagi"):
-            L += ["### 🌅 07:30 · SAPAAN PAGI (Threads / Facebook latar warna)", "", "```", day["pagi"]["sapaan"], "```", "",
+            L += ["### 🌅 07:30 · AYAT POSITIF PAGI (Threads / Facebook latar warna + poster)", "", "```", day["pagi"]["sapaan"], "```", "",
                   "### ❓ 10:00 · KUIZ PAGI (Threads / Facebook) · jawapan dalam teks 13:00", "", "```", day["pagi"]["kuiz"], "```", ""]
             if day["pagi"].get("poster"):
-                L += [f"![Poster sapaan pagi](../{day['pagi']['poster']})", ""]
+                L += [f"![Poster ayat pagi](../{day['pagi']['poster']})", ""]
         L += [
               f"### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): {v['tajuk']}", "",
               "> Salin skrip ini ke CapCut / Flow untuk edit video.", "", "> 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).", ""]
@@ -524,7 +527,7 @@ def md_week1(days, minggu=1):
               "- [ ] 🎥 Video storytelling: TikTok · Reels"] + [f"- [ ] 🎞️ Motion grafik {g['jenis']}: TikTok · Reels" for g in day["mg"]] + (["- [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook"] if day.get("ctips") else []) + [
               "- [ ] 🖼️ Carousel: Instagram · Facebook"]
         if day.get("pagi"):
-            L += ["- [ ] 🌅 07:30 Sapaan pagi + poster: Threads · Facebook", "- [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook",
+            L += ["- [ ] 🌅 07:30 Ayat positif pagi + poster: Threads · Facebook", "- [ ] ❓ 10:00 Kuiz pagi: Threads · Facebook",
                   "- [ ] 🌙 22:00 Penutup malam + poster: Threads · Facebook"]
         L += [f"- [ ] ✍️ {t['masa']} {t['jenis']}: Threads · Facebook" for t in day["teks"]]
         if day.get("wa"):
@@ -627,7 +630,7 @@ def md_index(days):
          "| `bina.py` | Semak had aksara dan gaya, jana Markdown, kemas kini worksheet |", "",
          "## Agihan sehari (satu topik, isi berbeza)", "",
          "| Masa | Konten | Untuk | Salin ke |", "|---|---|---|---|",
-         "| 07:30 | 🌅 Sapaan pagi (semangat, tanpa jualan) | Threads · Facebook (latar warna) | Post terus |",
+         "| 07:30 | 🌅 Ayat positif pagi + poster (untuk semua, tanpa jualan) | Threads · Facebook (latar warna) | Post terus |",
          "| 10:00 | ❓ Kuiz pagi (jawapan dalam teks 13:00) | Threads · Facebook | Post terus |",
          "| 09:00 · 18:30 | 🎥 Video storytelling | TikTok pagi · Reels & FB malam | Flow (video AI) + CapCut |",
          "| 11:00 | 🎞️ Video motion grafik: tips | TikTok · Reels · FB | CapCut + Motion Graphics Kit |",
@@ -638,7 +641,7 @@ def md_index(days):
          "| 17:30 | ✍️ Teks: tips praktikal | Threads · Facebook | Post terus |",
          "| 21:00 | ✍️ Teks: info penting / alert | Threads · Facebook | Post terus |",
          "| 20:30 | 📱 IG / FB Stories 3 bingkai (poll · di sebalik tabir · kotak soalan) | Instagram · Facebook | Sticker dalam app |",
-         "| 22:00 | 🌙 Penutup malam + poster (tenang, positif, semangat esok) | Threads · Facebook | Post terus |",
+         "| 22:00 | 🌙 Penutup malam + poster (kata-kata penenang, semangat esok) | Threads · Facebook | Post terus |",
          "| Bila sesuai | 💬 Hard-sell | WhatsApp / group tertutup | Hantar terus |", "",
          "**🚪 Pintu DM (mulai Hari 15):** setiap hari ada kata kunci komen, komen pin TikTok, soalan A/B hujung video, 3 bingkai Stories dan templat balasan DM. "
          "Insight & jadual setiap platform: `INSIGHT_PLATFORM.md`.", "",
