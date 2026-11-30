@@ -127,3 +127,27 @@ FB_PENDEK = {
   "Bila kali terakhir ibu bapa korang periksa pendengaran atau mata? 👂👀",
   "Lupa makin kerap sampai ganggu harian bukan sekadar 'faktor umur' ⚠️ Bawa jumpa doktor."),
 }
+
+# Siri Kulit & Facial Spa (Disember 2026)
+FB_PENDEK.update({'Kulit kusam hujung tahun: aircond, tidur lewat & stres': ('Udara aircond yang kering boleh buat kulit rasa ketat 🥶 Pelembap lepas cuci muka bantu kunci kelembapan. (AAD)',
+                                                            'Kulit korang hujung tahun ni: kusam, kering, berminyak atau okay je? 👇',
+                                                            'Kulit merekah, berdarah atau gatal berpanjangan? Jumpa doktor kulit ⚠️'),
+ 'Cara cuci muka yang betul: 60 saat & air suam': ('Cuci muka 2 kali sehari & lepas berpeluh. Air suam, hujung jari, tepuk kering 🧼 (AAD)',
+                                                   'Apa paling buat korang malas cuci muka malam? 😴 Komen jujur 👇',
+                                                   'Pedih atau merah setiap kali guna pencuci tertentu? Berhenti & jumpa doktor ⚠️'),
+ 'Di sebalik tabir: sesi facial di rumah Momyizz': ('Produk kulit baharu? Uji dulu di kawasan kecil sebelum sapu satu muka 🧴 (AAD)',
+                                                    "Ibu-ibu, bila kali terakhir korang ada 'me time'? 💛",
+                                                    'Kulit luka atau baru buat laser / peel? Tunggu nasihat doktor sebelum facial ⚠️'),
+ 'Soalan paling kerap tentang facial di rumah': ('Kulit sensitif pun boleh dijaga, cuma pilih produk teliti & uji dulu di kawasan kecil 🌸 (AAD)',
+                                                 'Nak cuba facial di rumah, apa paling korang risau: kebersihan, kulit sensitif atau masa? 👇',
+                                                 "Krim 'cerah segera' tanpa notifikasi KKM boleh mengandungi merkuri. Semak dulu ⚠️")})
+FB_PENDEK.update({
+ "Toner: perlu ke tak?": (
+  "Toner digunakan selepas cuci muka, sebelum serum & pelembap. Pilih ikut jenis kulit 💧",
+  "Jujur: korang guna toner? Setiap hari / kadang-kadang / tak pernah 👇",
+  "Pedih, panas atau merah setiap kali guna toner baharu? Berhenti & jumpa doktor kulit ⚠️"),
+ "Susunan skincare: dari nipis ke pekat": (
+  "Susunan skincare: nipis ke pekat. Pagi, SPF jadi langkah terakhir ✨",
+  "Rutin skincare korang berapa langkah? 1–2 / 3–4 / 5 ke atas 👇",
+  "Terlalu banyak produk aktif serentak boleh pedihkan kulit. Kurangkan langkah ⚠️"),
+})

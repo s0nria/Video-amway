@@ -190,3 +190,22 @@ CERITA = [
  "pintu": ("CERITA", "cerita bisnes kecil Momyizz dari rumah"),
  "dm": "Hai [nama] 😊 Terima kasih komen CERITA!\n\nSebelum Momyizz cerita, boleh Momyizz tanya dulu: [nama] tengah cari apa sekarang?\n\n1️⃣ Ilmu kesihatan untuk keluarga\n2️⃣ Produk yang Momyizz guna\n3️⃣ Nak tahu pasal bisnes dari rumah\n\nNanti Momyizz terangkan ikut apa yang [nama] perlukan 💛\n\n(Nota untuk Momyizz: terangkan bisnes hanya di sini, tanpa angka pendapatan; guna bahan rasmi / upline.)"},
 ]
+
+
+# Siri Kulit & Facial Spa (Disember 2026)
+PINTU.update({'Kulit kusam hujung tahun: aircond, tidur lewat & stres': ('SLOT', 'slot facial di rumah Disember + tips kulit segar', 'Kulit korang hujung tahun ni…', 'Kusam & penat 😮\u200d💨', 'Okay je 😌'),
+ 'Cara cuci muka yang betul: 60 saat & air suam': ('CUCI', 'langkah cuci muka 60 saat', 'Korang cuci muka biasanya…', 'Bawah 20 saat ⚡', 'Satu minit ⏱️'),
+ 'Di sebalik tabir: sesi facial di rumah Momyizz': ('SLOT', 'slot facial Disember yang masih kosong', "'Me time' terakhir korang…", 'Minggu ni 💛', 'Tak ingat 🙈'),
+ 'Toner: perlu ke tak?': ('TONER', 'cara guna toner yang betul', 'Korang guna toner?', 'Setiap hari 💧', 'Tak pernah 🙅'),
+ 'Susunan skincare: dari nipis ke pekat': ('SUSUN', 'susunan skincare pagi & malam', 'Rutin skincare korang…', '1–2 langkah 🧴', '5 langkah ke atas ✨'),
+ 'Soalan paling kerap tentang facial di rumah': ('SLOT', 'jawapan penuh + slot facial yang masih ada', 'Facial di rumah, korang lebih risau pasal…', 'Kebersihan 🧼', 'Kulit sensitif 🌸'),
+ 'Kulit sensitif: patch test & bila perlu jumpa doktor kulit': ('SENSITIF', 'cara patch test produk baharu', 'Kulit korang sensitif?', 'Ya, cepat pedih 🌸', 'Tak sangat 😌'),
+ 'Masker muka: berapa kerap & cara betul': ('MASKER', 'cara pakai masker yang betul', 'Korang pakai masker…', 'Setiap minggu 🧖\u200d♀️', 'Jarang sekali 🙈'),
+ 'Facial di rumah vs di spa: apa bezanya': ('SLOT', 'slot facial di rumah yang masih kosong', 'Korang lebih suka…', 'Facial di spa 🏢', 'Facial di rumah 🏡'),
+ 'SPF setiap hari, termasuk selepas facial': ('SPF', 'cara sapu SPF yang cukup', 'SPF dalam rumah?', 'Tetap sapu ☀️', 'Tak perlu 🏠'),
+ 'Hadiah hujung tahun: sesi facial untuk ibu & kawan': ('HADIAH', 'kad hadiah sesi facial', 'Hadiah hujung tahun korang lebih suka…', 'Barang 🎁', 'Pengalaman 💆\u200d♀️'),
+ 'Rutin kulit 5 minit malam untuk ibu sibuk': ('MALAM', 'rutin malam 3 langkah', 'Malam, korang…', 'Cuci muka dulu 🧼', 'Terus tidur 😴'),
+ 'Kulit dari dalam: tidur, air & pemakanan': ('GLOWING', 'pinggan glowing 5 komponen', 'Kulit korang lebih ikut…', 'Skincare 🧴', 'Makanan & tidur 🥗'),
+ 'Kesilapan skincare paling biasa': ('SILAP', 'senarai 7 kesilapan skincare', 'Pernah beli skincare sebab viral?', 'Pernah 🙈', 'Tak pernah ✅'),
+ 'Kulit untuk majlis & cuti sekolah: persediaan 7 hari': ('MAJLIS', 'pelan kulit 7 hari sebelum majlis', 'Ada majlis bulan ni?', 'Ada 🎉', 'Tiada 🙂'),
+ 'Azam kulit 2027 & refleksi akhir tahun': ('2027', 'senarai semak rutin kulit 2027', 'Azam 2027 korang lebih kepada…', 'Kesihatan 💚', 'Kulit & diri ✨')})

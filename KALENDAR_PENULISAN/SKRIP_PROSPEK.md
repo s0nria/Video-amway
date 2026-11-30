@@ -565,3 +565,52 @@ Harga: maklumkan terus kepada prospek; jangan tulis RM atau perkataan percuma / 
 **Susulan**
 
 - Momyizz tanya lagi minggu depan, macam mana tidur [nama] 😊
+
+## Slot facial di rumah (ARTISTRY Skin Nutrition)
+
+> ⚠️ Kulit luka, ruam aktif, jangkitan, jerawat meradang teruk atau baru buat prosedur (laser / peel): rujuk doktor kulit dulu. Tiada janji cerah / hilang jerawat. Harga & slot dalam DM / WhatsApp sahaja.
+
+**Sapa & minta izin**
+
+- Hai [nama] 😊 Terima kasih komen SLOT! Sebelum Momyizz kongsi slot, boleh Momyizz tanya sikit pasal kulit [nama]?
+
+**Keadaan sekarang**
+
+- Kulit [nama] jenis apa: berminyak, kering, kombinasi atau sensitif?
+- Rutin skincare [nama] sekarang berapa langkah?
+
+**Impian**
+
+- Lepas sesi facial, apa yang [nama] paling nak rasa?
+
+**Halangan**
+
+- Selama ni apa yang buat [nama] susah nak buat facial: masa, anak, atau risau kulit tak sesuai?
+
+**Emosi**
+
+- Bila kali terakhir [nama] betul-betul rehat untuk diri sendiri?
+
+**Kesan (lembut)**
+
+- Ada alahan, ruam atau baru buat prosedur kulit? Kalau ada, Momyizz cadang tanya doktor dulu ya.
+
+**Ringkaskan semula**
+
+- Jadi [nama] nak 'me time' di rumah dan kulit rasa segar, tapi susah keluar ke spa. Betul?
+
+**Cadangan**
+
+- Sesi facial di rumah Momyizz guna Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION), lebih kurang [tempoh]. Asasnya di rumah: Cuci muka lembut pagi & malam, pelembap, SPF setiap pagi, tidur & air cukup
+
+**Komitmen**
+
+- [nama] lebih senang hujung minggu atau hari biasa? Slot yang ada: [tarikh / masa].
+
+**Bila prospek kata 'nanti dulu'**
+
+- Takpe 😊 Momyizz simpan nama [nama] dalam senarai, nanti Momyizz maklumkan bila ada slot baru.
+
+Key selling (dari `AMWAY_BRAND/KEY_SELLING.md`): cleanser ikut jenis kulit: terbukti klinikal buang kekotoran termasuk PM2.5, tak keringkan kulit, pH seimbang · Renewing Foaming Cleanser rasmi sesuai kulit sensitif · ARTISTRY Clean: tanpa paraben, ftalat, minyak mineral, surfaktan sulfat · Multi-Defense UV Protect SPF50+/PA++++ langkah terakhir · sesi [tempoh] di rumah pelanggan, kawasan [kawasan]
+
+Harga: maklumkan terus kepada prospek; jangan tulis RM atau perkataan percuma / free dalam mesej.

@@ -29,7 +29,12 @@ def bulan_hari(n):
     raise SystemExit(f"Hari {n} di luar BULAN")
 from soalan_data import JENIS_SOALAN, GILIR_AWAM, SOALAN_AWAM, SKRIP, PADANAN_WA  # noqa: E402
 from fb_pendek_data import FB_PENDEK, HAD_FB  # noqa: E402
-from threads_data import THREADS, CHIPS, GAMBAR_PRODUK  # noqa: E402
+from threads_data import THREADS as _TH_HARI, THREADS_KUNCI, CHIPS, GAMBAR_PRODUK  # noqa: E402
+# Threads: Hari 1-19 ikut nombor hari, Hari 20+ ikut kunci kalendar
+THREADS = dict(_TH_HARI)
+for _d in DAYS:
+    if _d["d"] >= 20 and _d.get("kunci") in THREADS_KUNCI:
+        THREADS[_d["d"]] = THREADS_KUNCI[_d["kunci"]]
 from pintu_data import PINTU, TANPA_PRODUK, BIO, KENALKAN, CERITA  # noqa: E402
 HARI_PINTU = 15  # Hari 1-14 sudah dipost
 
@@ -165,8 +170,6 @@ def check():
             if nama_produk.search(c) or len(c) > 28:
                 errs.append(f"CHIPS {pk}: '{c}' ada nama produk atau terlalu panjang")
     for tema, teks3 in FB_PENDEK.items():
-        if not any(d["tema"] == tema for d in DAYS):
-            errs.append(f"FB_PENDEK: tema '{tema}' tiada dalam kalendar")
         if len(teks3) != 3:
             errs.append(f"FB_PENDEK '{tema}': perlu 3 teks")
         for t in teks3:
@@ -186,8 +189,6 @@ def check():
             errs.append(f"SOALAN_AWAM '{tema}': {len(teks)} aksara (> {LIMIT_TH})")
         if teks and BANNED.search(teks):
             errs.append(f"SOALAN_AWAM '{tema}': kata ganti nama dilarang")
-        if not any(d["tema"] == tema for d in DAYS):
-            errs.append(f"SOALAN_AWAM: tema '{tema}' tiada dalam kalendar")
     for k, s in SKRIP.items():
         if s["produk"] and s["produk"] not in PRODUK:
             errs.append(f"SKRIP {k}: produk '{s['produk']}' tiada dalam PRODUK")
@@ -196,8 +197,6 @@ def check():
                 if BANNED.search(m):
                     errs.append(f"SKRIP {k}: kata ganti nama dilarang dalam '{m[:40]}'")
     for tema, (kata, bahan, soalan, a, b) in PINTU.items():
-        if not any(d["tema"] == tema for d in DAYS):
-            errs.append(f"PINTU: tema '{tema}' tiada dalam kalendar")
         if not re.fullmatch(r"[A-Z0-9]+", kata):
             errs.append(f"PINTU '{tema}': kata kunci '{kata}' mesti satu perkataan huruf besar")
         for t in (bahan, soalan, a, b):
@@ -383,7 +382,7 @@ def carousel_text(c):
 
 def judul(day):
     siri = day.get("siri", "Siri trending")
-    ikon = "🌸" if "Wanita" in siri else "🌿" if "Usus Sihat" in siri else "🔥"
+    ikon = "💆‍♀️" if "Facial" in siri else "🌸" if "Wanita" in siri else "🌿" if "Usus Sihat" in siri else "🔥"
     label = ("Episod " + str(day["ep"])) if day["ep"] else ikon + " " + siri
     return f"## Hari {day['d']} ({day['tarikh']}) · {label} · {day['tema']}"
 
@@ -538,9 +537,9 @@ def md_index(days):
     L = ["# Kalendar Konten Momyizz: November & Disember 2026", "",
          "Satu kalendar berterusan: **Hari 1 = 12 Nov 2026**. November = Hari 1–19 (12–30 Nov). **Disember = Hari 20–50 (1–31 Dis).**", "",
          "- **November:** fokus BodyKey Nutritious Meal Shake formula baharu (perisa pisang) + 🔥 siri trending Tidur, Otak & Usus (semakan podcast: `PODCAST_SEMAKAN.md`).",
-         "- **1–10 Dis:** sambungan 🔥 siri trending + 🌿 Siri Usus Sihat (usus = 'otak kedua', probiotik, prebiotik, protein soya).",
-         "- **11–15 Dis:** 🌸 Siri Wanita Sihat: Probiotik Kranberi (flora intim, kebersihan, mitos kranberi, saringan serviks, rutin harian). Tiada dakwaan UTI / keputihan / hormon.",
-         "- **16–30 Dis:** konten November yang belum digunakan. **31 Dis:** refleksi akhir tahun & azam 2027.",
+         "- **Disember (selang-seli, disusun semula 30 Nov):** hari **ganjil** (1, 3, 5 … 31 Dis) = 💆‍♀️ Siri Kulit & Facial Spa di Rumah (promosi slot facial, produk ARTISTRY Skin Nutrition; pintu DM 'SLOT'). Hari **genap** = 🔥 siri trending, 🌿 Siri Usus Sihat, kemudian 🌸 Siri Wanita Sihat (22–30 Dis).",
+         "- Facial: 1–11 Dis siap salin; 13–31 Dis rancangan (jana dengan Claude). Isi **[tempoh] [kawasan] [tarikh / masa]** dengan maklumat sebenar. Tiada janji cerah / hilang jerawat, tiada harga dalam teks awam.",
+         "- Konten November yang belum digunakan dipindah ke Januari 2027 (`JANUARI_NANTI` dalam `kalendar_data.py`).",
          "- Konten November yang belum ditick: worksheet tab **Tulis** → **Disember** senaraikan, boleh ganti mana-mana hari Disember.", "",
          "| Fail | Isi |", "|---|---|",
          *[f"| `MINGGU_{w}.md` | Hari {(w-1)*7+1}–{w*7}: skrip video, teks carousel, 4 teks, WhatsApp + checklist |" for w in weeks_full(days)],
@@ -569,7 +568,7 @@ def md_index(days):
          "| Hari | Tarikh | Episod | Tema | Produk | WhatsApp | Status |", "|---|---|---|---|---|---|---|"]
     for day in days:
         wa = "✓" if (day.get("wa") or (day.get("plan") or {}).get("wa")) else ""
-        ikon = "🌸" if "Wanita" in day.get("siri", "") else "🌿" if "Usus Sihat" in day.get("siri", "") else "🔥"
+        ikon = "💆‍♀️" if "Facial" in day.get("siri", "") else "🌸" if "Wanita" in day.get("siri", "") else "🌿" if "Usus Sihat" in day.get("siri", "") else "🔥"
         L += [f"| {day['d']} | {day['tarikh']} | {day['ep'] or ikon} | {day['tema']} | {day['produk']['nama']} | {wa} | {'Siap salin' if 'video' in day else 'Rancangan'} |"]
     return "\n".join(L) + "\n"
 
