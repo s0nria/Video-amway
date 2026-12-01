@@ -1,4 +1,5 @@
 // Render overlay.html (lutsinar) atas base.mp4 -> MP4 akhir 1080x1920, 30 fps, tanpa audio.
+// VER=tertutup -> versi dengan poster di hujung.
 // Guna (dari akar repo): node BENGKEL_ARTISTRY/VIDEO_PRAKTIKAL/render_overlay.js <base.mp4> <output.mp4> [saat]
 //   SNAP=0,8,21,25 ... -> simpan bingkai semakan sahaja (snap_<t>.png dalam SNAPDIR)
 const { chromium } = require('playwright');
@@ -13,7 +14,7 @@ const PORT = 8769;
   await new Promise(r => setTimeout(r, 1000));
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
-  await p.goto(`http://localhost:${PORT}/BENGKEL_ARTISTRY/VIDEO_PRAKTIKAL/overlay.html`);
+  await p.goto(`http://localhost:${PORT}/BENGKEL_ARTISTRY/VIDEO_PRAKTIKAL/overlay.html${process.env.VER ? '?v=' + process.env.VER : ''}`);
   await p.waitForFunction(() => window.READY === true, null, { timeout: 60000 });
   const ffArgs = ['-y', '-i', path.resolve(base), '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'png', '-i', '-',
     '-filter_complex', '[0:v][1:v]overlay=0:0:format=auto,format=yuv420p[v]', '-map', '[v]', '-t', String(dur),

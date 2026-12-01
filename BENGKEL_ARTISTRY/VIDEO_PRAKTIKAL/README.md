@@ -16,3 +16,8 @@ Sumber (Google Drive pengguna, 1 Dis 2026): f1 buku nota (0:14), f2 Momyizz rawa
 
 Tiada audio (bunyi bilik). Tiada CTA produk / penafian (ikut pilihan pengguna untuk video personal branding).
 Render: `node BENGKEL_ARTISTRY/VIDEO_PRAKTIKAL/render_overlay.js base.mp4 praktikal.mp4 60.4`
+
+## Versi 2 (1 Dis 2026)
+- Selfie pada 46–49 s (gambar 36) dibuang. Ayat akhir: "Jom rasa urutan Momyizz 💆‍♀️ #MomyizzMobileFacialSpa · Komen SLOT untuk cek 👇".
+- `praktikal_v2_awam` (57.4 s, `list_awam.txt`): tanpa poster.
+- `praktikal_v2_dengan_poster` (60.4 s, `list_tertutup.txt`, `VER=tertutup`): soalan 3.5 s + poster `poster_glow_basic.jpg` 5 s. Poster ada harga, nombor telefon, "FREE", "10 slot terhad" & logo Amway: ikut peraturan BRAND.md, untuk ruang tertutup sahaja (WhatsApp / group tertutup).
