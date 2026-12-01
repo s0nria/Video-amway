@@ -1461,7 +1461,7 @@ C) Makan pedas
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-01.jpg)
+![Poster ayat pagi](../poster/pagi-01-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Kenapa kulit nampak penat hujung tahun?
 
@@ -1753,7 +1753,7 @@ Penat hari ni tanda kita dah berusaha. Rehatlah, esok kita mula semula.
 Letak telefon jauh sikit, tarik nafas perlahan tiga kali, dan beri badan rehat yang dia layak dapat 🌙
 ```
 
-![Poster penutup malam](../poster/malam-01.jpg)
+![Poster penutup malam](../poster/malam-01-9x16.jpg)
 
 ### 🚪 PINTU DM: komen SLOT
 
@@ -1842,7 +1842,7 @@ C) 6 jam
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-02.jpg)
+![Poster ayat pagi](../poster/pagi-02-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Kopi petang yang curi tidur malam
 
@@ -2088,7 +2088,7 @@ Biar fikiran reda, biar badan rehat. Esok tenaga kita lebih penuh.
 Malapkan lampu, kurangkan skrin, dan biar hari ni berlalu dengan tenang ✨
 ```
 
-![Poster penutup malam](../poster/malam-02.jpg)
+![Poster penutup malam](../poster/malam-02-9x16.jpg)
 
 ### 🚪 PINTU DM: komen KOPI
 

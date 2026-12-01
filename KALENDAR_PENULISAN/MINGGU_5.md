@@ -27,7 +27,7 @@ C) Gluten
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-10.jpg)
+![Poster ayat pagi](../poster/pagi-10-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Telur setiap pagi: kebiasaan lama yang ada sains
 
@@ -285,7 +285,7 @@ Persediaan kecil malam ni, pagi esok lebih tenang.
 Sediakan satu benda untuk esok, kemudian lepaskan fikiran dan tidur 🌙
 ```
 
-![Poster penutup malam](../poster/malam-10.jpg)
+![Poster penutup malam](../poster/malam-10-9x16.jpg)
 
 ### 🚪 PINTU DM: komen SARAPAN
 
@@ -371,7 +371,7 @@ B) Salah, boleh, tapi pilih produk teliti & uji dulu
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-11.jpg)
+![Poster ayat pagi](../poster/pagi-11-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): 5 soalan paling kerap pasal facial di rumah
 
@@ -645,7 +645,7 @@ Terima kasih pada diri sendiri sebab terus bertahan minggu ni.
 Tutup telefon awal sikit malam ni dan habiskan masa dengan orang tersayang 💛
 ```
 
-![Poster penutup malam](../poster/malam-11.jpg)
+![Poster penutup malam](../poster/malam-11-9x16.jpg)
 
 ### 🚪 PINTU DM: komen SLOT
 
@@ -733,7 +733,7 @@ C) Enzim perut
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-12.jpg)
+![Poster ayat pagi](../poster/pagi-12-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Cabaran 30 jenis tumbuhan seminggu
 
@@ -1008,7 +1008,7 @@ Tak perlu buat semua. Cukup buat apa yang buat hati tenang.
 Hujung minggu ialah masa untuk isi semula tenaga, bukan kejar semuanya 🌿
 ```
 
-![Poster penutup malam](../poster/malam-12.jpg)
+![Poster penutup malam](../poster/malam-12-9x16.jpg)
 
 ### 🚪 PINTU DM: komen 30
 
@@ -1096,7 +1096,7 @@ C) 30 hari
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-13.jpg)
+![Poster ayat pagi](../poster/pagi-13-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Kulit sensitif? Uji dulu sebelum sapu satu muka
 
@@ -1371,7 +1371,7 @@ Minggu baru bermula esok. Bukan perlu sempurna, cukup bersedia.
 Sediakan apa yang perlu, kemudian beri diri izin untuk tidur awal 🌙
 ```
 
-![Poster penutup malam](../poster/malam-13.jpg)
+![Poster penutup malam](../poster/malam-13-9x16.jpg)
 
 ### 🚪 PINTU DM: komen SENSITIF
 
@@ -1458,7 +1458,7 @@ B) Belum
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-14.jpg)
+![Poster ayat pagi](../poster/pagi-14-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): 'Leaky gut' tengah viral. Ini faktanya
 
@@ -1734,7 +1734,7 @@ Tak semua berita perlu dibawa tidur. Fokus pada apa yang boleh dikawal.
 Tutup aplikasi, tarik nafas perlahan, dan biar fikiran berehat 💛
 ```
 
-![Poster penutup malam](../poster/malam-14.jpg)
+![Poster penutup malam](../poster/malam-14-9x16.jpg)
 
 ### 🚪 PINTU DM: komen FAKTA
 
@@ -1821,7 +1821,7 @@ B) Masker berlabel, ikut arahan
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-15.jpg)
+![Poster ayat pagi](../poster/pagi-15-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Masker setiap hari, lagi bagus?
 
@@ -2077,7 +2077,7 @@ Rehat bukan tanda lemah. Rehat ialah cara kita pulih untuk esok.
 Cuba 5 minit tanpa skrin sebelum tidur. Dengar nafas sendiri ✨
 ```
 
-![Poster penutup malam](../poster/malam-15.jpg)
+![Poster penutup malam](../poster/malam-15-9x16.jpg)
 
 ### 🚪 PINTU DM: komen MASKER
 
@@ -2164,7 +2164,7 @@ C) Rambut
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-16.jpg)
+![Poster ayat pagi](../poster/pagi-16-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Ikan kembung: makanan otak yang murah
 
@@ -2451,7 +2451,7 @@ Tulis apa yang perlu dibuat esok, kemudian lepaskan. Kertas boleh ingat untuk ki
 Fikiran yang lapang, tidur yang lena 🌙
 ```
 
-![Poster penutup malam](../poster/malam-16.jpg)
+![Poster penutup malam](../poster/malam-16-9x16.jpg)
 
 ### 🚪 PINTU DM: komen IKAN
 
