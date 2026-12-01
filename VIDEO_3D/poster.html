@@ -15,6 +15,7 @@ svg.bg{position:absolute;inset:0}
 .foto{position:absolute;inset:0;width:1080px;height:1350px;object-fit:cover}
 .kad{position:absolute;left:70px;right:70px;border-radius:44px;padding:56px 50px 60px;box-shadow:0 18px 50px rgba(0,0,0,.18)}
 .kad .label{position:static;margin-bottom:22px}
+.kad .hijri{text-align:center;font:800 28px "Nunito";letter-spacing:3px;text-transform:uppercase;margin:-12px 0 24px;opacity:.85}
 .kad .title{position:static;margin-bottom:26px}
 .kad .body{position:static}
 .wmp{position:absolute;bottom:56px;left:50%;transform:translateX(-50%);padding:10px 26px;border-radius:30px;font:800 30px 'Nunito'}
@@ -60,6 +61,7 @@ if(P.img){
  document.getElementById('p').innerHTML=`<img class="foto" src="latar/${P.img}.jpg" style="height:${H}px;object-position:${VT?(P.cropx_vt??50)+'% 50%':'center '+(SQ?(P.crop_sq??50):50)+'%'}">
   <div class="kad" id="k" style="${VT?'left:70px;right:150px;':''}background:${gelap?'rgba(18,24,38,.66)':'rgba(251,249,244,.90)'};color:${gelap?'#F6F1E4':'#3E3A33'}">
    <div class="label" style="color:${gelap?'#E9DDB4':'#8A6E52'}">${P.label}</div>
+   ${P.hijri?`<div class="hijri" style="color:${gelap?'#E9DDB4':'#8A6E52'}">${P.hijri}</div>`:""}
    ${P.tajuk?`<div class="title" id="t">${P.tajuk}</div>`:""}
    <div class="body" id="b" style="${P.tajuk?"":"font-size:66px;line-height:1.3"}">${P.teks}</div></div>
   <div class="wmp" style="${VT?'bottom:510px;left:505px;':''}background:${gelap?'rgba(18,24,38,.66)':'rgba(251,249,244,.9)'};color:${gelap?'#E9DDB4':'#556A4C'}">@empayarbiz_momyizz</div>`;

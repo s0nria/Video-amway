@@ -37,6 +37,7 @@ for _d in DAYS:
         THREADS[_d["d"]] = THREADS_KUNCI[_d["kunci"]]
 from pintu_data import PINTU, TANPA_PRODUK, BIO, KENALKAN, CERITA  # noqa: E402
 from pagi_data import PAGI, MALAM  # noqa: E402
+from hijri_data import HIJRI  # noqa: E402
 HARI_MINGGU = ["Isnin", "Selasa", "Rabu", "Khamis", "Jumaat", "Sabtu", "Ahad"]
 EMOJI = re.compile("[\U0001F300-\U0001FAFF\u2600-\u27BF\u2B50\u2764]")
 
@@ -54,6 +55,9 @@ def poster_data(days):
         n = day["d"] - 19
         t = datetime.date.fromisoformat(MULA) + datetime.timedelta(days=day["d"] - 1)
         label = f"{HARI_MINGGU[t.weekday()]} · {t.day} {BLN_PENDEK[t.month - 1]}"
+        esok = t + datetime.timedelta(days=1)
+        hj_pagi = HIJRI[(t.year, t.month, t.day)]
+        hj_malam = "Malam " + HIJRI[(esok.year, esok.month, esok.day)]  # selepas Maghrib hari Hijrah berganti
         isi = PAGI[day["tema"]][0]  # ayat penuh, tanpa 'selamat pagi' (permintaan pengguna 30 Nov 2026)
         img = (n - 1) % 6 + 1  # latar CC0 berefek (VIDEO_3D/latar, latar_efek.py)
         pos_p = {1: "bawah", 2: "bawah", 3: "atas", 4: "atas", 5: "bawah", 6: "bawah"}[img]  # elak tutup subjek gambar
@@ -63,8 +67,8 @@ def poster_data(days):
         # versi 9:16 (TikTok): (kedudukan kad, potongan gambar mendatar %)
         vt_p = {1: ("atas", 50), 3: ("atas", 50), 4: ("atas", 50)}.get(img, ("bawah", 50))
         vt_m = {1: ("atas", 20)}.get(img, ("bawah", 50))
-        out[f"pagi-{n:02d}"] = {"jenis": "pagi", "v": n % 4, "img": f"pagi-{img}", "pos": pos_p, "pos_sq": sq_p[0], "crop_sq": sq_p[1], "pos_vt": vt_p[0], "cropx_vt": vt_p[1], "label": label, "tajuk": "", "teks": isi}
-        out[f"malam-{n:02d}"] = {"jenis": "malam", "v": n % 4, "img": f"malam-{img}", "pos": "bawah", "pos_sq": sq_m[0], "crop_sq": sq_m[1], "pos_vt": vt_m[0], "cropx_vt": vt_m[1], "label": label, "tajuk": "", "teks": MALAM[day["tema"]][1]}
+        out[f"pagi-{n:02d}"] = {"jenis": "pagi", "v": n % 4, "img": f"pagi-{img}", "hijri": hj_pagi, "pos": pos_p, "pos_sq": sq_p[0], "crop_sq": sq_p[1], "pos_vt": vt_p[0], "cropx_vt": vt_p[1], "label": label, "tajuk": "", "teks": isi}
+        out[f"malam-{n:02d}"] = {"jenis": "malam", "v": n % 4, "img": f"malam-{img}", "hijri": hj_malam, "pos": "bawah", "pos_sq": sq_m[0], "crop_sq": sq_m[1], "pos_vt": vt_m[0], "cropx_vt": vt_m[1], "label": label, "tajuk": "", "teks": MALAM[day["tema"]][1]}
     open(os.path.join(ROOT, "VIDEO_3D", "poster_data.js"), "w", encoding="utf-8").write(
         "window.POSTER=" + json.dumps(out, ensure_ascii=False) + ";\n")
     return out
