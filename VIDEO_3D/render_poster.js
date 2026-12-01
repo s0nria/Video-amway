@@ -6,12 +6,16 @@ global.window = {}; eval(fs.readFileSync(path.join(__dirname, 'poster_data.js'),
 const keys = process.argv.slice(2).length ? process.argv.slice(2) : Object.keys(window.POSTER);
 const out = path.join(__dirname, '..', 'poster'); fs.mkdirSync(out, { recursive: true });
 (async () => {
-  const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1080, height: 1350 } });
-  for (const k of keys) {
-    await p.goto('file://' + path.join(__dirname, 'poster.html') + '?k=' + k);
-    await p.waitForFunction(() => window.READY === true);
-    await p.screenshot({ path: path.join(out, k + '.jpg'), type: 'jpeg', quality: 86 });
-    console.log(k);
+  const b = await chromium.launch();
+  for (const [suf, h, s] of [['', 1350, ''], ['-1x1', 1080, '&s=1x1']]) {   // 4:5 (FB / Threads) & 1:1 (Instagram)
+    const p = await b.newPage({ viewport: { width: 1080, height: h } });
+    for (const k of keys) {
+      await p.goto('file://' + path.join(__dirname, 'poster.html') + '?k=' + k + s);
+      await p.waitForFunction(() => window.READY === true);
+      await p.screenshot({ path: path.join(out, k + suf + '.jpg'), type: 'jpeg', quality: 86 });
+      console.log(k + suf);
+    }
+    await p.close();
   }
   await b.close();
 })();
