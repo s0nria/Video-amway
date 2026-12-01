@@ -41,8 +41,8 @@ HARI_MINGGU = ["Isnin", "Selasa", "Rabu", "Khamis", "Jumaat", "Sabtu", "Ahad"]
 EMOJI = re.compile("[\U0001F300-\U0001FAFF\u2600-\u27BF\u2B50\u2764]")
 
 
-def poster_path(jenis, d):
-    rel = f"poster/{jenis}-{d - 19:02d}.jpg"
+def poster_path(jenis, d, suf=""):
+    rel = f"poster/{jenis}-{d - 19:02d}{suf}.jpg"
     return rel if os.path.exists(os.path.join(ROOT, rel)) else None
 
 
@@ -57,8 +57,11 @@ def poster_data(days):
         isi = PAGI[day["tema"]][0]  # ayat penuh, tanpa 'selamat pagi' (permintaan pengguna 30 Nov 2026)
         img = (n - 1) % 6 + 1  # latar CC0 berefek (VIDEO_3D/latar, latar_efek.py)
         pos_p = {1: "bawah", 2: "bawah", 3: "atas", 4: "atas", 5: "bawah", 6: "bawah"}[img]  # elak tutup subjek gambar
-        out[f"pagi-{n:02d}"] = {"jenis": "pagi", "v": n % 4, "img": f"pagi-{img}", "pos": pos_p, "label": label, "tajuk": "", "teks": isi}
-        out[f"malam-{n:02d}"] = {"jenis": "malam", "v": n % 4, "img": f"malam-{img}", "pos": "bawah", "label": label, "tajuk": "", "teks": MALAM[day["tema"]][1]}
+        # versi 1:1 (Instagram): (kedudukan kad, potongan gambar menegak %)
+        sq_p = {1: ("atas", 30), 2: ("bawah", 10), 3: ("atas", 85), 4: ("atas", 85), 5: ("bawah", 10), 6: ("bawah", 10)}[img]
+        sq_m = {1: ("bawah", 90), 5: ("atas", 90)}.get(img, ("bawah", 10))
+        out[f"pagi-{n:02d}"] = {"jenis": "pagi", "v": n % 4, "img": f"pagi-{img}", "pos": pos_p, "pos_sq": sq_p[0], "crop_sq": sq_p[1], "label": label, "tajuk": "", "teks": isi}
+        out[f"malam-{n:02d}"] = {"jenis": "malam", "v": n % 4, "img": f"malam-{img}", "pos": "bawah", "pos_sq": sq_m[0], "crop_sq": sq_m[1], "label": label, "tajuk": "", "teks": MALAM[day["tema"]][1]}
     open(os.path.join(ROOT, "VIDEO_3D", "poster_data.js"), "w", encoding="utf-8").write(
         "window.POSTER=" + json.dumps(out, ensure_ascii=False) + ";\n")
     return out
@@ -408,8 +411,8 @@ def to_json():
             d["ctips"] = carousel_tips(teks[2])
             if day["tema"] in PAGI and day["d"] >= 20:
                 sapa, soalan, pilihan, huruf = PAGI[day["tema"]]
-                d["pagi"] = {"sapaan": sapa, "kuiz": kuiz_teks(soalan, pilihan), "poster": poster_path("pagi", day["d"])}
-                d["malam"] = {"teks": MALAM[day["tema"]][0], "poster": poster_path("malam", day["d"])}
+                d["pagi"] = {"sapaan": sapa, "kuiz": kuiz_teks(soalan, pilihan), "poster": poster_path("pagi", day["d"]), "poster_ig": poster_path("pagi", day["d"], "-1x1")}
+                d["malam"] = {"teks": MALAM[day["tema"]][0], "poster": poster_path("malam", day["d"]), "poster_ig": poster_path("malam", day["d"], "-1x1")}
                 info = re.sub(r"^Info ringkas:\s*", "", d["teks"][0]["t"])
                 d["teks"][0]["t"] = jawapan_awal(pilihan, huruf) + info[:1].upper() + info[1:]
                 d["teks"][0]["jenis"] = "Info: jawapan kuiz 10:00"
