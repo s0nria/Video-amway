@@ -24,11 +24,11 @@ svg.bg{position:absolute;inset:0}
 </head>
 <body>
 <div id="p"></div>
-<script>if(new URLSearchParams(location.search).get('s')==='1x1'){document.getElementById('p').style.height='1080px'}</script>
+<script>{const z=new URLSearchParams(location.search).get('s');if(z==='1x1')document.getElementById('p').style.height='1080px';if(z==='9x16')document.getElementById('p').style.height='1920px'}</script>
 <script>
 const q=new URLSearchParams(location.search), P=window.POSTER[q.get('k')];
-const SQ=q.get('s')==='1x1', H=SQ?1080:1350;  // 1:1 untuk Instagram, 4:5 untuk FB / Threads
-if(SQ){document.documentElement.style.height=document.body.style.height=H+'px';}
+const SQ=q.get('s')==='1x1', VT=q.get('s')==='9x16', H=SQ?1080:VT?1920:1350;  // 1:1 Instagram, 9:16 TikTok (safe zone: atas 160, bawah 480, kanan 140)
+if(SQ||VT){document.documentElement.style.height=document.body.style.height=H+'px';}
 const pagi=P.jenis==='pagi', v=P.v;
 const T={
  pagi:[
@@ -57,16 +57,17 @@ function motif(){
 }
 if(P.img){
  const gelap=!pagi;
- document.getElementById('p').innerHTML=`<img class="foto" src="latar/${P.img}.jpg" style="height:${H}px;object-position:center ${SQ?(P.crop_sq??50):50}%">
-  <div class="kad" id="k" style="background:${gelap?'rgba(18,24,38,.66)':'rgba(251,249,244,.90)'};color:${gelap?'#F6F1E4':'#3E3A33'}">
+ document.getElementById('p').innerHTML=`<img class="foto" src="latar/${P.img}.jpg" style="height:${H}px;object-position:${VT?(P.cropx_vt??50)+'% 50%':'center '+(SQ?(P.crop_sq??50):50)+'%'}">
+  <div class="kad" id="k" style="${VT?'left:70px;right:150px;':''}background:${gelap?'rgba(18,24,38,.66)':'rgba(251,249,244,.90)'};color:${gelap?'#F6F1E4':'#3E3A33'}">
    <div class="label" style="color:${gelap?'#E9DDB4':'#8A6E52'}">${P.label}</div>
    ${P.tajuk?`<div class="title" id="t">${P.tajuk}</div>`:""}
    <div class="body" id="b" style="${P.tajuk?"":"font-size:66px;line-height:1.3"}">${P.teks}</div></div>
-  <div class="wmp" style="background:${gelap?'rgba(18,24,38,.66)':'rgba(251,249,244,.9)'};color:${gelap?'#E9DDB4':'#556A4C'}">@empayarbiz_momyizz</div>`;
+  <div class="wmp" style="${VT?'bottom:510px;left:505px;':''}background:${gelap?'rgba(18,24,38,.66)':'rgba(251,249,244,.9)'};color:${gelap?'#E9DDB4':'#556A4C'}">@empayarbiz_momyizz</div>`;
  Promise.all([document.fonts.ready,new Promise(r=>{const im=document.querySelector('.foto');im.complete?r():im.onload=r})]).then(()=>{
   const k=document.getElementById('k'),b=document.getElementById('b');let fs=P.tajuk?56:66;b.style.fontSize=fs+'px';
-  while(k.offsetHeight>(SQ?560:700)&&fs>38){fs-=2;b.style.fontSize=fs+'px'}
+  while(k.offsetHeight>(SQ?560:VT?760:700)&&fs>38){fs-=2;b.style.fontSize=fs+'px'}
   const POS=SQ?(P.pos_sq||P.pos):P.pos;
+  if(VT){const PV=P.pos_vt||POS;k.style.top=(PV==='atas'?240:1920-480-90-k.offsetHeight)+'px';window.READY=true;return;}
   k.style.top=(POS==='atas'?(SQ?90:140):POS==='bawah'?H-k.offsetHeight-(SQ?120:150):(H-k.offsetHeight)/2)+'px';
   window.READY=true;});
 }else{

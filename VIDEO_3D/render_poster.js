@@ -1,5 +1,5 @@
 // Render poster sapaan pagi & penutup malam: node VIDEO_3D/render_poster.js [kunci...]
-// Data: poster_data.js (dijana oleh KALENDAR_PENULISAN/bina.py). Hasil: poster/<kunci>.jpg (1080x1350)
+// Data: poster_data.js (dijana oleh KALENDAR_PENULISAN/bina.py). Hasil: poster/<kunci>-9x16.jpg (1080x1920, TikTok) & poster/<kunci>-1x1.jpg (1080x1080, Instagram)
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
 global.window = {}; eval(fs.readFileSync(path.join(__dirname, 'poster_data.js'), 'utf8'));
@@ -7,7 +7,7 @@ const keys = process.argv.slice(2).length ? process.argv.slice(2) : Object.keys(
 const out = path.join(__dirname, '..', 'poster'); fs.mkdirSync(out, { recursive: true });
 (async () => {
   const b = await chromium.launch();
-  for (const [suf, h, s] of [['', 1350, ''], ['-1x1', 1080, '&s=1x1']]) {   // 4:5 (FB / Threads) & 1:1 (Instagram)
+  for (const [suf, h, s] of [['-9x16', 1920, '&s=9x16'], ['-1x1', 1080, '&s=1x1']]) {   // 9:16 (TikTok) & 1:1 (Instagram)
     const p = await b.newPage({ viewport: { width: 1080, height: h } });
     for (const k of keys) {
       await p.goto('file://' + path.join(__dirname, 'poster.html') + '?k=' + k + s);

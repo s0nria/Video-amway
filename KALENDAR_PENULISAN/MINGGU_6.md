@@ -26,7 +26,7 @@ B) Keperluan
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-17.jpg)
+![Poster ayat pagi](../poster/pagi-17-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Tak sempat ke spa? Spa datang ke rumah
 
@@ -292,7 +292,7 @@ Tak perlu kuat setiap masa. Penat itu normal, menangis pun tak apa.
 Rehatlah malam ni. Esok, kita bangkit semula 💛
 ```
 
-![Poster penutup malam](../poster/malam-17.jpg)
+![Poster penutup malam](../poster/malam-17-9x16.jpg)
 
 ### 🚪 PINTU DM: komen SLOT
 
@@ -380,7 +380,7 @@ C) Alkohol
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-18.jpg)
+![Poster ayat pagi](../poster/pagi-18-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Tempe & soya: protein yang mesra usus
 
@@ -653,7 +653,7 @@ Puji diri sendiri sebelum tidur: hari ni dah buat yang terbaik.
 Usaha kecil pun tetap usaha. Esok kita teruskan dengan semangat baru 🌿
 ```
 
-![Poster penutup malam](../poster/malam-18.jpg)
+![Poster penutup malam](../poster/malam-18-9x16.jpg)
 
 ### 🚪 PINTU DM: komen TEMPE
 
@@ -741,7 +741,7 @@ C) Sekali sehari cukup
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-19.jpg)
+![Poster ayat pagi](../poster/pagi-19-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Dalam rumah pun perlu SPF?
 
@@ -1016,7 +1016,7 @@ Hujung minggu bukan untuk kejar semua, tapi untuk isi semula tenaga.
 Rehatkan kaki, minum air, dan simpan kenangan baik hari ni dalam hati 💛
 ```
 
-![Poster penutup malam](../poster/malam-19.jpg)
+![Poster penutup malam](../poster/malam-19-9x16.jpg)
 
 ### 🚪 PINTU DM: komen SPF
 
@@ -1104,7 +1104,7 @@ C) 8
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-20.jpg)
+![Poster ayat pagi](../poster/pagi-20-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Apa yang baik untuk jantung, baik untuk otak
 
@@ -1360,7 +1360,7 @@ Tabiat baik bukan perlombaan. Satu langkah kecil yang kekal sudah memadai.
 Esok minggu baru. Pilih satu tabiat untuk diteruskan ❤️
 ```
 
-![Poster penutup malam](../poster/malam-20.jpg)
+![Poster penutup malam](../poster/malam-20-9x16.jpg)
 
 ### 🚪 PINTU DM: komen TABIAT
 
@@ -1444,7 +1444,7 @@ B) Pengalaman
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-21.jpg)
+![Poster ayat pagi](../poster/pagi-21-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Hadiah yang lebih diingati daripada barang
 
@@ -1704,7 +1704,7 @@ Hadiah paling berharga kadang-kadang hanyalah perhatian.
 Sebelum tidur, hantar satu mesej terima kasih kepada orang yang kita sayang 💛
 ```
 
-![Poster penutup malam](../poster/malam-21.jpg)
+![Poster penutup malam](../poster/malam-21-9x16.jpg)
 
 ### 🚪 PINTU DM: komen HADIAH
 
@@ -1791,7 +1791,7 @@ C) Salmonella
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-22.jpg)
+![Poster ayat pagi](../poster/pagi-22-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Bakteria baik bukan di usus je
 
@@ -2076,7 +2076,7 @@ Dengar badan. Kalau penat, tidurlah awal. Esok kita lebih kuat.
 Kalau risau, tulis dan lepaskan. Malam ni untuk rehat 🌙
 ```
 
-![Poster penutup malam](../poster/malam-22.jpg)
+![Poster penutup malam](../poster/malam-22-9x16.jpg)
 
 ### 🚪 PINTU DM: komen WANITA
 
@@ -2163,7 +2163,7 @@ B) Supaya mekap esok lebih cantik
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-23.jpg)
+![Poster ayat pagi](../poster/pagi-23-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Penat sangat, nak terus tidur?
 
@@ -2419,7 +2419,7 @@ Lima minit untuk diri sendiri sebelum tidur. Kita layak dihargai.
 Rutin kecil ialah tanda kita sayang diri sendiri ✨
 ```
 
-![Poster penutup malam](../poster/malam-23.jpg)
+![Poster penutup malam](../poster/malam-23-9x16.jpg)
 
 ### 🚪 PINTU DM: komen MALAM
 

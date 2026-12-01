@@ -26,7 +26,7 @@ B) Salah
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-24.jpg)
+![Poster ayat pagi](../poster/pagi-24-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Makin wangi, makin bersih?
 
@@ -295,7 +295,7 @@ Kurang risau, kurang bandingkan diri. Esok hati lebih ringan.
 Lepaskan satu perkara yang buat kita rasa berat malam ni 💛
 ```
 
-![Poster penutup malam](../poster/malam-24.jpg)
+![Poster penutup malam](../poster/malam-24-9x16.jpg)
 
 ### 🚪 PINTU DM: komen SELESA
 
@@ -383,7 +383,7 @@ C) Gula
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-25.jpg)
+![Poster ayat pagi](../poster/pagi-25-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Skincare penuh rak, kulit tetap kusam?
 
@@ -637,7 +637,7 @@ Tidur yang cukup ialah rehat terbaik untuk badan pulih.
 Semoga hari ni penuh gelak ketawa bersama orang tersayang 🌙
 ```
 
-![Poster penutup malam](../poster/malam-25.jpg)
+![Poster penutup malam](../poster/malam-25-9x16.jpg)
 
 ### 🚪 PINTU DM: komen GLOWING
 
@@ -724,7 +724,7 @@ C) Supaya tahan lama
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-26.jpg)
+![Poster ayat pagi](../poster/pagi-26-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Jus kranberi kotak, sihat ke?
 
@@ -999,7 +999,7 @@ Perlahan pun tetap maju. Teruskan perjalanan dengan tenang.
 Semoga esok penuh rehat & bahagia 💛
 ```
 
-![Poster penutup malam](../poster/malam-26.jpg)
+![Poster penutup malam](../poster/malam-26-9x16.jpg)
 
 ### 🚪 PINTU DM: komen LABEL
 
@@ -1085,7 +1085,7 @@ B) Jerawat cepat hilang
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-27.jpg)
+![Poster ayat pagi](../poster/pagi-27-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): 5 kesilapan skincare yang Momyizz pun pernah buat
 
@@ -1352,7 +1352,7 @@ Silap itu sebahagian daripada belajar. Esok cuba lagi.
 Jangan marah diri sendiri. Minggu terakhir 2026 bermula esok, jom habiskan dengan baik 💛
 ```
 
-![Poster penutup malam](../poster/malam-27.jpg)
+![Poster penutup malam](../poster/malam-27-9x16.jpg)
 
 ### 🚪 PINTU DM: komen SILAP
 
@@ -1440,7 +1440,7 @@ C) X-ray dada
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-28.jpg)
+![Poster ayat pagi](../poster/pagi-28-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Bila kali terakhir korang buat Pap smear?
 
@@ -1695,7 +1695,7 @@ Menjaga diri bukan pentingkan diri. Kita penting.
 Kalau ada pemeriksaan kesihatan yang tertangguh, tulis dalam kalendar malam ni 🌙
 ```
 
-![Poster penutup malam](../poster/malam-28.jpg)
+![Poster penutup malam](../poster/malam-28-9x16.jpg)
 
 ### 🚪 PINTU DM: komen SARINGAN
 
@@ -1781,7 +1781,7 @@ B) Tak, kekal dengan produk biasa
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-29.jpg)
+![Poster ayat pagi](../poster/pagi-29-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Ada majlis minggu depan? Pelan kulit 7 hari
 
@@ -2051,7 +2051,7 @@ Senyuman paling cantik datang dari badan yang cukup rehat.
 Rehatkan kaki dan minda. Semoga esok menyeronokkan 💛
 ```
 
-![Poster penutup malam](../poster/malam-29.jpg)
+![Poster penutup malam](../poster/malam-29-9x16.jpg)
 
 ### 🚪 PINTU DM: komen MAJLIS
 
@@ -2139,7 +2139,7 @@ C) Saiz paket
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-30.jpg)
+![Poster ayat pagi](../poster/pagi-30-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Rutin wanita sihat versi Momyizz
 
@@ -2410,7 +2410,7 @@ Apa satu perkara yang kita bangga capai tahun ni?
 Kecil pun tak apa. Tidur lena, esok kita tutup tahun dengan senyuman 🌙
 ```
 
-![Poster penutup malam](../poster/malam-30.jpg)
+![Poster penutup malam](../poster/malam-30-9x16.jpg)
 
 ### 🚪 PINTU DM: komen RUTIN
 

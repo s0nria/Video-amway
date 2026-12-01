@@ -60,8 +60,11 @@ def poster_data(days):
         # versi 1:1 (Instagram): (kedudukan kad, potongan gambar menegak %)
         sq_p = {1: ("atas", 30), 2: ("bawah", 10), 3: ("atas", 85), 4: ("atas", 85), 5: ("bawah", 10), 6: ("bawah", 10)}[img]
         sq_m = {1: ("bawah", 90), 5: ("atas", 90)}.get(img, ("bawah", 10))
-        out[f"pagi-{n:02d}"] = {"jenis": "pagi", "v": n % 4, "img": f"pagi-{img}", "pos": pos_p, "pos_sq": sq_p[0], "crop_sq": sq_p[1], "label": label, "tajuk": "", "teks": isi}
-        out[f"malam-{n:02d}"] = {"jenis": "malam", "v": n % 4, "img": f"malam-{img}", "pos": "bawah", "pos_sq": sq_m[0], "crop_sq": sq_m[1], "label": label, "tajuk": "", "teks": MALAM[day["tema"]][1]}
+        # versi 9:16 (TikTok): (kedudukan kad, potongan gambar mendatar %)
+        vt_p = {1: ("atas", 50), 3: ("atas", 50), 4: ("atas", 50)}.get(img, ("bawah", 50))
+        vt_m = {1: ("atas", 20)}.get(img, ("bawah", 50))
+        out[f"pagi-{n:02d}"] = {"jenis": "pagi", "v": n % 4, "img": f"pagi-{img}", "pos": pos_p, "pos_sq": sq_p[0], "crop_sq": sq_p[1], "pos_vt": vt_p[0], "cropx_vt": vt_p[1], "label": label, "tajuk": "", "teks": isi}
+        out[f"malam-{n:02d}"] = {"jenis": "malam", "v": n % 4, "img": f"malam-{img}", "pos": "bawah", "pos_sq": sq_m[0], "crop_sq": sq_m[1], "pos_vt": vt_m[0], "cropx_vt": vt_m[1], "label": label, "tajuk": "", "teks": MALAM[day["tema"]][1]}
     open(os.path.join(ROOT, "VIDEO_3D", "poster_data.js"), "w", encoding="utf-8").write(
         "window.POSTER=" + json.dumps(out, ensure_ascii=False) + ";\n")
     return out
@@ -411,8 +414,8 @@ def to_json():
             d["ctips"] = carousel_tips(teks[2])
             if day["tema"] in PAGI and day["d"] >= 20:
                 sapa, soalan, pilihan, huruf = PAGI[day["tema"]]
-                d["pagi"] = {"sapaan": sapa, "kuiz": kuiz_teks(soalan, pilihan), "poster": poster_path("pagi", day["d"]), "poster_ig": poster_path("pagi", day["d"], "-1x1")}
-                d["malam"] = {"teks": MALAM[day["tema"]][0], "poster": poster_path("malam", day["d"]), "poster_ig": poster_path("malam", day["d"], "-1x1")}
+                d["pagi"] = {"sapaan": sapa, "kuiz": kuiz_teks(soalan, pilihan), "poster": poster_path("pagi", day["d"], "-9x16"), "poster_ig": poster_path("pagi", day["d"], "-1x1")}
+                d["malam"] = {"teks": MALAM[day["tema"]][0], "poster": poster_path("malam", day["d"], "-9x16"), "poster_ig": poster_path("malam", day["d"], "-1x1")}
                 info = re.sub(r"^Info ringkas:\s*", "", d["teks"][0]["t"])
                 d["teks"][0]["t"] = jawapan_awal(pilihan, huruf) + info[:1].upper() + info[1:]
                 d["teks"][0]["jenis"] = "Info: jawapan kuiz 10:00"

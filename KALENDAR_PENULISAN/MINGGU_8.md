@@ -27,7 +27,7 @@ C) 66 hari
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-31.jpg)
+![Poster ayat pagi](../poster/pagi-31-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Terima kasih 2026 💛
 
@@ -291,7 +291,7 @@ Bawa satu tabiat baik ke 2027. Lepaskan yang memberatkan.
 Terima kasih sudi belajar dan bertahan bersama Momyizz sepanjang tahun ni. Semoga tahun baru lebih sihat & tenang ✨
 ```
 
-![Poster penutup malam](../poster/malam-31.jpg)
+![Poster penutup malam](../poster/malam-31-9x16.jpg)
 
 ### 🚪 PINTU DM: komen 2027
 

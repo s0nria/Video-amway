@@ -27,7 +27,7 @@ C) Air ais
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-03.jpg)
+![Poster ayat pagi](../poster/pagi-03-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Korang cuci muka berapa saat?
 
@@ -287,7 +287,7 @@ Tak semua perkara perlu selesai hari ni. Yang penting, kita dah cuba.
 Selebihnya kita sambung esok, dengan hati yang lebih ringan 🌙
 ```
 
-![Poster penutup malam](../poster/malam-03.jpg)
+![Poster penutup malam](../poster/malam-03-9x16.jpg)
 
 ### 🚪 PINTU DM: komen CUCI
 
@@ -374,7 +374,7 @@ C) Usus besar
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-04.jpg)
+![Poster ayat pagi](../poster/pagi-04-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Makan sihat, tapi masih letih?
 
@@ -654,7 +654,7 @@ Terima kasih badan, sebab bekerja keras untuk kita hari ni.
 Rehatkan dia dengan tidur yang cukup. Esok kita jaga dia lebih baik lagi 🌿
 ```
 
-![Poster penutup malam](../poster/malam-04.jpg)
+![Poster penutup malam](../poster/malam-04-9x16.jpg)
 
 ### 🚪 PINTU DM: komen USUS
 
@@ -742,7 +742,7 @@ C) Campur dengan produk lain
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-05.jpg)
+![Poster ayat pagi](../poster/pagi-05-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Apa jadi dalam sesi facial Momyizz?
 
@@ -1015,7 +1015,7 @@ Kita dah jaga ramai orang hari ni. Sekarang giliran kita untuk berehat.
 Duduk diam sekejap, minum air suam, dan ingat satu perkara baik yang kita buat hari ni 💛
 ```
 
-![Poster penutup malam](../poster/malam-05.jpg)
+![Poster penutup malam](../poster/malam-05-9x16.jpg)
 
 ### 🚪 PINTU DM: komen SLOT
 
@@ -1103,7 +1103,7 @@ C) 50 g
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-06.jpg)
+![Poster ayat pagi](../poster/pagi-06-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Perut tak selesa, mood pun ikut
 
@@ -1364,7 +1364,7 @@ Belum sempurna hari ni? Takpe. Esok ada peluang baru.
 Yang penting kita sedar dan mahu cuba. Itu langkah pertama yang paling susah 🌙
 ```
 
-![Poster penutup malam](../poster/malam-06.jpg)
+![Poster penutup malam](../poster/malam-06-9x16.jpg)
 
 ### 🚪 PINTU DM: komen SERAT
 
@@ -1450,7 +1450,7 @@ C) Selepas pelindung matahari
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-07.jpg)
+![Poster ayat pagi](../poster/pagi-07-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Toner ni wajib ke?
 
@@ -1722,7 +1722,7 @@ Hari pertama minggu ni dah berjaya dilalui. Bangga dengan diri sendiri.
 Senaraikan satu perkara yang kita syukuri hari ni, walaupun kecil 💛
 ```
 
-![Poster penutup malam](../poster/malam-07.jpg)
+![Poster penutup malam](../poster/malam-07-9x16.jpg)
 
 ### 🚪 PINTU DM: komen TONER
 
@@ -1809,7 +1809,7 @@ B) Salah, kesannya bergantung pada strain
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-08.jpg)
+![Poster ayat pagi](../poster/pagi-08-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Probiotik, prebiotik… apa bezanya?
 
@@ -2088,7 +2088,7 @@ Tutup hari dengan harapan yang baik. Esok bangun dengan hati yang lapang.
 Lepaskan apa yang di luar kawalan. Simpan tenaga untuk apa yang boleh kita ubah 🌙
 ```
 
-![Poster penutup malam](../poster/malam-08.jpg)
+![Poster penutup malam](../poster/malam-08-9x16.jpg)
 
 ### 🚪 PINTU DM: komen PREBIOTIK
 
@@ -2176,7 +2176,7 @@ C) Pelindung matahari (SPF)
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
-![Poster ayat pagi](../poster/pagi-09.jpg)
+![Poster ayat pagi](../poster/pagi-09-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Skincare berketul? Susunan salah!
 
@@ -2430,7 +2430,7 @@ Satu langkah kecil setiap hari lebih bermakna daripada sempurna sekali.
 Hari ni dah buat satu? Itu dah cukup. Rehatlah ✨
 ```
 
-![Poster penutup malam](../poster/malam-09.jpg)
+![Poster penutup malam](../poster/malam-09-9x16.jpg)
 
 ### 🚪 PINTU DM: komen SUSUN
 
