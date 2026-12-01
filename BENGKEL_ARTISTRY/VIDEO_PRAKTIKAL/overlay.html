@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ms"><head><meta charset="utf-8">
+<title>Overlay Praktikal</title>
+<link rel="stylesheet" href="../../VIDEO_3D/fonts_local.css">
+<style>
+/* Lapisan grafik lutsinar 1080x1920. Teks di jalur tengah (y 575–800, atas apron) supaya tak tutup muka. Selamat x 100–880. */
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;background:transparent;overflow:hidden;font-family:Nunito,sans-serif}
+.L{position:absolute;opacity:0}
+#wm{position:absolute;right:200px;top:196px;background:rgba(255,246,248,.9);color:#556A4C;font-weight:800;font-size:28px;padding:6px 18px;border-radius:99px;border:3px solid #F3C6D6;opacity:1;z-index:20}
+.card{left:100px;width:780px;top:640px;background:#FFF6F8;border:5px solid #4B3A78;border-radius:34px;padding:20px 28px;font-family:Fredoka;font-weight:700;color:#4B3A78;box-shadow:0 10px 0 rgba(75,58,120,.25)}
+.hook{font-size:66px;line-height:1.08}
+.hook em{font-style:normal;color:#E0567A}
+.pill{font-size:50px;line-height:1.12}
+.hand{font-family:Caveat;font-weight:700;color:#E0567A}
+.step{left:100px;top:660px;display:flex;align-items:center;gap:18px}
+.step b{display:grid;place-items:center;width:120px;height:120px;border-radius:50%;background:#E0567A;color:#fff;font-family:Fredoka;font-size:72px;box-shadow:0 8px 0 rgba(224,86,122,.35)}
+.step span{background:#FFF6F8;border:5px solid #4B3A78;color:#4B3A78;font-family:Fredoka;font-weight:700;font-size:52px;padding:10px 28px;border-radius:30px;box-shadow:0 8px 0 rgba(75,58,120,.25)}
+#turn{left:100px;top:575px;background:#4B3A78;color:#fff;font-family:Fredoka;font-weight:700;font-size:38px;padding:8px 24px;border-radius:99px}
+#dim{position:absolute;inset:0;background:rgba(60,40,90,.45)}
+#q{left:100px;width:780px;top:560px;background:#FFF6F8;border:5px solid #4B3A78;border-radius:40px;padding:34px 26px;text-align:center;font-family:Fredoka;font-weight:700;font-size:62px;line-height:1.12;color:#4B3A78;box-shadow:0 12px 0 rgba(75,58,120,.3)}
+#q small{display:block;font-size:52px;color:#E0567A;margin-top:14px}
+#flash{position:absolute;inset:0;background:#fff;opacity:0}
+.sp{position:absolute;font-size:70px;opacity:0}
+</style></head><body>
+<div id="dim" class="L"></div>
+<div id="flash"></div>
+<div id="hook" class="L card hook">Hari praktikal 🧖‍♀️<br>Momyizz rawat <em>muka kawan!</em></div>
+<div id="t_demo" class="L card pill">Belajar dulu dari jurulatih 📒</div>
+<div id="t_nota" class="L card pill">Nota langkah demi langkah ✍️</div>
+<div id="t_kawan" class="L card pill">Mula-mula, kawan praktis pada Momyizz 😌</div>
+<div id="turn" class="L">Giliran Momyizz pula 🙋‍♀️</div>
+<div id="st1" class="L step"><b>1</b><span>Sapu &amp; bersihkan</span></div>
+<div id="st2" class="L step"><b>2</b><span>Urut lembut dahi</span></div>
+<div id="st3" class="L step"><b>3</b><span>Lap dengan tisu</span></div>
+<div id="st4" class="L step"><b>4</b><span>Urut muka perlahan</span></div>
+<div id="st5" class="L step"><b>5</b><span>Urut pipi &amp; rahang</span></div>
+<div id="st6" class="L step"><b>6</b><span>Tekap tapak tangan</span></div>
+<div id="st7" class="L step"><b>7</b><span>Sentuhan akhir ✨</span></div>
+<div id="t_senyum" class="L card pill" style="top:1300px">Hasilnya? Senyum puas hati 🥰</div>
+<div id="t_foto" class="L card pill" style="top:250px">Kawan baru, ilmu baru 💜</div>
+<div id="t_jempol" class="L card pill">Saling bantu, saling belajar 🤝</div>
+<div id="q" class="L">Nak Momyizz kongsi langkah rawatan muka penuh?<small>Komen NAK 👇</small></div>
+<div id="sp1" class="sp" style="left:760px;top:1080px">✨</div>
+<div id="sp2" class="sp" style="left:150px;top:1000px">💖</div>
+<div id="wm">@empayarbiz_momyizz</div>
+<script>
+const $=id=>document.getElementById(id);
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),P=(t,s,d)=>clamp((t-s)/d);
+const eo=x=>1-Math.pow(1-clamp(x),3);
+const back=x=>{x=clamp(x);const c=1.5;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function vis(t,s,e,fi=.25,fo=.2){if(t<s||t>e)return 0;return Math.min(fi>0?P(t,s,fi):1,fo>0?1-P(t,e-fo,fo):1)}
+function up(id,t,s,e,fi=.25){const o=vis(t,s,e,fi);const el=$(id);el.style.opacity=o;el.style.transform=`translateY(${(1-eo(P(t,s,.35)))*50}px) rotate(${-1.2+Math.sin(t*2)*0.4}deg)`}
+function pop(id,t,s,e){const o=vis(t,s,e,.2);const el=$(id);el.style.opacity=o;el.style.transform=`scale(${.85+.15*back(P(t,s,.35))})`;el.style.transformOrigin='left center'}
+// sempadan babak (saat) dari base.mp4
+const B={hook:0,demo:3.033,nota:6.066,kawan:9.099,s:[13.132,17.165,21.198,25.198,29.231,33.264,37.297],senyum:41.297,foto:46.33,jempol:52.33,cta:54.863,end:60.4};
+function renderAt(t){
+ // cover: hook kelihatan sejak bingkai pertama
+ {const el=$('hook');el.style.opacity=t<2.85?1:1-P(t,2.85,.18);el.style.transform=`rotate(${-1.5+Math.sin(t*2)*0.5}deg)`}
+ up('t_demo',t,B.demo+.05,B.nota-.05); up('t_nota',t,B.nota+.05,B.kawan-.05); up('t_kawan',t,B.kawan+.05,B.s[0]-.05);
+ up('turn',t,B.s[0]+.05,B.senyum-.05);
+ const se=[...B.s.slice(1),B.senyum];
+ for(let i=0;i<7;i++)pop('st'+(i+1),t,B.s[i]+.05,se[i]-.03);
+ up('t_senyum',t,B.senyum+.05,B.foto-.05);
+ up('t_foto',t,B.foto+.05,B.jempol-.05);
+ up('t_jempol',t,B.jempol+.05,B.cta-.03);
+ $('dim').style.opacity=vis(t,B.cta,B.end+1,.3,0);
+ up('q',t,B.cta+.1,B.end+1); $('q').querySelector('small').style.opacity=eo(P(t,B.cta+.8,.3));
+ for(const [id,s] of [['sp1',B.senyum+.3],['sp2',B.senyum+.7]]){const o=vis(t,s,B.foto,.2,.3);const el=$(id);el.style.opacity=o;el.style.transform=`translateY(${-30*P(t,s,4)}px) scale(${back(P(t,s,.4))})`}
+ let fl=0;for(const s of [B.demo,B.nota,B.kawan,...B.s,B.senyum,B.foto,B.foto+3,B.jempol,B.cta]){if(t>=s&&t<s+.15)fl=Math.max(fl,.55*(1-(t-s)/.15))}
+ $('flash').style.opacity=fl;
+}
+document.fonts.ready.then(()=>{renderAt(0);window.READY=true});
+</script></body></html>
