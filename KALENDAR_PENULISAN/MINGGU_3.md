@@ -1476,7 +1476,7 @@ Komen jawapan korang 👇 Jawapan pukul 1 petang!
 | 0–3s | Momyizz tengok cermin pagi, sentuh pipi, muka penat | Hujung tahun, kulit pun rasa penat? 😮‍💨 |
 | 3–15s | Animasi lembut: udara aircond, kulit kering (Flow) | Udara aircond yang kering boleh buat kulit rasa ketat dan kering, terutama kalau kurang minum air. |
 | 15–28s | Momyizz di meja, jam tunjuk pukul 1 pagi | Tidur lewat & stres kerja hujung tahun pun terpancar di muka. Kajian dapati orang kurang tidur dinilai nampak lebih letih. |
-| 28–40s | Momyizz cuci muka dengan cleanser, kemudian sapu pelembap | Mula dengan asas: cuci muka lembut pagi & malam, air cukup, tidur awal sikit. Cleanser Momyizz terbukti klinikal buang kekotoran termasuk PM2.5, tanpa keringkan kulit. |
+| 28–40s | Momyizz cuci muka dengan cleanser, tepuk toner, kemudian sapu pelembap | Mula dengan asas: cuci muka lembut, toner & pelembap pagi dan malam, air cukup, tidur awal sikit. Cleanser Momyizz terbukti klinikal buang kekotoran termasuk PM2.5, tanpa keringkan kulit. |
 | 40–45s | Momyizz ke kamera, senyum | Disember ni Momyizz buka slot facial di rumah 🌿 | Komen SLOT 👇 |
 
 **Caption video**
@@ -1502,7 +1502,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 |---|---|---|---|
 | 0–3s | HOOK | Kulit penat hujung tahun? 3 tabiat ni dulu 🌿 | Pop |
 | 3–9s | CHECKLIST baris 1 | ✓ Cuci muka air suam, bukan panas | Baris muncul |
-| 9–15s | CHECKLIST baris 2 | ✓ Pelembap dalam 3 minit lepas cuci muka | Baris muncul |
+| 9–15s | CHECKLIST baris 2 | ✓ Toner & pelembap lepas cuci muka | Baris muncul |
 | 15–22s | CHECKLIST baris 3 | ✓ SPF setiap pagi, walaupun dalam pejabat | Baris muncul |
 | 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
 
@@ -1588,7 +1588,7 @@ Gosok kuat & air panas boleh keringkan kulit.
 
 ```
 MULA DENGAN ASAS 🌿
-Cuci lembut · lembapkan · SPF · tidur cukup
+Cuci lembut · toner · lembapkan · SPF
 Slot facial Disember: komen SLOT
 
 Perkongsian ilmu umum. Bukan nasihat perubatan.
@@ -1642,13 +1642,13 @@ Komen emoji korang 👇
 Kulit korang hujung tahun ni: kusam, kering, berminyak atau okay je? 👇
 ```
 
-**17:30 · Tips praktikal** (288 / 500 aksara)
+**17:30 · Tips praktikal** (286 / 500 aksara)
 
 ```
 Tips kulit segar walaupun hujung tahun sibuk 💡
 
 ✅ Cuci muka dengan air suam, bukan panas
-✅ Sapu pelembap dalam 3 minit lepas cuci muka
+✅ Lepas cuci muka: toner, kemudian pelembap
 ✅ Letak botol air atas meja kerja
 ✅ Tidur 30 minit lebih awal minggu ni
 ✅ SPF setiap pagi, walaupun dalam pejabat
@@ -1693,7 +1693,7 @@ Cuci muka dengan air suam, bukan panas
 
 ```
 TIPS 2
-Sapu pelembap dalam 3 minit lepas cuci muka
+Lepas cuci muka: toner, kemudian pelembap
 ```
 
 **Slaid 4**
@@ -1793,7 +1793,7 @@ Hai [nama] 😊 Terima kasih komen SLOT! Ni slot facial di rumah Disember + tips
 Tips kulit segar walaupun hujung tahun sibuk 💡
 
 ✅ Cuci muka dengan air suam, bukan panas
-✅ Sapu pelembap dalam 3 minit lepas cuci muka
+✅ Lepas cuci muka: toner, kemudian pelembap
 ✅ Letak botol air atas meja kerja
 ✅ Tidur 30 minit lebih awal minggu ni
 ✅ SPF setiap pagi, walaupun dalam pejabat

@@ -42,7 +42,7 @@ Komen jawapan korang 👇 Jawapan pukul 1 petang!
 | 0–3s | Momyizz percik air ke muka 5 saat, terus lap | Cuci muka 5 saat je? Tak cukup tu 😅 |
 | 3–15s | Close-up: air suam, cleanser di hujung jari | Guna air suam, bukan panas. Sapu cleanser dengan hujung jari, gerakan bulat lembut. |
 | 15–28s | Timer telefon 60 saat berjalan | Cuba urut cleanser sekitar 60 saat sebelum bilas, supaya kekotoran sempat larut. |
-| 28–40s | Momyizz tepuk muka dengan tuala bersih, sapu pelembap | Tepuk, jangan gosok. Terus sapu pelembap. Cleanser Momyizz pH seimbang & tak keringkan kulit. |
+| 28–40s | Momyizz tepuk muka dengan tuala bersih, tepuk toner, sapu pelembap | Tepuk, jangan gosok. Kemudian toner untuk sediakan kulit, baru pelembap. Cleanser Momyizz pH seimbang & tak keringkan kulit. |
 | 40–45s | Momyizz ke kamera | Pagi & malam, dan lepas berpeluh ✅ | Perkongsian ilmu umum. Bukan nasihat perubatan. |
 
 **Caption video**
@@ -67,7 +67,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 | 0–3s | HOOK | Cuci muka 5 saat? Cuba 60 saat ⏱️ | Pop |
 | 3–9s | CHECKLIST baris 1–2 | ✓ Air suam<br>✓ Hujung jari, gerakan bulat | Baris muncul |
 | 9–15s | CHECKLIST baris 3–4 | ✓ Urut 60 saat<br>✓ Tepuk kering, jangan gosok | Baris muncul |
-| 15–22s | NOTA_TANGAN | Terus sapu pelembap 💧 | Tulisan tangan |
+| 15–22s | NOTA_TANGAN | Kemudian toner & pelembap 💧 | Tulisan tangan |
 | 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
 
 **Caption**
@@ -150,8 +150,8 @@ Guna tuala lembut & bersih. Tepuk, jangan gosok.
 **Slaid 6**
 
 ```
-5️⃣ PELEMBAP
-Sapu terus lepas cuci muka. Pagi tambah SPF.
+5️⃣ TONER → PELEMBAP
+Toner sediakan kulit, kemudian pelembap. Pagi tambah SPF.
 Save 🌿
 
 Perkongsian ilmu umum. Bukan nasihat perubatan.
