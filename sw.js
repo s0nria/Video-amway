@@ -1,5 +1,5 @@
-// Momyizz planner: network first, cache fallback (works offline, always loads newest version when online)
-const CACHE = "momyizz-v1";
+// Momyizz planner: network first (no-cache: always revalidate with the server), cache fallback (works offline)
+const CACHE = "momyizz-v2";
 const FILES = ["./", "./index.html", "./momyizz-planner.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => {
@@ -9,7 +9,7 @@ self.addEventListener("fetch", e => {
   const req = e.request;
   if (req.method !== "GET" || new URL(req.url).origin !== location.origin) return;
   e.respondWith(
-    fetch(req).then(res => { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); return res; })
+    fetch(req, { cache: "no-cache" }).then(res => { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); return res; })
       .catch(() => caches.match(req).then(r => r || caches.match("./index.html")))
   );
 });
