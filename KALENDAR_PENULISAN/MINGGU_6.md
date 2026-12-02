@@ -2178,7 +2178,7 @@ Komen jawapan korang 👇 Jawapan pukul 1 petang!
 | 0–3s | Momyizz rebah di sofa pukul 11 malam, mekap masih ada | Penat sangat, nak terus tidur dengan mekap? 😴 |
 | 3–15s | Animasi liang pori tersumbat (Flow) | Tidur dengan mekap boleh sumbat liang pori. Pakar dermatologi saran tanggal mekap sebelum tidur. |
 | 15–28s | Timer 5 minit: tanggal mekap, cuci muka | Rutin 5 minit: tanggal mekap, cuci muka dengan pencuci lembut. |
-| 28–40s | Sapu pelembap, tutup lampu | Kemudian pelembap. Selesai. SPF tak perlu waktu malam. |
+| 28–40s | Tepuk toner, sapu pelembap, tutup lampu | Kemudian toner & pelembap. Selesai. SPF tak perlu waktu malam. |
 | 40–45s | Momyizz baring, senyum | 5 minit je 🌙 | Perkongsian ilmu umum. Bukan nasihat perubatan. |
 
 **Caption video**
@@ -2192,7 +2192,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #RutinMalam #Skincare
 ```
 
-### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): Rutin malam 3 langkah
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): Rutin malam 4 langkah
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 16-blazer-tunjuk-kanan.
 
@@ -2203,13 +2203,13 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 | 0–3s | HOOK | Rutin malam 5 minit untuk ibu sibuk 🌙 | Pop |
 | 3–9s | CHECKLIST baris 1 | ✓ Tanggal mekap | Baris muncul |
 | 9–15s | CHECKLIST baris 2 | ✓ Cuci muka lembut | Baris muncul |
-| 15–22s | CHECKLIST baris 3 + NOTA_TANGAN | ✓ Pelembap<br>SPF simpan untuk pagi | Baris + tulisan tangan |
+| 15–22s | CHECKLIST baris 3 + NOTA_TANGAN | ✓ Toner & pelembap<br>SPF simpan untuk pagi | Baris + tulisan tangan |
 | 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
 
 **Caption**
 
 ```
-Rutin malam 3 langkah 🌙 Save!
+Rutin malam 4 langkah 🌙 Save!
 
 Perkongsian ilmu umum. Bukan nasihat perubatan.
 
@@ -2240,7 +2240,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 #Momyizz #Skincare
 ```
 
-### 🖼️ 12:30 · UNTUK CAROUSEL (Instagram / Facebook): Rutin malam 3 langkah
+### 🖼️ 12:30 · UNTUK CAROUSEL (Instagram / Facebook): Rutin malam 4 langkah
 
 > Salin teks setiap slaid ke Canva / CapCut untuk edit carousel.
 
@@ -2248,7 +2248,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 ```
 RUTIN MALAM 🌙
-3 langkah, 5 minit
+4 langkah, 5 minit
 ```
 
 **Slaid 2**
@@ -2269,8 +2269,8 @@ Pencuci lembut ikut jenis kulit, air suam.
 **Slaid 4**
 
 ```
-3️⃣ PELEMBAP
-Kunci kelembapan sepanjang malam.
+3️⃣ TONER · 4️⃣ PELEMBAP
+Tepuk toner, kemudian kunci kelembapan sepanjang malam.
 ```
 
 **Slaid 5**
@@ -2293,7 +2293,7 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 **Caption carousel**
 
 ```
-Rutin malam 3 langkah, 5 minit. Save 🌙
+Rutin malam 4 langkah, 5 minit. Save 🌙
 
 Sumber: AAD.
 Perkongsian ilmu umum. Bukan nasihat perubatan.
@@ -2335,14 +2335,14 @@ Tiada jawapan salah, komen 👇
 Malam semalam: cuci muka dulu, terus tidur, atau tidur dengan mekap? 🙈
 ```
 
-**17:30 · Tips praktikal** (261 / 500 aksara)
+**17:30 · Tips praktikal** (268 / 500 aksara)
 
 ```
 Tips rutin malam bila terlalu penat 💡
 
 ✅ Letak dulang skincare sebelah sinki
 ✅ Set penggera 'cuci muka' pukul 10 malam
-✅ 3 langkah sahaja: tanggal mekap, cuci, lembapkan
+✅ 4 langkah sahaja: tanggal mekap, cuci, toner, lembapkan
 ✅ Tukar sarung bantal selalu
 
 Pencuci Momyizz: lembut, pH seimbang & tak keringkan kulit. 🌙
@@ -2392,7 +2392,7 @@ Set penggera 'cuci muka' pukul 10 malam
 
 ```
 TIPS 3
-3 langkah sahaja: tanggal mekap, cuci, lembapkan
+4 langkah sahaja: tanggal mekap, cuci, toner, lembapkan
 ```
 
 **Slaid 5**
@@ -2460,7 +2460,7 @@ Tips rutin malam bila terlalu penat 💡
 
 ✅ Letak dulang skincare sebelah sinki
 ✅ Set penggera 'cuci muka' pukul 10 malam
-✅ 3 langkah sahaja: tanggal mekap, cuci, lembapkan
+✅ 4 langkah sahaja: tanggal mekap, cuci, toner, lembapkan
 ✅ Tukar sarung bantal selalu
 
 Pencuci Momyizz: lembut, pH seimbang & tak keringkan kulit. 🌙

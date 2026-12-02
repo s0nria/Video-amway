@@ -1895,14 +1895,14 @@ Sesi facial (jika mahu), bukan pada hari majlis.
 
 ```
 HARI 1
-Cuci muka lembut, pelembap, tidur awal.
+Cuci muka lembut, toner, pelembap, tidur awal.
 ```
 
 **Slaid 6**
 
 ```
 HARI MAJLIS
-Pelembap → SPF → mekap ✨
+Toner → pelembap → SPF → mekap ✨
 Komen MAJLIS 💛
 
 Perkongsian ilmu umum. Bukan nasihat perubatan.
@@ -1953,7 +1953,7 @@ Komen 👇
 Majlis apa korang ada bulan ni? Kenduri, sekolah, pejabat? 👇
 ```
 
-**17:30 · Tips praktikal** (284 / 500 aksara)
+**17:30 · Tips praktikal** (292 / 500 aksara)
 
 ```
 Tips kulit segar sebelum majlis 💡
@@ -1961,7 +1961,7 @@ Tips kulit segar sebelum majlis 💡
 ✅ Jangan cuba produk baharu seminggu sebelum
 ✅ Tidur 7 jam, terutama 3 malam terakhir
 ✅ Buat facial 2–3 hari sebelum, bukan pada hari majlis
-✅ Hari majlis: pelembap → SPF → mekap
+✅ Hari majlis: toner → pelembap → SPF → mekap
 
 Slot facial sebelum majlis: Momyizz bantu susun tarikh yang sesuai. 🎉
 ```
@@ -2017,7 +2017,7 @@ Buat facial 2–3 hari sebelum, bukan pada hari majlis
 
 ```
 TIPS 4
-Hari majlis: pelembap → SPF → mekap
+Hari majlis: toner → pelembap → SPF → mekap
 ```
 
 **Slaid 6**
@@ -2093,7 +2093,7 @@ Tips kulit segar sebelum majlis 💡
 ✅ Jangan cuba produk baharu seminggu sebelum
 ✅ Tidur 7 jam, terutama 3 malam terakhir
 ✅ Buat facial 2–3 hari sebelum, bukan pada hari majlis
-✅ Hari majlis: pelembap → SPF → mekap
+✅ Hari majlis: toner → pelembap → SPF → mekap
 
 Slot facial sebelum majlis: Momyizz bantu susun tarikh yang sesuai. 🎉
 
