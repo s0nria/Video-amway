@@ -38,6 +38,7 @@ for _d in DAYS:
 from pintu_data import PINTU, TANPA_PRODUK, BIO, KENALKAN, CERITA  # noqa: E402
 from pagi_data import PAGI, MALAM  # noqa: E402
 from hijri_data import HIJRI  # noqa: E402
+from carian_data import CARIAN  # noqa: E402
 HARI_MINGGU = ["Isnin", "Selasa", "Rabu", "Khamis", "Jumaat", "Sabtu", "Ahad"]
 EMOJI = re.compile("[\U0001F300-\U0001FAFF\u2600-\u27BF\u2B50\u2764]")
 
@@ -248,6 +249,13 @@ def check():
         for t in (bahan, soalan, a, b):
             if BANNED.search(t) or re.search(r"bodykey|nutrilite|artistry|espring|amway", t, re.I):
                 errs.append(f"PINTU '{tema}': kata ganti dilarang / nama produk: '{t}'")
+    for c in CARIAN:
+        awam = [c["hook"], c["caption"], c["tajuk"]] + [b[2] for b in c["babak"]]
+        for t in awam:
+            if BANNED.search(t) or re.search(r"bodykey|nutrilite|artistry|espring|amway", t, re.I):
+                errs.append(f"CARIAN part {c['part']}: kata ganti dilarang / nama produk dalam teks awam: '{t[:40]}'")
+        if len(c["caption"]) > LIMIT_IG or not 1 <= c["dis"] <= 31:
+            errs.append(f"CARIAN part {c['part']}: caption terlalu panjang / tarikh tidak sah")
     for tema, (teks, baris) in MALAM.items():
         if len(teks) > LIMIT_TH or len(baris) > 90:
             errs.append(f"MALAM '{tema}': teks / ayat poster terlalu panjang")
@@ -439,6 +447,10 @@ def to_json():
         pt = pintu_json(day, tips)
         if pt:
             d["pintu"] = pt
+        for c in CARIAN:
+            if day["d"] == 19 + c["dis"]:
+                kata, bahan = c["pintu"]
+                d["tambahan"] = dict(c, babak=[list(b) for b in c["babak"]], baris=f"Nak {bahan}? Komen {kata}, Momyizz DM 💛")
         th = threads_json(day)
         if th:
             d["threads"] = th
@@ -532,6 +544,16 @@ def md_week1(days, minggu=1):
             L += ["### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)", "", "```", day["malam"]["teks"], "```", ""]
             if day["malam"].get("poster"):
                 L += [f"![Poster penutup malam](../{day['malam']['poster']})", ""]
+        if day.get("tambahan"):
+            c = day["tambahan"]
+            L += [f"### ➕ 12:00 · POST TAMBAHAN: Siri carian 'Cara ambil supplemen yang betul' Part {c['part']}: {c['tajuk']}", "",
+                  "> TikTok dulu (waktu aktif 9 pg – 1 tgh), kemudian Reels & FB. Rakam dengan muka Momyizz + produk di tangan (nama produk tak disebut).", "",
+                  f"**Tulisan atas skrin 3 saat pertama (kata carian):** {c['hook']}", "", f"**Kata kunci carian:** {', '.join(c['kata'])}", "",
+                  "| Masa | Visual | Teks atas skrin / suara |", "|---|---|---|"]
+            L += [f"| {b[0]} | {b[1]} | {b[2]} |" for b in c["babak"]]
+            L += ["", "**Caption**", "", "```", c["caption"], "```", ""]
+            if c.get("wa"):
+                L += [f"> 💬 Bila prospek DM: {c['wa']}", ""]
         L += pintu_md(day)
         L += ["**Checklist hari ini**", "",
               "- [ ] 🎥 Video storytelling: TikTok · Reels"] + [f"- [ ] 🎞️ Motion grafik {g['jenis']}: TikTok · Reels" for g in day["mg"]] + (["- [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook"] if day.get("ctips") else []) + [

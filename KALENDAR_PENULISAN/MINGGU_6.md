@@ -294,6 +294,35 @@ Rehatlah malam ni. Esok, kita bangkit semula 💛
 
 ![Poster penutup malam](../poster/malam-17-9x16.jpg)
 
+### ➕ 12:00 · POST TAMBAHAN: Siri carian 'Cara ambil supplemen yang betul' Part 5: Supplemen boleh ganti makanan?
+
+> TikTok dulu (waktu aktif 9 pg – 1 tgh), kemudian Reels & FB. Rakam dengan muka Momyizz + produk di tangan (nama produk tak disebut).
+
+**Tulisan atas skrin 3 saat pertama (kata carian):** Dah makan vitamin, tak payah makan sayur? 🥦
+
+**Kata kunci carian:** supplemen ganti makanan, vitamin ganti sayur, perlu ke ambil supplemen, pemakanan seimbang malaysia
+
+| Masa | Visual | Teks atas skrin / suara |
+|---|---|---|
+| 0–3s | Momyizz tolak pinggan sayur ke tepi, pegang botol vitamin | Dah makan vitamin, tak payah makan sayur kan? 🥦 |
+| 3–15s | Pinggan Sihat Malaysia: separuh sayur & buah, suku protein, suku nasi | Salah. Supplemen ialah pelengkap, bukan pengganti makanan. Makanan beri serat, protein dan ribuan sebatian lain. |
+| 15–28s | Momyizz tunjuk buah tempatan: jambu batu, betik | Contoh: vitamin C senang dapat dari jambu batu & betik. Supplemen membantu bila susah dapat cukup dari makanan. |
+| 28–40s | Momyizz makan bersama keluarga, botol supplemen di meja | Asas dulu: pinggan seimbang, air cukup, tidur cukup. Supplemen ikut keperluan. |
+| 40–45s | Momyizz ke kamera | Siri ni tamat! Nak Momyizz sambung topik apa? Komen 👇 |
+
+**Caption**
+
+```
+Supplemen boleh ganti makanan? Jawapannya: tak 🥦 Pelengkap, bukan pengganti.
+
+Nak contoh pinggan seimbang harian? Komen PINGGAN, Momyizz DM 💛
+
+Sumber: NIH Office of Dietary Supplements; KKM (Pinggan Sihat Malaysia).
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#supplemen #pemakanansihat #sukusukuseparuh #supplemenmalaysia #Momyizz
+```
+
 ### 🚪 PINTU DM: komen SLOT
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
@@ -1361,6 +1390,34 @@ Esok minggu baru. Pilih satu tabiat untuk diteruskan ❤️
 ```
 
 ![Poster penutup malam](../poster/malam-20-9x16.jpg)
+
+### ➕ 12:00 · POST TAMBAHAN: Siri carian 'Cara ambil supplemen yang betul' Part 6: Bonus: kulit Momyizz jenis apa? Teka!
+
+> TikTok dulu (waktu aktif 9 pg – 1 tgh), kemudian Reels & FB. Rakam dengan muka Momyizz + produk di tangan (nama produk tak disebut).
+
+**Tulisan atas skrin 3 saat pertama (kata carian):** Teka kulit Momyizz jenis apa? 🤔
+
+**Kata kunci carian:** jenis kulit muka, cara kenal jenis kulit, kulit kering atau berminyak, facial di rumah
+
+| Masa | Visual | Teks atas skrin / suara |
+|---|---|---|
+| 0–3s | Momyizz close-up muka tanpa mekap, senyum | Teka kulit Momyizz jenis apa? Berminyak, kering, kombinasi atau sensitif? 🤔 |
+| 3–15s | Momyizz cuci muka, tunggu 30 minit (timer) | Cara mudah kenal jenis kulit: cuci muka, jangan sapu apa-apa, tunggu 30 minit. |
+| 15–28s | Momyizz sentuh dahi, pipi dengan tisu | Berkilat semua = berminyak. Ketat & kering = kering. Berminyak di zon T sahaja = kombinasi. Cepat merah atau pedih = sensitif. |
+| 28–40s | Momyizz tunjuk jawapan dengan kad tulisan tangan: KERING | Jawapannya: kulit Momyizz kering! Sebab tu pilihan pencuci & pelembap kena ikut jenis kulit. |
+| 40–45s | Momyizz ke kamera | Kulit korang jenis apa? Komen 👇 | Nak sesi facial ikut jenis kulit? Komen KULIT |
+
+**Caption**
+
+```
+Teka kulit Momyizz jenis apa? 🤔 Cara kenal jenis kulit sendiri dalam 30 minit.
+
+Nak sesi facial di rumah ikut jenis kulit? Komen KULIT, Momyizz DM 💛
+
+#jeniskulit #skincaremalaysia #facialdirumah #tipskulit #Momyizz
+```
+
+> 💬 Bila prospek DM: Slot facial di rumah ikut jenis kulit (ARTISTRY Skin Nutrition: Balancing untuk berminyak, Hydrating untuk kering, Renewing untuk kulit matang / sensitif). Harga dalam WhatsApp sahaja.
 
 ### 🚪 PINTU DM: komen TABIAT
 

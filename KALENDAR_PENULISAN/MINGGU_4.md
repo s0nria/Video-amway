@@ -1366,6 +1366,37 @@ Yang penting kita sedar dan mahu cuba. Itu langkah pertama yang paling susah �
 
 ![Poster penutup malam](../poster/malam-06-9x16.jpg)
 
+### ➕ 12:00 · POST TAMBAHAN: Siri carian 'Cara ambil supplemen yang betul' Part 2: Omega-3: kenapa ambil selepas makan?
+
+> TikTok dulu (waktu aktif 9 pg – 1 tgh), kemudian Reels & FB. Rakam dengan muka Momyizz + produk di tangan (nama produk tak disebut).
+
+**Tulisan atas skrin 3 saat pertama (kata carian):** Omega-3 ambil bila? Ramai salah! 🐟
+
+**Kata kunci carian:** cara ambil omega 3, omega 3 bila nak makan, minyak ikan selepas makan, supplemen omega 3 malaysia
+
+| Masa | Visual | Teks atas skrin / suara |
+|---|---|---|
+| 0–3s | Momyizz pegang botol softgel omega, tulisan atas skrin besar | Omega-3 ni ambil bila sebenarnya? Ramai salah! 🐟 |
+| 3–15s | Close-up label botol (nama ditutup / dipusing) | Label rasmi omega Momyizz tulis: 1 softgel sehari, selepas makan. |
+| 15–28s | Momyizz makan nasi dengan ikan, kemudian ambil softgel | Omega-3 dan vitamin larut lemak (A, D, E, K) lebih mudah diserap bersama makanan yang ada lemak. Selepas makan juga boleh kurangkan rasa sendawa 'bau ikan'. |
+| 28–40s | Momyizz tunjuk tanda amaran di kotak | Ambil ubat cair darah, hamil atau menyusu? Tanya doktor dulu ya. |
+| 40–45s | Momyizz ke kamera | Part 3: probiotik ambil bila? Follow supaya tak terlepas 👇 |
+
+**Caption**
+
+```
+Cara ambil omega 3 yang betul: selepas makan 🐟 Kenapa? Jawapan dalam video.
+
+Nak senarai waktu ambil supplemen harian? Komen OMEGA, Momyizz DM 💛
+
+Sumber: label rasmi produk; NIH Office of Dietary Supplements.
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#caraambilsupplemen #omega3 #supplemenmalaysia #tipskesihatan #Momyizz
+```
+
+> 💬 Bila prospek DM: Nutrilite Salmon Omega Complex: 330.93 mg omega-3 (EPA 193.51 mg + DHA 137.42 mg) sebiji, dari salmon perairan sejuk + bilis & sardin, penyulingan molekul berulang, 1 softgel sehari selepas makan. Amaran: tidak untuk kanak-kanak / yang ambil ubat cair darah; hamil / menyusu rujuk doktor; softgel gelatin lembu. Tiada dakwaan jantung / otak / kulit.
+
 ### 🚪 PINTU DM: komen SERAT
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
