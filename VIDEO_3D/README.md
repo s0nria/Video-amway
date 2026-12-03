@@ -39,6 +39,6 @@ Perlu: Node, Playwright + Chromium, ffmpeg, python3. Render 57 s ambil lebih kur
 Salin `hari07-span.html`. Masa setiap elemen ditetapkan dalam `window.renderAt(t)` (t dalam saat): `show(id, t, mula, tamat)` untuk teks DOM, dan kedudukan objek 3D dikira terus dari `t`, jadi render sentiasa sama setiap kali.
 
 ## Poster sapaan pagi & penutup malam (Disember)
-Templat: `poster.html`, 2 saiz: 9:16 (1080×1920, TikTok, ikut safe zone) & 1:1 (1080×1080, Instagram). Latar: 6 gambar pagi & 6 malam CC0 dari WordPress Photo Directory, diolah jadi lakaran pensel warna (pagi) & kartun (malam) oleh `latar_efek.py` (hasil `latar/`, kredit `latar/KREDIT.md`). Bukan gambar Pinterest (isu hak cipta). Teks tanpa 'selamat pagi / malam'.
+Templat: `poster.html`, 2 saiz: 9:16 (1080×1920, TikTok, ikut safe zone) & 4:5 (1080×1350, Instagram/FB/Threads; kad tulisan diletak dalam kawasan grid profil IG 3:4). Latar: 6 gambar pagi & 6 malam CC0 dari WordPress Photo Directory, diolah jadi lakaran pensel warna (pagi) & kartun (malam) oleh `latar_efek.py` (hasil `latar/`, kredit `latar/KREDIT.md`). Bukan gambar Pinterest (isu hak cipta). Teks tanpa 'selamat pagi / malam'.
 Teks dari `KALENDAR_PENULISAN/pagi_data.py` (`PAGI`, `MALAM`); `bina.py` jana `poster_data.js`.
 Render semua: `node VIDEO_3D/render_poster.js` (atau beri kunci, contoh `pagi-01 malam-01`). Hasil: `poster/*.jpg`, dideploy ke Pages bersama worksheet.

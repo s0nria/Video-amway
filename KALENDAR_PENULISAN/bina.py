@@ -435,9 +435,9 @@ def to_json():
             d["ctips"] = carousel_tips(teks[2])
             if day["tema"] in PAGI and day["d"] >= 20:
                 sapa, soalan, pilihan, huruf = PAGI[day["tema"]]
-                d["pagi"] = {"sapaan": sapa, "kuiz": kuiz_teks(soalan, pilihan), "poster": poster_path("pagi", day["d"], "-9x16"), "poster_ig": poster_path("pagi", day["d"], "-1x1")}
+                d["pagi"] = {"sapaan": sapa, "kuiz": kuiz_teks(soalan, pilihan), "poster": poster_path("pagi", day["d"], "-9x16"), "poster_ig": poster_path("pagi", day["d"], "-ig")}
                 d["pagi"]["kuiz_fb"] = FB_PAGI[day["tema"]][0]
-                d["malam"] = {"teks": MALAM[day["tema"]][0], "fb": MALAM[day["tema"]][1] + " 🌙", "poster": poster_path("malam", day["d"], "-9x16"), "poster_ig": poster_path("malam", day["d"], "-1x1")}
+                d["malam"] = {"teks": MALAM[day["tema"]][0], "fb": MALAM[day["tema"]][1] + " 🌙", "poster": poster_path("malam", day["d"], "-9x16"), "poster_ig": poster_path("malam", day["d"], "-ig")}
                 info = re.sub(r"^Info ringkas:\s*", "", d["teks"][0]["t"])
                 d["teks"][0]["t"] = jawapan_awal(pilihan, huruf) + info[:1].upper() + info[1:]
                 d["teks"][0]["jenis"] = "Info: jawapan kuiz 10:00"
