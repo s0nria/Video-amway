@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caption Video Praktikal</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F2EEE5;--card:#FBF9F4;--txt:#35362F;--mut:#6d6e66;--line:#e2dccf;--lav:#9A86C8;--lavg:#5B4A93;--lav2:#EEE8F8;--sageg:#556A4C;--ok:#4E7347;--warn:#A65B4B}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#22231f;--card:#2d2e29;--txt:#efece4;--mut:#b5b2a8;--line:#43443d;--lav2:#3a3450;--lavg:#c9bcf0}}
+:root[data-theme="dark"]{--bg:#22231f;--card:#2d2e29;--txt:#efece4;--mut:#b5b2a8;--line:#43443d;--lav2:#3a3450;--lavg:#c9bcf0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:Nunito,system-ui,sans-serif;line-height:1.5}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 56px}
+h1{font-family:Fredoka,sans-serif;font-size:clamp(24px,5vw,32px);margin:0 0 4px;color:var(--lavg)}
+h2{font-family:Fredoka,sans-serif;font-size:21px;margin:30px 0 10px}
+.sub{color:var(--mut);margin:0 0 18px;font-size:14.5px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:12px 0}
+.hd{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.pf{font-family:Fredoka;font-size:18px}
+.cnt{font-size:12.5px;color:var(--mut);margin-left:auto}
+.cnt.bad{color:var(--warn);font-weight:800}
+button.copy{font:800 14px Nunito,sans-serif;border:0;border-radius:99px;padding:8px 16px;background:var(--lav);color:#fff;cursor:pointer;min-width:92px}
+button.copy.done{background:var(--ok)}
+pre{white-space:pre-wrap;word-wrap:break-word;margin:0;font:600 15px/1.55 Nunito,sans-serif;background:var(--lav2);border-radius:12px;padding:12px 14px}
+.note{font-size:13px;color:var(--mut);margin-top:8px}
+.prog{display:flex;align-items:center;gap:12px;margin:8px 0 4px}
+.bar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--sageg);transition:width .2s}
+.grp{font-weight:800;margin:16px 0 4px;color:var(--lavg)}
+label.it{display:flex;gap:10px;align-items:flex-start;padding:7px 4px;border-bottom:1px dashed var(--line);cursor:pointer;font-size:15px}
+label.it input{width:20px;height:20px;margin-top:2px;accent-color:var(--sageg);flex:0 0 20px}
+label.it.on span{text-decoration:line-through;color:var(--mut)}
+.reset{font:800 13px Nunito,sans-serif;background:none;border:1px solid var(--line);color:var(--mut);border-radius:99px;padding:5px 12px;cursor:pointer}
+</style>
+</head>
+<body><div class="wrap">
+<h1>Caption Video Praktikal</h1>
+<p class="sub">Video praktikal rawatan muka · tekan <b>Salin</b> dan tampal terus. Ruang awam guna video tanpa poster; WhatsApp guna video dengan poster.</p>
+
+<h2>Caption</h2>
+<div id="caps"></div>
+
+<h2>Checklist posting</h2>
+<div class="card">
+ <div class="prog"><div class="bar"><i id="bar"></i></div><b id="pc">0/0</b><button class="reset" id="reset">Reset</button></div>
+ <div id="list"></div>
+</div>
+</div>
+
+<script>
+const CAPS=[{"p": "TikTok", "max": 4000, "t": "Hari praktikal: Momyizz rawat muka kawan 🧖‍♀️✨ Belajar dulu, kemudian praktis langkah demi langkah sampai dia senyum puas hati 🥰\nJom rasa urutan Momyizz! Komen SLOT untuk cek 👇\n#MomyizzMobileFacialSpa #Momyizz #FacialDiRumah #RawatanMuka #fyp"}, {"p": "Instagram Reels", "max": 2200, "t": "Hari praktikal: Momyizz rawat muka kawan 🧖‍♀️✨\n\nLepas belajar dengan jurulatih dan baca nota satu per satu, tiba masa untuk praktis betul-betul. Mula-mula kawan praktis pada Momyizz, lepas tu giliran Momyizz pula:\n\n1️⃣ Sapu & bersihkan\n2️⃣ Urut lembut dahi\n3️⃣ Lap dengan tisu\n4️⃣ Urut muka perlahan\n5️⃣ Urut pipi & rahang\n6️⃣ Tekap tapak tangan\n7️⃣ Sentuhan akhir ✨\n\nHasilnya? Dia senyum puas hati 🥰 Kawan baru, ilmu baru, saling bantu, saling belajar 💜\n\nJom rasa urutan Momyizz! Komen SLOT untuk cek 👇\n\n#MomyizzMobileFacialSpa #Momyizz #FacialDiRumah #RawatanMuka #Selfcare\n@empayarbiz_momyizz"}, {"p": "Facebook", "max": 63000, "t": "Hari praktikal yang paling Momyizz tunggu 🧖‍♀️✨\n\nDalam bengkel tu, kami belajar dari jurulatih, baca nota langkah demi langkah, kemudian praktis berpasangan. Mula-mula kawan buat pada Momyizz, lepas tu giliran Momyizz rawat muka dia: bersihkan, urut lembut dahi, lap, urut pipi dan rahang, dan sentuhan akhir.\n\nPaling best bila tengok dia senyum puas hati lepas siap 🥰 Kawan baru, ilmu baru 💜\n\nSekarang Momyizz dah boleh buat sesi urutan muka untuk korang. Jom rasa urutan Momyizz! Komen SLOT untuk cek 👇\n\n#MomyizzMobileFacialSpa #Momyizz"}, {"p": "Threads", "max": 500, "t": "Hari praktikal: Momyizz rawat muka kawan 🧖‍♀️\n\nBelajar dulu dari jurulatih, praktis pada satu sama lain, dan bila siap dia senyum puas hati 🥰\n\nKorang pernah buat rawatan muka di rumah? Nak rasa urutan Momyizz? Komen SLOT 👇\n\n#MomyizzMobileFacialSpa"}, {"p": "Komen pin", "max": 500, "t": "Komen SLOT kalau nak rasa urutan muka Momyizz 💆‍♀️ Momyizz DM korang untuk tarikh, tempat & info penuh 💜"}, {"p": "WhatsApp / ruang tertutup (versi dengan poster)", "max": 4000, "t": "Assalamualaikum korang 💜\n\nMomyizz baru habis latihan rawatan muka, dan sekarang dah buka slot *Glow Basic Facial dan Relax* di rumah korang 🧖‍♀️\n\nLangkah rawatan:\n1. Analisis kulit\n2. Double cleansing\n3. Toner\n4. Pelembap\n5. Urutan muka\n\nNak cuba? Reply *SLOT* dan beritahu tarikh yang korang suka. Harga terkini Momyizz maklumkan terus 😊\n\nVideo praktikal Momyizz ada di atas ⬆️"}];
+const LIST={"Sebelum post": ["Simpan video ke galeri", "Tambah lagu tenang (spa / calm / soft vlog)", "Cover: frame pertama (hook)"], "Ruang awam (TikTok / IG / FB / Threads)": ["Guna video TANPA poster", "Tampal caption platform", "Jangan tulis harga, nombor telefon atau pautan order"], "Ruang tertutup (WhatsApp)": ["Guna video DENGAN poster", "Tampal teks WhatsApp"], "Lepas post": ["Pin komen", "Balas setiap komen SLOT dengan DM dalam 1 jam", "Hantar poster & harga melalui DM sahaja"]};
+function copyText(t,btn){
+ const done=()=>{btn.textContent="Disalin ✓";btn.classList.add('done');setTimeout(()=>{btn.textContent="Salin";btn.classList.remove('done')},1800)};
+ const fb=()=>{const ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){btn.textContent="Salin manual"}ta.remove()};
+ if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done,fb)}else fb();
+}
+const caps=document.getElementById('caps');
+CAPS.forEach(c=>{const n=[...c.t].length;const d=document.createElement('div');d.className='card';
+ d.innerHTML=`<div class="hd"><span class="pf">${c.p}</span><span class="cnt ${n>c.max?'bad':''}">${n}/${c.max} aksara</span><button class="copy">Salin</button></div><pre></pre>`;
+ d.querySelector('pre').textContent=c.t; d.querySelector('button').onclick=e=>copyText(c.t,e.target); caps.appendChild(d);});
+// checklist (disimpan dalam pelayar sahaja)
+const KEY='caption-praktikal-checklist';let st={};try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+const list=document.getElementById('list');let total=0;
+for(const [g,items] of Object.entries(LIST)){const h=document.createElement('div');h.className='grp';h.textContent=g;list.appendChild(h);
+ items.forEach((it,i)=>{const id=g+i;total++;const l=document.createElement('label');l.className='it'+(st[id]?' on':'');
+  l.innerHTML=`<input type="checkbox" ${st[id]?'checked':''}><span></span>`;l.querySelector('span').textContent=it;
+  l.querySelector('input').onchange=e=>{st[id]=e.target.checked;l.classList.toggle('on',e.target.checked);save()};list.appendChild(l);});}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}upd()}
+function upd(){const n=Object.values(st).filter(Boolean).length;document.getElementById('pc').textContent=`${n}/${total}`;document.getElementById('bar').style.width=(100*n/total)+'%'}
+document.getElementById('reset').onclick=()=>{st={};document.querySelectorAll('#list input').forEach(i=>{i.checked=false;i.parentElement.classList.remove('on')});save()};
+upd();
+</script>
+</body></html>
