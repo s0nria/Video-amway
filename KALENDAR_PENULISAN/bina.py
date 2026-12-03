@@ -39,6 +39,7 @@ from pintu_data import PINTU, TANPA_PRODUK, BIO, KENALKAN, CERITA  # noqa: E402
 from pagi_data import PAGI, MALAM  # noqa: E402
 from hijri_data import HIJRI  # noqa: E402
 from carian_data import CARIAN  # noqa: E402
+from promo_data import PROMO, NOTA as PROMO_NOTA, LAIN as PROMO_LAIN  # noqa: E402
 HARI_MINGGU = ["Isnin", "Selasa", "Rabu", "Khamis", "Jumaat", "Sabtu", "Ahad"]
 EMOJI = re.compile("[\U0001F300-\U0001FAFF\u2600-\u27BF\u2B50\u2764]")
 
@@ -451,6 +452,8 @@ def to_json():
             if day["d"] == 19 + c["dis"]:
                 kata, bahan = c["pintu"]
                 d["tambahan"] = dict(c, babak=[list(b) for b in c["babak"]], baris=f"Nak {bahan}? Komen {kata}, Momyizz DM 💛")
+        if day["d"] >= 20 and (day["d"] - 19) in PROMO:
+            d["promo"] = dict(PROMO[day["d"] - 19], nota=PROMO_NOTA)
         th = threads_json(day)
         if th:
             d["threads"] = th
@@ -554,6 +557,10 @@ def md_week1(days, minggu=1):
             L += ["", "**Caption**", "", "```", c["caption"], "```", ""]
             if c.get("wa"):
                 L += [f"> 💬 Bila prospek DM: {c['wa']}", ""]
+        if day.get("promo"):
+            pr = day["promo"]
+            L += [f"### 🎁 PROMO DISEMBER (ruang tertutup): {pr['tajuk']}", "", f"> {pr['nota']}", "", f"> Mekanisme: {pr['mekanisme']}", "",
+                  "**Mesej WhatsApp / broadcast**", "", "```", pr["wa"], "```", "", "**Status WhatsApp / Close Friends**", "", "```", pr["status"], "```", ""]
         L += pintu_md(day)
         L += ["**Checklist hari ini**", "",
               "- [ ] 🎥 Video storytelling: TikTok · Reels"] + [f"- [ ] 🎞️ Motion grafik {g['jenis']}: TikTok · Reels" for g in day["mg"]] + (["- [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook"] if day.get("ctips") else []) + [
@@ -609,6 +616,18 @@ def md_cerita():
         L += ["### ✍️ Teks Threads / Facebook", "", "```", c["teks"], "```", "", "### Caption (TikTok / Reels / IG / FB)", "", "```", c["caption"], "```", "",
               f"### 🚪 Pintu DM: komen {kata}", "", "```", f"Nak {bahan}? Komen {kata}, Momyizz DM 💛", "```", "", "**Templat balasan DM**", "", "```", c["dm"], "```", ""]
     return "\n".join(L)
+
+
+def md_promo():
+    L = ["# Promo Amway Disember 2026 dalam kalendar (ruang tertutup)", "", PROMO_NOTA, "",
+         "Sasaran ~20% konten Disember berunsur promosi: 6 daripada 29 hari (3–31 Dis), dipadankan dengan topik hari itu. "
+         "Post awam hari itu kekal ilmu + pintu DM; promo dihantar di WhatsApp / status / Close Friends.", "",
+         "| Tarikh | Topik hari | Promo |", "|---|---|---|"]
+    for day in DAYS:
+        if day["d"] >= 20 and (day["d"] - 19) in PROMO:
+            L += [f"| {tarikh_hari(day['d'])} | {day['tema']} | {PROMO[day['d'] - 19]['tajuk']} |"]
+    L += ["", "## Promo lain bulan ni (guna bila prospek bertanya)", ""] + [f"- {x}" for x in PROMO_LAIN]
+    return "\n".join(L) + "\n"
 
 
 def plan_range(days):
@@ -746,6 +765,7 @@ if __name__ == "__main__":
     open(os.path.join(HERE, "MASALAH_AUDIENS.md"), "w", encoding="utf-8").write(md_masalah())
     open(os.path.join(HERE, "SKRIP_PROSPEK.md"), "w", encoding="utf-8").write(md_skrip())
     open(os.path.join(HERE, "CERITA_MOMYIZZ.md"), "w", encoding="utf-8").write(md_cerita())
+    open(os.path.join(HERE, "PROMO_DISEMBER.md"), "w", encoding="utf-8").write(md_promo())
     tulis_threads10()
     poster_data(DAYS)
     inject(data)

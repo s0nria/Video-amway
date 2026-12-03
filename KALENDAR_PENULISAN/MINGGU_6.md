@@ -684,6 +684,32 @@ Usaha kecil pun tetap usaha. Esok kita teruskan dengan semangat baru 🌿
 
 ![Poster penutup malam](../poster/malam-18-9x16.jpg)
 
+### 🎁 PROMO DISEMBER (ruang tertutup): Soy Protein Drink + PWP XS Booster 50%
+
+> Ruang tertutup sahaja. Jangan post screenshot eNewsgram di ruang awam. Semak butiran, stok & terma di AmwayNow (selagi stok ada). Jangan tulis harga dalam ringgit: harga terkini Momyizz maklumkan.
+
+> Mekanisme: December Bonanza (1–31 Dis): beli Soy Protein Drink 450g/500g, 900g atau Mixed Soy Protein with Peptides & Aloe Vera, PWP XS Booster jimat 50%
+
+**Mesej WhatsApp / broadcast**
+
+```
+Hai [nama] 😊
+
+Hari ni Momyizz kongsi pasal protein tumbuhan. Untuk hari yang susah cukupkan protein, Momyizz guna *Nutrilite Soy Protein Drink*:
+• 8g protein tumbuhan sehidangan
+• Bebas laktosa, tanpa pemanis tiruan
+
+Promo Disember (selagi stok ada): beli Soy Protein Drink (450g / 500g / 900g) atau Mixed Soy Protein Drink with Peptides & Aloe Vera, boleh tebus *XS Booster* pada harga jimat 50%.
+
+Harga terkini Momyizz maklumkan 💛 [nama] nak saiz 450g atau 900g?
+```
+
+**Status WhatsApp / Close Friends**
+
+```
+Protein tumbuhan untuk hari sibuk 🫘 ada tawaran Disember, tanya Momyizz
+```
+
 ### 🚪 PINTU DM: komen TEMPE
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
@@ -1419,6 +1445,35 @@ Nak sesi facial di rumah ikut jenis kulit? Komen KULIT, Momyizz DM 💛
 
 > 💬 Bila prospek DM: Slot facial di rumah ikut jenis kulit (ARTISTRY Skin Nutrition: Balancing untuk berminyak, Hydrating untuk kering, Renewing untuk kulit matang / sensitif). Harga dalam WhatsApp sahaja.
 
+### 🎁 PROMO DISEMBER (ruang tertutup): BodyKey ALP: langganan 6 bulan, mula 1 Dis
+
+> Ruang tertutup sahaja. Jangan post screenshot eNewsgram di ruang awam. Semak butiran, stok & terma di AmwayNow (selagi stok ada). Jangan tulis harga dalam ringgit: harga terkini Momyizz maklumkan.
+
+> Mekanisme: Amway Loyalty Programme (ALP) BodyKey Nutritious Meal Shake, dibuka 1 Dis (sebulan lebih awal): 4 pelan Build-Your-Own, ganjaran eCoupon ikut pelan, bekalan bulanan, auto-renew, dihantar ke rumah. Terbuka kepada semua ABO & APC
+
+**Mesej WhatsApp / broadcast**
+
+```
+Hai [nama] 😊
+
+Siri Tidur, Otak & Usus dah tamat, dan ramai nak teruskan tabiat sarapan seimbang. Bulan ni ada cara lebih mudah: *BodyKey by Nutrilite Nutritious Meal Shake* melalui *Amway Loyalty Programme (ALP)*, dibuka mulai 1 Dis:
+
+• Bekalan bulanan 6 bulan, dihantar ke rumah, auto-renew
+• 4 perisa: coklat, kopi latte, pisang & beri
+• Ganjaran eCoupon produk ikut pelan yang dipilih
+• 17g protein tumbuhan & hanya 6g gula sehidangan, GI rendah
+
+Terbuka untuk ahli (ABO & APC). Belum ahli? Momyizz boleh bantu daftar dulu. Ini pelengkap / pengganti hidangan, bukan ubat; keputusan berbeza mengikut individu.
+
+Harga & pelan terkini Momyizz maklumkan 💛 [nama] nak Momyizz terangkan pelan mana sesuai?
+```
+
+**Status WhatsApp / Close Friends**
+
+```
+Tabiat sarapan yang konsisten untuk 2027 🍌 tanya Momyizz pasal langganan bulanan
+```
+
 ### 🚪 PINTU DM: komen TABIAT
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
@@ -1763,6 +1818,32 @@ Sebelum tidur, hantar satu mesej terima kasih kepada orang yang kita sayang 💛
 
 ![Poster penutup malam](../poster/malam-21-9x16.jpg)
 
+### 🎁 PROMO DISEMBER (ruang tertutup): Hadiah hujung tahun: ARTISTRY Joyful Gifting, Glister & LongXevity
+
+> Ruang tertutup sahaja. Jangan post screenshot eNewsgram di ruang awam. Semak butiran, stok & terma di AmwayNow (selagi stok ada). Jangan tulis harga dalam ringgit: harga terkini Momyizz maklumkan.
+
+> Mekanisme: ARTISTRY Joyful Gifting (1–31 Dis, selagi stok ada): ikut jumlah belanja produk ARTISTRY (pengecualian terpakai), Tier 1 PWP GO VIBRANT Eyeshadow Quad jimat 50%, Tier 2 PWP ARTISTRY x Celovis 18K Cherry (gelang / rantai, edisi terhad). Glister Smile Essentials Pack + hadiah Marvel Toiletries Pouch dengan pembelian. ARTISTRY LONGXEVITY refill jimat 15%
+
+**Mesej WhatsApp / broadcast**
+
+```
+Hai [nama] 😊
+
+Musim hadiah hujung tahun! Selain kad hadiah sesi facial di rumah, bulan ni ada beberapa pilihan hadiah Amway (selagi stok ada):
+
+🎁 *ARTISTRY Joyful Gifting*: beli produk ARTISTRY, ikut jumlah belanja boleh tebus *GO VIBRANT Eyeshadow Quad* (jimat 50%) atau aksesori edisi terhad *ARTISTRY x Celovis 18K Cherry* (gelang / rantai)
+🦷 *Glister Smile Essentials Pack*: set 5 penjagaan mulut + hadiah Marvel Toiletries Pouch dengan pembelian
+✨ *ARTISTRY LONGXEVITY* refill: jimat 15%
+
+Momyizz boleh bantu pilih ikut penerima & bajet. Harga terkini Momyizz maklumkan 💛 Hadiah ni untuk siapa?
+```
+
+**Status WhatsApp / Close Friends**
+
+```
+Cari hadiah hujung tahun? 🎁 Momyizz ada beberapa pilihan, WhatsApp ya
+```
+
 ### 🚪 PINTU DM: komen HADIAH
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
@@ -1825,84 +1906,84 @@ Boleh Momyizz tanya sikit: Kulit [nama] jenis apa: berminyak, kering, kombinasi 
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
 - [ ] 💬 WhatsApp / group tertutup
 
-## Hari 41 (22 Dis) · 🌸 Siri Wanita Sihat: Probiotik Kranberi · Flora intim wanita: bakteria baik yang jaga keseimbangan
+## Hari 41 (22 Dis) · 💆‍♀️ Siri Kulit & Facial Spa di Rumah · Cara cuci muka yang betul: 60 saat & air suam
 
-> 🧩 **Produk penyelesai masalah:** NUTRILITE Cranberry Fruit Drink Base with Probiotic, Inulin & FOS · **Masalah:** Malu nak tanya pasal kesihatan intim; nak rutin harian yang mudah
-> **Key selling:** 3 strain probiotik (L. acidophilus NCFM, L. acidophilus La-14, L. rhamnosus HN001) · prebiotik inulin 0.8g + FOS 0.13g sepaket · 150mg serbuk kranberi sepaket · 1 paket sehari, atas lidah atau air / jus sejuk (elak panas) · 30 paket, tak perlu peti sejuk · 12 tahun ke atas, ada susu · hamil / menyusu / ada masalah kesihatan: rujuk doktor · **Gambar:** ``
+> 🧩 **Produk penyelesai masalah:** ARTISTRY SKIN NUTRITION Balancing Jelly Cleanser (yang Momyizz guna sekarang) · **Masalah:** Cuci muka tergesa-gesa, kulit rasa ketat
+> **Key selling:** buang pencemaran & kekotoran termasuk PM2.5 (terbukti klinikal) · Shiso Perilla & aloe vera · tidak menanggalkan minyak semula jadi & tidak mengeringkan · pH seimbang · vegan · JANGAN tulis 'untuk kulit kering' (rasmi: berminyak / normal ke berminyak) · **Gambar:** `AMWAY_BRAND/PRODUK/artistry-balancing-jelly-cleanser.png`
 
 ### 🌅 07:30 · AYAT POSITIF PAGI (Threads / Facebook latar warna + poster)
 
 ```
-Jaga diri sendiri bukan pentingkan diri. Kita tak boleh tuang dari cawan yang kosong ☕
+Setiap pagi ialah peluang baru untuk mula semula, tanpa beban semalam 🌤️
 ```
 
 ### ❓ 10:00 · KUIZ PAGI (Threads / Facebook) · jawapan dalam teks 13:00
 
 ```
-Kuiz pagi 🤔 Bakteria baik utama dalam flora intim wanita yang sihat dipanggil…?
+Kuiz pagi 🤔 Air apa yang disaran pakar dermatologi untuk cuci muka?
 
-A) Lactobacillus
-B) E. coli
-C) Salmonella
+A) Air panas
+B) Air suam
+C) Air ais
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
 ![Poster ayat pagi](../poster/pagi-22-9x16.jpg)
 
-### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Bakteria baik bukan di usus je
+### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Korang cuci muka berapa saat?
 
 > Salin skrip ini ke CapCut / Flow untuk edit video.
 
 > 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
 
-> Cerita peribadi mesti benar. Ubah butiran ikut kehidupan sebenar Momyizz sebelum rakam. Siri Wanita Sihat. Tiada dakwaan cegah / rawat UTI, keputihan atau hormon, dan tiada dakwaan pH faraj. Produk: ciri label sahaja, sentiasa 'pelengkap, bukan ubat'. Sticker: 13-blazer-tunjuk-atas-kanan.
+> Cerita peribadi mesti benar. Ubah butiran ikut kehidupan sebenar Momyizz sebelum rakam. Siri Kulit & Facial Spa. Tiada janji cerah / hilang jerawat / anti-penuaan. Harga & slot dalam DM sahaja. Produk boleh kelihatan, nama tak disebut dalam teks awam. Sticker: 03-satin-tunjuk-atas.
 
 | Masa | Visual | Teks atas skrin / suara |
 |---|---|---|
-| 0–3s | Momyizz depan cermin pagi, ikat rambut, senyum ke kamera | Korang tahu tak, bakteria baik bukan di usus je? 🌸 |
-| 3–15s | Animasi lembut bakteria Lactobacillus berbentuk rod, warna pastel (Flow) | Faraj yang sihat secara semula jadi ada bakteria baik, kebanyakannya Lactobacillus. |
-| 15–28s | Animasi titisan asid laktik membentuk perisai lembut | Bakteria ini hasilkan asid laktik, yang kekalkan persekitaran berasid. Cara semula jadi badan wanita jaga keseimbangan. |
-| 28–40s | Momyizz di meja: gelas air sejuk, paket kelihatan di tepi | Antibiotik, perubahan hormon & sabun berpewangi boleh ganggu keseimbangan ni. Momyizz mula dengan asas, dan 1 paket probiotik 3 strain + kranberi sebagai pelengkap, bukan ubat. |
-| 40–45s | Momyizz ke kamera | Esok: kebersihan intim, kurang lebih baik 😉 | Perkongsian ilmu umum. Bukan nasihat perubatan. |
+| 0–3s | Momyizz percik air ke muka 5 saat, terus lap | Cuci muka 5 saat je? Tak cukup tu 😅 |
+| 3–15s | Close-up: air suam, cleanser di hujung jari | Guna air suam, bukan panas. Sapu cleanser dengan hujung jari, gerakan bulat lembut. |
+| 15–28s | Timer telefon 60 saat berjalan | Cuba urut cleanser sekitar 60 saat sebelum bilas, supaya kekotoran sempat larut. |
+| 28–40s | Momyizz tepuk muka dengan tuala bersih, tepuk toner, sapu pelembap | Tepuk, jangan gosok. Kemudian toner untuk sediakan kulit, baru pelembap. Cleanser Momyizz pH seimbang & tak keringkan kulit. |
+| 40–45s | Momyizz ke kamera | Pagi & malam, dan lepas berpeluh ✅ | Perkongsian ilmu umum. Bukan nasihat perubatan. |
 
 **Caption video**
 
 ```
-Bakteria baik bukan di usus je 🌸 Siri Wanita Sihat Momyizz bermula hari ni.
+Cara cuci muka yang betul, versi 60 saat ⏱️ Save!
 
-Sumber: Cleveland Clinic; NHS.
+Sumber: American Academy of Dermatology (AAD).
 Perkongsian ilmu umum. Bukan nasihat perubatan.
 
-#Momyizz #WanitaSihat #KesihatanWanita
+#Momyizz #CuciMuka #Skincare
 ```
 
-### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): 4 tabiat kecil untuk wanita
+### 🎞️ 11:00 · UNTUK VIDEO MOTION GRAFIK (Tips): Cuci muka 60 saat
 
-> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 16-blazer-tunjuk-kanan.
+> Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 08-satin-thumbs-up.
 
 > 🏷️ Tanda nama **@empayarbiz_momyizz** WAJIB kelihatan sepanjang video (penjuru kanan atas, dalam safe zone).
 
 | Masa | Komponen kit | Teks atas skrin | Animasi |
 |---|---|---|---|
-| 0–3s | HOOK | 4 tabiat kecil yang setiap wanita patut tahu 🌸 | Pop |
-| 3–9s | CHECKLIST baris 1–2 | ✓ Seluar dalam kapas<br>✓ Tukar pakaian basah segera | Baris muncul |
-| 9–15s | CHECKLIST baris 3–4 | ✓ Air cukup<br>✓ Elak sabun berpewangi di kawasan intim | Baris muncul |
-| 15–22s | NOTA_TANGAN | Ada perubahan? Jumpa doktor 💛 | Tulisan tangan |
+| 0–3s | HOOK | Cuci muka 5 saat? Cuba 60 saat ⏱️ | Pop |
+| 3–9s | CHECKLIST baris 1–2 | ✓ Air suam<br>✓ Hujung jari, gerakan bulat | Baris muncul |
+| 9–15s | CHECKLIST baris 3–4 | ✓ Urut 60 saat<br>✓ Tepuk kering, jangan gosok | Baris muncul |
+| 15–22s | NOTA_TANGAN | Kemudian toner & pelembap 💧 | Tulisan tangan |
 | 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
 
 **Caption**
 
 ```
-4 tabiat kecil untuk wanita. Save & tag kawan 🌸
+Cuci muka 60 saat. Korang biasa berapa saat? 👇
 
-Sumber: NHS.
+Sumber: AAD.
 Perkongsian ilmu umum. Bukan nasihat perubatan.
 
-#Momyizz #WanitaSihat
+#Momyizz #CuciMuka
 ```
 
-### 🎞️ 19:30 · UNTUK VIDEO MOTION GRAFIK (Masalah → penyelesaian): Mitos vs fakta: 'Kawasan intim kena wangi'
+### 🎞️ 19:30 · UNTUK VIDEO MOTION GRAFIK (Masalah → penyelesaian): Mitos: 'Makin berbuih, makin bersih'
 
 > Bina dalam CapCut guna komponen `TEMPLATES/MOTION_GRAPHICS_KIT/KOMPONEN.md`. Tiada rakaman. Sticker: 04-satin-tutup-mulut.
 
@@ -1910,72 +1991,70 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 
 | Masa | Komponen kit | Teks atas skrin | Animasi |
 |---|---|---|---|
-| 0–3s | HOOK | "Kawasan intim kena wangi baru bersih." Betul ke? 🤔 | Pop |
-| 3–8s | BIG_WORD | TAK PERLU | Pop besar |
-| 8–15s | KAD_FAKTA + LABEL_BUKTI (Terbukti) | Faraj membersih diri secara semula jadi. Bakteria baik kekalkan persekitaran berasid. (NHS) | Kad naik |
-| 15–22s | NOTA_TANGAN | Air biasa / sabun lembut tanpa pewangi, bahagian luar sahaja | Tulisan tangan |
+| 0–3s | HOOK | "Makin banyak buih, makin bersih." Betul ke? 🫧 | Pop |
+| 3–8s | BIG_WORD | BELUM TENTU | Pop besar |
+| 8–15s | KAD_FAKTA | Pencuci terlalu kuat boleh tanggalkan minyak semula jadi & buat kulit rasa ketat. | Kad naik |
+| 15–22s | NOTA_TANGAN | Pilih pencuci lembut ikut jenis kulit | Tulisan tangan |
 | 22–25s | PENAFIAN + STICKER | Save & follow Momyizz 🌿<br>Perkongsian ilmu umum. Bukan nasihat perubatan. | Fade masuk, sticker pop |
 
 **Caption**
 
 ```
-Wangi tak semestinya bersih 🌸
+Buih banyak tak semestinya lebih bersih 🫧
 
-Sumber: NHS; Cleveland Clinic.
 Perkongsian ilmu umum. Bukan nasihat perubatan.
 
-#Momyizz #MitosAtauFakta #WanitaSihat
+#Momyizz #MitosAtauFakta #Skincare
 ```
 
-### 🖼️ 12:30 · UNTUK CAROUSEL (Instagram / Facebook): Flora intim wanita: 5 fakta asas
+### 🖼️ 12:30 · UNTUK CAROUSEL (Instagram / Facebook): Cuci muka betul dalam 5 langkah
 
 > Salin teks setiap slaid ke Canva / CapCut untuk edit carousel.
 
 **Slaid 1**
 
 ```
-FLORA INTIM WANITA 🌸
-5 fakta yang jarang orang cakap
+CUCI MUKA BETUL ✅
+5 langkah, 1 minit
 ```
 
 **Slaid 2**
 
 ```
-BAKTERIA BAIK
-Faraj yang sihat didominasi bakteria baik, terutamanya Lactobacillus.
-🟢 Terbukti (Cleveland Clinic)
+1️⃣ AIR SUAM
+Bukan air panas. Air panas boleh keringkan kulit.
+🟢 (AAD)
 ```
 
 **Slaid 3**
 
 ```
-PERSEKITARAN BERASID
-Bakteria baik hasilkan asid laktik. pH normal sekitar 3.8–4.5.
-🟢 Terbukti (Cleveland Clinic)
+2️⃣ HUJUNG JARI
+Sapu cleanser dengan hujung jari, gerakan bulat lembut. Jangan gosok kuat.
+🟢 (AAD)
 ```
 
 **Slaid 4**
 
 ```
-MEMBERSIH SENDIRI
-Keputihan jernih / putih yang normal ialah cara semula jadi faraj membersih diri.
-🟢 (NHS)
+3️⃣ 60 SAAT
+Urut perlahan sekitar seminit sebelum bilas.
 ```
 
 **Slaid 5**
 
 ```
-APA YANG GANGGU?
-Antibiotik, douching, sabun berpewangi & perubahan hormon.
-🟢 (NHS)
+4️⃣ TEPUK KERING
+Guna tuala lembut & bersih. Tepuk, jangan gosok.
+🟢 (AAD)
 ```
 
 **Slaid 6**
 
 ```
-ASAS DULU
-Seluar dalam kapas · air cukup · makan seimbang · ada perubahan? Jumpa doktor.
-Save 🌸
+5️⃣ TONER → PELEMBAP
+Toner sediakan kulit, kemudian pelembap. Pagi tambah SPF.
+Save 🌿
 
 Perkongsian ilmu umum. Bukan nasihat perubatan.
 ```
@@ -1983,77 +2062,77 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 **Caption carousel**
 
 ```
-Flora intim wanita: 5 fakta asas. Save & kongsi dengan kawan perempuan korang 🌸
+Cuci muka betul dalam 5 langkah. Save & kongsi ✅
 
-Sumber: Cleveland Clinic; NHS.
+Sumber: AAD.
 Perkongsian ilmu umum. Bukan nasihat perubatan.
 
-#Momyizz #WanitaSihat #FaktaKesihatan
+#Momyizz #CuciMuka #KulitSihat
 ```
 
 ### ✍️ TEKS SAHAJA (Threads / Facebook) — salin & post terus
 
-**13:00 · Info: jawapan kuiz 10:00** (229 / 500 aksara)
+**13:00 · Info: jawapan kuiz 10:00** (159 / 500 aksara)
 
 ```
-Jawapan kuiz pagi tadi: A) Lactobacillus ✅
+Jawapan kuiz pagi tadi: B) Air suam ✅
 
-Faraj yang sihat secara semula jadi mempunyai bakteria baik, terutamanya Lactobacillus. Bakteria ini menghasilkan asid laktik yang mengekalkan persekitaran berasid. (Cleveland Clinic) 🌸
-```
-
-📘 *Versi FB latar warna* (107 / 130 aksara)
-
-```
-Faraj yang sihat ada bakteria baik (Lactobacillus) yang kekalkan persekitaran berasid 🌸 (Cleveland Clinic)
-```
-
-**15:00 · Pertanyaan** (213 / 500 aksara)
-
-```
-Soalan untuk wanita: bila ada soalan tentang kesihatan intim, korang biasanya… 🌸
-
-🙈 Simpan sendiri, malu nak tanya
-📱 Cari di internet
-👩‍⚕️ Terus tanya doktor
-💬 Kongsi dengan kawan rapat
-
-Komen emoji je pun boleh 👇
-```
-
-📘 *Versi FB latar warna* (95 / 130 aksara)
-
-```
-Ada soalan kesihatan intim, korang biasanya: simpan sendiri, Google atau terus tanya doktor? 🌸
-```
-
-**17:30 · Tips praktikal** (313 / 500 aksara)
-
-```
-Tips asas jaga keseimbangan flora intim 💡
-
-✅ Pakai seluar dalam kapas, tukar setiap hari
-✅ Tukar pakaian basah / berpeluh secepat mungkin
-✅ Minum air cukup sepanjang hari
-✅ Makan seimbang: sayur, buah & makanan fermentasi
-
-Momyizz tambah 1 paket probiotik 3 strain + kranberi setiap pagi. Pelengkap, bukan ubat. 🌸
-```
-
-**21:00 · Info penting / alert** (181 / 500 aksara)
-
-```
-Info penting: keputihan berubah warna atau berbau, gatal, pedih atau darah di luar waktu haid perlu diperiksa doktor. ⚠️
-
-Jangan rawat sendiri dengan produk atau ramuan viral. (NHS)
+AAD saran cuci muka 2 kali sehari dan selepas berpeluh, guna air suam & hujung jari, bukan berus kasar atau air panas. 🧼
 ```
 
 📘 *Versi FB latar warna* (86 / 130 aksara)
 
 ```
-Keputihan berubah warna / bau, gatal atau pedih? Jumpa doktor, jangan rawat sendiri ⚠️
+Cuci muka 2 kali sehari & lepas berpeluh. Air suam, hujung jari, tepuk kering 🧼 (AAD)
 ```
 
-### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips asas jaga keseimbangan flora intim
+**15:00 · Pertanyaan** (148 / 500 aksara)
+
+```
+Soalan: apa yang paling buat korang malas cuci muka malam? 🌙
+
+😴 Terlalu penat
+⏰ Rasa makan masa
+🧴 Tak tahu produk sesuai
+✅ Tak pernah skip!
+
+Komen 👇
+```
+
+📘 *Versi FB latar warna* (63 / 130 aksara)
+
+```
+Apa paling buat korang malas cuci muka malam? 😴 Komen jujur 👇
+```
+
+**17:30 · Tips praktikal** (272 / 500 aksara)
+
+```
+Tips cuci muka yang selalu orang terlepas 💡
+
+✅ Basuh tangan dulu sebelum sentuh muka
+✅ Urut cleanser sekitar 60 saat
+✅ Bilas garis rambut & bawah dagu
+✅ Tukar tuala muka selalu
+
+Cleanser Momyizz: surfaktan asid amino yang lembut, tak tanggalkan minyak semula jadi kulit. 🌿
+```
+
+**21:00 · Info penting / alert** (165 / 500 aksara)
+
+```
+Info penting: pedih, merah atau bengkak setiap kali guna produk pencuci tertentu boleh jadi tindak balas alahan. ⚠️
+
+Berhenti guna, dan jumpa doktor jika berterusan.
+```
+
+📘 *Versi FB latar warna* (78 / 130 aksara)
+
+```
+Pedih atau merah setiap kali guna pencuci tertentu? Berhenti & jumpa doktor ⚠️
+```
+
+### 🖼️ 17:30 · UNTUK CAROUSEL TIPS (Instagram / Facebook): Tips cuci muka yang selalu orang terlepas
 
 > Tips yang sama dalam bentuk gambar: satu tips satu slaid, letak gambar / ikon sebenar untuk setiap tips. Caption = teks tips 17:30 di atas.
 
@@ -2061,7 +2140,7 @@ Keputihan berubah warna / bau, gatal atau pedih? Jumpa doktor, jangan rawat send
 
 ```
 💡 TIPS
-ASAS JAGA KESEIMBANGAN FLORA INTIM
+CUCI MUKA YANG SELALU ORANG TERLEPAS
 (Save untuk rujukan)
 ```
 
@@ -2069,117 +2148,94 @@ ASAS JAGA KESEIMBANGAN FLORA INTIM
 
 ```
 TIPS 1
-Pakai seluar dalam kapas, tukar setiap hari
+Basuh tangan dulu sebelum sentuh muka
 ```
 
 **Slaid 3**
 
 ```
 TIPS 2
-Tukar pakaian basah / berpeluh secepat mungkin
+Urut cleanser sekitar 60 saat
 ```
 
 **Slaid 4**
 
 ```
 TIPS 3
-Minum air cukup sepanjang hari
+Bilas garis rambut & bawah dagu
 ```
 
 **Slaid 5**
 
 ```
 TIPS 4
-Makan seimbang: sayur, buah & makanan fermentasi
+Tukar tuala muka selalu
 ```
 
 **Slaid 6**
 
 ```
-Momyizz tambah 1 paket probiotik 3 strain + kranberi setiap pagi. Pelengkap, bukan ubat. 🌸
+Cleanser Momyizz: surfaktan asid amino yang lembut, tak tanggalkan minyak semula jadi kulit. 🌿
 
 Save & kongsi 💛
 Follow Momyizz untuk tips setiap hari
 ```
 
-### 💬 WhatsApp / group tertutup: Nutrilite Cranberry Fruit Drink Base with Probiotic, Inulin & FOS
-
-> Ruang tertutup. Mula dengan skrip soalan prospek kranberi. Tiada dakwaan UTI / keputihan / hormon. Jangan tulis harga.
-
-```
-Hai [nama] 😊
-
-Minggu ni Momyizz mula Siri Wanita Sihat. Ada yang tanya probiotik kranberi yang Momyizz ambil setiap pagi.
-
-Momyizz guna *Nutrilite Cranberry Fruit Drink Base with Probiotic, Inulin & FOS*:
-• 3 strain probiotik (L. acidophilus NCFM, L. acidophilus La-14, L. rhamnosus HN001)
-• Prebiotik inulin 0.8g + FOS 0.13g sepaket
-• 150mg serbuk kranberi sepaket
-• 1 paket sehari: terus atas lidah atau campur air / jus sejuk (elak minuman panas)
-• 30 paket sekotak, tak perlu simpan dalam peti (bawah 25°C)
-
-Untuk 12 tahun ke atas, mengandungi susu. Hamil, menyusu atau ada masalah kesihatan: rujuk doktor dulu.
-
-Ini pelengkap kepada makanan seimbang, bukan ubat. Harga terkini Momyizz maklumkan bila [nama] berminat. 💛
-
-Perkongsian ilmu umum. Bukan nasihat perubatan.
-```
-
 ### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)
 
 ```
-Dengar badan. Kalau penat, tidurlah awal. Esok kita lebih kuat.
+Tak semua perkara perlu selesai hari ni. Yang penting, kita dah cuba.
 
-Kalau risau, tulis dan lepaskan. Malam ni untuk rehat 🌙
+Selebihnya kita sambung esok, dengan hati yang lebih ringan 🌙
 ```
 
 ![Poster penutup malam](../poster/malam-22-9x16.jpg)
 
-### 🚪 PINTU DM: komen WANITA
+### 🚪 PINTU DM: komen CUCI
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
 
 **Baris pintu** (tambah di hujung teks 15:00 dan caption video / carousel)
 
 ```
-Nak tips asas jaga keseimbangan flora intim? Komen WANITA, Momyizz DM 💛
+Nak langkah cuci muka 60 saat? Komen CUCI, Momyizz DM 💛
 ```
 
 **Hujung video TikTok (3 saat terakhir) + poll IG Stories**
 
 ```
-Soalan kesihatan intim, korang biasanya… Komen 1 untuk Simpan sendiri 🙈, 2 untuk Tanya doktor 👩‍⚕️ 👇
+Korang cuci muka biasanya… Komen 1 untuk Bawah 20 saat ⚡, 2 untuk Satu minit ⏱️ 👇
 ```
 
 **Komen pin TikTok** (komen sendiri, kemudian pin)
 
 ```
-📌 Nak tips asas jaga keseimbangan flora intim? Komen WANITA, Momyizz balas 💛
-Soalan kesihatan intim, korang biasanya… 1️⃣ Simpan sendiri 🙈 · 2️⃣ Tanya doktor 👩‍⚕️
+📌 Nak langkah cuci muka 60 saat? Komen CUCI, Momyizz balas 💛
+Korang cuci muka biasanya… 1️⃣ Bawah 20 saat ⚡ · 2️⃣ Satu minit ⏱️
 ```
 
 **IG / FB Stories 20:30 (3 bingkai)**
 
-1. POLL: Soalan kesihatan intim, korang biasanya…
-Pilihan: Simpan sendiri 🙈 / Tanya doktor 👩‍⚕️
-2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Flora intim wanita'. Produk boleh kelihatan, nama tak disebut.
-3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal flora intim wanita 👇
+1. POLL: Korang cuci muka biasanya…
+Pilihan: Bawah 20 saat ⚡ / Satu minit ⏱️
+2. DI SEBALIK TABIR: rakam 5–10 saat rutin Momyizz berkaitan 'Cara cuci muka yang betul'. Produk boleh kelihatan, nama tak disebut.
+3. KOTAK SOALAN: Tanya Momyizz apa-apa pasal cara cuci muka yang betul 👇
 
 **Templat balasan DM**
 
 ```
-Hai [nama] 😊 Terima kasih komen WANITA! Ni tips asas jaga keseimbangan flora intim yang Momyizz janji:
+Hai [nama] 😊 Terima kasih komen CUCI! Ni langkah cuci muka 60 saat yang Momyizz janji:
 
-Tips asas jaga keseimbangan flora intim 💡
+Tips cuci muka yang selalu orang terlepas 💡
 
-✅ Pakai seluar dalam kapas, tukar setiap hari
-✅ Tukar pakaian basah / berpeluh secepat mungkin
-✅ Minum air cukup sepanjang hari
-✅ Makan seimbang: sayur, buah & makanan fermentasi
+✅ Basuh tangan dulu sebelum sentuh muka
+✅ Urut cleanser sekitar 60 saat
+✅ Bilas garis rambut & bawah dagu
+✅ Tukar tuala muka selalu
 
-Momyizz tambah 1 paket probiotik 3 strain + kranberi setiap pagi. Pelengkap, bukan ubat. 🌸
+Cleanser Momyizz: surfaktan asid amino yang lembut, tak tanggalkan minyak semula jadi kulit. 🌿
 
-Boleh Momyizz tanya sikit: Rutin pagi [nama] biasanya macam mana: sempat minum air dan sarapan, atau terus kejar masa?
+Boleh Momyizz tanya sikit: Kulit [nama] macam mana sekarang: berminyak, kering, kombinasi atau sensitif?
 ```
 
 **Checklist hari ini**
@@ -2196,7 +2252,6 @@ Boleh Momyizz tanya sikit: Rutin pagi [nama] biasanya macam mana: sempat minum a
 - [ ] ✍️ 15:00 Pertanyaan: Threads · Facebook
 - [ ] ✍️ 17:30 Tips praktikal: Threads · Facebook
 - [ ] ✍️ 21:00 Info penting / alert: Threads · Facebook
-- [ ] 💬 WhatsApp / group tertutup
 
 ## Hari 42 (23 Dis) · 💆‍♀️ Siri Kulit & Facial Spa di Rumah · Rutin kulit 5 minit malam untuk ibu sibuk
 
