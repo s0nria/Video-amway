@@ -71,7 +71,7 @@ Setiap hari ada **satu produk penyelesai masalah** (key selling: `AMWAY_BRAND/KE
 | 19 | 30 Nov | 5 | Cabaran Air 7 hari | eSpring Water Purifier (model baharu) | ✓ | Siap salin |
 | 20 | 1 Dis | 💆‍♀️ | Kulit kusam hujung tahun: aircond, tidur lewat & stres | Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) | ✓ | Siap salin |
 | 21 | 2 Dis | 🔥 | Kafein & tidur | BodyKey by Nutrilite Nutritious Meal Shake TERBARU (hero: perisa pisang baharu; juga Chocolate, Café Latte, Berry) |  | Siap salin |
-| 22 | 3 Dis | 💆‍♀️ | Cara cuci muka yang betul: 60 saat & air suam | ARTISTRY SKIN NUTRITION Balancing Jelly Cleanser (yang Momyizz guna sekarang) |  | Siap salin |
+| 22 | 3 Dis | 🌸 | Flora intim wanita: bakteria baik yang jaga keseimbangan | NUTRILITE Cranberry Fruit Drink Base with Probiotic, Inulin & FOS | ✓ | Siap salin |
 | 23 | 4 Dis | 🌿 | Usus: 'otak kedua' & tempat nutrien diserap | BodyKey by Nutrilite Nutritious Meal Shake TERBARU (hero: perisa pisang baharu; juga Chocolate, Café Latte, Berry) | ✓ | Siap salin |
 | 24 | 5 Dis | 💆‍♀️ | Di sebalik tabir: sesi facial di rumah Momyizz | Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) | ✓ | Siap salin |
 | 25 | 6 Dis | 🔥 | Usus & otak saling berhubung | BodyKey by Nutrilite Nutritious Meal Shake TERBARU (hero: perisa pisang baharu; juga Chocolate, Café Latte, Berry) |  | Siap salin |
@@ -90,7 +90,7 @@ Setiap hari ada **satu produk penyelesai masalah** (key selling: `AMWAY_BRAND/KE
 | 38 | 19 Dis | 💆‍♀️ | SPF setiap hari, termasuk selepas facial | ARTISTRY SKIN NUTRITION Multi-Defense UV Protect SPF50+/PA++++ | ✓ | Siap salin |
 | 39 | 20 Dis | 🔥 | Jantung, otak & tidur: rumusan siri | BodyKey by Nutrilite Nutritious Meal Shake TERBARU (hero: perisa pisang baharu; juga Chocolate, Café Latte, Berry) |  | Siap salin |
 | 40 | 21 Dis | 💆‍♀️ | Hadiah hujung tahun: sesi facial untuk ibu & kawan | Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) | ✓ | Siap salin |
-| 41 | 22 Dis | 🌸 | Flora intim wanita: bakteria baik yang jaga keseimbangan | NUTRILITE Cranberry Fruit Drink Base with Probiotic, Inulin & FOS | ✓ | Siap salin |
+| 41 | 22 Dis | 💆‍♀️ | Cara cuci muka yang betul: 60 saat & air suam | ARTISTRY SKIN NUTRITION Balancing Jelly Cleanser (yang Momyizz guna sekarang) |  | Siap salin |
 | 42 | 23 Dis | 💆‍♀️ | Rutin kulit 5 minit malam untuk ibu sibuk | ARTISTRY SKIN NUTRITION Balancing Jelly Cleanser (yang Momyizz guna sekarang) |  | Siap salin |
 | 43 | 24 Dis | 🌸 | Kebersihan intim: kurang produk, lebih selesa | NUTRILITE Cranberry Fruit Drink Base with Probiotic, Inulin & FOS |  | Siap salin |
 | 44 | 25 Dis | 💆‍♀️ | Kulit dari dalam: tidur, air & pemakanan | Sesi facial di rumah bersama Momyizz (ARTISTRY SKIN NUTRITION) |  | Siap salin |

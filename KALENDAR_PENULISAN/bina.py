@@ -38,6 +38,8 @@ for _d in DAYS:
 from pintu_data import PINTU, TANPA_PRODUK, BIO, KENALKAN, CERITA  # noqa: E402
 from pagi_data import PAGI, MALAM  # noqa: E402
 from hijri_data import HIJRI  # noqa: E402
+from carian_data import CARIAN  # noqa: E402
+from promo_data import PROMO, NOTA as PROMO_NOTA, LAIN as PROMO_LAIN  # noqa: E402
 HARI_MINGGU = ["Isnin", "Selasa", "Rabu", "Khamis", "Jumaat", "Sabtu", "Ahad"]
 EMOJI = re.compile("[\U0001F300-\U0001FAFF\u2600-\u27BF\u2B50\u2764]")
 
@@ -248,6 +250,13 @@ def check():
         for t in (bahan, soalan, a, b):
             if BANNED.search(t) or re.search(r"bodykey|nutrilite|artistry|espring|amway", t, re.I):
                 errs.append(f"PINTU '{tema}': kata ganti dilarang / nama produk: '{t}'")
+    for c in CARIAN:
+        awam = [c["hook"], c["caption"], c["tajuk"]] + [b[2] for b in c["babak"]]
+        for t in awam:
+            if BANNED.search(t) or re.search(r"bodykey|nutrilite|artistry|espring|amway", t, re.I):
+                errs.append(f"CARIAN part {c['part']}: kata ganti dilarang / nama produk dalam teks awam: '{t[:40]}'")
+        if len(c["caption"]) > LIMIT_IG or not 1 <= c["dis"] <= 31:
+            errs.append(f"CARIAN part {c['part']}: caption terlalu panjang / tarikh tidak sah")
     for tema, (teks, baris) in MALAM.items():
         if len(teks) > LIMIT_TH or len(baris) > 90:
             errs.append(f"MALAM '{tema}': teks / ayat poster terlalu panjang")
@@ -439,6 +448,12 @@ def to_json():
         pt = pintu_json(day, tips)
         if pt:
             d["pintu"] = pt
+        for c in CARIAN:
+            if day["d"] == 19 + c["dis"]:
+                kata, bahan = c["pintu"]
+                d["tambahan"] = dict(c, babak=[list(b) for b in c["babak"]], baris=f"Nak {bahan}? Komen {kata}, Momyizz DM 💛")
+        if day["d"] >= 20 and (day["d"] - 19) in PROMO:
+            d["promo"] = dict(PROMO[day["d"] - 19], nota=PROMO_NOTA)
         th = threads_json(day)
         if th:
             d["threads"] = th
@@ -532,6 +547,20 @@ def md_week1(days, minggu=1):
             L += ["### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)", "", "```", day["malam"]["teks"], "```", ""]
             if day["malam"].get("poster"):
                 L += [f"![Poster penutup malam](../{day['malam']['poster']})", ""]
+        if day.get("tambahan"):
+            c = day["tambahan"]
+            L += [f"### ➕ 12:00 · POST TAMBAHAN: Siri carian 'Cara ambil supplemen yang betul' Part {c['part']}: {c['tajuk']}", "",
+                  "> TikTok dulu (waktu aktif 9 pg – 1 tgh), kemudian Reels & FB. Rakam dengan muka Momyizz + produk di tangan (nama produk tak disebut).", "",
+                  f"**Tulisan atas skrin 3 saat pertama (kata carian):** {c['hook']}", "", f"**Kata kunci carian:** {', '.join(c['kata'])}", "",
+                  "| Masa | Visual | Teks atas skrin / suara |", "|---|---|---|"]
+            L += [f"| {b[0]} | {b[1]} | {b[2]} |" for b in c["babak"]]
+            L += ["", "**Caption**", "", "```", c["caption"], "```", ""]
+            if c.get("wa"):
+                L += [f"> 💬 Bila prospek DM: {c['wa']}", ""]
+        if day.get("promo"):
+            pr = day["promo"]
+            L += [f"### 🎁 PROMO DISEMBER (ruang tertutup): {pr['tajuk']}", "", f"> {pr['nota']}", "", f"> Mekanisme: {pr['mekanisme']}", "",
+                  "**Mesej WhatsApp / broadcast**", "", "```", pr["wa"], "```", "", "**Status WhatsApp / Close Friends**", "", "```", pr["status"], "```", ""]
         L += pintu_md(day)
         L += ["**Checklist hari ini**", "",
               "- [ ] 🎥 Video storytelling: TikTok · Reels"] + [f"- [ ] 🎞️ Motion grafik {g['jenis']}: TikTok · Reels" for g in day["mg"]] + (["- [ ] 🖼️ Carousel tips 18:30: Instagram · Facebook"] if day.get("ctips") else []) + [
@@ -587,6 +616,18 @@ def md_cerita():
         L += ["### ✍️ Teks Threads / Facebook", "", "```", c["teks"], "```", "", "### Caption (TikTok / Reels / IG / FB)", "", "```", c["caption"], "```", "",
               f"### 🚪 Pintu DM: komen {kata}", "", "```", f"Nak {bahan}? Komen {kata}, Momyizz DM 💛", "```", "", "**Templat balasan DM**", "", "```", c["dm"], "```", ""]
     return "\n".join(L)
+
+
+def md_promo():
+    L = ["# Promo Amway Disember 2026 dalam kalendar (ruang tertutup)", "", PROMO_NOTA, "",
+         "Sasaran ~20% konten Disember berunsur promosi: 6 daripada 29 hari (3–31 Dis), dipadankan dengan topik hari itu. "
+         "Post awam hari itu kekal ilmu + pintu DM; promo dihantar di WhatsApp / status / Close Friends.", "",
+         "| Tarikh | Topik hari | Promo |", "|---|---|---|"]
+    for day in DAYS:
+        if day["d"] >= 20 and (day["d"] - 19) in PROMO:
+            L += [f"| {tarikh_hari(day['d'])} | {day['tema']} | {PROMO[day['d'] - 19]['tajuk']} |"]
+    L += ["", "## Promo lain bulan ni (guna bila prospek bertanya)", ""] + [f"- {x}" for x in PROMO_LAIN]
+    return "\n".join(L) + "\n"
 
 
 def plan_range(days):
@@ -724,6 +765,7 @@ if __name__ == "__main__":
     open(os.path.join(HERE, "MASALAH_AUDIENS.md"), "w", encoding="utf-8").write(md_masalah())
     open(os.path.join(HERE, "SKRIP_PROSPEK.md"), "w", encoding="utf-8").write(md_skrip())
     open(os.path.join(HERE, "CERITA_MOMYIZZ.md"), "w", encoding="utf-8").write(md_cerita())
+    open(os.path.join(HERE, "PROMO_DISEMBER.md"), "w", encoding="utf-8").write(md_promo())
     tulis_threads10()
     poster_data(DAYS)
     inject(data)

@@ -1562,7 +1562,7 @@ SIRI_KRANBERI = [
    ("3–15s", "Animasi lembut bakteria Lactobacillus berbentuk rod, warna pastel (Flow)", "Faraj yang sihat secara semula jadi ada bakteria baik, kebanyakannya Lactobacillus."),
    ("15–28s", "Animasi titisan asid laktik membentuk perisai lembut", "Bakteria ini hasilkan asid laktik, yang kekalkan persekitaran berasid. Cara semula jadi badan wanita jaga keseimbangan."),
    ("28–40s", "Momyizz di meja: gelas air sejuk, paket kelihatan di tepi", "Antibiotik, perubahan hormon & sabun berpewangi boleh ganggu keseimbangan ni. Momyizz mula dengan asas, dan 1 paket probiotik 3 strain + kranberi sebagai pelengkap, bukan ubat."),
-   ("40–45s", "Momyizz ke kamera", "Esok: kebersihan intim, kurang lebih baik 😉 | " + DISC),
+   ("40–45s", "Momyizz ke kamera", "Nak tahu lebih pasal kesihatan wanita? Follow Momyizz 🌸 | " + DISC),
   ],
   "caption": "Bakteria baik bukan di usus je 🌸 Siri Wanita Sihat Momyizz bermula hari ni.\n\nSumber: Cleveland Clinic; NHS.\n" + DISC + "\n\n#Momyizz #WanitaSihat #KesihatanWanita"},
  "carousel": {"tajuk": "Flora intim wanita: 5 fakta asas",
@@ -1582,7 +1582,7 @@ SIRI_KRANBERI = [
   "Info penting: keputihan berubah warna atau berbau, gatal, pedih atau darah di luar waktu haid perlu diperiksa doktor. ⚠️\n\nJangan rawat sendiri dengan produk atau ramuan viral. (NHS)",
  ],
  "wa": {"tajuk": "Nutrilite Cranberry Fruit Drink Base with Probiotic, Inulin & FOS", "nota": "Ruang tertutup. Mula dengan skrip soalan prospek kranberi. Tiada dakwaan UTI / keputihan / hormon. Jangan tulis harga.",
-  "t": "Hai [nama] 😊\n\nMinggu ni Momyizz mula Siri Wanita Sihat. Ada yang tanya probiotik kranberi yang Momyizz ambil setiap pagi.\n\nMomyizz guna *Nutrilite Cranberry Fruit Drink Base with Probiotic, Inulin & FOS*:\n" + WA_KRAN + "\n\nIni pelengkap kepada makanan seimbang, bukan ubat. Harga terkini Momyizz maklumkan bila [nama] berminat. 💛\n\n" + DISC}},
+  "t": "Hai [nama] 😊\n\nHari ni Momyizz kongsi pasal bakteria baik untuk wanita. Ada yang tanya probiotik kranberi yang Momyizz ambil setiap pagi.\n\nMomyizz guna *Nutrilite Cranberry Fruit Drink Base with Probiotic, Inulin & FOS*:\n" + WA_KRAN + "\n\nIni pelengkap kepada makanan seimbang, bukan ubat. Harga terkini Momyizz maklumkan bila [nama] berminat. 💛\n\n" + DISC}},
 
 {"d": "C2", "ep": None, "siri": SIRI_WANITA, "tema": "Kebersihan intim: kurang produk, lebih selesa",
  "video": {"tajuk": "Makin wangi, makin bersih?", "nota": CERITA + " " + KRAN_NOTA + " Sticker: 04-satin-tutup-mulut.",
@@ -2488,6 +2488,10 @@ PRODUK_TREND.update({
 _FAC = ["F%d" % i for i in range(1, 17)]
 _SEDIA = ["T4", "U1", "T5", "U2", "N4", "U3", "U4", "T6", "U5", "T7", "C1", "C2", "C3", "C4", "C5"]
 SUSUNAN_DIS = [x for pair in zip(_FAC, _SEDIA + [None]) for x in pair if x]
+# 3 Dis 2026 (permintaan pengguna): tukar F2 (cuci muka, tips dah dikongsi 1 Dis) dengan C1 (probiotik kranberi, sejajar promo
+# Bright & Balanced Bundle). C1 kini 3 Dis, F2 kini 22 Dis.
+_i, _j = SUSUNAN_DIS.index("F2"), SUSUNAN_DIS.index("C1")
+SUSUNAN_DIS[_i], SUSUNAN_DIS[_j] = SUSUNAN_DIS[_j], SUSUNAN_DIS[_i]
 assert len(SUSUNAN_DIS) == 31
 SUSUNAN = SUSUNAN_NOV + SUSUNAN_DIS
 JANUARI_NANTI = [15, 19, "N3", 20, 16, 17, "N5", 28, 22, 23, "N6", 24, 25, 26, 27, 30]

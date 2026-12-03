@@ -287,6 +287,37 @@ Sediakan satu benda untuk esok, kemudian lepaskan fikiran dan tidur 🌙
 
 ![Poster penutup malam](../poster/malam-10-9x16.jpg)
 
+### ➕ 12:00 · POST TAMBAHAN: Siri carian 'Cara ambil supplemen yang betul' Part 3: Probiotik: cara ambil yang betul
+
+> TikTok dulu (waktu aktif 9 pg – 1 tgh), kemudian Reels & FB. Rakam dengan muka Momyizz + produk di tangan (nama produk tak disebut).
+
+**Tulisan atas skrin 3 saat pertama (kata carian):** Probiotik jangan campur air panas! ☕❌
+
+**Kata kunci carian:** cara ambil probiotik, probiotik bila nak ambil, probiotik air panas, probiotik untuk usus
+
+| Masa | Visual | Teks atas skrin / suara |
+|---|---|---|
+| 0–3s | Momyizz pegang paket probiotik dan secawan kopi panas, geleng kepala | Probiotik campur dalam kopi panas? Jangan! ☕❌ |
+| 3–15s | Close-up arahan pada kotak (nama ditutup) | Probiotik ialah bakteria baik yang hidup. Label probiotik Momyizz: ambil terus atas lidah, atau campur air / jus sejuk. |
+| 15–28s | Momyizz tuang paket atas lidah, kemudian minum air sejuk | Elak minuman panas. 1 paket sehari, dan simpan di tempat sejuk & kering. |
+| 28–40s | Momyizz tulis nota 'antibiotik → tanya doktor' | Baru habis antibiotik atau ada masalah imun? Tanya doktor dulu sebelum mula probiotik. |
+| 40–45s | Momyizz ke kamera | Part 4: boleh ke telan banyak supplemen sekali gus? 👇 |
+
+**Caption**
+
+```
+Cara ambil probiotik yang betul: bukan dengan air panas ☕❌
+
+Nak tips rutin usus harian? Komen PROBIOTIK, Momyizz DM 💛
+
+Sumber: label rasmi produk; NIH NCCIH.
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#caraambilprobiotik #probiotik #ususihat #supplemenmalaysia #Momyizz
+```
+
+> 💬 Bila prospek DM: Nutrilite Botanical Beverage Mix with Probiotics (6.3 bilion CFU, 5 strain, inulin, 1 paket sehari, halal IFANCA) atau Cranberry Fruit Drink Base with Probiotic, Inulin & FOS (3 strain + 150mg serbuk kranberi, 12 tahun ke atas, ada susu). Atas lidah atau air sejuk, elak panas. Tiada dakwaan rawat penyakit.
+
 ### 🚪 PINTU DM: komen SARAPAN
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
@@ -1372,6 +1403,35 @@ Sediakan apa yang perlu, kemudian beri diri izin untuk tidur awal 🌙
 ```
 
 ![Poster penutup malam](../poster/malam-13-9x16.jpg)
+
+### ➕ 12:00 · POST TAMBAHAN: Siri carian 'Cara ambil supplemen yang betul' Part 4: Boleh ke ambil banyak supplemen sekali gus?
+
+> TikTok dulu (waktu aktif 9 pg – 1 tgh), kemudian Reels & FB. Rakam dengan muka Momyizz + produk di tangan (nama produk tak disebut).
+
+**Tulisan atas skrin 3 saat pertama (kata carian):** Telan 5 supplemen sekali gus, okay ke? 💊
+
+**Kata kunci carian:** boleh ke ambil banyak supplemen, supplemen sekali gus, dos supplemen yang betul, cara ambil vitamin
+
+| Masa | Visual | Teks atas skrin / suara |
+|---|---|---|
+| 0–3s | Momyizz tuang banyak tablet atas tapak tangan, muka risau | Telan 5–6 supplemen sekali gus, okay ke? 💊 |
+| 3–15s | Momyizz tunjuk label dos di belakang botol | Lebih banyak tak semestinya lebih baik. Sesetengah vitamin & mineral ada had maksimum harian. Ikut dos label. |
+| 15–28s | Momyizz susun supplemen ikut waktu: selepas sarapan, selepas makan tengah hari | Baca label setiap satu: ada yang ditulis selepas makan, ada yang sekali sehari. Susun ikut arahan, bukan ikut suka. |
+| 28–40s | Momyizz bawa senarai ubat & supplemen ke klinik / farmasi | Ambil ubat doktor? Senaraikan semua supplemen dan tanya doktor atau ahli farmasi, sebab ada yang boleh berinteraksi dengan ubat. |
+| 40–45s | Momyizz ke kamera | Part 5: supplemen boleh ganti makanan? 👇 |
+
+**Caption**
+
+```
+Boleh ke ambil banyak supplemen sekali gus? Ini yang perlu tahu 💊
+
+Nak templat jadual supplemen harian? Komen DOS, Momyizz DM 💛
+
+Sumber: NIH Office of Dietary Supplements.
+Perkongsian ilmu umum. Bukan nasihat perubatan.
+
+#caraambilsupplemen #vitamin #supplemenmalaysia #tipskesihatan #Momyizz
+```
 
 ### 🚪 PINTU DM: komen SENSITIF
 

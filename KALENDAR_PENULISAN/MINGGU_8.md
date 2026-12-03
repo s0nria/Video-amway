@@ -293,6 +293,33 @@ Terima kasih sudi belajar dan bertahan bersama Momyizz sepanjang tahun ni. Semog
 
 ![Poster penutup malam](../poster/malam-31-9x16.jpg)
 
+### 🎁 PROMO DISEMBER (ruang tertutup): Mula 2027: BodyKey Mega Jump Start Bundle + Health Screening Pass
+
+> Ruang tertutup sahaja. Jangan post screenshot eNewsgram di ruang awam. Semak butiran, stok & terma di AmwayNow (selagi stok ada). Jangan tulis harga dalam ringgit: harga terkini Momyizz maklumkan.
+
+> Mekanisme: BodyKey Mega Jump Start Bundle (343938, 1–31 Dis) + hadiah Nutrilite Green Shaker dengan pembelian; PWP BodyKey Mega Canvas Bag, InBody Dial, 2x Health Screening Pass (Malaysia sahaja); ALP BodyKey juga dibuka
+
+**Mesej WhatsApp / broadcast**
+
+```
+Hai [nama] 😊
+
+Hari terakhir 2026! Untuk yang nak mula 2027 dengan rutin sihat yang tersusun, sehingga hari ni ada *BodyKey Mega Jump Start Bundle* (selagi stok ada):
+
+• Hadiah *Nutrilite Green Shaker* dengan pembelian
+• Boleh tebus *BodyKey Mega Canvas Bag*, *InBody Dial* (penimbang komposisi badan) dan *2x Health Screening Pass* (Malaysia sahaja) pada harga istimewa
+
+Sesuai dengan azam 2027: semak kesihatan dulu, kemudian rutin yang konsisten. Keputusan berbeza mengikut individu.
+
+Harga terkini Momyizz maklumkan 💛 [nama] nak Momyizz terangkan isi bundle?
+```
+
+**Status WhatsApp / Close Friends**
+
+```
+Azam sihat 2027 bermula dengan pemeriksaan kesihatan & rutin tersusun ✨ tanya Momyizz
+```
+
 ### 🚪 PINTU DM: komen 2027
 
 > Satu pintu untuk semua platform. Orang yang komen = prospek: balas dalam 1 jam pertama.
