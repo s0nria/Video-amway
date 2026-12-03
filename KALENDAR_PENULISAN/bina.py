@@ -36,7 +36,7 @@ for _d in DAYS:
     if _d["d"] >= 20 and _d.get("kunci") in THREADS_KUNCI:
         THREADS[_d["d"]] = THREADS_KUNCI[_d["kunci"]]
 from pintu_data import PINTU, TANPA_PRODUK, BIO, KENALKAN, CERITA  # noqa: E402
-from pagi_data import PAGI, MALAM  # noqa: E402
+from pagi_data import PAGI, MALAM, FB_PAGI  # noqa: E402
 from hijri_data import HIJRI  # noqa: E402
 from carian_data import CARIAN  # noqa: E402
 from promo_data import PROMO, NOTA as PROMO_NOTA, LAIN as PROMO_LAIN  # noqa: E402
@@ -257,6 +257,14 @@ def check():
                 errs.append(f"CARIAN part {c['part']}: kata ganti dilarang / nama produk dalam teks awam: '{t[:40]}'")
         if len(c["caption"]) > LIMIT_IG or not 1 <= c["dis"] <= 31:
             errs.append(f"CARIAN part {c['part']}: caption terlalu panjang / tarikh tidak sah")
+    for tema, (kfb, jfb) in FB_PAGI.items():
+        for t in (kfb, jfb):
+            if panjang_fb(t) > HAD_FB:
+                errs.append(f"FB_PAGI '{tema}': {panjang_fb(t)} aksara (> {HAD_FB}): {t[:40]}")
+            if BANNED.search(t) or re.search(r"bodykey|nutrilite|artistry|espring|amway", t, re.I):
+                errs.append(f"FB_PAGI '{tema}': kata ganti dilarang / nama produk")
+    if set(FB_PAGI) != set(PAGI):
+        errs.append("FB_PAGI & PAGI mesti ada tema yang sama")
     for tema, (teks, baris) in MALAM.items():
         if len(teks) > LIMIT_TH or len(baris) > 90:
             errs.append(f"MALAM '{tema}': teks / ayat poster terlalu panjang")
@@ -427,14 +435,17 @@ def to_json():
             d["ctips"] = carousel_tips(teks[2])
             if day["tema"] in PAGI and day["d"] >= 20:
                 sapa, soalan, pilihan, huruf = PAGI[day["tema"]]
-                d["pagi"] = {"sapaan": sapa, "kuiz": kuiz_teks(soalan, pilihan), "poster": poster_path("pagi", day["d"], "-9x16"), "poster_ig": poster_path("pagi", day["d"], "-1x1")}
-                d["malam"] = {"teks": MALAM[day["tema"]][0], "poster": poster_path("malam", day["d"], "-9x16"), "poster_ig": poster_path("malam", day["d"], "-1x1")}
+                d["pagi"] = {"sapaan": sapa, "kuiz": kuiz_teks(soalan, pilihan), "poster": poster_path("pagi", day["d"], "-9x16"), "poster_ig": poster_path("pagi", day["d"], "-ig")}
+                d["pagi"]["kuiz_fb"] = FB_PAGI[day["tema"]][0]
+                d["malam"] = {"teks": MALAM[day["tema"]][0], "fb": MALAM[day["tema"]][1] + " 🌙", "poster": poster_path("malam", day["d"], "-9x16"), "poster_ig": poster_path("malam", day["d"], "-ig")}
                 info = re.sub(r"^Info ringkas:\s*", "", d["teks"][0]["t"])
                 d["teks"][0]["t"] = jawapan_awal(pilihan, huruf) + info[:1].upper() + info[1:]
                 d["teks"][0]["jenis"] = "Info: jawapan kuiz 10:00"
             if day["tema"] in FB_PENDEK:
                 for i, t in zip(FB_INDEKS, FB_PENDEK[day["tema"]]):
                     d["teks"][i]["fb"] = t
+            if d.get("pagi"):
+                d["teks"][0]["fb"] = FB_PAGI[day["tema"]][1]  # 13:00 FB: jawapan kuiz ringkas
             if day.get("wa"):
                 d["wa"] = dict(day["wa"], skrip=skrip_untuk(day["wa"].get("tajuk", "") + " " + day["wa"].get("t", "")))
             d["mg"] = mg
@@ -510,7 +521,8 @@ def md_week1(days, minggu=1):
         L += [judul(day), ""] + produk_md(day)
         if day.get("pagi"):
             L += ["### 🌅 07:30 · AYAT POSITIF PAGI (Threads / Facebook latar warna + poster)", "", "```", day["pagi"]["sapaan"], "```", "",
-                  "### ❓ 10:00 · KUIZ PAGI (Threads / Facebook) · jawapan dalam teks 13:00", "", "```", day["pagi"]["kuiz"], "```", ""]
+                  "### ❓ 10:00 · KUIZ PAGI (Threads / Facebook) · jawapan dalam teks 13:00", "", "```", day["pagi"]["kuiz"], "```", "",
+                  f"📘 *Versi FB latar warna* ({panjang_fb(day['pagi']['kuiz_fb'])} / {HAD_FB} aksara)", "", "```", day["pagi"]["kuiz_fb"], "```", ""]
             if day["pagi"].get("poster"):
                 L += [f"![Poster ayat pagi](../{day['pagi']['poster']})", ""]
         L += [
@@ -544,7 +556,8 @@ def md_week1(days, minggu=1):
             w = day["wa"]
             L += [f"### 💬 WhatsApp / group tertutup: {w['tajuk']}", "", f"> {w['nota']}", "", "```", w["t"], "```", ""]
         if day.get("malam"):
-            L += ["### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)", "", "```", day["malam"]["teks"], "```", ""]
+            L += ["### 🌙 22:00 · PENUTUP MALAM (Threads / Facebook + poster)", "", "```", day["malam"]["teks"], "```", "",
+                  f"📘 *Versi FB latar warna* ({panjang_fb(day['malam']['fb'])} / {HAD_FB} aksara)", "", "```", day["malam"]["fb"], "```", ""]
             if day["malam"].get("poster"):
                 L += [f"![Poster penutup malam](../{day['malam']['poster']})", ""]
         if day.get("tambahan"):

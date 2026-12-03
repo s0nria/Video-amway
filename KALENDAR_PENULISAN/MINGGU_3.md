@@ -1461,6 +1461,12 @@ C) Makan pedas
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
+📘 *Versi FB latar warna* (115 / 130 aksara)
+
+```
+🤔 Kulit rasa ketat lama dalam bilik aircond, sebab? A) Kurang tidur B) Udara kering C) Makan pedas. Jawapan 1 ptg!
+```
+
 ![Poster ayat pagi](../poster/pagi-01-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Kenapa kulit nampak penat hujung tahun?
@@ -1617,10 +1623,10 @@ Jawapan kuiz pagi tadi: B) Udara aircond yang kering ✅
 Udara dalam bilik beraircond biasanya kering, dan ini boleh buat kulit rasa ketat & kering. Pelembap selepas cuci muka bantu kunci kelembapan. (AAD) 🌿
 ```
 
-📘 *Versi FB latar warna* (111 / 130 aksara)
+📘 *Versi FB latar warna* (103 / 130 aksara)
 
 ```
-Udara aircond yang kering boleh buat kulit rasa ketat 🥶 Pelembap lepas cuci muka bantu kunci kelembapan. (AAD)
+✅ Jawapan: B) Udara aircond yang kering. Pelembap lepas cuci muka bantu kunci kelembapan kulit 🌿 (AAD)
 ```
 
 **15:00 · Pertanyaan** (142 / 500 aksara)
@@ -1753,6 +1759,12 @@ Penat hari ni tanda kita dah berusaha. Rehatlah, esok kita mula semula.
 Letak telefon jauh sikit, tarik nafas perlahan tiga kali, dan beri badan rehat yang dia layak dapat 🌙
 ```
 
+📘 *Versi FB latar warna* (74 / 130 aksara)
+
+```
+Penat hari ni tanda kita dah berusaha. Rehatlah, esok kita mula semula. 🌙
+```
+
 ![Poster penutup malam](../poster/malam-01-9x16.jpg)
 
 ### 🚪 PINTU DM: komen SLOT
@@ -1840,6 +1852,12 @@ B) 3 jam
 C) 6 jam
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+📘 *Versi FB latar warna* (103 / 130 aksara)
+
+```
+🤔 Kafein berapa jam sebelum tidur masih boleh ganggu tidur? A) 1 jam B) 3 jam C) 6 jam. Jawapan 1 ptg!
 ```
 
 ![Poster ayat pagi](../poster/pagi-02-9x16.jpg)
@@ -1987,10 +2005,10 @@ Jawapan kuiz pagi tadi: C) 6 jam ✅
 Kesan kafein boleh bertahan berjam-jam. Kajian 2013 mendapati kafein yang diambil 6 jam sebelum tidur masih mengurangkan tidur, dan peserta sendiri tak sedar. ☕🌙
 ```
 
-📘 *Versi FB latar warna* (92 / 130 aksara)
+📘 *Versi FB latar warna* (106 / 130 aksara)
 
 ```
-Kafein 6 jam sebelum tidur masih boleh kurangkan tidur, dan kita tak sedar ☕🌙 (kajian 2013)
+✅ Jawapan: C) 6 jam! Kajian 2013: kafein 6 jam sebelum tidur masih kurangkan tidur, dan kita tak sedar ☕🌙
 ```
 
 **15:00 · Pertanyaan** (224 / 500 aksara)
@@ -2086,6 +2104,12 @@ Follow Momyizz untuk tips setiap hari
 Biar fikiran reda, biar badan rehat. Esok tenaga kita lebih penuh.
 
 Malapkan lampu, kurangkan skrin, dan biar hari ni berlalu dengan tenang ✨
+```
+
+📘 *Versi FB latar warna* (69 / 130 aksara)
+
+```
+Biar fikiran reda, biar badan rehat. Esok tenaga kita lebih penuh. 🌙
 ```
 
 ![Poster penutup malam](../poster/malam-02-9x16.jpg)

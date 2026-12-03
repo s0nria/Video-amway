@@ -27,6 +27,12 @@ C) Gluten
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
+📘 *Versi FB latar warna* (103 / 130 aksara)
+
+```
+🤔 Kuning telur kaya nutrien penting untuk ingatan, iaitu? A) Kolin B) Kafein C) Gluten. Jawapan 1 ptg!
+```
+
 ![Poster ayat pagi](../poster/pagi-10-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Telur setiap pagi: kebiasaan lama yang ada sains
@@ -176,10 +182,10 @@ Jawapan kuiz pagi tadi: A) Kolin ✅
 Kuning telur antara sumber kolin terbaik. Badan guna kolin untuk menghasilkan asetilkolin, bahan kimia yang penting untuk ingatan dan pergerakan otot. (NIH) 🥚
 ```
 
-📘 *Versi FB latar warna* (99 / 130 aksara)
+📘 *Versi FB latar warna* (96 / 130 aksara)
 
 ```
-Kuning telur kaya kolin, yang badan guna untuk hasilkan asetilkolin, penting untuk ingatan 🥚 (NIH)
+✅ Jawapan: A) Kolin. Badan guna kolin untuk hasilkan asetilkolin, penting untuk ingatan 🥚 (NIH)
 ```
 
 **15:00 · Pertanyaan** (194 / 500 aksara)
@@ -283,6 +289,12 @@ Follow Momyizz untuk tips setiap hari
 Persediaan kecil malam ni, pagi esok lebih tenang.
 
 Sediakan satu benda untuk esok, kemudian lepaskan fikiran dan tidur 🌙
+```
+
+📘 *Versi FB latar warna* (53 / 130 aksara)
+
+```
+Persediaan kecil malam ni, pagi esok lebih tenang. 🌙
 ```
 
 ![Poster penutup malam](../poster/malam-10-9x16.jpg)
@@ -400,6 +412,12 @@ A) Betul
 B) Salah, boleh, tapi pilih produk teliti & uji dulu
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+📘 *Versi FB latar warna* (101 / 130 aksara)
+
+```
+🤔 Betul atau salah: kulit sensitif tak boleh buat penjagaan kulit? A) Betul B) Salah. Jawapan 1 ptg!
 ```
 
 ![Poster ayat pagi](../poster/pagi-11-9x16.jpg)
@@ -550,10 +568,10 @@ Jawapan kuiz pagi tadi: B) Salah, boleh, tapi pilih produk teliti & uji dulu ✅
 Kulit sensitif bukan halangan untuk penjagaan kulit, tapi produk perlu dipilih dengan teliti & diuji dulu pada kawasan kecil. (AAD) 🌸
 ```
 
-📘 *Versi FB latar warna* (94 / 130 aksara)
+📘 *Versi FB latar warna* (89 / 130 aksara)
 
 ```
-Kulit sensitif pun boleh dijaga, cuma pilih produk teliti & uji dulu di kawasan kecil 🌸 (AAD)
+✅ Jawapan: B) Salah. Boleh, cuma pilih produk teliti & uji dulu di kawasan kecil 🌸 (AAD)
 ```
 
 **15:00 · Pertanyaan** (155 / 500 aksara)
@@ -676,6 +694,12 @@ Terima kasih pada diri sendiri sebab terus bertahan minggu ni.
 Tutup telefon awal sikit malam ni dan habiskan masa dengan orang tersayang 💛
 ```
 
+📘 *Versi FB latar warna* (65 / 130 aksara)
+
+```
+Terima kasih pada diri sendiri sebab terus bertahan minggu ni. 🌙
+```
+
 ![Poster penutup malam](../poster/malam-11-9x16.jpg)
 
 ### 🚪 PINTU DM: komen SLOT
@@ -762,6 +786,12 @@ B) Sel darah
 C) Enzim perut
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+📘 *Versi FB latar warna* (115 / 130 aksara)
+
+```
+🤔 Serat ialah 'makanan' utama untuk siapa dalam usus? A) Bakteria baik B) Sel darah C) Enzim perut. Jawapan 1 ptg!
 ```
 
 ![Poster ayat pagi](../poster/pagi-12-9x16.jpg)
@@ -911,10 +941,10 @@ Jawapan kuiz pagi tadi: A) Bakteria baik ✅
 WHO (2023) saran dewasa ambil sekurang-kurangnya 25g serat semula jadi sehari daripada makanan. Serat ialah 'makanan' utama bakteria baik dalam usus. 🌾
 ```
 
-📘 *Versi FB latar warna* (95 / 130 aksara)
+📘 *Versi FB latar warna* (71 / 130 aksara)
 
 ```
-Makan 30 jenis tumbuhan seminggu dikaitkan dengan bakteria usus lebih pelbagai 🌿 (kajian 2018)
+✅ Jawapan: A) Bakteria baik! Sebab tu serat penting untuk usus sihat 🌾
 ```
 
 **15:00 · Pertanyaan** (152 / 500 aksara)
@@ -1039,6 +1069,12 @@ Tak perlu buat semua. Cukup buat apa yang buat hati tenang.
 Hujung minggu ialah masa untuk isi semula tenaga, bukan kejar semuanya 🌿
 ```
 
+📘 *Versi FB latar warna* (62 / 130 aksara)
+
+```
+Tak perlu buat semua. Cukup buat apa yang buat hati tenang. 🌙
+```
+
 ![Poster penutup malam](../poster/malam-12-9x16.jpg)
 
 ### 🚪 PINTU DM: komen 30
@@ -1125,6 +1161,12 @@ B) 7–10 hari
 C) 30 hari
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+📘 *Versi FB latar warna* (93 / 130 aksara)
+
+```
+🤔 Uji produk baharu di lengan berapa lama? A) 1 hari B) 7–10 hari C) 30 hari. Jawapan 1 ptg!
 ```
 
 ![Poster ayat pagi](../poster/pagi-13-9x16.jpg)
@@ -1276,10 +1318,10 @@ Jawapan kuiz pagi tadi: B) 7–10 hari ✅
 AAD saran uji produk penjagaan kulit baharu di lengan bawah, 2 kali sehari selama 7–10 hari, sebelum guna pada muka. 🌸
 ```
 
-📘 *Versi FB latar warna* (79 / 130 aksara)
+📘 *Versi FB latar warna* (86 / 130 aksara)
 
 ```
-Produk baharu? Uji di lengan bawah 2 kali sehari selama 7–10 hari dulu 🌸 (AAD)
+✅ Jawapan: B) 7–10 hari, 2 kali sehari di lengan bawah sebelum sapu pada muka 🌸 (AAD)
 ```
 
 **15:00 · Pertanyaan** (115 / 500 aksara)
@@ -1402,6 +1444,12 @@ Minggu baru bermula esok. Bukan perlu sempurna, cukup bersedia.
 Sediakan apa yang perlu, kemudian beri diri izin untuk tidur awal 🌙
 ```
 
+📘 *Versi FB latar warna* (66 / 130 aksara)
+
+```
+Minggu baru bermula esok. Bukan perlu sempurna, cukup bersedia. 🌙
+```
+
 ![Poster penutup malam](../poster/malam-13-9x16.jpg)
 
 ### ➕ 12:00 · POST TAMBAHAN: Siri carian 'Cara ambil supplemen yang betul' Part 4: Boleh ke ambil banyak supplemen sekali gus?
@@ -1516,6 +1564,12 @@ A) Dah
 B) Belum
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+📘 *Versi FB latar warna* (98 / 130 aksara)
+
+```
+🤔 'Leaky gut syndrome' dah diiktiraf sebagai diagnosis perubatan? A) Dah B) Belum. Jawapan 1 ptg!
 ```
 
 ![Poster ayat pagi](../poster/pagi-14-9x16.jpg)
@@ -1667,10 +1721,10 @@ Jawapan kuiz pagi tadi: B) Belum ✅
 'leaky gut syndrome' tengah viral, tapi ia belum diiktiraf sebagai diagnosis perubatan. Yang dikaji saintis ialah kebolehtelapan usus dalam penyakit tertentu. 🔬
 ```
 
-📘 *Versi FB latar warna* (86 / 130 aksara)
+📘 *Versi FB latar warna* (85 / 130 aksara)
 
 ```
-'Leaky gut syndrome' tengah viral, tapi belum diiktiraf sebagai diagnosis perubatan 🔬
+✅ Jawapan: B) Belum. Yang dikaji ialah kebolehtelapan usus dalam penyakit tertentu 🔬
 ```
 
 **15:00 · Pertanyaan** (157 / 500 aksara)
@@ -1794,6 +1848,12 @@ Tak semua berita perlu dibawa tidur. Fokus pada apa yang boleh dikawal.
 Tutup aplikasi, tarik nafas perlahan, dan biar fikiran berehat 💛
 ```
 
+📘 *Versi FB latar warna* (74 / 130 aksara)
+
+```
+Tak semua berita perlu dibawa tidur. Fokus pada apa yang boleh dikawal. 🌙
+```
+
 ![Poster penutup malam](../poster/malam-14-9x16.jpg)
 
 ### 🚪 PINTU DM: komen FAKTA
@@ -1879,6 +1939,12 @@ A) Jus lemon & ubat gigi
 B) Masker berlabel, ikut arahan
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+📘 *Versi FB latar warna* (108 / 130 aksara)
+
+```
+🤔 Masker DIY viral mana boleh buat kulit pedih? A) Jus lemon & ubat gigi B) Masker berlabel. Jawapan 1 ptg!
 ```
 
 ![Poster ayat pagi](../poster/pagi-15-9x16.jpg)
@@ -2028,10 +2094,10 @@ Jawapan kuiz pagi tadi: A) Jus lemon & ubat gigi ✅
 Masker DIY seperti jus lemon atau ubat gigi boleh menyebabkan kulit pedih & kemerahan. Pakar dermatologi tak syorkan sapu terus pada muka. (AAD) 🍋
 ```
 
-📘 *Versi FB latar warna* (86 / 130 aksara)
+📘 *Versi FB latar warna* (84 / 130 aksara)
 
 ```
-Masker DIY lemon atau ubat gigi boleh pedihkan kulit. Ikut label, bukan trend 🍋 (AAD)
+✅ Jawapan: A) Jus lemon & ubat gigi. Pakar tak syorkan sapu terus pada muka 🍋 (AAD)
 ```
 
 **15:00 · Pertanyaan** (127 / 500 aksara)
@@ -2137,6 +2203,12 @@ Rehat bukan tanda lemah. Rehat ialah cara kita pulih untuk esok.
 Cuba 5 minit tanpa skrin sebelum tidur. Dengar nafas sendiri ✨
 ```
 
+📘 *Versi FB latar warna* (67 / 130 aksara)
+
+```
+Rehat bukan tanda lemah. Rehat ialah cara kita pulih untuk esok. 🌙
+```
+
 ![Poster penutup malam](../poster/malam-15-9x16.jpg)
 
 ### 🚪 PINTU DM: komen MASKER
@@ -2222,6 +2294,12 @@ B) Kuku
 C) Rambut
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+📘 *Versi FB latar warna* (97 / 130 aksara)
+
+```
+🤔 DHA (omega-3) ialah antara lemak utama dalam? A) Otak & mata B) Kuku C) Rambut. Jawapan 1 ptg!
 ```
 
 ![Poster ayat pagi](../poster/pagi-16-9x16.jpg)
@@ -2374,10 +2452,10 @@ Jawapan kuiz pagi tadi: A) Otak & mata ✅
 DHA, sejenis omega-3, ialah antara lemak utama dalam otak dan retina mata. Sumber terbaik: ikan berlemak seperti ikan kembung dan sardin. (NIH) 🐟🧠
 ```
 
-📘 *Versi FB latar warna* (97 / 130 aksara)
+📘 *Versi FB latar warna* (73 / 130 aksara)
 
 ```
-DHA (omega-3) antara lemak utama dalam otak & mata 🐟 Sumber terbaik: ikan kembung, sardin. (NIH)
+✅ Jawapan: A) Otak & mata. Sumber terbaik: ikan kembung & sardin 🐟 (NIH)
 ```
 
 **15:00 · Pertanyaan** (210 / 500 aksara)
@@ -2509,6 +2587,12 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 Tulis apa yang perlu dibuat esok, kemudian lepaskan. Kertas boleh ingat untuk kita.
 
 Fikiran yang lapang, tidur yang lena 🌙
+```
+
+📘 *Versi FB latar warna* (86 / 130 aksara)
+
+```
+Tulis apa yang perlu dibuat esok, kemudian lepaskan. Kertas boleh ingat untuk kita. 🌙
 ```
 
 ![Poster penutup malam](../poster/malam-16-9x16.jpg)
