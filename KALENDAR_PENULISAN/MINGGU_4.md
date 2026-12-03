@@ -27,6 +27,12 @@ C) Salmonella
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
+📘 *Versi FB latar warna* (106 / 130 aksara)
+
+```
+🤔 Bakteria baik utama dalam flora intim wanita? A) Lactobacillus B) E. coli C) Salmonella. Jawapan 1 ptg!
+```
+
 ![Poster ayat pagi](../poster/pagi-03-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Bakteria baik bukan di usus je
@@ -180,10 +186,10 @@ Jawapan kuiz pagi tadi: A) Lactobacillus ✅
 Faraj yang sihat secara semula jadi mempunyai bakteria baik, terutamanya Lactobacillus. Bakteria ini menghasilkan asid laktik yang mengekalkan persekitaran berasid. (Cleveland Clinic) 🌸
 ```
 
-📘 *Versi FB latar warna* (107 / 130 aksara)
+📘 *Versi FB latar warna* (109 / 130 aksara)
 
 ```
-Faraj yang sihat ada bakteria baik (Lactobacillus) yang kekalkan persekitaran berasid 🌸 (Cleveland Clinic)
+✅ Jawapan: A) Lactobacillus. Ia hasilkan asid laktik yang kekalkan persekitaran berasid 🌸 (Cleveland Clinic)
 ```
 
 **15:00 · Pertanyaan** (213 / 500 aksara)
@@ -312,6 +318,12 @@ Dengar badan. Kalau penat, tidurlah awal. Esok kita lebih kuat.
 Kalau risau, tulis dan lepaskan. Malam ni untuk rehat 🌙
 ```
 
+📘 *Versi FB latar warna* (66 / 130 aksara)
+
+```
+Dengar badan. Kalau penat, tidurlah awal. Esok kita lebih kuat. 🌙
+```
+
 ![Poster penutup malam](../poster/malam-03-9x16.jpg)
 
 ### 🎁 PROMO DISEMBER (ruang tertutup): Bright & Balanced Bundle (probiotik kranberi)
@@ -425,6 +437,12 @@ B) Usus kecil
 C) Usus besar
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+📘 *Versi FB latar warna* (99 / 130 aksara)
+
+```
+🤔 Kebanyakan nutrien makanan diserap di mana? A) Perut B) Usus kecil C) Usus besar. Jawapan 1 ptg!
 ```
 
 ![Poster ayat pagi](../poster/pagi-04-9x16.jpg)
@@ -578,10 +596,10 @@ Jawapan kuiz pagi tadi: B) Usus kecil ✅
 Kebanyakan nutrien daripada makanan diserap di usus kecil, sebelum dibawa oleh darah ke seluruh badan. (NIDDK) 🍽️
 ```
 
-📘 *Versi FB latar warna* (108 / 130 aksara)
+📘 *Versi FB latar warna* (79 / 130 aksara)
 
 ```
-Kebanyakan nutrien dari makanan diserap di usus kecil 🍽️ Jaga usus = jaga cara badan dapat nutrien. (NIDDK)
+✅ Jawapan: B) Usus kecil. Jaga usus = jaga cara badan dapat nutrien 🍽️ (NIDDK)
 ```
 
 **15:00 · Pertanyaan** (147 / 500 aksara)
@@ -707,6 +725,12 @@ Terima kasih badan, sebab bekerja keras untuk kita hari ni.
 Rehatkan dia dengan tidur yang cukup. Esok kita jaga dia lebih baik lagi 🌿
 ```
 
+📘 *Versi FB latar warna* (62 / 130 aksara)
+
+```
+Terima kasih badan, sebab bekerja keras untuk kita hari ni. 🌙
+```
+
 ![Poster penutup malam](../poster/malam-04-9x16.jpg)
 
 ### 🚪 PINTU DM: komen USUS
@@ -793,6 +817,12 @@ B) Uji dulu di kawasan kecil
 C) Campur dengan produk lain
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+📘 *Versi FB latar warna* (105 / 130 aksara)
+
+```
+🤔 Produk kulit baharu, pakar saran? A) Terus sapu satu muka B) Uji di kawasan kecil dulu. Jawapan 1 ptg!
 ```
 
 ![Poster ayat pagi](../poster/pagi-05-9x16.jpg)
@@ -942,10 +972,10 @@ Jawapan kuiz pagi tadi: B) Uji dulu di kawasan kecil ✅
 Sebelum cuba produk penjagaan kulit baharu, AAD saran uji dulu pada kawasan kecil kulit untuk lihat sama ada ada tindak balas. 🧴
 ```
 
-📘 *Versi FB latar warna* (78 / 130 aksara)
+📘 *Versi FB latar warna* (87 / 130 aksara)
 
 ```
-Produk kulit baharu? Uji dulu di kawasan kecil sebelum sapu satu muka 🧴 (AAD)
+✅ Jawapan: B) Uji dulu di kawasan kecil, untuk lihat ada tindak balas atau tak 🧴 (AAD)
 ```
 
 **15:00 · Pertanyaan** (153 / 500 aksara)
@@ -1068,6 +1098,12 @@ Kita dah jaga ramai orang hari ni. Sekarang giliran kita untuk berehat.
 Duduk diam sekejap, minum air suam, dan ingat satu perkara baik yang kita buat hari ni 💛
 ```
 
+📘 *Versi FB latar warna* (74 / 130 aksara)
+
+```
+Kita dah jaga ramai orang hari ni. Sekarang giliran kita untuk berehat. 🌙
+```
+
 ![Poster penutup malam](../poster/malam-05-9x16.jpg)
 
 ### 🚪 PINTU DM: komen SLOT
@@ -1154,6 +1190,12 @@ B) 25 g
 C) 50 g
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+📘 *Versi FB latar warna* (91 / 130 aksara)
+
+```
+🤔 WHO saran dewasa ambil berapa gram serat sehari? A) 10 g B) 25 g C) 50 g. Jawapan 1 ptg!
 ```
 
 ![Poster ayat pagi](../poster/pagi-06-9x16.jpg)
@@ -1304,10 +1346,10 @@ Jawapan kuiz pagi tadi: B) 25 g ✅
 WHO (2023) menyarankan dewasa ambil sekurang-kurangnya 25 g serat semula jadi dari makanan sehari, bersama 400 g sayur dan buah. 🌾🥦
 ```
 
-📘 *Versi FB latar warna* (67 / 130 aksara)
+📘 *Versi FB latar warna* (83 / 130 aksara)
 
 ```
-WHO saran 25g serat sehari dari makanan, dan 400g sayur & buah 🌾🥦
+✅ Jawapan: B) 25 g serat sehari dari makanan, bersama 400 g sayur & buah 🌾🥦 (WHO)
 ```
 
 **15:00 · Pertanyaan** (179 / 500 aksara)
@@ -1415,6 +1457,12 @@ Follow Momyizz untuk tips setiap hari
 Belum sempurna hari ni? Takpe. Esok ada peluang baru.
 
 Yang penting kita sedar dan mahu cuba. Itu langkah pertama yang paling susah 🌙
+```
+
+📘 *Versi FB latar warna* (56 / 130 aksara)
+
+```
+Belum sempurna hari ni? Takpe. Esok ada peluang baru. 🌙
 ```
 
 ![Poster penutup malam](../poster/malam-06-9x16.jpg)
@@ -1532,6 +1580,12 @@ B) Selepas cuci muka, sebelum serum
 C) Selepas pelindung matahari
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+📘 *Versi FB latar warna* (108 / 130 aksara)
+
+```
+🤔 Toner digunakan bila? A) Sebelum cuci muka B) Lepas cuci muka, sebelum serum C) Lepas SPF. Jawapan 1 ptg!
 ```
 
 ![Poster ayat pagi](../poster/pagi-07-9x16.jpg)
@@ -1681,10 +1735,10 @@ Jawapan kuiz pagi tadi: B) Selepas cuci muka, sebelum serum ✅
 Toner digunakan selepas cuci muka dan sebelum serum atau pelembap. Ia bukan pengganti cuci muka, dan perlu dipilih ikut jenis kulit. 💧
 ```
 
-📘 *Versi FB latar warna* (86 / 130 aksara)
+📘 *Versi FB latar warna* (82 / 130 aksara)
 
 ```
-Toner digunakan selepas cuci muka, sebelum serum & pelembap. Pilih ikut jenis kulit 💧
+✅ Jawapan: B) Lepas cuci muka, sebelum serum & pelembap. Pilih ikut jenis kulit 💧
 ```
 
 **15:00 · Pertanyaan** (102 / 500 aksara)
@@ -1806,6 +1860,12 @@ Hari pertama minggu ni dah berjaya dilalui. Bangga dengan diri sendiri.
 Senaraikan satu perkara yang kita syukuri hari ni, walaupun kecil 💛
 ```
 
+📘 *Versi FB latar warna* (74 / 130 aksara)
+
+```
+Hari pertama minggu ni dah berjaya dilalui. Bangga dengan diri sendiri. 🌙
+```
+
 ![Poster penutup malam](../poster/malam-07-9x16.jpg)
 
 ### 🚪 PINTU DM: komen TONER
@@ -1891,6 +1951,12 @@ A) Betul
 B) Salah, kesannya bergantung pada strain
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+📘 *Versi FB latar warna* (85 / 130 aksara)
+
+```
+🤔 Betul atau salah: semua probiotik sama kesannya? A) Betul B) Salah. Jawapan 1 ptg!
 ```
 
 ![Poster ayat pagi](../poster/pagi-08-9x16.jpg)
@@ -2042,10 +2108,10 @@ Jawapan kuiz pagi tadi: B) Salah, kesannya bergantung pada strain ✅
 Kesan probiotik bergantung pada jenis strain. Satu strain mungkin berbeza kesannya daripada strain lain, jadi bukan semua probiotik sama. (NIH NCCIH) 🦠
 ```
 
-📘 *Versi FB latar warna* (79 / 130 aksara)
+📘 *Versi FB latar warna* (92 / 130 aksara)
 
 ```
-Probiotik = bakteria baik hidup. Prebiotik = 'makanan' untuk bakteria baik 🦠🍌
+✅ Jawapan: B) Salah. Kesan probiotik bergantung pada strain, bukan semua sama 🦠 (NIH NCCIH)
 ```
 
 **15:00 · Pertanyaan** (159 / 500 aksara)
@@ -2172,6 +2238,12 @@ Tutup hari dengan harapan yang baik. Esok bangun dengan hati yang lapang.
 Lepaskan apa yang di luar kawalan. Simpan tenaga untuk apa yang boleh kita ubah 🌙
 ```
 
+📘 *Versi FB latar warna* (76 / 130 aksara)
+
+```
+Tutup hari dengan harapan yang baik. Esok bangun dengan hati yang lapang. 🌙
+```
+
 ![Poster penutup malam](../poster/malam-08-9x16.jpg)
 
 ### 🎁 PROMO DISEMBER (ruang tertutup): GUTPROtein Set A–D + PWP shaker & XS Booster
@@ -2286,6 +2358,12 @@ B) Serum
 C) Pelindung matahari (SPF)
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+📘 *Versi FB latar warna* (103 / 130 aksara)
+
+```
+🤔 Waktu pagi, langkah terakhir skincare ialah? A) Toner B) Serum C) Pelindung matahari. Jawapan 1 ptg!
 ```
 
 ![Poster ayat pagi](../poster/pagi-09-9x16.jpg)
@@ -2433,10 +2511,10 @@ Jawapan kuiz pagi tadi: C) Pelindung matahari (SPF) ✅
 Susunan skincare umumnya dari tekstur paling nipis ke paling pekat. Waktu pagi, pelindung matahari jadi langkah terakhir. ✨
 ```
 
-📘 *Versi FB latar warna* (67 / 130 aksara)
+📘 *Versi FB latar warna* (85 / 130 aksara)
 
 ```
-Susunan skincare: nipis ke pekat. Pagi, SPF jadi langkah terakhir ✨
+✅ Jawapan: C) Pelindung matahari (SPF). Susun dari nipis ke pekat, SPF paling akhir ✨
 ```
 
 **15:00 · Pertanyaan** (132 / 500 aksara)
@@ -2540,6 +2618,12 @@ Follow Momyizz untuk tips setiap hari
 Satu langkah kecil setiap hari lebih bermakna daripada sempurna sekali.
 
 Hari ni dah buat satu? Itu dah cukup. Rehatlah ✨
+```
+
+📘 *Versi FB latar warna* (74 / 130 aksara)
+
+```
+Satu langkah kecil setiap hari lebih bermakna daripada sempurna sekali. 🌙
 ```
 
 ![Poster penutup malam](../poster/malam-09-9x16.jpg)

@@ -26,6 +26,12 @@ B) Keperluan
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
+📘 *Versi FB latar warna* (98 / 130 aksara)
+
+```
+🤔 Rehat untuk diri sendiri tu kemewahan atau keperluan? A) Kemewahan B) Keperluan. Jawapan 1 ptg!
+```
+
 ![Poster ayat pagi](../poster/pagi-17-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Tak sempat ke spa? Spa datang ke rumah
@@ -169,10 +175,10 @@ Jawapan kuiz pagi tadi: B) Keperluan ✅
 Masa rehat untuk diri sendiri bukan kemewahan. Rehat yang cukup penting untuk kesihatan mental ibu yang menjaga keluarga. 💛
 ```
 
-📘 *Versi FB latar warna* (68 / 130 aksara)
+📘 *Versi FB latar warna* (75 / 130 aksara)
 
 ```
-Masa rehat untuk diri sendiri bukan kemewahan, tapi keperluan ibu 💛
+✅ Jawapan: B) Keperluan. Rehat yang cukup penting untuk kesihatan mental 💛
 ```
 
 **15:00 · Pertanyaan** (142 / 500 aksara)
@@ -292,6 +298,12 @@ Tak perlu kuat setiap masa. Penat itu normal, menangis pun tak apa.
 Rehatlah malam ni. Esok, kita bangkit semula 💛
 ```
 
+📘 *Versi FB latar warna* (70 / 130 aksara)
+
+```
+Tak perlu kuat setiap masa. Penat itu normal, menangis pun tak apa. 🌙
+```
+
 ![Poster penutup malam](../poster/malam-17-9x16.jpg)
 
 ### ➕ 12:00 · POST TAMBAHAN: Siri carian 'Cara ambil supplemen yang betul' Part 5: Supplemen boleh ganti makanan?
@@ -407,6 +419,12 @@ B) Kafein
 C) Alkohol
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+📘 *Versi FB latar warna* (90 / 130 aksara)
+
+```
+🤔 Tempe, tauhu & kekacang beri protein dan? A) Serat B) Kafein C) Alkohol. Jawapan 1 ptg!
 ```
 
 ![Poster ayat pagi](../poster/pagi-18-9x16.jpg)
@@ -554,10 +572,10 @@ Jawapan kuiz pagi tadi: A) Serat ✅
 Tempe, tauhu dan kekacang memberi protein dan serat sekali gus. Serat itu jadi 'makanan' bakteria baik dalam usus. 🫘🌿
 ```
 
-📘 *Versi FB latar warna* (92 / 130 aksara)
+📘 *Versi FB latar warna* (68 / 130 aksara)
 
 ```
-Tempe, tauhu & kekacang: protein dan serat sekali gus 🫘 Serat jadi 'makanan' bakteria baik.
+✅ Jawapan: A) Serat! Protein & 'makanan' bakteria baik sekali gus 🫘
 ```
 
 **15:00 · Pertanyaan** (140 / 500 aksara)
@@ -682,6 +700,12 @@ Puji diri sendiri sebelum tidur: hari ni dah buat yang terbaik.
 Usaha kecil pun tetap usaha. Esok kita teruskan dengan semangat baru 🌿
 ```
 
+📘 *Versi FB latar warna* (66 / 130 aksara)
+
+```
+Puji diri sendiri sebelum tidur: hari ni dah buat yang terbaik. 🌙
+```
+
 ![Poster penutup malam](../poster/malam-18-9x16.jpg)
 
 ### 🎁 PROMO DISEMBER (ruang tertutup): Soy Protein Drink + PWP XS Booster 50%
@@ -794,6 +818,12 @@ B) 6 jam
 C) Sekali sehari cukup
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+📘 *Versi FB latar warna* (100 / 130 aksara)
+
+```
+🤔 Di luar rumah, SPF perlu disapu semula setiap? A) 2 jam B) 6 jam C) Sekali sehari. Jawapan 1 ptg!
 ```
 
 ![Poster ayat pagi](../poster/pagi-19-9x16.jpg)
@@ -945,10 +975,10 @@ Jawapan kuiz pagi tadi: A) 2 jam ✅
 AAD saran pelindung matahari spektrum luas SPF 30 ke atas setiap hari, dan sapu semula setiap 2 jam bila berada di luar. ☀️
 ```
 
-📘 *Versi FB latar warna* (76 / 130 aksara)
+📘 *Versi FB latar warna* (69 / 130 aksara)
 
 ```
-SPF 30+ spektrum luas setiap hari, sapu semula setiap 2 jam di luar ☀️ (AAD)
+✅ Jawapan: A) Setiap 2 jam bila di luar, atau lepas berpeluh ☀️ (AAD)
 ```
 
 **15:00 · Pertanyaan** (106 / 500 aksara)
@@ -1071,6 +1101,12 @@ Hujung minggu bukan untuk kejar semua, tapi untuk isi semula tenaga.
 Rehatkan kaki, minum air, dan simpan kenangan baik hari ni dalam hati 💛
 ```
 
+📘 *Versi FB latar warna* (71 / 130 aksara)
+
+```
+Hujung minggu bukan untuk kejar semua, tapi untuk isi semula tenaga. 🌙
+```
+
 ![Poster penutup malam](../poster/malam-19-9x16.jpg)
 
 ### 🚪 PINTU DM: komen SPF
@@ -1157,6 +1193,12 @@ B) 5
 C) 8
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+📘 *Versi FB latar warna* (94 / 130 aksara)
+
+```
+🤔 Berapa perkara utama kesihatan jantung & otak disenarai AHA? A) 3 B) 5 C) 8. Jawapan 1 ptg!
 ```
 
 ![Poster ayat pagi](../poster/pagi-20-9x16.jpg)
@@ -1308,10 +1350,10 @@ Jawapan kuiz pagi tadi: C) 8 ✅
 AHA menyenaraikan 8 perkara utama untuk kesihatan jantung dan otak: makan sihat, bergerak, tiada nikotin, tidur cukup, berat badan, tekanan darah, gula darah dan kolesterol. ❤️🧠
 ```
 
-📘 *Versi FB latar warna* (109 / 130 aksara)
+📘 *Versi FB latar warna* (97 / 130 aksara)
 
 ```
-8 perkara jantung & otak (AHA): makan, gerak, tanpa rokok, tidur, berat, tekanan darah, gula, kolesterol ❤️🧠
+✅ Jawapan: C) 8! Makan, gerak, tanpa nikotin, tidur, berat, tekanan darah, gula & kolesterol ❤️🧠
 ```
 
 **15:00 · Pertanyaan** (207 / 500 aksara)
@@ -1413,6 +1455,12 @@ Follow Momyizz untuk tips setiap hari
 Tabiat baik bukan perlombaan. Satu langkah kecil yang kekal sudah memadai.
 
 Esok minggu baru. Pilih satu tabiat untuk diteruskan ❤️
+```
+
+📘 *Versi FB latar warna* (77 / 130 aksara)
+
+```
+Tabiat baik bukan perlombaan. Satu langkah kecil yang kekal sudah memadai. 🌙
 ```
 
 ![Poster penutup malam](../poster/malam-20-9x16.jpg)
@@ -1554,6 +1602,12 @@ A) Barang
 B) Pengalaman
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+📘 *Versi FB latar warna* (97 / 130 aksara)
+
+```
+🤔 Kajian awal: hadiah jenis apa beri gembira lebih lama? A) Barang B) Pengalaman. Jawapan 1 ptg!
 ```
 
 ![Poster ayat pagi](../poster/pagi-21-9x16.jpg)
@@ -1699,10 +1753,10 @@ Jawapan kuiz pagi tadi: B) Pengalaman ✅
 Kajian awal (Van Boven & Gilovich, 2003) dapati pembelian berbentuk pengalaman cenderung memberi kegembiraan lebih lama berbanding barang. 🎁
 ```
 
-📘 *Versi FB latar warna* (73 / 130 aksara)
+📘 *Versi FB latar warna* (79 / 130 aksara)
 
 ```
-Kajian awal: hadiah berbentuk pengalaman cenderung lebih lama diingati 🎁
+✅ Jawapan: B) Pengalaman. Ia cenderung lebih lama diingati berbanding barang 🎁
 ```
 
 **15:00 · Pertanyaan** (136 / 500 aksara)
@@ -1816,6 +1870,12 @@ Hadiah paling berharga kadang-kadang hanyalah perhatian.
 Sebelum tidur, hantar satu mesej terima kasih kepada orang yang kita sayang 💛
 ```
 
+📘 *Versi FB latar warna* (59 / 130 aksara)
+
+```
+Hadiah paling berharga kadang-kadang hanyalah perhatian. 🌙
+```
+
 ![Poster penutup malam](../poster/malam-21-9x16.jpg)
 
 ### 🎁 PROMO DISEMBER (ruang tertutup): Hadiah hujung tahun: ARTISTRY Joyful Gifting, Glister & LongXevity
@@ -1927,6 +1987,12 @@ B) Air suam
 C) Air ais
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+📘 *Versi FB latar warna* (93 / 130 aksara)
+
+```
+🤔 Air apa disaran pakar untuk cuci muka? A) Air panas B) Air suam C) Air ais. Jawapan 1 ptg!
 ```
 
 ![Poster ayat pagi](../poster/pagi-22-9x16.jpg)
@@ -2083,7 +2149,7 @@ AAD saran cuci muka 2 kali sehari dan selepas berpeluh, guna air suam & hujung j
 📘 *Versi FB latar warna* (86 / 130 aksara)
 
 ```
-Cuci muka 2 kali sehari & lepas berpeluh. Air suam, hujung jari, tepuk kering 🧼 (AAD)
+✅ Jawapan: B) Air suam. Cuci 2 kali sehari & lepas berpeluh, guna hujung jari 🧼 (AAD)
 ```
 
 **15:00 · Pertanyaan** (148 / 500 aksara)
@@ -2189,6 +2255,12 @@ Tak semua perkara perlu selesai hari ni. Yang penting, kita dah cuba.
 Selebihnya kita sambung esok, dengan hati yang lebih ringan 🌙
 ```
 
+📘 *Versi FB latar warna* (72 / 130 aksara)
+
+```
+Tak semua perkara perlu selesai hari ni. Yang penting, kita dah cuba. 🌙
+```
+
 ![Poster penutup malam](../poster/malam-22-9x16.jpg)
 
 ### 🚪 PINTU DM: komen CUCI
@@ -2273,6 +2345,12 @@ A) Mekap boleh sumbat liang pori
 B) Supaya mekap esok lebih cantik
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+📘 *Versi FB latar warna* (108 / 130 aksara)
+
+```
+🤔 Kenapa kena tanggal mekap sebelum tidur? A) Boleh sumbat liang pori B) Supaya esok cantik. Jawapan 1 ptg!
 ```
 
 ![Poster ayat pagi](../poster/pagi-23-9x16.jpg)
@@ -2423,10 +2501,10 @@ Jawapan kuiz pagi tadi: A) Mekap boleh sumbat liang pori ✅
 Pakar dermatologi saran tanggal mekap sebelum tidur, kerana mekap yang dibiar semalaman boleh menyumbat liang pori. (AAD) 🌙
 ```
 
-📘 *Versi FB latar warna* (62 / 130 aksara)
+📘 *Versi FB latar warna* (90 / 130 aksara)
 
 ```
-Jangan tidur dengan mekap: ia boleh sumbat liang pori 🌙 (AAD)
+✅ Jawapan: A) Mekap semalaman boleh sumbat liang pori. Tanggal dulu sebelum tidur 🌙 (AAD)
 ```
 
 **15:00 · Pertanyaan** (113 / 500 aksara)
@@ -2529,6 +2607,12 @@ Follow Momyizz untuk tips setiap hari
 Lima minit untuk diri sendiri sebelum tidur. Kita layak dihargai.
 
 Rutin kecil ialah tanda kita sayang diri sendiri ✨
+```
+
+📘 *Versi FB latar warna* (68 / 130 aksara)
+
+```
+Lima minit untuk diri sendiri sebelum tidur. Kita layak dihargai. 🌙
 ```
 
 ![Poster penutup malam](../poster/malam-23-9x16.jpg)

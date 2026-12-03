@@ -27,6 +27,12 @@ C) 66 hari
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
+📘 *Versi FB latar warna* (95 / 130 aksara)
+
+```
+🤔 Purata berapa hari untuk tabiat baharu jadi automatik? A) 7 B) 21 C) 66 hari. Jawapan 1 ptg!
+```
+
 ![Poster ayat pagi](../poster/pagi-31-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Terima kasih 2026 💛
@@ -168,10 +174,10 @@ Jawapan kuiz pagi tadi: C) 66 hari ✅
 Tabiat baharu mengambil masa purata 66 hari untuk jadi automatik (Lally, 2010). Pilih satu tabiat kulit, dan ulang setiap hari. ✨
 ```
 
-📘 *Versi FB latar warna* (71 / 130 aksara)
+📘 *Versi FB latar warna* (76 / 130 aksara)
 
 ```
-Tabiat baharu ambil purata 66 hari untuk jadi automatik (Lally, 2010) ✨
+✅ Jawapan: C) 66 hari (Lally, 2010). Pilih satu tabiat & ulang setiap hari ✨
 ```
 
 **15:00 · Pertanyaan** (134 / 500 aksara)
@@ -289,6 +295,12 @@ Slot Januari: [tarikh / masa]. Harga terkini Momyizz maklumkan 💛
 Bawa satu tabiat baik ke 2027. Lepaskan yang memberatkan.
 
 Terima kasih sudi belajar dan bertahan bersama Momyizz sepanjang tahun ni. Semoga tahun baru lebih sihat & tenang ✨
+```
+
+📘 *Versi FB latar warna* (60 / 130 aksara)
+
+```
+Bawa satu tabiat baik ke 2027. Lepaskan yang memberatkan. 🌙
 ```
 
 ![Poster penutup malam](../poster/malam-31-9x16.jpg)

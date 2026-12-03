@@ -26,6 +26,12 @@ B) Salah
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
 ```
 
+📘 *Versi FB latar warna* (99 / 130 aksara)
+
+```
+🤔 Betul atau salah: douching (cucian ke dalam faraj) disarankan? A) Betul B) Salah. Jawapan 1 ptg!
+```
+
 ![Poster ayat pagi](../poster/pagi-24-9x16.jpg)
 
 ### 🎥 09:00 TikTok · 18:30 Reels & FB · UNTUK VIDEO STORYTELLING (Flow AI): Makin wangi, makin bersih?
@@ -178,10 +184,10 @@ Jawapan kuiz pagi tadi: B) Salah ✅
 Faraj membersih diri secara semula jadi melalui keputihan. Douching atau cucian ke dalam tidak disarankan kerana boleh mengganggu keseimbangan bakteria baik. (NHS) 🌸
 ```
 
-📘 *Versi FB latar warna* (101 / 130 aksara)
+📘 *Versi FB latar warna* (100 / 130 aksara)
 
 ```
-Faraj membersih diri secara semula jadi 🌸 Douching tak disarankan, boleh ganggu bakteria baik. (NHS)
+✅ Jawapan: B) Salah. Faraj membersih diri secara semula jadi; douching boleh ganggu bakteria baik 🌸
 ```
 
 **15:00 · Pertanyaan** (194 / 500 aksara)
@@ -295,6 +301,12 @@ Kurang risau, kurang bandingkan diri. Esok hati lebih ringan.
 Lepaskan satu perkara yang buat kita rasa berat malam ni 💛
 ```
 
+📘 *Versi FB latar warna* (64 / 130 aksara)
+
+```
+Kurang risau, kurang bandingkan diri. Esok hati lebih ringan. 🌙
+```
+
 ![Poster penutup malam](../poster/malam-24-9x16.jpg)
 
 ### 🚪 PINTU DM: komen SELESA
@@ -381,6 +393,12 @@ B) Kafein
 C) Gula
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+📘 *Versi FB latar warna* (88 / 130 aksara)
+
+```
+🤔 Badan perlukan vitamin C untuk hasilkan? A) Kolagen B) Kafein C) Gula. Jawapan 1 ptg!
 ```
 
 ![Poster ayat pagi](../poster/pagi-25-9x16.jpg)
@@ -531,10 +549,10 @@ Jawapan kuiz pagi tadi: A) Kolagen ✅
 Badan tak boleh menghasilkan vitamin C sendiri, sedangkan ia diperlukan untuk penghasilan kolagen. Dapatkan dari buah & sayur setiap hari. (NIH) 🍊
 ```
 
-📘 *Versi FB latar warna* (85 / 130 aksara)
+📘 *Versi FB latar warna* (80 / 130 aksara)
 
 ```
-Badan tak boleh hasilkan vitamin C sendiri, sedangkan ia perlu untuk kolagen 🍊 (NIH)
+✅ Jawapan: A) Kolagen. Dapatkan vitamin C dari buah & sayur setiap hari 🍊 (NIH)
 ```
 
 **15:00 · Pertanyaan** (117 / 500 aksara)
@@ -637,6 +655,12 @@ Tidur yang cukup ialah rehat terbaik untuk badan pulih.
 Semoga hari ni penuh gelak ketawa bersama orang tersayang 🌙
 ```
 
+📘 *Versi FB latar warna* (58 / 130 aksara)
+
+```
+Tidur yang cukup ialah rehat terbaik untuk badan pulih. 🌙
+```
+
 ![Poster penutup malam](../poster/malam-25-9x16.jpg)
 
 ### 🚪 PINTU DM: komen GLOWING
@@ -722,6 +746,12 @@ B) Untuk warna
 C) Supaya tahan lama
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+📘 *Versi FB latar warna* (120 / 130 aksara)
+
+```
+🤔 Kenapa banyak jus kranberi kotak ditambah gula? A) Kranberi sangat masam B) Untuk warna C) Tahan lama. Jawapan 1 ptg!
 ```
 
 ![Poster ayat pagi](../poster/pagi-26-9x16.jpg)
@@ -878,7 +908,7 @@ Kranberi sangat masam secara semula jadi, sebab itu banyak jus kranberi kotak di
 📘 *Versi FB latar warna* (83 / 130 aksara)
 
 ```
-Kranberi sangat masam, sebab itu banyak jus kotak ditambah gula 🍒 Baca label dulu.
+✅ Jawapan: A) Kranberi sangat masam secara semula jadi. Semak label sebelum beli 🍒
 ```
 
 **15:00 · Pertanyaan** (167 / 500 aksara)
@@ -999,6 +1029,12 @@ Perlahan pun tetap maju. Teruskan perjalanan dengan tenang.
 Semoga esok penuh rehat & bahagia 💛
 ```
 
+📘 *Versi FB latar warna* (62 / 130 aksara)
+
+```
+Perlahan pun tetap maju. Teruskan perjalanan dengan tenang. 🌙
+```
+
 ![Poster penutup malam](../poster/malam-26-9x16.jpg)
 
 ### 🚪 PINTU DM: komen LABEL
@@ -1083,6 +1119,12 @@ A) Boleh tinggalkan parut
 B) Jerawat cepat hilang
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+📘 *Versi FB latar warna* (98 / 130 aksara)
+
+```
+🤔 Kenapa pakar saran jangan picit jerawat? A) Boleh tinggal parut B) Cepat hilang. Jawapan 1 ptg!
 ```
 
 ![Poster ayat pagi](../poster/pagi-27-9x16.jpg)
@@ -1234,10 +1276,10 @@ Jawapan kuiz pagi tadi: A) Boleh tinggalkan parut ✅
 Memicit jerawat boleh menolak bakteria lebih dalam dan meninggalkan parut. Pakar dermatologi saran jangan picit. (AAD) 🙈
 ```
 
-📘 *Versi FB latar warna* (71 / 130 aksara)
+📘 *Versi FB latar warna* (74 / 130 aksara)
 
 ```
-Picit jerawat boleh tolak bakteria lebih dalam & tinggal parut 🙈 (AAD)
+✅ Jawapan: A) Boleh tolak bakteria lebih dalam & tinggalkan parut 🙈 (AAD)
 ```
 
 **15:00 · Pertanyaan** (162 / 500 aksara)
@@ -1352,6 +1394,12 @@ Silap itu sebahagian daripada belajar. Esok cuba lagi.
 Jangan marah diri sendiri. Minggu terakhir 2026 bermula esok, jom habiskan dengan baik 💛
 ```
 
+📘 *Versi FB latar warna* (57 / 130 aksara)
+
+```
+Silap itu sebahagian daripada belajar. Esok cuba lagi. 🌙
+```
+
 ![Poster penutup malam](../poster/malam-27-9x16.jpg)
 
 ### 🚪 PINTU DM: komen SILAP
@@ -1438,6 +1486,12 @@ B) Pap smear & ujian HPV
 C) X-ray dada
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+📘 *Versi FB latar warna* (109 / 130 aksara)
+
+```
+🤔 Kanser serviks boleh dikesan awal melalui? A) Ujian gula B) Pap smear & ujian HPV C) X-ray. Jawapan 1 ptg!
 ```
 
 ![Poster ayat pagi](../poster/pagi-28-9x16.jpg)
@@ -1586,10 +1640,10 @@ Jawapan kuiz pagi tadi: B) Pap smear & ujian HPV ✅
 Kanser serviks boleh dikesan awal melalui saringan seperti ujian Pap smear dan ujian HPV, sebelum ada sebarang simptom. (KKM) 🩺
 ```
 
-📘 *Versi FB latar warna* (93 / 130 aksara)
+📘 *Versi FB latar warna* (65 / 130 aksara)
 
 ```
-Kanser serviks boleh dikesan awal melalui Pap smear & ujian HPV, sebelum ada simptom 🩺 (KKM)
+✅ Jawapan: B) Pap smear & ujian HPV, sebelum ada simptom 🩺 (KKM)
 ```
 
 **15:00 · Pertanyaan** (208 / 500 aksara)
@@ -1695,6 +1749,12 @@ Menjaga diri bukan pentingkan diri. Kita penting.
 Kalau ada pemeriksaan kesihatan yang tertangguh, tulis dalam kalendar malam ni 🌙
 ```
 
+📘 *Versi FB latar warna* (52 / 130 aksara)
+
+```
+Menjaga diri bukan pentingkan diri. Kita penting. 🌙
+```
+
 ![Poster penutup malam](../poster/malam-28-9x16.jpg)
 
 ### 🚪 PINTU DM: komen SARINGAN
@@ -1779,6 +1839,12 @@ A) Elok, cuba banyak
 B) Tak, kekal dengan produk biasa
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+📘 *Versi FB latar warna* (109 / 130 aksara)
+
+```
+🤔 Seminggu sebelum majlis, elok cuba produk kulit baharu? A) Elok B) Tak, kekal produk biasa. Jawapan 1 ptg!
 ```
 
 ![Poster ayat pagi](../poster/pagi-29-9x16.jpg)
@@ -1928,10 +1994,10 @@ Jawapan kuiz pagi tadi: B) Tak, kekal dengan produk biasa ✅
 Seminggu sebelum majlis bukan masa untuk cuba produk penjagaan kulit baharu. Kekal dengan produk yang kulit dah biasa untuk elak reaksi mengejut. 🎉
 ```
 
-📘 *Versi FB latar warna* (78 / 130 aksara)
+📘 *Versi FB latar warna* (84 / 130 aksara)
 
 ```
-Seminggu sebelum majlis: jangan cuba produk baharu. Kekal dengan yang biasa 🎉
+✅ Jawapan: B) Tak. Kekal dengan produk yang kulit dah biasa, elak reaksi mengejut 🎉
 ```
 
 **15:00 · Pertanyaan** (129 / 500 aksara)
@@ -2051,6 +2117,12 @@ Senyuman paling cantik datang dari badan yang cukup rehat.
 Rehatkan kaki dan minda. Semoga esok menyeronokkan 💛
 ```
 
+📘 *Versi FB latar warna* (61 / 130 aksara)
+
+```
+Senyuman paling cantik datang dari badan yang cukup rehat. 🌙
+```
+
 ![Poster penutup malam](../poster/malam-29-9x16.jpg)
 
 ### 🚪 PINTU DM: komen MAJLIS
@@ -2137,6 +2209,12 @@ B) Strain probiotik
 C) Saiz paket
 
 Komen jawapan korang 👇 Jawapan pukul 1 petang!
+```
+
+📘 *Versi FB latar warna* (104 / 130 aksara)
+
+```
+🤔 Kesan probiotik bergantung pada apa? A) Warna paket B) Strain probiotik C) Saiz paket. Jawapan 1 ptg!
 ```
 
 ![Poster ayat pagi](../poster/pagi-30-9x16.jpg)
@@ -2287,10 +2365,10 @@ Jawapan kuiz pagi tadi: B) Strain probiotik ✅
 Kesan probiotik bergantung pada strain. Sebab itu label yang menyatakan nama strain dengan jelas memudahkan kita membuat pilihan. (NIH NCCIH) 🦠
 ```
 
-📘 *Versi FB latar warna* (105 / 130 aksara)
+📘 *Versi FB latar warna* (90 / 130 aksara)
 
 ```
-Kesan probiotik bergantung pada strain 🦠 Label yang jelas nyatakan nama strain memudahkan pilihan. (NIH)
+✅ Jawapan: B) Strain. Label yang jelas sebut nama strain memudahkan pilihan 🦠 (NIH NCCIH)
 ```
 
 **15:00 · Pertanyaan** (195 / 500 aksara)
@@ -2408,6 +2486,12 @@ Perkongsian ilmu umum. Bukan nasihat perubatan.
 Apa satu perkara yang kita bangga capai tahun ni?
 
 Kecil pun tak apa. Tidur lena, esok kita tutup tahun dengan senyuman 🌙
+```
+
+📘 *Versi FB latar warna* (52 / 130 aksara)
+
+```
+Apa satu perkara yang kita bangga capai tahun ni? 🌙
 ```
 
 ![Poster penutup malam](../poster/malam-30-9x16.jpg)
