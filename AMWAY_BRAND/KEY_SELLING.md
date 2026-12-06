@@ -280,3 +280,26 @@ Peratus ujian pengguna mesti ditulis tepat, dengan "dalam ujian pengguna", dan b
 | "Pulihkan kulit 600%", "terbalikkan penuaan", "hilangkan kedutan / lingkaran gelap", "cerahkan kulit" sebagai janji | Dakwaan ex vivo / in vitro & janji hasil; tidak sesuai untuk konten awam |
 | Toner Balancing / Hydrating, pelembap Balancing / Hydrating "sesuai kulit sensitif" | Halaman itu tidak menyatakannya |
 | Peratus ujian tanpa "dalam ujian pengguna" | Mesti dinyatakan sebagai persepsi pengguna, bukan hasil pasti |
+
+---
+
+## NUTRILITE AmCELL™ Botanical Beverage Mix Pagoda Tree Flower, Gooseberry & Chokeberry (313311M, 5 g x 30 paket)
+Sumber: https://www.amway.my/pdpcontent/MYBN/313311_en.html · halaman produk https://www.amway.my/p/313311M (semak 6 Dis 2026). Latar pelancaran: Amway Malaysia, Sep 2025 (Ova/Galen Centre).
+Panduan penuh ingredient + kajian (tahap bukti setiap ramuan): Claude Doc "Panduan Ingredient & Research Nutrilite AmCELL" https://claude.ai/artifact/12xQGSENsyHhcWRytPX9xE
+Gambar: belum ada dalam `PRODUK/` (MENUNGGU gambar botol/kotak dari Izzati). Testimoni: `BANK_GAMBAR_AMCELL/`.
+
+| | Key selling (BM) | Petikan rasmi |
+|---|---|---|
+| ✅ | Era baharu penuaan sihat (healthy aging) | "A New Era In Healthy Aging" |
+| ✅ | Ramuan semula jadi dipilih daripada lebih 600 jenis tumbuhan | "selected from over 600 plant varieties" |
+| ✅ | Kompleks eksklusif 5 fitonutrien bATmm-5™ yang bertindak secara sinergi (dendrobium, bunga pagoda tree, chokeberry, gooseberry, delima) | "exclusive 5-phytonutrient complex (bATmm-5™)" |
+| ✅ | Menyasarkan 3 segmen utama tanda penuaan di peringkat sel | "Targets 3 key segments of aging hallmarks" |
+| ✅ | Manfaat dirasai: tenaga di awal hari, minda jelas & emosi seimbang, berseri, kecergasan keseluruhan (+ "Pengalaman individu berbeza") | Senarai manfaat pengguna di halaman produk |
+| ✅ | Ramuan utama: resistant dextrin 1190 mg/5000 mg · ekstrak bunga pagoda 12% · gooseberry 4% · chokeberry 2% | Jadual ramuan |
+| ✅ | 1 paket dalam 50–100 ml air suam, 1–2 kali sehari · perisa strawberi · pemanis erythritol + stevia | "HOW TO USE" · senarai ramuan |
+| ⚠️ | Amaran wajib bila jual: tidak sesuai bawah 12 tahun, hamil / menyusu; ada masalah kesihatan rujuk doktor | Amaran label |
+| ❌ PERLU SEMAK | "12 hallmarks of ageing" (artikel pelancaran) vs "3 segmen" (halaman produk): guna "3 segmen" | Percanggahan sumber |
+| ❌ PERLU SEMAK | Harga, halal, KKM, "tiada gula tambahan" | Tiada di halaman yang disemak |
+| ❌ | "Terbalikkan umur", "baiki DNA", "bunuh sel tua", "regenerasi sel terbukti klinikal" | Tiada kajian klinikal produk; dakwaan perubatan |
+| ❌ | "Tambah kolagen / hilang kedutan", "ganti sunscreen" | Kajian amla (kolagen) hanya makmal; kajian delima (UVB) dos lain |
+| ❌ | "Turunkan kolesterol / gula darah / tekanan darah", "bantu kurus" | Dakwaan perubatan; kajian ingredient pada pesakit & dos jauh lebih tinggi |
