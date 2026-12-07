@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ms"><head><meta charset="utf-8">
+<title>Overlay Makeup Allyson</title>
+<link rel="stylesheet" href="../../VIDEO_3D/fonts_local.css">
+<style>
+/* Lapisan grafik lutsinar 1080x1920. Muka di y ~330–930, jadi teks di jalur y 1000–1420. Selamat x 100–880.
+   Babak dibaca dari ?p=1 atau ?p=2 (lihat DATA di bawah). */
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;background:transparent;overflow:hidden;font-family:Nunito,sans-serif}
+.L{position:absolute;opacity:0}
+#wm{position:absolute;right:200px;top:196px;background:rgba(255,246,248,.9);color:#556A4C;font-weight:800;font-size:28px;padding:6px 18px;border-radius:99px;border:3px solid #F3C6D6;opacity:1;z-index:20}
+#credit{position:absolute;left:100px;top:196px;background:rgba(75,58,120,.88);color:#fff;font-weight:800;font-size:28px;padding:6px 18px;border-radius:99px;opacity:1;z-index:20}
+.card{left:100px;width:780px;top:1060px;background:#FFF6F8;border:5px solid #4B3A78;border-radius:34px;padding:22px 30px;font-family:Fredoka;font-weight:700;color:#4B3A78;box-shadow:0 10px 0 rgba(75,58,120,.25)}
+.hook{font-size:68px;line-height:1.06}
+.hook em{font-style:normal;color:#E0567A}
+.hook small{display:block;font-family:Caveat;font-size:56px;color:#E0567A;margin-top:6px}
+.step{left:100px;top:1110px;display:flex;align-items:center;gap:18px}
+.step b{display:grid;place-items:center;width:120px;height:120px;border-radius:50%;background:#E0567A;color:#fff;font-family:Fredoka;font-size:72px;box-shadow:0 8px 0 rgba(224,86,122,.35);flex:0 0 120px}
+.step span{background:#FFF6F8;border:5px solid #4B3A78;color:#4B3A78;font-family:Fredoka;font-weight:700;font-size:50px;line-height:1.08;padding:12px 28px;border-radius:30px;box-shadow:0 8px 0 rgba(75,58,120,.25)}
+#speed{left:100px;top:1265px;background:#4B3A78;color:#fff;font-weight:800;font-size:32px;padding:6px 20px;border-radius:99px}
+#dots{left:100px;top:1330px;display:flex;gap:12px}
+#dots i{width:30px;height:30px;border-radius:50%;background:rgba(255,246,248,.85);border:4px solid #4B3A78}
+#dots i.on{background:#E0567A}
+#flash{position:absolute;inset:0;background:#fff;opacity:0}
+</style></head><body>
+<div id="flash"></div>
+<div id="hook" class="L card hook"></div>
+<div id="end" class="L card hook"></div>
+<div id="steps"></div>
+<div id="speed" class="L">⏩ dilajukan ±5×</div>
+<div id="dots" class="L"></div>
+<div id="credit">💄 Makeup oleh: Allyson</div>
+<div id="wm">@empayarbiz_momyizz</div>
+<script>
+const DATA={
+ 1:{hook:'Makeup penuh<br>dalam <em>1 minit</em> ✨<small>Part 1: asas kulit &amp; kening</small>',
+    end:'Part 2: mata, pipi &amp; bibir 👉<small>follow supaya tak terlepas!</small>',
+    labels:['Asas kulit','Foundation dengan span','Ratakan bawah mata &amp; hidung','Sentuh semula dengan cermin','Bedak padat','Lukis kening','Kemaskan kening'],
+    hook0:0,s0:3,dur:7.5,end0:55.5,endT:60.07}
+};
+const D=DATA[new URLSearchParams(location.search).get('p')||'1'];
+const $=id=>document.getElementById(id);
+$('hook').innerHTML=D.hook; $('end').innerHTML=D.end;
+$('steps').innerHTML=D.labels.map((l,i)=>`<div id="st${i}" class="L step"><b>${i+1}</b><span>${l}</span></div>`).join('');
+$('dots').innerHTML=D.labels.map(()=>'<i></i>').join('');
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),P=(t,s,d)=>clamp((t-s)/d);
+const eo=x=>1-Math.pow(1-clamp(x),3);
+const back=x=>{x=clamp(x);const c=1.5;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function vis(t,s,e,fi=.25,fo=.2){if(t<s||t>e)return 0;return Math.min(fi>0?P(t,s,fi):1,fo>0?1-P(t,e-fo,fo):1)}
+function renderAt(t){
+ const N=D.labels.length, sEnd=D.s0+N*D.dur;
+ {const el=$('hook');el.style.opacity=t<D.s0-.2?1:1-P(t,D.s0-.2,.18);el.style.transform=`rotate(${-1.5+Math.sin(t*2)*0.5}deg)`}
+ let cur=-1;
+ for(let i=0;i<N;i++){const s=D.s0+i*D.dur,e=s+D.dur;const o=vis(t,s+.05,e-.03,.2);const el=$('st'+i);el.style.opacity=o;
+   el.style.transform=`scale(${.85+.15*back(P(t,s,.35))})`;el.style.transformOrigin='left center';if(t>=s&&t<e)cur=i;}
+ const so=vis(t,D.s0+.1,sEnd-.05,.3);$('speed').style.opacity=so;$('dots').style.opacity=so;
+ [...$('dots').children].forEach((d,i)=>d.classList.toggle('on',i<=cur));
+ {const o=vis(t,D.end0+.05,D.endT+1,.3,0);const el=$('end');el.style.opacity=o;el.style.transform=`translateY(${(1-eo(P(t,D.end0,.35)))*50}px) rotate(-1.2deg)`}
+ let fl=0;for(let i=0;i<=N;i++){const s=D.s0+i*D.dur;if(t>=s&&t<s+.15)fl=Math.max(fl,.5*(1-(t-s)/.15))}
+ $('flash').style.opacity=fl;
+}
+document.fonts.ready.then(()=>{renderAt(0);window.READY=true});
+</script></body></html>
