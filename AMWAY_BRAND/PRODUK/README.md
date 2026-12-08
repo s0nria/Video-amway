@@ -41,3 +41,10 @@ Simpan gambar produk **asli** di sini untuk digunakan dalam video biasa dan vide
 **Nota UV Protect & Salmon Omega:** bahan / kapsul dalam gambar asal bertindih dengan produk, jadi gambar dikekalkan penuh.
 
 **Nota saiz:** `dish-drops-1l.png` hanya 167 × 520 px (Soy ~351 × 525, Bio C ~542 × 553, juga kecil). Dalam video 1080 × 1920, guna paling besar lebih kurang 25% lebar skrin (tinggi ~800 px) supaya tak kabur. Untuk close-up besar, guna rakaman botol sebenar.
+| `artistry-hydrating-smoothing-toner-200ml.jpg` · `.png` | ARTISTRY SKIN NUTRITION Hydrating Smoothing Toner 200 ml (SKU 123795, kulit kering, normal ke kering). `.png` = latar putih dibuang | Diberi Momyizz (gambar rasmi Amway) | 8 Dis 2026 |
+| `artistry-ikon-vegan-paraben-haiwan.jpg` | Ikon rasmi ARTISTRY: Amway Traceable, Clean, Paraben Free, No Animal Testing, Vegan | Diberi Momyizz (bahan rasmi Amway) | 8 Dis 2026 |
+| `artistry-hydrating-solution-set.jpg` | Set ARTISTRY SKIN NUTRITION Hydrating Solution (cleanser, toner, gel cream) dengan kotak | Diberi Momyizz (bahan rasmi Amway), saiz kecil 245 px | 8 Dis 2026 |
+| `momyizz-pegang-hydrating-toner-poster.png` | Poster Momyizz pegang Hydrating Smoothing Toner bersama set Hydrating (ada teks & badge) | Gambar Momyizz sendiri | 8 Dis 2026 |
+| `rak-bilik-air-artistry-balancing-glister.jpg` | Gambar gaya hidup: rak bilik air dengan ARTISTRY Balancing (Matte Day Lotion, Fresh Shake Toner) dan Glister | Gambar Momyizz sendiri | 8 Dis 2026 |
+
+**Nota dakwaan Hydrating Smoothing Toner (semak halaman rasmi 123795, 8 Dis 2026):** halaman rasmi menyatakan vegan (Vegan Society), tanpa paraben, tak diuji pada haiwan (ikon), Clean, gel biji chia + likuoris (bantu tenangkan kulit), 94% ujian pengguna rasa terus terhidrat. Halaman **tidak** menyatakan "tanpa alkohol", "diuji pakar dermatologi" atau "sesuai kulit sensitif", jadi jangan tulis dakwaan itu untuk toner ini (badge dalam poster di atas perlu diganti sebelum guna semula). Untuk toner tanpa alkohol yang sesuai kulit sensitif secara rasmi, guna Renewing Softening Toner (lihat `../KEY_SELLING.md`).
