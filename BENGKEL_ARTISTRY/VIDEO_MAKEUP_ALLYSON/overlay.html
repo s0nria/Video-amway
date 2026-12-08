@@ -16,9 +16,9 @@ html,body{width:1080px;height:1920px;background:transparent;overflow:hidden;font
 .hook small{display:block;font-family:Caveat;font-size:56px;color:#E0567A;margin-top:6px}
 .step{left:100px;top:1110px;display:flex;align-items:center;gap:18px}
 .step b{display:grid;place-items:center;width:120px;height:120px;border-radius:50%;background:#E0567A;color:#fff;font-family:Fredoka;font-size:72px;box-shadow:0 8px 0 rgba(224,86,122,.35);flex:0 0 120px}
-.step span{background:#FFF6F8;border:5px solid #4B3A78;color:#4B3A78;font-family:Fredoka;font-weight:700;font-size:50px;line-height:1.08;padding:12px 28px;border-radius:30px;box-shadow:0 8px 0 rgba(75,58,120,.25)}
-#speed{left:100px;top:1265px;background:#4B3A78;color:#fff;font-weight:800;font-size:32px;padding:6px 20px;border-radius:99px}
-#dots{left:100px;top:1330px;display:flex;gap:12px}
+.step span{max-width:640px;background:#FFF6F8;border:5px solid #4B3A78;color:#4B3A78;font-family:Fredoka;font-weight:700;font-size:50px;line-height:1.08;padding:12px 28px;border-radius:30px;box-shadow:0 8px 0 rgba(75,58,120,.25)}
+#speed{left:100px;top:1295px;background:#4B3A78;color:#fff;font-weight:800;font-size:32px;padding:6px 20px;border-radius:99px}
+#dots{left:100px;top:1360px;display:flex;gap:12px}
 #dots i{width:30px;height:30px;border-radius:50%;background:rgba(255,246,248,.85);border:4px solid #4B3A78}
 #dots i.on{background:#E0567A}
 #flash{position:absolute;inset:0;background:#fff;opacity:0}
@@ -35,7 +35,7 @@ html,body{width:1080px;height:1920px;background:transparent;overflow:hidden;font
 const DATA={
  1:{hook:'Makeup penuh<br>dalam <em>1 minit</em> ✨<small>Part 1: asas kulit &amp; kening</small>',
     end:'Part 2: mata, pipi &amp; bibir 👉<small>follow supaya tak terlepas!</small>',
-    labels:['Asas kulit','Foundation dengan span','Ratakan bawah mata &amp; hidung','Sentuh semula dengan cermin','Bedak padat','Lukis kening','Kemaskan kening'],
+    labels:['Asas kulit','Mulakan dengan cushion foundation','Tambah contour','Kemaskan contour','Lock dengan loose powder','Lukis kening: waterproof brow pencil + tinted gel','Kemaskan kening'],
     hook0:0,s0:3,dur:7.5,end0:55.5,endT:60.07}
 };
 const D=DATA[new URLSearchParams(location.search).get('p')||'1'];
