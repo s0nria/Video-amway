@@ -36,11 +36,15 @@ const DATA={
  1:{hook:'Makeup penuh<br>dalam <em>1 minit</em> ✨<small>Part 1: asas kulit &amp; kening</small>',
     end:'Part 2: mata, pipi &amp; bibir 👉<small>follow supaya tak terlepas!</small>',
     labels:['Prep kulit sebelum makeup','Mulakan dengan cushion foundation','Tambah contour','Kemaskan contour','Lock dengan loose powder','Lukis kening: waterproof brow pencil + tinted gel','Kemaskan kening'],
-    hook0:0,s0:3,dur:7.5,end0:55.5,endT:60.07}
+    hook0:0,s0:3,dur:7.5,end0:55.5,endT:60.07,speed:'⏩ dilajukan ±5×'},
+ 2:{hook:'Makeup penuh<br>dalam <em>1 minit</em> ✨<small>Part 2: mata, pipi &amp; bibir</small>',
+    end:'Siap! Cantik kan? 💄<small>Part 1 ada di profil 👈</small>',
+    labels:['Eyeshadow dari palet','Lukis eyeliner','Kemaskan eyeliner','Lentikkan bulu mata','Mascara','Blusher','Highlight','Gincu'],
+    hook0:0,s0:3,dur:6.5,end0:55,endT:60,speed:'⏩ dilajukan ±6×'}
 };
 const D=DATA[new URLSearchParams(location.search).get('p')||'1'];
 const $=id=>document.getElementById(id);
-$('hook').innerHTML=D.hook; $('end').innerHTML=D.end;
+$('hook').innerHTML=D.hook; $('end').innerHTML=D.end; $('speed').textContent=D.speed||'⏩ dilajukan';
 $('steps').innerHTML=D.labels.map((l,i)=>`<div id="st${i}" class="L step"><b>${i+1}</b><span>${l}</span></div>`).join('');
 $('dots').innerHTML=D.labels.map(()=>'<i></i>').join('');
 const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),P=(t,s,d)=>clamp((t-s)/d);

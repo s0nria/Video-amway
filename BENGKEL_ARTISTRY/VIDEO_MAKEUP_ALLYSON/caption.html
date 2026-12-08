@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caption Makeup Allyson</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F2EEE5;--card:#FBF9F4;--txt:#35362F;--mut:#6d6e66;--line:#e2dccf;--lav:#9A86C8;--lavg:#5B4A93;--lav2:#EEE8F8;--sageg:#556A4C;--ok:#4E7347;--warn:#A65B4B}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#22231f;--card:#2d2e29;--txt:#efece4;--mut:#b5b2a8;--line:#43443d;--lav2:#3a3450;--lavg:#c9bcf0}}
+:root[data-theme="dark"]{--bg:#22231f;--card:#2d2e29;--txt:#efece4;--mut:#b5b2a8;--line:#43443d;--lav2:#3a3450;--lavg:#c9bcf0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:Nunito,system-ui,sans-serif;line-height:1.5}
+.wrap{max-width:760px;margin:0 auto;padding:24px 16px 56px}
+h1{font-family:Fredoka,sans-serif;font-size:clamp(24px,5vw,32px);margin:0 0 4px;color:var(--lavg)}
+h2{font-family:Fredoka,sans-serif;font-size:21px;margin:30px 0 10px}
+.sub{color:var(--mut);margin:0 0 18px;font-size:14.5px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:12px 0}
+.hd{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px}
+.pf{font-family:Fredoka;font-size:18px}
+.cnt{font-size:12.5px;color:var(--mut);margin-left:auto}
+.cnt.bad{color:var(--warn);font-weight:800}
+button.copy{font:800 14px Nunito,sans-serif;border:0;border-radius:99px;padding:8px 16px;background:var(--lav);color:#fff;cursor:pointer;min-width:92px}
+button.copy.done{background:var(--ok)}
+pre{white-space:pre-wrap;word-wrap:break-word;margin:0;font:600 15px/1.55 Nunito,sans-serif;background:var(--lav2);border-radius:12px;padding:12px 14px}
+.note{font-size:13px;color:var(--mut);margin-top:8px}
+.prog{display:flex;align-items:center;gap:12px;margin:8px 0 4px}
+.bar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--sageg);transition:width .2s}
+.grp{font-weight:800;margin:16px 0 4px;color:var(--lavg)}
+label.it{display:flex;gap:10px;align-items:flex-start;padding:7px 4px;border-bottom:1px dashed var(--line);cursor:pointer;font-size:15px}
+label.it input{width:20px;height:20px;margin-top:2px;accent-color:var(--sageg);flex:0 0 20px}
+label.it.on span{text-decoration:line-through;color:var(--mut)}
+.reset{font:800 13px Nunito,sans-serif;background:none;border:1px solid var(--line);color:var(--mut);border-radius:99px;padding:5px 12px;cursor:pointer}
+</style>
+</head>
+<body><div class="wrap">
+<h1>Caption Makeup Allyson · Part 1 &amp; 2</h1>
+<p class="sub">Tekan <b>Salin</b>. Tukar <b>@[tag_Allyson]</b> kepada handle sebenar Allyson sebelum post.</p>
+
+<h2>Caption</h2>
+<div id="caps"></div>
+
+<h2>Checklist posting</h2>
+<div class="card">
+ <div class="prog"><div class="bar"><i id="bar"></i></div><b id="pc">0/0</b><button class="reset" id="reset">Reset</button></div>
+ <div id="list"></div>
+</div>
+</div>
+
+<script>
+const CAPS=[{"p": "Part 1 · TikTok", "max": 4000, "t": "Makeup penuh dalam 1 minit ✨ Part 1: asas kulit & kening, oleh @[tag_Allyson] 💄\nPrep kulit → cushion foundation → contour → loose powder → kening. Save dulu, Part 2 (mata, pipi & bibir) menyusul! 👉\nNak dapatkan produk? Klik LINK di Bio\n#Momyizz #MakeupTutorial #TutorialSolekan #MakeupSimple #fyp"}, {"p": "Part 1 · Instagram Reels", "max": 2200, "t": "Makeup penuh dalam 1 minit ✨ Part 1: asas kulit & kening\n\nMomyizz rakam @[tag_Allyson] buat makeup dalam bengkel hari tu, dan Momyizz padatkan jadi 1 minit untuk korang 💄\n\n1️⃣ Prep kulit sebelum makeup\n2️⃣ Mulakan dengan cushion foundation\n3️⃣ Tambah contour\n4️⃣ Kemaskan contour\n5️⃣ Lock dengan loose powder\n6️⃣ Lukis kening: waterproof brow pencil + tinted gel\n7️⃣ Kemaskan kening\n\n💡 Tip: lock dengan loose powder supaya asas tahan lebih lama.\n\nSave video ni & follow, Part 2 (mata, pipi & bibir) menyusul 👉 Korang paling susah langkah nombor berapa? Komen 👇\n\nTerima kasih @[tag_Allyson] sebab izinkan Momyizz kongsi 💜\nNak dapatkan produk? Klik LINK di Bio\n\n#Momyizz #MakeupTutorial #TutorialSolekan #MakeupSimple #CantikSimple\n@empayarbiz_momyizz"}, {"p": "Part 1 · Facebook", "max": 63000, "t": "Makeup penuh dalam 1 minit ✨ Part 1\n\nDalam bengkel hari tu, @[tag_Allyson] tunjuk makeup penuh dari mula. Momyizz rakam dan padatkan jadi 1 minit supaya senang korang ikut.\n\nPart 1 fokus asas kulit & kening: prep kulit, cushion foundation, contour, lock dengan loose powder, dan lukis kening dengan waterproof brow pencil + tinted gel.\n\nPart 2 (mata, pipi & bibir) Momyizz kongsi lepas ni, jangan lupa follow 💜 Korang nak tengok langkah mana dengan lebih detail? Komen kat bawah 👇\n\nTerima kasih @[tag_Allyson] 💄\nNak dapatkan produk? Klik LINK di Bio\n\n#Momyizz #TutorialSolekan"}, {"p": "Part 1 · Threads", "max": 500, "t": "Makeup penuh, tapi dalam 1 minit je ✨\n\nPart 1 oleh @[tag_Allyson]:\nprep kulit → cushion foundation → contour → loose powder → kening (brow pencil + tinted gel)\n\nPart 2 mata, pipi & bibir menyusul 👉\n\nKorang paling skip langkah mana bila rushing pagi-pagi?\n\n#TutorialSolekan"}, {"p": "Part 1 · Komen pin", "max": 500, "t": "Part 2 (mata, pipi & bibir) dah dalam proses 💄 Komen PART2 kalau nak Momyizz tag korang bila dah keluar! 💜"}, {"p": "Part 2 · TikTok", "max": 4000, "t": "Makeup penuh dalam 1 minit ✨ Part 2: mata, pipi & bibir, oleh @[tag_Allyson] 💄\nEyeshadow → eyeliner → bulu mata → mascara → blusher → highlight → gincu. Part 1 ada di profil 👈\nNak dapatkan produk? Klik LINK di Bio\n#Momyizz #MakeupTutorial #TutorialSolekan #MakeupSimple #fyp"}, {"p": "Part 2 · Instagram Reels", "max": 2200, "t": "Makeup penuh dalam 1 minit ✨ Part 2: mata, pipi & bibir\n\nSambungan makeup @[tag_Allyson] dari bengkel 💄\n\n1️⃣ Eyeshadow dari palet\n2️⃣ Lukis eyeliner\n3️⃣ Kemaskan eyeliner\n4️⃣ Lentikkan bulu mata\n5️⃣ Mascara\n6️⃣ Blusher\n7️⃣ Highlight\n8️⃣ Gincu\n\n💡 Tip: siapkan mata dulu, baru pipi & bibir, supaya sisa eyeshadow tak jatuh atas foundation.\n\nPart 1 (asas kulit & kening) ada di profil 👈 Korang suka look natural atau glam? Komen 👇\n\nTerima kasih @[tag_Allyson] 💜\nNak dapatkan produk? Klik LINK di Bio\n\n#Momyizz #MakeupTutorial #TutorialSolekan #MakeupSimple #CantikSimple\n@empayarbiz_momyizz"}, {"p": "Part 2 · Facebook", "max": 63000, "t": "Makeup penuh dalam 1 minit ✨ Part 2\n\nSambungan makeup @[tag_Allyson]: kali ni mata, pipi & bibir. Eyeshadow dari palet, eyeliner, lentikkan bulu mata, mascara, blusher, highlight dan akhir sekali gincu 💄\n\nTerlepas Part 1 (asas kulit & kening)? Ada di profil Momyizz 👈\n\nKorang suka look natural atau glam? Komen kat bawah 👇\n\nTerima kasih @[tag_Allyson] 💜\nNak dapatkan produk? Klik LINK di Bio\n\n#Momyizz #TutorialSolekan"}, {"p": "Part 2 · Threads", "max": 500, "t": "Part 2 makeup 1 minit oleh @[tag_Allyson] 💄\n\neyeshadow → eyeliner → bulu mata → mascara → blusher → highlight → gincu\n\nPart 1 ada di profil 👈\n\nNatural atau glam, korang team mana?\n\n#TutorialSolekan"}, {"p": "Part 2 · Komen pin", "max": 500, "t": "Part 1 (asas kulit & kening) ada di profil 👈 Nak Momyizz buat versi makeup 5 minit untuk ke kerja? Komen NAK 💜"}];
+const LIST={"Sebelum post": ["Tukar @[tag_Allyson] kepada handle sebenar Allyson (semua caption)", "Tambah lagu", "Cover: frame pertama (hook)"], "Post": ["TikTok / IG Reels / FB / Threads + caption platform", "Tag Allyson dalam post juga (bukan caption sahaja)"], "Lepas post": ["Pin komen", "Balas komen 1 jam pertama", "Post Part 2 dalam 1–3 hari, balas komen PART2"]};
+function copyText(t,btn){
+ const done=()=>{btn.textContent="Disalin ✓";btn.classList.add('done');setTimeout(()=>{btn.textContent="Salin";btn.classList.remove('done')},1800)};
+ const fb=()=>{const ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){btn.textContent="Salin manual"}ta.remove()};
+ if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done,fb)}else fb();
+}
+const caps=document.getElementById('caps');
+CAPS.forEach(c=>{const n=[...c.t].length;const d=document.createElement('div');d.className='card';
+ d.innerHTML=`<div class="hd"><span class="pf">${c.p}</span><span class="cnt ${n>c.max?'bad':''}">${n}/${c.max} aksara</span><button class="copy">Salin</button></div><pre></pre>`;
+ d.querySelector('pre').textContent=c.t; d.querySelector('button').onclick=e=>copyText(c.t,e.target); caps.appendChild(d);});
+// checklist (disimpan dalam pelayar sahaja)
+const KEY='caption-allyson-checklist';let st={};try{st=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+const list=document.getElementById('list');let total=0;
+for(const [g,items] of Object.entries(LIST)){const h=document.createElement('div');h.className='grp';h.textContent=g;list.appendChild(h);
+ items.forEach((it,i)=>{const id=g+i;total++;const l=document.createElement('label');l.className='it'+(st[id]?' on':'');
+  l.innerHTML=`<input type="checkbox" ${st[id]?'checked':''}><span></span>`;l.querySelector('span').textContent=it;
+  l.querySelector('input').onchange=e=>{st[id]=e.target.checked;l.classList.toggle('on',e.target.checked);save()};list.appendChild(l);});}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}upd()}
+function upd(){const n=Object.values(st).filter(Boolean).length;document.getElementById('pc').textContent=`${n}/${total}`;document.getElementById('bar').style.width=(100*n/total)+'%'}
+document.getElementById('reset').onclick=()=>{st={};document.querySelectorAll('#list input').forEach(i=>{i.checked=false;i.parentElement.classList.remove('on')});save()};
+upd();
+</script>
+</body></html>
