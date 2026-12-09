@@ -17,3 +17,4 @@ Gambar produk (kiri atas, ikut langkah): `produk/` (dari pengguna, 9 Dis 2026). 
 
 Part 2 gambar produk: palet eyeshadow/contour (eyeshadow, highlight) · eyeliner (2–4) · mascara · blusher · gincu nude & berry.
 Part 2 penutup (55–60 s): selfie Momyizz + ikon Traceable/Clean/Paraben Free/No Animal Testing/Vegan + "Get your fresh look & glowing makeup with Artistry 💜" (`penutup_part2.png`, atas permintaan pengguna).
+Part 2 v5: 9 langkah × 5.78 s; langkah 9 lipgloss untuk kilauan (60:06, 20 s asal); gambar gincu: berry dahulu, kemudian nude.
