@@ -12,3 +12,5 @@ Sumber: rakaman Google Drive pengguna (61 min, 10.6 GB), Allyson buat solekan pe
 ## Part 2: mata, pipi & bibir (`potongan_part2.txt`)
 Hook hasil akhir 60:00 (3 s) · 8 langkah × 6.5 s (dilajukan ±6×): eyeshadow dari palet 29:15 · lukis eyeliner 33:30 · kemaskan eyeliner 34:30 · lentikkan bulu mata 39:00 · mascara 42:45 · blusher 52:00 · highlight 53:30 · gincu 58:55 · penutup 48:58 "Siap! Part 1 ada di profil". Render: `VER=2 ...`
 Render: `VER=1 node BENGKEL_ARTISTRY/VIDEO_MAKEUP_ALLYSON/render_overlay.js base1.mp4 part1.mp4 60`. Tiada audio, tiada nama produk dalam teks.
+
+Gambar produk (kiri atas, ikut langkah): `produk/` (dari pengguna, 9 Dis 2026). Part 1: prep kulit = skincare (toner essence, krim, krim mata) · cushion · palet contour · loose powder · brow pencil + tinted gel. Part 2: mascara pada langkah 5.

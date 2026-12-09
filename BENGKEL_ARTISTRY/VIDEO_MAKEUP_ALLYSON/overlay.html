@@ -22,6 +22,9 @@ html,body{width:1080px;height:1920px;background:transparent;overflow:hidden;font
 #dots i{width:30px;height:30px;border-radius:50%;background:rgba(255,246,248,.85);border:4px solid #4B3A78}
 #dots i.on{background:#E0567A}
 #flash{position:absolute;inset:0;background:#fff;opacity:0}
+/* kad gambar produk: kiri atas, bawah pil kredit (muka Allyson di tengah/kanan) */
+#prod{position:absolute;left:100px;top:262px;width:300px;height:300px;background:#fff;border:5px solid #F3C6D6;border-radius:32px;box-shadow:0 10px 0 rgba(75,58,120,.18),0 14px 30px rgba(0,0,0,.18);overflow:hidden;opacity:0;z-index:15}
+#prod img{position:absolute;inset:12px;width:calc(100% - 24px);height:calc(100% - 24px);object-fit:contain;opacity:0}
 </style></head><body>
 <div id="flash"></div>
 <div id="hook" class="L card hook"></div>
@@ -29,6 +32,7 @@ html,body{width:1080px;height:1920px;background:transparent;overflow:hidden;font
 <div id="steps"></div>
 <div id="speed" class="L">⏩ dilajukan ±5×</div>
 <div id="dots" class="L"></div>
+<div id="prod"></div>
 <div id="credit">💄 Makeup oleh: Allyson</div>
 <div id="wm">@empayarbiz_momyizz</div>
 <script>
@@ -36,17 +40,21 @@ const DATA={
  1:{hook:'Makeup penuh<br>dalam <em>1 minit</em> ✨<small>Part 1: asas kulit &amp; kening</small>',
     end:'Part 2: mata, pipi &amp; bibir 👉<small>follow supaya tak terlepas!</small>',
     labels:['Prep kulit sebelum makeup','Mulakan dengan cushion foundation','Tambah contour','Kemaskan contour','Lock dengan loose powder','Lukis kening: waterproof brow pencil + tinted gel','Kemaskan kening'],
-    hook0:0,s0:3,dur:7.5,end0:55.5,endT:60.07,speed:'⏩ dilajukan ±5×'},
+    hook0:0,s0:3,dur:7.5,end0:55.5,endT:60.07,speed:'⏩ dilajukan ±5×',
+    prod:[['skincare_toner','skincare_cream','skincare_eye'],['cushion_a','cushion_b'],['contour_a','contour_b'],['contour_b','contour_a'],['powder_b','powder_a'],['brow_b','brow_a'],['brow_a']]},
  2:{hook:'Makeup penuh<br>dalam <em>1 minit</em> ✨<small>Part 2: mata, pipi &amp; bibir</small>',
     end:'Siap! Cantik kan? 💄<small>Part 1 ada di profil 👈</small>',
     labels:['Eyeshadow dari palet','Lukis eyeliner','Kemaskan eyeliner','Lentikkan bulu mata','Mascara','Blusher','Highlight','Gincu'],
-    hook0:0,s0:3,dur:6.5,end0:55,endT:60,speed:'⏩ dilajukan ±6×'}
+    hook0:0,s0:3,dur:6.5,end0:55,endT:60,speed:'⏩ dilajukan ±6×',
+    prod:[null,null,null,null,['mascara_a','mascara_b','mascara_c'],null,null,null]}
 };
 const D=DATA[new URLSearchParams(location.search).get('p')||'1'];
 const $=id=>document.getElementById(id);
 $('hook').innerHTML=D.hook; $('end').innerHTML=D.end; $('speed').textContent=D.speed||'⏩ dilajukan';
 $('steps').innerHTML=D.labels.map((l,i)=>`<div id="st${i}" class="L step"><b>${i+1}</b><span>${l}</span></div>`).join('');
 $('dots').innerHTML=D.labels.map(()=>'<i></i>').join('');
+const PR=D.prod||[];const imgs={};
+$('prod').innerHTML=[...new Set(PR.flat().filter(Boolean))].map(k=>`<img id="pi_${k}" src="produk/${k}.jpg">`).join('');
 const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),P=(t,s,d)=>clamp((t-s)/d);
 const eo=x=>1-Math.pow(1-clamp(x),3);
 const back=x=>{x=clamp(x);const c=1.5;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
@@ -62,6 +70,12 @@ function renderAt(t){
  {const o=vis(t,D.end0+.05,D.endT+1,.3,0);const el=$('end');el.style.opacity=o;el.style.transform=`translateY(${(1-eo(P(t,D.end0,.35)))*50}px) rotate(-1.2deg)`}
  let fl=0;for(let i=0;i<=N;i++){const s=D.s0+i*D.dur;if(t>=s&&t<s+.15)fl=Math.max(fl,.5*(1-(t-s)/.15))}
  $('flash').style.opacity=fl;
+ // gambar produk ikut langkah; berselang jika lebih dari satu
+ let po=0;document.querySelectorAll('#prod img').forEach(im=>im.style.opacity=0);
+ if(cur>=0&&PR[cur]){const s=D.s0+cur*D.dur,e=s+D.dur;po=vis(t,s+.15,e-.05,.3,.25);const L=PR[cur],seg=D.dur/L.length;
+   L.forEach((k,j)=>{const a=s+j*seg,b=a+seg;const o=(j===0?(t<b?1:1-P(t,b-.3,.3)):Math.min(P(t,a-.3,.3),j===L.length-1?1:(t<b?1:1-P(t,b-.3,.3))));
+     const el=document.getElementById('pi_'+k);el.style.opacity=Math.max(+el.style.opacity||0,t>=a-.3&&t<=b?o:0);});}
+ const pe=$('prod');pe.style.opacity=po;pe.style.transform=`scale(${po?.9+.1*back(P(t,D.s0+cur*D.dur+.15,.4)):1}) rotate(-3deg)`;
 }
 document.fonts.ready.then(()=>{renderAt(0);window.READY=true});
 </script></body></html>
