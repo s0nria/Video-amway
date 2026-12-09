@@ -16,3 +16,4 @@ Render: `VER=1 node BENGKEL_ARTISTRY/VIDEO_MAKEUP_ALLYSON/render_overlay.js base
 Gambar produk (kiri atas, ikut langkah): `produk/` (dari pengguna, 9 Dis 2026). Part 1: prep kulit = skincare (toner essence, krim, krim mata) · cushion · palet contour · loose powder · brow pencil + tinted gel. Part 2: mascara pada langkah 5.
 
 Part 2 gambar produk: palet eyeshadow/contour (eyeshadow, highlight) · eyeliner (2–4) · mascara · blusher · gincu nude & berry.
+Part 2 penutup (55–60 s): selfie Momyizz + ikon Traceable/Clean/Paraben Free/No Animal Testing/Vegan + "Get your fresh look & glowing makeup with Artistry 💜" (`penutup_part2.png`, atas permintaan pengguna).
