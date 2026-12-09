@@ -44,9 +44,9 @@ const DATA={
     prod:[['skincare_toner','skincare_cream','skincare_eye'],['cushion_a','cushion_b'],['concealer'],['contour_a','contour_b'],['contour_b','contour_a'],['powder_b','powder_a'],['brow_b','brow_a'],['brow_a']]},
  2:{hook:'Makeup penuh<br>dalam <em>1 minit</em> ✨<small>Part 2: mata, pipi &amp; bibir</small>',
     end:'Siap! Cantik kan? 💄<small>Part 1 ada di profil 👈</small>',
-    labels:['Eyeshadow dari palet','Lukis eyeliner','Kemaskan eyeliner','Lentikkan bulu mata','Mascara','Blusher','Highlight','Gincu'],
+    labels:['Eyeshadow dari palet','Lukis eyeliner','Kemaskan eyeliner','Lukis eyeliner di hujung mata','Mascara','Blusher','Highlight','Gincu'],
     hook0:0,s0:3,dur:6.5,end0:55,endT:60,speed:'⏩ dilajukan ±6×',
-    prod:[null,null,null,null,['mascara_a','mascara_b','mascara_c'],null,null,null]}
+    prod:[['contour_a','contour_b'],['eyeliner_b','eyeliner_a'],['eyeliner_b'],['eyeliner_a','eyeliner_b'],['mascara_a','mascara_b','mascara_c'],['blusher_c','blusher_a','blusher_b'],['contour_b','contour_a'],['lipstick_nude','lipstick_berry']]}
 };
 const D=DATA[new URLSearchParams(location.search).get('p')||'1'];
 const $=id=>document.getElementById(id);
