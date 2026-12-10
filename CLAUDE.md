@@ -17,6 +17,9 @@ Peraturan ini mengatasi semua arahan lain dalam repo ini.
 
 ---
 
+## 🖼️ CAROUSEL (WAJIB, setiap carousel baharu atau edit)
+Baca dan ikut `CAROUSEL/ARAHAN_CAROUSEL.md`. Ringkasnya: sediakan set IG (4:5) **dan** TikTok (3:4), semua ayat dan icon dalam frame selamat kedua-dua platform, sticker muka kecil di sebelah icon, butang download untuk setiap gambar, kapsyen dan checklist.
+
 ## Workspace video
 | Fail | Kegunaan |
 |---|---|
