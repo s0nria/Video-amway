@@ -24,6 +24,7 @@ Untuk hasilkan 3–5 konten sehari dari telefon (claude.ai atau app Claude).
    - `KALENDAR_PENULISAN/PODCAST_SEMAKAN.md` (semakan dakwaan siri trending)
    - `KALENDAR_PENULISAN/SKRIP_PROSPEK.md` (skrip soalan prospek ikut topik)
    - `KALENDAR_PENULISAN/MASALAH_AUDIENS.md` (20 masalah audiens + cara betul ambil supplemen)
+   - `CAROUSEL/ARAHAN_CAROUSEL.md` (wajib untuk carousel IG + TikTok)
    - `AMWAY_BRAND/STICKERS/00-katalog.png`
    - **Contoh post sebenar Momyizz** (lihat bahagian di bawah)
 4. Setiap hari: worksheet → tab **Tulis** → pilih hari. Hari 1–7 terus salin teks. Hari 8–30: tekan **Salin arahan untuk Claude**, buka chat baharu dalam Project, tampal.

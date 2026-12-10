@@ -1,0 +1,45 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:Caveat;font-weight:700;src:url(a/Caveat-700.woff2)}
+@font-face{font-family:Fredoka;font-weight:700;src:url(a/Fredoka-700.woff2)}
+@font-face{font-family:Baloo;font-weight:600;src:url(a/baloo-2-latin-600-normal.woff2)}
+@font-face{font-family:Baloo;font-weight:700;src:url(a/baloo-2-latin-700-normal.woff2)}
+*{box-sizing:border-box;margin:0}body{width:1080px;height:100vh;overflow:hidden}
+.s{position:relative;width:1080px;height:100vh;overflow:hidden;background:radial-gradient(circle at 48% 62%,#fff,var(--b) 62%);font:600 38px/1.22 Baloo;color:#35362F}
+.table{position:absolute;left:0;right:0;bottom:0;height:210px;border-top:12px solid #fffaf0;background-color:#fffaf0;background-image:linear-gradient(90deg,#f4bf4a80 50%,#0000 50%),linear-gradient(#f4bf4a80 50%,#0000 50%);background-size:120px 120px}
+.col{position:absolute;left:100px;width:820px;top:172px}
+.hd{display:flex;justify-content:space-between;align-items:center;font:700 40px/1 Caveat;color:var(--d);height:44px}
+.pg{display:flex;gap:9px}.pg i{width:13px;height:13px;border-radius:9px;background:var(--d);opacity:.3}.pg i.on{width:34px;opacity:1}
+h1{font:700 88px/1.02 Fredoka;color:#fff;-webkit-text-stroke:20px var(--d);paint-order:stroke fill;filter:drop-shadow(0 8px 0 var(--d));text-align:center;margin-top:22px;stroke-linejoin:round;-webkit-text-stroke-linejoin:round;white-space:nowrap}
+h1 em{font-style:normal;color:#FFE27A}
+.no{display:inline-block;width:88px;height:88px;border-radius:50%;background:#FFE27A;color:var(--d);-webkit-text-stroke:0;font:700 62px/86px Fredoka;margin-right:30px;vertical-align:6px;box-shadow:0 0 0 9px var(--d)}
+.card{text-wrap:balance;background:#FFFDF8;border-radius:42px;box-shadow:0 13px 0 color-mix(in srgb,var(--d) 28%,transparent);margin-top:28px;padding:16px 32px}
+.st{display:flex;gap:20px;align-items:center;min-height:54px}.st+.st{margin-top:4px}.st b{flex:none;width:50px;height:50px;border-radius:50%;background:var(--d);color:#fff;font:700 30px/50px Fredoka;text-align:center}
+.chip{display:table;margin:24px auto 0;background:var(--d);color:#fff;border-radius:40px;padding:7px 30px 5px;font:700 35px/1.2 Baloo;white-space:nowrap}
+mark{background:linear-gradient(#0000 55%,#FFE27A 55% 92%,#0000 92%);color:inherit;font-weight:700}
+.im{position:absolute}.sh{position:absolute;height:40px;border-radius:50%;background:#6b4a1845;filter:blur(10px)}
+.src{display:table;margin:24px auto 0;background:#4E7347;color:#fff;border-radius:30px;padding:8px 26px 6px;font:700 28px/1.2 Baloo}
+.flow{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}.flow span{font:700 46px/1 Fredoka;color:#fff;padding:20px 32px 22px;border-radius:34px}
+</style><body><script>
+const q=new URLSearchParams(location.search),n=+q.get('n'),H=+q.get('h'),X=H-1350;
+const st=a=>`<div class=card>${a.map((x,i)=>`<div class=st><b>${i+1}</b><div>${x}</div></div>`).join('')}</div>`;
+const food=(a,b,s,c)=>`<h1><span class=no>${n}</span>${a}<br><em>${b}</em></h1>${st(s)}<div class=chip>Tirosina dari: ${c}</div>`;
+const D=[
+['#FFDF97','#8A4B14','<h1 style="font-size:118px">5 sarapan otak<br><em style="font-size:108px">bawah 10 minit</em></h1>','i01',615],
+['#FFC9A8','#A8502A',food('Telur rebus','+ roti gandum',['Rebus telur awal, <mark>simpan peti sejuk</mark>','Pagi esok kupas, makan dengan roti'],'telur & gandum'),'i02',590],
+['#BFE6CF','#37735A',food('Oat','+ pisang',['Kacau oat segera dengan <mark>air panas</mark>','Hiris pisang, letak di atas'],'oat'),'i03',560],
+['#D9CBF5','#62479A',food('Telur dadar','sayur',['Pukul telur, campur <mark>sayur hiris halus</mark>','Masak sampai telur betul-betul masak'],'telur'),'i04',545],
+['#BDE1F4','#2B6488',food('Roti','sardin',['Lenyek <mark>sardin tin</mark> dengan bawang','Sapu atas roti, tambah timun'],'ikan & gandum'),'i05',520],
+['#FFC7CB','#A43F54',food('Bubur nasi','+ telur + bilis',['Didihkan air + <mark>nasi semalam (peti sejuk)</mark>','Tambah telur rebus & ikan bilis'],'telur & ikan'),'i06',405],
+['#FFDF8E','#8A4B14','<h1 style="font-size:88px">Semua tadi ada<br><em style="font-size:124px">TIROSINA</em></h1><div class=card style="text-align:center;font-size:44px">Sejenis <mark>asid amino</mark>, iaitu bahan binaan protein. Badan kita pun boleh hasilkan sendiri.</div>','i07',575],
+['#DCCBF6','#5B4192','<h1 style="font-size:84px">Apa kaitannya<br><em>dengan otak?</em></h1><div class=card style="text-align:center"><div class=flow><span style="background:#C97A0A">tirosina</span><svg width=170 height=60><path d="M12 30H150M130 10l22 20-22 20" fill=none stroke=#35362F stroke-width=9 stroke-linecap=round stroke-linejoin=round /></svg><span style="background:#7A55C4">dopamin</span></div>Badan guna tirosina untuk buat dopamin, salah satu <mark>pembawa isyarat otak</mark>.</div><div class=src>Terbukti · Sumber: StatPearls, NCBI</div>','i08',520],
+['#C3E7E1','#2F6B63','<h1 style="font-size:86px">Ayam, ikan, tauhu<br><em>& susu pun ada!</em></h1><div class=card style="text-align:center;font-size:41px">Tapi bukan <mark>“makan terus fokus”</mark> ya. Yang penting, menu seimbang setiap hari.</div>','i09',600],
+['#FFD3C4','#9A4636','<h1 style="font-size:98px">Mana favourite<br><em>korang?</em></h1><div class=card style="text-align:center;font-size:44px">Komen nombor <mark>1 hingga 5</mark><br>Save & follow Momyizz</div><div style="text-align:center;margin-top:22px;font:700 31px/1.2 Baloo">Perkongsian ilmu umum. Bukan nasihat perubatan.</div>','b19L',345]];
+const d=D[n],P=['17','12','20','01','21','15','14','12','18'][n],YB=H==1350?1056:1136,bot=H-YB;
+const img=(src,w,x,c)=>`<div class=sh style="left:${x+w*.1}px;width:${w*.8}px;bottom:${bot-14}px"></div><img class="im ${c}" src=a/${src}.png style="width:${w}px;left:${x}px;bottom:${bot}px">`;
+document.body.innerHTML=`<div class=s style="--b:${d[0]};--d:${d[1]}"><div class=table style="height:${bot+95}px"></div><div id=A></div><div class=col><div class=hd><span>@empayarbiz_momyizz</span><div class=pg>${D.map((_,i)=>`<i class="${i==n?'on':''}"></i>`).join('')}</div></div>${d[2]}</div></div>`;
+const L=src=>new Promise(r=>{const t=new Image();t.onload=()=>r(t.naturalWidth/t.naturalHeight);t.src='a/'+src+'.png'});
+(async()=>{await document.fonts.load('700 20px Fredoka','a');await document.fonts.load('600 20px Baloo','a');await document.fonts.load('700 20px Baloo','a');await document.fonts.ready;
+const top=document.querySelector('.col').getBoundingClientRect().bottom+24,av=YB-top,r=await L(d[3]);
+if(!P){const h=Math.min(av,560);A.innerHTML=img(d[3],h*r,510-h*r/2,'main')}
+else{const q=await L('b'+P),fh=Math.min(av*.72,300),fw=fh*q,w=Math.min(av*r,812-fw),x=510-(w+fw+6)/2;A.innerHTML=img(d[3],w,x,'main')+img('b'+P,fw,x+w+6,'face')}})();
+</script>
