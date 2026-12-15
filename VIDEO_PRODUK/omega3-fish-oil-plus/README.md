@@ -17,3 +17,10 @@ python3 compose.py all [rakaman.mp4]   # MP4 ke out/
 ```
 Rakaman asal: 640x1280, bahagian ungu bermula ~51 s, jadi clip mula ≤ 41 s.
 `fish.html` + `comp3.py`: ilustrasi ikan yang ganti limau nipis dalam poster 108494.
+
+## 3 video review guna rakaman utama Drive (15 Dis 2026)
+Rakaman utama: Google Drive id `1k2JDDb9lR0WPy_OubhslPkKpWplQ2Z1e` (82 s, 1080x2520 potret selepas putaran).
+Muat turun: `curl -L -o main.mp4 "https://drive.usercontent.google.com/download?id=1k2JDDb9lR0WPy_OubhslPkKpWplQ2Z1e&export=download&confirm=t"`
+Peta rakaman: 0–18 s botol (6–10 s close-up label), 22–28 s label belakang, 30–33 s dinding kosong (elak), 34–41 buka botol, 42–56 tuang softgel, 58–70 botol + penutup berisi softgel, 70–80 close-up.
+Klip dalam `review3.json` ([mula, tempoh, crop_y]); render: `python3 compose_review.py main.mp4 [id]` → `out_review/`.
+A = tanpa VO (01), B = VO skrip 02, C = VO skrip 05. Audio kosong; VO pengguna dimasukkan kemudian.

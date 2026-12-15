@@ -1,5 +1,5 @@
 const {chromium}=require('playwright');const fs=require('fs');
-const D=JSON.parse(fs.readFileSync('data.json'));const F='/home/claude/video-amway/VIDEO_3D/fonts',S='/home/claude/video-amway/AMWAY_BRAND/STICKERS';
+const D=JSON.parse(fs.readFileSync('data.json'));const path=require('path');const R=path.resolve(__dirname,'../..');const F=R+'/VIDEO_3D/fonts',S=R+'/AMWAY_BRAND/STICKERS';
 const css=`@font-face{font-family:Fredoka;font-weight:700;src:url(file://${F}/Fredoka-700.woff2)}
 @font-face{font-family:Fredoka;font-weight:600;src:url(file://${F}/Fredoka-600.woff2)}
 @font-face{font-family:Nunito;font-weight:800;src:url(file://${F}/Nunito-800.woff2)}
