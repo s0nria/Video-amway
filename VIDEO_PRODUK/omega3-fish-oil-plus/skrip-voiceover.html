@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skrip voiceover Omega-3</title>
+<meta name="claude:search" content="Skrip voiceover untuk 10 video pendek tentang suplemen minyak ikan omega-3. Setiap skrip dibahagi ikut babak hook, masalah, penyelesaian dan CTA dengan masa saat, dan ada butang salin untuk satu skrip atau semua sekali. Gaya hijau sage dan krim.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F2EEE5,#1f231d);--card:light-dark(#FBF9F4,#2a2f27);--ink:light-dark(#35362F,#eeeadf);--sage:light-dark(#556A4C,#a9c19c);--soft:light-dark(#E2E8D9,#33402e);--kayu:#A3876A}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:600 16px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+header{background:#556A4C;color:#FBF9F4;padding:36px 16px 30px}
+.w{max-width:860px;margin:0 auto;padding:0 16px}
+h1{font:700 clamp(30px,6vw,46px)/1.05 Fredoka,sans-serif;margin:0 0 10px}
+header p{margin:0 0 18px;max-width:62ch}
+button{font:800 16px Nunito,sans-serif;min-height:44px;padding:10px 20px;border-radius:999px;border:0;cursor:pointer}
+button:focus-visible{outline:3px solid var(--kayu);outline-offset:2px}
+.all{background:#FBF9F4;color:#35362F}
+.card{background:var(--card);border-radius:24px;padding:20px;margin:18px 0;box-shadow:0 4px 16px rgba(0,0,0,.06)}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+h2{font:700 24px/1.15 Fredoka,sans-serif;margin:0}
+.tag{display:inline-block;font:800 13px Nunito;padding:4px 12px;border-radius:999px;margin-top:6px}
+.y{background:var(--sage);color:var(--card)}.n{background:var(--soft);color:var(--ink)}
+.one{background:var(--soft);color:var(--ink)}
+.row{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:10px;padding:10px 0;border-top:1px solid var(--soft)}
+.row b{color:var(--sage);font-weight:800}.row span{font-size:13px;display:block;opacity:.75}
+.note{font-size:14px;opacity:.85}
+.ok{background:var(--kayu)!important;color:#fff!important}
+main{padding-bottom:40px}
+</style></head><body>
+<header><div class="w"><h1>Skrip voiceover, 10 video Omega-3</h1>
+<p>Setiap video 17.5 saat. Masa babak sama dengan teks atas skrin, jadi bacaan korang selari dengan grafik. Sasaran sekitar 2.5 patah perkataan sesaat.</p>
+<button class="all" id="all">Salin semua skrip</button></div></header>
+<main class="w">
+<p class="note">Paling perlu voiceover: video bertanda "Disyorkan" (banyak fakta angka, lebih mudah faham bila diterangkan). Yang lain pilihan, teks atas skrin dah cukup. Nama produk tidak disebut dalam skrip, ikut peraturan post awam. Fakta disemak dari halaman rasmi amway.my, 15 Dis 2026.</p>
+<div id="list"></div>
+<p class="note">Penafian dalam video: "Perkongsian ilmu umum. Bukan nasihat perubatan." Tak perlu dibaca dalam voiceover. Untuk caption: wanita hamil dan menyusu rujuk doktor dahulu (nasihat rasmi produk).</p>
+</main>
+<script>
+{
+const CTA="Nak dapatkan produk? Klik LINK di Bio.";
+const V=[
+["01","Jarang makan ikan?",0,["Korang jarang makan ikan? Momyizz pun sama.","Sibuk kerja, urus anak, menu harian pun jarang ada ikan. Omega-3 memang susah nak cukup.","Jadi Momyizz ambil sebiji softgel sehari. Ada 500 miligram omega-3, EPA dan DHA, yang sokong kesihatan otak dan jantung."]],
+["02","Otak penat, jantung pun perlu dijaga",1,["Otak penat, jantung pun perlu dijaga tau.","Hari-hari kita fikir banyak benda, kerja tak habis, makan pun kadang tak seimbang.","EPA dan DHA sokong kesihatan otak dan jantung. Sebiji softgel ada 286 miligram EPA dan 214 miligram DHA."]],
+["03","Takut minyak ikan hanyir?",0,["Korang takut minyak ikan hanyir?","Ramai mengadu rasa hanyir lepas telan. Last-last botol tak habis.","Yang Momyizz guna ni kurang rasa hanyir lepas telan, dan ada minyak limau nipis dalam ramuannya."]],
+["04","Minyak ikan ni dari ikan apa?",1,["Minyak ikan yang korang makan tu, dari ikan apa sebenarnya?","Selalunya kita tak tahu sumbernya dari mana. Ikan besar ke, ikan kecil?","Yang ni dari ikan kecil: bilis, sardin dan makarel, dari perairan Peru di arus Humboldt yang kaya nutrien."]],
+["05","Baca label dulu sebelum beli omega-3",1,["Sebelum beli omega-3, baca label dulu!","Silap biasa, kita tengok miligram minyak ikan je, tapi tak semak EPA dan DHA.","Semak ni. Sebiji softgel ada 286 miligram EPA dan 214 miligram DHA. Jumlahnya 500 miligram omega-3."]],
+["06","Vitamin E dalam minyak ikan?",1,["Kenapa ada vitamin E dalam minyak ikan?","Ramai tak perasan. Label ada banyak kandungan, tapi kita main telan je.","EPA dan DHA sokong kesihatan otak dan jantung. Vitamin E pula, 15 IU, untuk sokongan antioksidan."]],
+["07","Sebiji sehari je!",0,["Sebiji sehari je, senang nak ingat!","Kalau kena telan banyak biji, selalu terlupa. Akhirnya berhenti separuh jalan.","Rutin Momyizz: dewasa, satu softgel sekali sehari, selepas makan. Itu je."]],
+["08","Mak-mak sibuk, jangan lupa diri sendiri",0,["Mak-mak sibuk, jangan lupa diri sendiri.","Anak dulu, suami dulu, nutrisi sendiri selalu belakang. Badan pun penat.","Mula dengan yang mudah. Sebiji softgel sehari, 500 miligram EPA dan DHA, untuk sokong kesihatan otak dan jantung."]],
+["09","Suka label yang bersih?",0,["Korang suka label yang bersih?","Risau kalau banyak bahan tambahan, pewarna dan perisa tiruan.","Yang ni tiada pewarna, perisa dan pengawet tiruan ditambah. Minyaknya dari ikan kecil di perairan Peru."]],
+["10","3 kandungan dalam sebiji softgel",1,["Ada 3 kandungan dalam sebiji softgel ni.","Kita selalu telan tanpa tahu isinya.","EPA 286 miligram dan DHA 214 miligram, sokong kesihatan otak dan jantung. Vitamin E 15 IU, untuk sokongan antioksidan."]]
+];
+const P=[["Hook","0–3 s"],["Masalah","3–8 s"],["Penyelesaian","8–14 s"],["CTA","14–17.5 s"]];
+const txt=v=>`Video ${v[0]}: ${v[1]}\n`+[...v[3],CTA].map((s,i)=>`[${P[i][0]} ${P[i][1]}] ${s}`).join('\n');
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById('list').innerHTML=V.map((v,k)=>`<section class="card"><div class="top"><div><h2>${v[0]} · ${esc(v[1])}</h2><span class="tag ${v[2]?'y':'n'}">${v[2]?'Disyorkan voiceover':'Pilihan'}</span></div><button class="one" data-k="${k}">Salin skrip</button></div>${[...v[3],CTA].map((s,i)=>`<div class="row"><b>${P[i][0]}<span>${P[i][1]}</span></b><div>${esc(s)}</div></div>`).join('')}</section>`).join('');
+async function cp(t,b){const o=b.textContent;try{await navigator.clipboard.writeText(t);b.textContent='Dah disalin';b.classList.add('ok')}catch(e){b.textContent='Tak dapat salin'}setTimeout(()=>{b.textContent=o;b.classList.remove('ok')},1600)}
+document.getElementById('all').onclick=e=>cp(V.map(txt).join('\n\n'),e.currentTarget);
+document.getElementById('list').onclick=e=>{const b=e.target.closest('button[data-k]');if(b)cp(txt(V[b.dataset.k]),b)};
+}
+</script></body></html>

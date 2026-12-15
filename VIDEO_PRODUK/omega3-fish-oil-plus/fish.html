@@ -1,0 +1,53 @@
+<!DOCTYPE html><html><head><style>html,body{margin:0;background:transparent}</style></head><body>
+<svg id="s" width="520" height="420" viewBox="0 0 520 420" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#16308f"/><stop offset=".28" stop-color="#2f56c4"/>
+  <stop offset=".5" stop-color="#9fb4e8"/><stop offset=".68" stop-color="#e6ecf9"/><stop offset="1" stop-color="#ffffff"/>
+ </linearGradient>
+ <linearGradient id="tail" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a5fc8"/><stop offset="1" stop-color="#9db3ea"/></linearGradient>
+ <radialGradient id="oil" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#fffbd0"/><stop offset=".45" stop-color="#ffe066"/><stop offset="1" stop-color="#f5b800"/></radialGradient>
+ <filter id="outline" x="-10%" y="-10%" width="120%" height="120%">
+  <feMorphology in="SourceAlpha" operator="dilate" radius="7" result="d"/>
+  <feFlood flood-color="#ffffff"/><feComposite in2="d" operator="in" result="w"/>
+  <feGaussianBlur in="d" stdDeviation="6" result="sb"/><feFlood flood-color="#000" flood-opacity=".18"/><feComposite in2="sb" operator="in" result="sh"/>
+  <feOffset in="sh" dx="3" dy="6" result="sho"/>
+  <feMerge><feMergeNode in="sho"/><feMergeNode in="w"/><feMergeNode in="SourceGraphic"/></feMerge>
+ </filter>
+ <g id="fish">
+  <clipPath id="bc"><path id="bp" d="M0,44 C18,22 70,6 150,6 C230,6 300,22 352,38 L360,42 L352,47 C300,60 230,76 150,76 C78,76 22,64 0,44 Z"/></clipPath>
+  <path d="M350,42 C380,24 405,8 428,0 C414,28 414,58 428,86 C405,78 380,62 350,44 Z" fill="url(#tail)" stroke="#1d3a9e" stroke-width="2"/>
+  <path d="M175,9 L200,-14 L215,8 Z" fill="#3a5fc8" stroke="#1d3a9e" stroke-width="1.5"/>
+  <path d="M235,14 L262,-4 L268,18 Z" fill="#5a7dd8" stroke="#1d3a9e" stroke-width="1.5"/>
+  <path d="M230,72 L255,92 L266,68 Z" fill="#9db3ea" stroke="#1d3a9e" stroke-width="1.5"/>
+  
+  <use href="#bp" fill="url(#body)" stroke="#1b3596" stroke-width="2.5"/>
+  <g clip-path="url(#bc)" fill="none" stroke="#0e2370" stroke-width="3.2" stroke-linecap="round" opacity=".85">
+   <path d="M95,12 l7,18 l7,-16 l7,18 l7,-17 l7,19 l7,-18 l7,19 l7,-18 l7,19 l7,-18 l7,19 l7,-17 l7,19 l7,-17 l7,19 l7,-16 l7,19 l7,-15 l7,19 l7,-14 l7,18 l7,-13 l7,17 l7,-12 l7,16 l7,-10 l7,14 l7,-8"/>
+  </g>
+  <path clip-path="url(#bc)" d="M70,46 C150,44 260,44 352,44" stroke="#ffffff" stroke-width="3" opacity=".8" fill="none"/>
+  <path clip-path="url(#bc)" d="M80,56 C160,62 260,58 340,48" stroke="#ffffff" stroke-width="6" opacity=".45" fill="none"/>
+  <path d="M66,18 C78,32 78,54 64,70" stroke="#1b3596" stroke-width="2.5" fill="none"/>
+  <path d="M86,50 C104,54 122,62 128,72 C110,70 94,62 86,50 Z" fill="#7f9ce0" stroke="#1b3596" stroke-width="1.5"/>
+  <circle cx="34" cy="38" r="11" fill="#fff" stroke="#1b3596" stroke-width="2.5"/>
+  <circle cx="35" cy="38" r="6" fill="#0d1d5c"/><circle cx="32.5" cy="35.5" r="2.2" fill="#fff"/>
+  <path d="M2,46 C8,49 14,50 20,49" stroke="#1b3596" stroke-width="2" fill="none"/>
+ </g>
+ <g id="b"><circle r="1" fill="url(#oil)" opacity=".92"/><ellipse cx="-.35" cy="-.38" rx=".28" ry=".18" fill="#fff" opacity=".85" transform="rotate(-30 -.35 -.38)"/></g>
+</defs>
+<g filter="url(#outline)">
+ <g transform="translate(70,40)">
+  <use href="#b" transform="translate(250,180) scale(78)"/>
+  <use href="#b" transform="translate(120,250) scale(46)"/>
+  <use href="#b" transform="translate(375,115) scale(34)"/>
+  <use href="#b" transform="translate(60,170) scale(22)"/>
+  <use href="#b" transform="translate(395,265) scale(26)"/>
+  <use href="#b" transform="translate(330,320) scale(16)"/>
+  <use href="#b" transform="translate(190,330) scale(14)"/>
+  <use href="#b" transform="translate(30,110) scale(12)"/>
+  <g transform="translate(40,250) rotate(-28) scale(0.98)"><use href="#fish"/></g>
+  <g transform="translate(20,175) rotate(-22) scale(0.9)"><use href="#fish"/></g>
+  <g transform="translate(70,330) rotate(-26) scale(0.82)"><use href="#fish"/></g>
+ </g>
+</g>
+</svg></body></html>
