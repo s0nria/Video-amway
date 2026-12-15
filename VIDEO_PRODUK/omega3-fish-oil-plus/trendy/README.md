@@ -15,3 +15,7 @@ Babak: cover 0–0.2, hook 0.2–3, masalah 3–6.5, sumber 6.5–9.5, kandungan
 `python3 bg.py main.mp4 /tmp/v2bg.mp4 v2_klip.json` → `node render.js v2.html /tmp/v2f 30` → ffmpeg overlay (sama seperti video 1) → `../out_review/video2-trendy-khasiat-dalam-badan.mp4`.
 Babak: hook 0.2–3, fakta Malaysia 3–6.5, peta badan 6.5–11 (klip dinding kosong 29.5 s, laju 0.78), vitamin E 11–14, semua dalam sebiji 14–16.5, CTA 16.5–20.
 Sumber fakta: DOSM Statistik Sebab Kematian 2025 (data 2024: penyakit jantung iskemik no. 1, 13.0%); NIH ODS fakta omega-3 (dinding sel, DHA di otak & retina, penukaran ALA sedikit) & vitamin E (antioksidan, lindungi sel daripada radikal bebas); amway.my (dos, otak & jantung).
+
+## Video B semula (Gaya F + suara Momyizz, 27 s)
+`python3 bg.py main.mp4 /tmp/vBbg.mp4 vB_klip.json` → `node render.js vB.html /tmp/vBf 30` → ffmpeg overlay + `../vo/vo_B.wav` (adelay 300 ms) → `../out_review/videoB-trendy-VO-otak-jantung.mp4`.
+Babak ikut jeda suara: hook 0.2–3.3 (ECG garis putih), masalah 3.3–8.7 (bateri susut), EPA&DHA otak & jantung 8.7–12.5, kaunter 286/214 mg 12.5–18.2, rutin 18.2–22.5, CTA 22.5–27.
