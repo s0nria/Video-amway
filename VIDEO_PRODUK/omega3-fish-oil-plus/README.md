@@ -24,3 +24,4 @@ Muat turun: `curl -L -o main.mp4 "https://drive.usercontent.google.com/download?
 Peta rakaman: 0–18 s botol (6–10 s close-up label), 22–28 s label belakang, 30–33 s dinding kosong (elak), 34–41 buka botol, 42–56 tuang softgel, 58–70 botol + penutup berisi softgel, 70–80 close-up.
 Klip dalam `review3.json` ([mula, tempoh, crop_y]); render: `python3 compose_review.py main.mp4 [id]` → `out_review/`.
 A = tanpa VO (01), B = VO skrip 02, C = VO skrip 05. Audio kosong; VO pengguna dimasukkan kemudian.
+VO pengguna (`omega 3.mp3`, 63 s): bahagian 0–31.8 s = skrip 02 (video B), 31.8–63.2 s = skrip 05 (video C). Jeda dipendekkan ke 0.2 s + loudnorm (`vo/vo_B.wav`, `vo/vo_C.wav`), suara mula 0.3 s. B = 27 s, C = 27.7 s; babak dalam `times`.
