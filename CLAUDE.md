@@ -35,6 +35,7 @@ Baca dan ikut `CAROUSEL/ARAHAN_CAROUSEL.md`. Ringkasnya: sediakan set IG (4:5) *
 | `AMWAY_BRAND/BANK_GAMBAR_AMCELL/` | Bank feedback/testimoni pengguna AmCELL (indeks + peraturan kebenaran). Key selling AmCELL dalam `KEY_SELLING.md`; panduan ingredient & kajian: Claude Doc https://claude.ai/artifact/12xQGSENsyHhcWRytPX9xE |
 | `TEMPLATES/TEKNIK_PENULISAN.md` | Teknik hook, cerita, soft-sell, interaksi, hard-sell, video personal branding dan soalan berimpak tinggi (bab 9) |
 | `KALENDAR_PENULISAN/soalan_data.py` | 6 jenis soalan, gilir soalan teks 16:00, skrip soalan prospek ikut topik (`SKRIP_PROSPEK.md`, tab Tulis → Skrip prospek) |
+| `TEMPLATES/SOP_VIDEO_PRODUK.md` | **SOP video produk (Gaya F Motion UGC Produk)**: struktur 20 s, peraturan reka bentuk (tak tutup produk, satu sticker di CTA), skrip tak berulang dengan masalah masyarakat Malaysia + data KKM, reka ikut sasaran, prompt AI/ikon 3D untuk ChatGPT/Flow |
 | `CLAUDE_PROJECT/ARAHAN_PROJECT.md` | Cara sediakan Claude Project untuk konten harian + custom instructions |
 
 Workspace ini dibina dari kosong untuk Amway. Ia tidak menyalin apa-apa dari video-emas.
