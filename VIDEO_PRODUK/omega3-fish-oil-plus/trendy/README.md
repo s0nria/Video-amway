@@ -10,3 +10,8 @@ ffmpeg -i /tmp/v1bg.mp4 -framerate 30 -i /tmp/v1f/%04d.png -f lavfi -t 20 -i anu
   -c:v libx264 -crf 19 -c:a aac ../out_review/video1-trendy-jarang-makan-ikan.mp4
 ```
 Babak: cover 0–0.2, hook 0.2–3, masalah 3–6.5, sumber 6.5–9.5, kandungan 9.5–13.5, kenapa penting 13.5–16.5, CTA 16.5–20.
+
+## Video 02 "Sebiji omega-3 pergi mana?" (khasiat ramuan dalam badan)
+`python3 bg.py main.mp4 /tmp/v2bg.mp4 v2_klip.json` → `node render.js v2.html /tmp/v2f 30` → ffmpeg overlay (sama seperti video 1) → `../out_review/video2-trendy-khasiat-dalam-badan.mp4`.
+Babak: hook 0.2–3, fakta Malaysia 3–6.5, peta badan 6.5–11 (klip dinding kosong 29.5 s, laju 0.78), vitamin E 11–14, semua dalam sebiji 14–16.5, CTA 16.5–20.
+Sumber fakta: DOSM Statistik Sebab Kematian 2025 (data 2024: penyakit jantung iskemik no. 1, 13.0%); NIH ODS fakta omega-3 (dinding sel, DHA di otak & retina, penukaran ALA sedikit) & vitamin E (antioksidan, lindungi sel daripada radikal bebas); amway.my (dos, otak & jantung).
