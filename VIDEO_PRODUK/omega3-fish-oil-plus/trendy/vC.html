@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- Video C "Baca label dulu" Gaya F + suara Momyizz (vo/vo_C.wav): lapisan motion grafik telus 1080x1920, 27.7 s; babak ikut jeda suara.
+<!-- Video C "Baca label dulu" Gaya F + suara Momyizz (vo/vo_C.wav): lapisan motion grafik telus 1080x1920, 31 s; babak ikut jeda suara (hook skrip 05 di depan, peta masa MAP).
      Dirender bingkai demi bingkai oleh render.js (window.seek(t)). Teks/ikon hanya di jalur atas
      (y 230–650) supaya tidak menutup produk; satu sticker sahaja di babak CTA. -->
 <html><head><meta charset="utf-8"><style>
@@ -87,12 +87,14 @@ svg{position:absolute;overflow:visible}
 
 <div id="flash" class="flash"></div>
 <script>
-const T=27.7, $=id=>document.getElementById(id);
+const MAP=[[0,0],[3.0,3.7],[10.5,13.96],[17,20.46],[23,26.46],[27.7,31.0],[99,102.3]];
+function M(t){for(let i=1;i<MAP.length;i++){const[a0,b0]=MAP[i-1],[a1,b1]=MAP[i];if(t<=a1)return b0+(t-a0)*(b1-b0)/(a1-a0);}return t;}
+const T=31.0, $=id=>document.getElementById(id);
 const pop=[{opacity:0,transform:'translateY(40px) scale(.6)'},{opacity:1,transform:'translateY(-6px) scale(1.08)',offset:.65},{opacity:1,transform:'none'}];
 const slideL=[{opacity:0,transform:'translateX(-120px)'},{opacity:1,transform:'translateX(8px)',offset:.7},{opacity:1,transform:'none'}];
 const zoomIn=[{opacity:0,transform:'scale(1.6)'},{opacity:1,transform:'scale(.96)',offset:.7},{opacity:1,transform:'scale(1)'}];
-function A(id,kf,st,d,o={}){ $(id).animate(kf,{delay:st*1000,duration:d*1000,fill:o.fill||'both',easing:o.e||'cubic-bezier(.2,.8,.2,1)',iterations:o.it||1,direction:o.dir||'normal'}); }
-function show(id,st,en){ $(id).animate([{opacity:0},{opacity:0}],{duration:st*1000,fill:'none'});
+function A(id,kf,st,d,o={}){ st=M(st); $(id).animate(kf,{delay:st*1000,duration:d*1000,fill:o.fill||'both',easing:o.e||'cubic-bezier(.2,.8,.2,1)',iterations:o.it||1,direction:o.dir||'normal'}); }
+function show(id,st,en){ $(id).animate([{opacity:0},{opacity:0}],{duration:M(st)*1000,fill:'none'});
   A(id,[{opacity:1,transform:'none'},{opacity:0,transform:'scale(.92)'}],en-0.18,0.18,{fill:'forwards',e:'ease-in'}); }
 function draw(id,st,d){const p=$(id),L=p.getTotalLength();p.style.strokeDasharray=L;A(id,[{strokeDashoffset:L},{strokeDashoffset:0}],st,d,{e:'ease-out'});}
 function march(id,st,d,len){A(id,[{strokeDashoffset:0},{strokeDashoffset:-len}],st,d,{e:'linear'});}
@@ -100,7 +102,7 @@ function bob(id,st,d,amp){A(id,[{transform:'translateY(0) rotate(-6deg)'},{trans
 function twinkle(id,st){A(id,[{opacity:0,transform:'scale(.2) rotate(0)'},{opacity:1,transform:'scale(1.2) rotate(30deg)'},{opacity:0,transform:'scale(.4) rotate(60deg)'}],st,0.8,{it:Infinity});}
 
 // sepanjang video
-march('frame',0,T,86*12);
+march('frame',0,27.7,86*12);
 // cover
 A('cover',[{opacity:1},{opacity:0}],0.2,0.01,{fill:'forwards'});
 // 1 hook
@@ -130,9 +132,9 @@ A('stk',[{opacity:0,transform:'translateX(160px) rotate(12deg)'},{opacity:1,tran
 A('stk',[{transform:'rotate(0)'},{transform:'rotate(3deg) translateY(-8px)'}],23.9,0.6,{it:Infinity,dir:'alternate',e:'ease-in-out',fill:'forwards'});
 A('c1',[{transform:'scale(1)'},{transform:'scale(1.04)'}],24.1,0.45,{it:Infinity,dir:'alternate',e:'ease-in-out',fill:'forwards'});
 $('c1').style.transformOrigin='320px 200px';
-for(const t of [0.2,3.0,10.5,17.0,23.0]) $('flash').animate([{opacity:0},{opacity:.85,offset:.25},{opacity:0}],{delay:(t-0.04)*1000,duration:220,fill:'none'});
+for(const t of [0.2,3.0,10.5,17.0,23.0]) $('flash').animate([{opacity:0},{opacity:.85,offset:.25},{opacity:0}],{delay:(M(t)-0.04)*1000,duration:220,fill:'none'});
 const anims=document.getAnimations(); anims.forEach(a=>a.pause());
 window.seek=t=>{anims.forEach(a=>a.currentTime=t*1000);
-  for(const [id,v,st,d] of CN){const p=Math.min(1,Math.max(0,(t-st)/d));$(id).textContent=Math.round(v*(1-Math.pow(1-p,3)));}};
+  for(const [id,v,st,d] of CN){const p=Math.min(1,Math.max(0,(t-M(st))/d));$(id).textContent=Math.round(v*(1-Math.pow(1-p,3)));}};
 window.seek(0);
 </script></body></html>

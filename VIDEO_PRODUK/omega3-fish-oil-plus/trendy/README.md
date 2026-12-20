@@ -20,7 +20,7 @@ Sumber fakta: DOSM Statistik Sebab Kematian 2025 (data 2024: penyakit jantung is
 `python3 bg.py main.mp4 /tmp/vBbg.mp4 vB_klip.json` → `node render.js vB.html /tmp/vBf 30` → ffmpeg overlay + `../vo/vo_B.wav` (adelay 300 ms) → `../out_review/videoB-trendy-VO-otak-jantung.mp4`.
 Babak ikut jeda suara: hook 0.2–3.3 (ECG garis putih), masalah 3.3–8.7 (bateri susut), EPA&DHA otak & jantung 8.7–12.5, kaunter 286/214 mg 12.5–18.2, rutin 18.2–22.5, CTA 22.5–27.
 
-## Video C semula (Gaya F + suara Momyizz, 27.7 s)
+## Video C semula (Gaya F + suara Momyizz, 31 s; hook "baca label dulu" dari sumber 27.4–29.9 s, babak dipeta dengan MAP dalam vC.html)
 `python3 bg.py main.mp4 /tmp/vCbg.mp4 vC_klip.json` → `node render.js vC.html /tmp/vCf 30` → ffmpeg overlay + `../vo/vo_C.wav` → `../out_review/videoC-trendy-VO-baca-label.mp4`.
 Babak: hook STOP + kanta 🔍 0.2–3, silap biasa (coretan merah) 3–10.5, label EPA/DHA bertanda ✓ 10.5–17, cop 500 mg 17–23, CTA 23–27.7.
 Video A (tanpa VO) versi Gaya F = video 1 (`v1.html`).
