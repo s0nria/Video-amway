@@ -48,3 +48,12 @@ Bila rakaman tidak cukup (contoh: ikan berenang, organ badan, ikon 3D), Claude s
 4. Bina `bg.py` (klip + zoom) dan `v*.html` (animasi, `window.seek`), render dengan `render.js`, gabung dengan ffmpeg (rujuk `VIDEO_PRODUK/omega3-fish-oil-plus/trendy/README.md`).
 5. QC pada still setiap babak: produk/label tidak ditutup, safe zone, satu sticker, ejaan, fakta.
 6. Hantar ke `/mnt/project-files/<produk>/`, commit skrip pembina.
+
+## 6. Suntingan voiceover (arahan Momyizz, 20 Dis 2026)
+1. Beri skrip penuh satu video dalam satu blok kod dengan tanda `[jeda]` antara bahagian (ikut susunan kad); Momyizz rekod sekali gus dalam satu fail.
+2. **Buang sebutan berulang, kekalkan bacaan yang terakhir.** Claude tak dapat dengar audio: petakan segmen (silencedetect -40 dB) kepada ayat skrip ikut tempoh; jika ada segmen yang nampak berulang atau tak pasti, nyatakan kepada Momyizz.
+3. Selaraskan bunyi suara: semua bahagian -16 LUFS (ukur ebur128, gain tetap + limiter; jangan loudnorm dinamik kerana ia menguatkan hingar).
+4. Buang bunyi bising latar: highpass 80 Hz + afftdn, jeda diganti senyap sebenar, fade 30–100 ms di setiap potongan (tiada klik), buang bunyi pendek bukan suara.
+5. **Hantar audio yang dah diedit (MP3) untuk Momyizz dengar dahulu**, baru masukkan ke video.
+6. Jangan campur rakaman skrip lain ke dalam video (contoh: hook video C dalam video B).
+Contoh pembina: `VIDEO_PRODUK/omega3-fish-oil-plus/vo/build_B_v2.py`.
