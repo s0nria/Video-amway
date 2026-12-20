@@ -16,7 +16,7 @@ def speech(a,b):
     if dur-cur>0.15 and (not ev or ev[-1][0]=='end'): segs.append((cur,dur))
     return [(a+s,a+e) for s,e in segs]
 rep={}
-for name,a,b in [('B',0,31.8),('C',31.8,63.22)]:
+for name,a,b in [('B',0,27.0),('C',31.8,63.22)]:
     segs=speech(a,b); fc=[];labs=[];info=[]
     for i,(s0,e0) in enumerate(segs):
         s=max(a,s0-0.12); e=min(b,e0+0.30); d=e-s; gap=max(0.0,0.2+0.24-(e-s0+0.12)-(0) ) if False else 0.02
