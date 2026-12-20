@@ -24,3 +24,6 @@ Babak ikut jeda suara: hook 0.2–3.3 (ECG garis putih), masalah 3.3–8.7 (bate
 `python3 bg.py main.mp4 /tmp/vCbg.mp4 vC_klip.json` → `node render.js vC.html /tmp/vCf 30` → ffmpeg overlay + `../vo/vo_C.wav` → `../out_review/videoC-trendy-VO-baca-label.mp4`.
 Babak: hook STOP + kanta 🔍 0.2–3, silap biasa (coretan merah) 3–10.5, label EPA/DHA bertanda ✓ 10.5–17, cop 500 mg 17–23, CTA 23–27.7.
 Video A (tanpa VO) versi Gaya F = video 1 (`v1.html`).
+
+## Video B + VO tambahan (33.6 s, 20 Dis)
+`python3 vo/vo_b2.py 8.8 18.62` (bacaan kedua dalam vo_B2_asal.mp3) → `vo/vo_B2.wav`, dicampur mula 22.6 s. Babak dipeta dengan MAP dalam vB.html: kaunter 12.5–22.5, Rutin mudah 22.5–28.9, CTA 28.9–33.6.
