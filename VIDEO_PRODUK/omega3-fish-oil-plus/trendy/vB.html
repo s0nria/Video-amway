@@ -96,9 +96,9 @@ svg{position:absolute;overflow:visible}
 
 <div id="flash" class="flash"></div>
 <script>
-const MAP=[[0,0],[12.5,12.5],[18.2,22.5],[22.5,28.9],[27,33.6],[99,105.6]];
+const MAP=[[0,0],[12.5,12.5],[18.2,22.4],[19.3,25.0],[20.4,29.5],[22.5,33.3],[27,38.0],[99,110]];
 function M(t){for(let i=1;i<MAP.length;i++){const[a0,b0]=MAP[i-1],[a1,b1]=MAP[i];if(t<=a1)return b0+(t-a0)*(b1-b0)/(a1-a0);}return t;}
-const T=33.6, $=id=>document.getElementById(id);
+const T=38.0, $=id=>document.getElementById(id);
 const pop=[{opacity:0,transform:'translateY(40px) scale(.6)'},{opacity:1,transform:'translateY(-6px) scale(1.08)',offset:.65},{opacity:1,transform:'none'}];
 const slideL=[{opacity:0,transform:'translateX(-120px)'},{opacity:1,transform:'translateX(8px)',offset:.7},{opacity:1,transform:'none'}];
 const zoomIn=[{opacity:0,transform:'scale(1.6)'},{opacity:1,transform:'scale(.96)',offset:.7},{opacity:1,transform:'scale(1)'}];

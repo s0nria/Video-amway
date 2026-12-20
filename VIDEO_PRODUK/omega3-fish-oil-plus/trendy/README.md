@@ -26,4 +26,4 @@ Babak: hook STOP + kanta 🔍 0.2–3, silap biasa (coretan merah) 3–10.5, lab
 Video A (tanpa VO) versi Gaya F = video 1 (`v1.html`).
 
 ## Video B + VO tambahan (33.6 s, 20 Dis)
-`python3 vo/vo_b2.py 8.8 18.62` (bacaan kedua dalam vo_B2_asal.mp3) → `vo/vo_B2.wav`, dicampur mula 22.6 s. Babak dipeta dengan MAP dalam vB.html: kaunter 12.5–22.5, Rutin mudah 22.5–28.9, CTA 28.9–33.6.
+Suara penuh: `python3 vo/build_B.py` → `vo/vo_B_full.wav` (skrip 02 hingga 23.0 s; ayat 25.6 s ke atas milik video C; VO tambahan bacaan penuh 0.9–18.2 s, bahagian perlahan 7.4–10.8 s dibuang; -16 LUFS). Video 38 s: kaunter 12.5–22.4, Rutin mudah 22.4–33.3, CTA 33.3–38.

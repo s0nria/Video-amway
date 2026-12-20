@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- Video C "Baca label dulu" Gaya F + suara Momyizz (vo/vo_C.wav): lapisan motion grafik telus 1080x1920, 31 s; babak ikut jeda suara (hook skrip 05 di depan, peta masa MAP).
+<!-- Video C "Baca label dulu" Gaya F + suara Momyizz (vo/vo_C.wav): lapisan motion grafik telus 1080x1920, 32.8 s; babak ikut jeda suara (hook skrip 05 di depan, peta masa MAP).
      Dirender bingkai demi bingkai oleh render.js (window.seek(t)). Teks/ikon hanya di jalur atas
      (y 230–650) supaya tidak menutup produk; satu sticker sahaja di babak CTA. -->
 <html><head><meta charset="utf-8"><style>
@@ -87,9 +87,9 @@ svg{position:absolute;overflow:visible}
 
 <div id="flash" class="flash"></div>
 <script>
-const MAP=[[0,0],[3.0,3.7],[10.5,13.96],[17,20.46],[23,26.46],[27.7,31.0],[99,102.3]];
+const MAP=[[0,0],[3.0,5.07],[10.5,15.33],[17,21.83],[23,27.83],[27.7,32.8],[99,104.1]];
 function M(t){for(let i=1;i<MAP.length;i++){const[a0,b0]=MAP[i-1],[a1,b1]=MAP[i];if(t<=a1)return b0+(t-a0)*(b1-b0)/(a1-a0);}return t;}
-const T=31.0, $=id=>document.getElementById(id);
+const T=32.8, $=id=>document.getElementById(id);
 const pop=[{opacity:0,transform:'translateY(40px) scale(.6)'},{opacity:1,transform:'translateY(-6px) scale(1.08)',offset:.65},{opacity:1,transform:'none'}];
 const slideL=[{opacity:0,transform:'translateX(-120px)'},{opacity:1,transform:'translateX(8px)',offset:.7},{opacity:1,transform:'none'}];
 const zoomIn=[{opacity:0,transform:'scale(1.6)'},{opacity:1,transform:'scale(.96)',offset:.7},{opacity:1,transform:'scale(1)'}];
