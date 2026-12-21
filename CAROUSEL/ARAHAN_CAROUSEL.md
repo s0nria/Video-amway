@@ -34,3 +34,11 @@ Status: **DISAHKAN pengguna, 10 Dis 2026.** Guna untuk setiap carousel baharu da
 - `templat.html`: contoh "5 sarapan otak bawah 10 minit" (data slaid dalam `D`, pose sticker dalam `P`). Icon disusun automatik dalam frame.
 - `render_semak.py`: render dua set dan semak frame. Tukar senarai `N` ikut nama slaid.
 - Templat perlukan folder `a/` di sebelahnya (tidak disimpan dalam repo): fon dari `VIDEO_3D/fonts/` dan `@fontsource/baloo-2` (npm), icon `i01.png`…, sticker blazer `b01.png`… dan `b19L.png` (versi besar), semua latar lutsinar.
+
+## Wajib setiap poster (Momyizz, 21 Dis 2026)
+- Setiap slaid ada ayat kecil **"Gambar hanya ilustrasi sahaja."** (di bawah footer IG | WhatsApp, dalam frame selamat).
+- Selain kapsyen IG + Threads, sediakan **kapsyen Facebook** yang mengandungi ayat ini (tepat):
+  ```
+  Nak dapatkan produk, tekan sini👇👇👇
+  www.wasap.my/60134207292/fbg
+  ```
