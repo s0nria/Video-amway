@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Poster Nutrilite Cranberry Probiotic</title>
+<meta name="claude:search" content="Galeri 4 poster carousel produk kranberi probiotik untuk Instagram dan TikTok, dengan butang muat turun setiap gambar. Ada kapsyen siap salin dan checklist posting. Gaya lembut krim dan merah marun.">
+<style>
+:root{--navy:#6E2430;--blue:#A9837A;--bg:#F8F1EF;--card:#fff;--ink:#3A2422;--mute:#6b5754}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1415;--card:#271d1e;--ink:#f1e6e4;--mute:#bba9a6;--navy:#e7aab2;--blue:#A9837A}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
+main{max-width:1100px;margin:0 auto;padding:24px 18px 60px}
+h1{font:600 26px/1.2 Georgia,serif;color:var(--navy);margin:0 0 4px}h2{color:var(--navy);font-size:19px;margin:34px 0 12px}
+p.lead{color:var(--mute);margin:0 0 8px}
+.tabs{display:flex;gap:8px;margin:18px 0}.tabs button{border:1px solid var(--blue);background:transparent;color:var(--navy);padding:8px 16px;border-radius:999px;font-weight:600;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--blue);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+figure{margin:0;background:var(--card);border-radius:14px;padding:10px;box-shadow:0 4px 14px rgba(0,0,0,.07)}
+figure img{width:100%;border-radius:8px;display:block}
+figcaption{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px;font-size:13px;color:var(--mute)}
+.btn{background:var(--navy);color:#fff;border:0;border-radius:8px;padding:7px 12px;font-weight:600;font-size:13px;cursor:pointer;text-decoration:none;white-space:nowrap}
+@media (prefers-color-scheme:dark){.btn{background:#8C2A38}}
+.all{margin-top:12px}
+.cap{background:var(--card);border-radius:14px;padding:16px;margin-bottom:14px;box-shadow:0 4px 14px rgba(0,0,0,.07)}
+.cap header{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.cap header b{color:var(--navy)}
+.cap pre{white-space:pre-wrap;font:14px/1.55 system-ui,sans-serif;margin:0}
+.ck{background:var(--card);border-radius:14px;padding:16px;box-shadow:0 4px 14px rgba(0,0,0,.07)}
+.ck h3{margin:14px 0 6px;font-size:15px;color:var(--navy)}.ck h3:first-of-type{margin-top:0}
+.ck label{display:flex;gap:10px;padding:4px 0;cursor:pointer}.ck input{width:18px;height:18px;flex:none;margin-top:2px}
+.prog{font-weight:700;color:var(--navy)}
+.note{font-size:13px;color:var(--mute);margin-top:8px}
+</style></head><body><main>
+<h1>Poster Nutrilite Cranberry Probiotic</h1>
+<p class="lead">4 slaid carousel. Set IG/Threads (4:5) dan TikTok (3:4). Semua ayat dalam frame selamat.</p>
+
+<div class="tabs" role="group"><button data-set="IG" aria-pressed="true">Instagram + Threads (1080×1350)</button><button data-set="TikTok" aria-pressed="false">TikTok (1080×1440)</button></div>
+<div class="grid" id="grid"></div>
+<button class="btn all" id="all">Muat turun semua (set ini)</button>
+<p class="note" id="dlnote"></p>
+
+<h2>Kapsyen</h2>
+<div id="caps"></div>
+
+<h2>Checklist posting <span class="prog" id="prog"></span></h2>
+<div class="ck" id="ck"></div>
+</main>
+<script>
+const NAMES=[["01","wanita-wajib-tahu","1. Wanita Wajib Tahu"],["02","isyarat-tubuh","2. Isyarat tubuh"],["03","kandungan-produk","3. Kandungan produk"],["04","cara-ambil-tempahan","4. Cara ambil & tempahan"]];
+let set="IG",dl=null;
+const fname=(s,n)=>`${s}-${n[0]}-${n[1]}.png`;
+function grid(){const g=document.getElementById('grid');g.textContent='';
+ NAMES.forEach(n=>{const f=fname(set,n),fig=document.createElement('figure');
+  const im=document.createElement('img');im.src='img/'+f;im.alt=n[2];im.loading='lazy';
+  const c=document.createElement('figcaption');const t=document.createElement('span');t.textContent=n[2];
+  const b=document.createElement('a');b.className='btn';b.textContent='Muat turun';b.href='img/'+f;b.download=f;
+  b.onclick=e=>{if(dl){e.preventDefault();save(f);}};
+  c.append(t,b);fig.append(im,c);g.append(fig);});}
+async function save(f){const note=document.getElementById('dlnote');
+ try{const r=await fetch('img/'+f);const blob=await r.blob();await dl.save({filename:f,data:blob});note.textContent='';}
+ catch(e){note.textContent='Muat turun '+f+' tidak berjaya. Tekan lama pada gambar dan pilih Simpan.';}}
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{set=b.dataset.set;document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));grid();});
+document.getElementById('all').onclick=async()=>{for(const n of NAMES){const f=fname(set,n);if(dl)await save(f);else{const a=document.createElement('a');a.href='img/'+f;a.download=f;document.body.append(a);a.click();a.remove();await new Promise(r=>setTimeout(r,400));}}};
+grid();
+if(window.claude&&claude.use)claude.use("downloads").then(d=>{dl=d;}).catch(()=>{});
+
+const CAPS=[["Instagram",`Wanita, jangan abaikan isyarat kecil dari badan 🌸
+
+Kesihatan dalaman wanita bermula dengan keseimbangan: pH yang optimum dan usus yang sihat.
+
+Swipe untuk tahu:
+1⃣ Kenapa keseimbangan pH & kesihatan usus penting untuk wanita
+2⃣ Isyarat tubuh yang perlu awak peka (kalau berlarutan, jumpa doktor ya)
+3⃣ Apa ada dalam Nutrilite Cranberry Probiotic: 3 strain probiotik dikaji secara klinikal (L. rhamnosus HN001, L. acidophilus La-14 & NCFM), prebiotik inulin 0.8g + FOS 0.13g, 150mg serbuk kranberi
+4⃣ Cara ambil: 1 pek sehari, terus ke lidah atau campur air sejuk / jus
+
+✨ Diformulasi khas untuk wanita: bantu capai tahap pH optimum, sokong mikrobiota faraj dan kekalkan kesihatan & fungsi usus.
+✨ Tak perlu peti sejuk, mudah bawa dalam beg tangan.
+
+Save post ni, share pada kawan perempuan awak, dan komen "KRANBERI" untuk info harga & cara dapatkan.
+
+Perkongsian ilmu umum. Bukan nasihat perubatan. Untuk 12 tahun ke atas. Hamil, menyusu atau ada masalah kesihatan, rujuk doktor dahulu.
+
+#nutrilite #cranberryprobiotic #probiotikwanita #kesihatanwanita #amwaymalaysia #kranberi #probiotik #prebiotik #ususihat #empayarbiz_momyizz
+@empayarbiz_momyizz`],
+["Threads",`Wanita, berapa kerap awak fikir tentang kesihatan dalaman sendiri? 🌸
+
+Keseimbangan pH dan usus yang sihat ni penting, tapi selalu kita letak paling bawah dalam senarai.
+
+Saya amalkan 1 pek Nutrilite Cranberry Probiotic sehari: 3 strain probiotik, inulin + FOS dan kranberi. Tuang terus ke lidah, siap.
+
+Kalau ada tanda tak selesa yang berlarutan, jumpa doktor dulu ya.
+
+#kesihatanwanita`],
+["TikTok (pendek)",`Wanita wajib tahu: kenapa pH & usus penting 🌸 Swipe sampai habis. Komen "KRANBERI" untuk info. #kesihatanwanita #probiotikwanita #nutrilite #amwaymalaysia`],
+["Komen pin (cadangan)",`Nak tahu harga & cara dapatkan Nutrilite Cranberry Probiotic? Komen "KRANBERI" atau WhatsApp saya terus di 013-420 7292 💬`]];
+const cw=document.getElementById('caps');
+CAPS.forEach(([t,txt])=>{const d=document.createElement('div');d.className='cap';
+ const h=document.createElement('header');const b=document.createElement('b');b.textContent=t;
+ const bt=document.createElement('button');bt.className='btn';bt.textContent='Salin';
+ bt.onclick=async()=>{let ok=false;try{await navigator.clipboard.writeText(txt);ok=true;}catch(e){const ta=document.createElement('textarea');ta.value=txt;document.body.append(ta);ta.select();try{ok=document.execCommand('copy');}catch(_){}ta.remove();}
+  bt.textContent=ok?'Disalin':'Salin manual';setTimeout(()=>bt.textContent='Salin',1800);};
+ h.append(b,bt);const p=document.createElement('pre');p.textContent=txt;d.append(h,p);cw.append(d);});
+
+const CK=[["Sebelum post",["Semak ejaan & fakta setiap slaid","Semak handle & WhatsApp di setiap slaid","Muat turun 4 PNG set yang betul (IG atau TikTok)","Simpan ikut susunan 01 → 04"]],
+["Instagram",["Pilih 4 gambar ikut susunan, saiz 4:5 (jangan crop)","Tampal kapsyen Instagram","Tambah lokasi & alt text","Lagu (pilihan)","Post & share ke Story"]],
+["Threads",["Muat naik 4 gambar set IG","Tampal kapsyen Threads","Pilih topik #kesihatanwanita"]],
+["TikTok",["Guna set TikTok 3:4 dalam photo mode","Tampal kapsyen pendek + hashtag"]],
+["Lepas post",["Balas komen dalam 1 jam pertama","Pin komen sendiri (ayat di atas)","Semak insight selepas 24 jam"]]];
+const ck=document.getElementById('ck');let tot=0;
+CK.forEach(([h,items])=>{const e=document.createElement('h3');e.textContent=h;ck.append(e);
+ items.forEach(i=>{tot++;const l=document.createElement('label');const c=document.createElement('input');c.type='checkbox';c.onchange=upd;const s=document.createElement('span');s.textContent=i;l.append(c,s);ck.append(l);});});
+function upd(){document.getElementById('prog').textContent=`(${ck.querySelectorAll('input:checked').length}/${tot})`;}upd();
+</script></body></html>
