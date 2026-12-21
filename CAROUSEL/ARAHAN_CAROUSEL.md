@@ -43,4 +43,4 @@ Status: **DISAHKAN pengguna, 10 Dis 2026.** Guna untuk setiap carousel baharu da
   www.wasap.my/60134207292/fbg
   ```
 - Sediakan juga **ayat komen pin** yang pendek (1 baris ikut produk) beserta ayat dan pautan yang sama di atas, untuk dipin di ruang komen.
-- **Sticker poster produk:** guna SATU sticker sahaja, `AMWAY_BRAND/STICKERS/23-purple-peluk-tubuh.png` (berpeluk tubuh, baju purple), di setiap slaid. Kecil, dalam frame, tidak tutup ayat, kad atau botol/label produk.
+- **Sticker poster produk + footer (Momyizz, 21 Dis):** SATU sticker sahaja, `AMWAY_BRAND/STICKERS/23-purple-peluk-tubuh.png` (gaya sticker 3D berbingkai putih tebal), diletak di **bawah tengah** setiap slaid dalam footer. Info Momyizz dua baris di kiri dan kanan gambar: kiri `INSTAGRAM` / `@empayarbiz_momyizz` (+ ayat ilustrasi di bawahnya), kanan `WHATSAPP` / `013-420 7292` (pill slide seterusnya di atasnya). Pose purple lain (24–27) boleh dipilih ikut isi poster. Footer dalam frame selamat, tidak tutup ayat, kad atau produk.
