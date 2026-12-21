@@ -50,6 +50,10 @@ Fail PNG lutsinar dalam `STICKERS/`. Dua set pakaian + kartun:
 | `11-kartun-berdiri-penuh` | Berdiri penuh (kartun) | Intro siri, watak Momyizz |
 | `22-kartun-berdiri-separuh` | Berdiri separuh badan (kartun) | Pembuka, perkenalan, sebelah kad teks |
 | `23-purple-peluk-tubuh` | Berpeluk tubuh, baju purple (foto sebenar, dipotong) | **Sticker poster pilihan Momyizz (21 Dis): satu sticker ini di setiap slaid poster** |
+| `24-purple-tangan-genggam` | Tangan digenggam di depan, senyum (foto purple) | Poster: slaid tenang, kad fakta, penutup |
+| `25-purple-tanda-hati` | Tanda hati dengan tangan | Poster: testimoni, "sayang diri", penutup mesra |
+| `26-purple-tunjuk-atas` | Jari tunjuk ke atas | Poster: tunjuk tajuk / hook |
+| `27-purple-tangan-terbuka` | Dua tangan terbuka, persembah | Poster: perkenal produk, CTA (lebar, perlu ruang mendatar) |
 
 Peraturan penggunaan (cadangan, boleh diubah pengguna):
 1. Satu video guna satu set pakaian sahaja supaya konsisten. **Blazer** untuk fakta, kesihatan, mikroplastik. **Satin** untuk lifestyle, keluarga, kecantikan. Kartun boleh dicampur dengan mana-mana set.
