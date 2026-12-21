@@ -42,3 +42,4 @@ Status: **DISAHKAN pengguna, 10 Dis 2026.** Guna untuk setiap carousel baharu da
   Nak dapatkan produk, tekan sini👇👇👇
   www.wasap.my/60134207292/fbg
   ```
+- Sediakan juga **ayat komen pin** yang pendek (1 baris ikut produk) beserta ayat dan pautan yang sama di atas, untuk dipin di ruang komen.
