@@ -28,3 +28,10 @@ Nak dapatkan produk, tekan sini👇👇👇
 www.wasap.my/60134207292/fbg
 ```
 - Kapsyen juga ada "*Gambar hanya ilustrasi sahaja" dan nota "Perkongsian ilmu umum, bukan nasihat perubatan".
+- **Komen pin** untuk setiap set poster: satu ayat pendek ikut produk + ayat link yang sama:
+
+```
+<ayat pendek ikut produk>
+Nak dapatkan produk, tekan sini👇👇👇
+www.wasap.my/60134207292/fbg
+```
