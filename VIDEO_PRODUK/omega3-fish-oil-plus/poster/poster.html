@@ -1,0 +1,119 @@
+<!doctype html>
+<!-- Carousel poster Omega-3 Fish Oil Plus, gaya ikut contoh poster Cranberry (tajuk serif, pill, kad putih ikon garis + tanda semak).
+     poster.html?n=<0..3>&h=<1350|1440>. Semua ayat/kad dalam .safe (x 100–920, y 165–had). Fakta: amway.my 126132/126136, NIH ODS. -->
+<html><head><meta charset="utf-8"><style>
+@font-face{font-family:Serif;src:url(a/dm-serif-display-latin-400-normal.woff2)}
+@font-face{font-family:Serif;font-style:italic;src:url(a/dm-serif-display-latin-400-italic.woff2)}
+@font-face{font-family:Lora;font-style:italic;src:url(a/lora-latin-400-italic.woff2)}
+@font-face{font-family:Mont;font-weight:500;src:url(a/montserrat-latin-500-normal.woff2)}
+@font-face{font-family:Mont;font-weight:600;src:url(a/montserrat-latin-600-normal.woff2)}
+@font-face{font-family:Mont;font-weight:700;src:url(a/montserrat-latin-700-normal.woff2)}
+:root{--navy:#1E3A5C;--ink:#2B3440;--blue:#5E86AD;--soft:#E7EFF5;--gold:#E0A526;--mute:#5d6875}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;overflow:hidden}
+body{position:relative;font-family:Mont;color:var(--ink);
+ background:radial-gradient(ellipse at 75% 15%,#ffffff 0%,rgba(255,255,255,0) 55%),linear-gradient(170deg,#F4F7FA 0%,#E9F0F5 55%,#DCE8F0 100%)}
+.bg{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.streak{position:absolute;width:260px;height:2200px;top:-400px;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.55),rgba(255,255,255,0));transform:rotate(28deg)}
+.wave{position:absolute;left:-60px;right:-60px;height:260px;background:radial-gradient(ellipse at 50% 100%,rgba(94,134,173,.22),rgba(94,134,173,0) 70%)}
+.gel{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff6c8 0 8%,#F7CB45 30%,#D9961A 75%,#B8740F 100%);box-shadow:0 14px 24px rgba(120,80,10,.28)}
+.safe{position:absolute;left:100px;top:165px;width:820px;display:flex;flex-direction:column;align-items:center}
+.safe>.brand{margin-top:6px}.brand{font:600 22px Mont;letter-spacing:.42em;color:var(--navy);margin-bottom:12px}
+.eyebrow{display:flex;align-items:center;gap:14px;font:600 19px Mont;letter-spacing:.2em;color:var(--navy)}
+.eyebrow:before,.eyebrow:after{content:"";width:50px;height:2px;background:var(--navy);opacity:.6}
+h1{font:400 74px/1.02 Serif;color:var(--navy);text-align:center;letter-spacing:-.5px}
+h1.big{font-size:96px}
+.pill{display:inline-block;background:var(--blue);color:#fff;font:700 19px Mont;letter-spacing:.16em;padding:9px 26px;border-radius:999px;margin:12px 0 10px}
+.sub{font:italic 400 28px/1.3 Lora;color:var(--ink);text-align:center}
+.brush{background:linear-gradient(100deg,rgba(94,134,173,0) 0%,rgba(94,134,173,.18) 12%,rgba(94,134,173,.18) 88%,rgba(94,134,173,0) 100%);padding:8px 40px}
+.card{background:rgba(255,255,255,.92);border-radius:22px;box-shadow:0 10px 28px rgba(30,58,92,.12);position:relative}
+.ck{position:absolute;left:-12px;top:-12px;width:38px;height:38px;border-radius:50%;background:var(--navy);display:grid;place-items:center}
+.ck svg{width:20px;height:20px}
+.ic{flex:none;width:84px;height:84px;display:grid;place-items:center}
+.ic svg{width:74px;height:74px;fill:none;stroke:var(--navy);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.ct b{display:block;font:700 30px/1.2 Mont;color:var(--navy)}
+.ct span{display:block;font:500 21px/1.35 Mont;color:var(--mute);margin-top:4px}
+.row{display:flex;gap:20px;align-items:center;padding:24px 26px}
+.ft{position:absolute;left:0;right:0;bottom:0}.body{width:100%;flex:1;margin-bottom:96px;display:flex;flex-direction:column;justify-content:space-evenly;padding-left:14px}
+.foot{font:600 19px Mont;letter-spacing:.08em;color:var(--navy);text-align:center}
+.next{display:inline-flex;align-items:center;gap:10px;background:var(--blue);color:#fff;font:700 16px Mont;letter-spacing:.1em;padding:9px 20px;border-radius:999px;opacity:.9}
+.src{font:500 15px Mont;color:var(--mute)}
+.num{position:absolute;left:-14px;top:-14px;width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;font:700 20px/40px Mont;text-align:center}
+.cta{background:linear-gradient(135deg,#2E5A85,#1E3A5C);color:#fff;border-radius:22px;display:flex;align-items:center;gap:20px;padding:20px 26px;box-shadow:0 12px 28px rgba(30,58,92,.3)}
+.cta svg{width:60px;height:60px;fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+img.botol{filter:drop-shadow(0 26px 30px rgba(30,58,92,.28))}
+</style></head><body>
+<div class="bg"><div class="streak" style="left:620px"></div><div class="streak" style="left:880px;width:160px"></div><div class="wave" id="wave"></div></div>
+<div class="safe" id="S"></div>
+<script>
+const q=new URLSearchParams(location.search),n=+(q.get('n')||0),H=+(q.get('h')||1350),LIM=H==1350?1060:1140;
+document.body.style.height=H+'px';document.getElementById('wave').style.top=(H-230)+'px';
+{const bh=H-LIM-10,w=document.createElement('div');w.style.cssText=`position:absolute;left:0;top:${LIM+10}px;width:1080px;height:${bh}px`;
+w.innerHTML=`<svg width="1080" height="${bh}" viewBox="0 0 1080 ${bh}" preserveAspectRatio="none">
+<path d="M0 60 C180 10 360 10 540 50 S900 100 1080 40 V${bh} H0Z" fill="#C9DAE8" opacity=".55"/>
+<path d="M0 110 C200 60 380 80 560 105 S900 140 1080 90 V${bh} H0Z" fill="#9DBAD3" opacity=".55"/>
+<path d="M0 170 C220 130 420 150 600 170 S920 200 1080 160 V${bh} H0Z" fill="#5E86AD" opacity=".55"/>
+<path d="M0 225 C240 195 440 215 640 228 S940 250 1080 220 V${bh} H0Z" fill="#1E3A5C" opacity=".75"/>
+<path d="M60 92 C200 62 330 70 470 88" stroke="#fff" stroke-width="3" fill="none" opacity=".8" stroke-linecap="round"/>
+<path d="M620 150 C760 128 880 132 1010 118" stroke="#fff" stroke-width="3" fill="none" opacity=".7" stroke-linecap="round"/></svg>`;
+document.querySelector('.bg').appendChild(w);
+[[70,LIM+130,90,-20],[930,LIM+90,80,16],[820,LIM+175,62,-8]].forEach(a=>gel(...a));}
+const S=document.getElementById('S');S.style.height=(LIM-165)+'px';
+const I={
+otak:'<path d="M24 14c-6 0-9 5-8 9-5 1-7 7-4 11-3 4-1 10 4 11 1 5 6 8 11 6 2 3 5 4 7 3V14c-3-2-7-2-10 0z"/><path d="M40 14c3-2 7-2 10 0 6 0 9 5 8 9 5 1 7 7 4 11 3 4 1 10-4 11-1 5-6 8-11 6-2 3-5 4-7 3"/><path d="M24 26c3 0 5 2 5 5M22 40c3-1 6 0 7 3M46 26c-3 0-5 2-5 5M48 40c-3-1-6 0-7 3"/>',
+jantung:'<path d="M35 56S10 41 10 25c0-8 6-13 12-13 6 0 10 4 13 8 3-4 7-8 13-8 6 0 12 5 12 13 0 16-25 31-25 31z"/><path d="M14 33h11l4-8 6 15 4-7h17"/>',
+mata:'<path d="M6 35s11-17 29-17 29 17 29 17-11 17-29 17S6 35 6 35z"/><circle cx="35" cy="35" r="9"/><circle cx="35" cy="35" r="3"/>',
+daun:'<path d="M14 54C14 30 30 14 58 12c0 28-16 44-40 44"/><path d="M14 54c10-12 20-22 34-32"/>',
+ikan:'<path d="M8 35c8-11 20-16 32-14 8 1 15 7 18 14-3 7-10 13-18 14-12 2-24-3-32-14z"/><path d="M58 35l8-9v18z"/><circle cx="20" cy="32" r="2"/><path d="M30 26c3 5 3 13 0 18"/>',
+titis:'<path d="M35 8C26 22 16 32 16 44a19 19 0 0 0 38 0c0-12-10-22-19-36z"/><path d="M26 45a9 9 0 0 0 9 9"/>',
+perisai:'<path d="M35 8l22 8v16c0 14-9 25-22 30C22 57 13 46 13 32V16z"/><path d="M26 34l7 7 12-14"/>',
+tiada:'<rect x="22" y="10" width="26" height="48" rx="8"/><path d="M22 24h26"/><circle cx="35" cy="38" r="22" stroke-dasharray="0"/><path d="M19 22l32 32"/>',
+hidung:'<path d="M18 30c0-9 7-16 17-16s17 7 17 16"/><path d="M14 44c6-4 12-4 18 0s12 4 18 0 8-3 10-1"/><path d="M14 54c6-4 12-4 18 0s12 4 18 0 8-3 10-1"/>',
+makan:'<circle cx="35" cy="37" r="18"/><circle cx="35" cy="37" r="10"/><path d="M8 14v14a5 5 0 0 0 5 5v24M13 14v12M18 14v14a5 5 0 0 1-5 5M60 14c-4 2-6 8-6 14h6v29"/>',
+kalendar:'<rect x="10" y="14" width="50" height="44" rx="7"/><path d="M10 26h50M22 8v10M48 8v10"/><path d="M24 42l7 6 14-14"/>',
+doktor:'<circle cx="35" cy="20" r="10"/><path d="M14 60c0-12 9-20 21-20s21 8 21 20"/><path d="M44 44v8a5 5 0 0 1-10 0M44 44c4 0 6 3 6 6"/>',
+troli:'<path d="M6 12h9l7 30h30l6-20H18"/><circle cx="26" cy="52" r="4"/><circle cx="48" cy="52" r="4"/>'};
+const svg=k=>`<svg viewBox="0 0 70 70">${I[k]}</svg>`;
+const ck='<div class="ck"><svg viewBox="0 0 20 20" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10l4 4 8-9"/></svg></div>';
+const card=(k,b,s,w)=>`<div class="card row" style="${w||''}">${ck}<div class="ic">${svg(k)}</div><div class="ct"><b>${b}</b><span>${s}</span></div></div>`;
+const head=(t,p,sub,big)=>`<div class="brand">NUTRILITE™</div>${p?`<div class="pill">${p}</div>`:''}<h1 class="${big?'big':''}">${t}</h1>${sub?`<div class="sub" style="margin-top:8px">${sub}</div>`:''}`;
+const foot=(nx)=>`<div class="ft"><div style="width:100%;display:flex;justify-content:flex-end;margin-bottom:14px">${nx?`<span class="next">${nx} →</span>`:''}</div><div class="foot">IG: @empayarbiz_momyizz &nbsp;|&nbsp; WhatsApp 013-420 7292</div></div>`;
+const tall=H>1350, extra=tall?70:0;
+function gel(x,y,s,r){const g=document.createElement('div');g.className='gel';Object.assign(g.style,{left:x+'px',top:y+'px',width:s+'px',height:s*0.62+'px',transform:`rotate(${r}deg)`});document.querySelector('.bg').appendChild(g);}
+const SL=[
+()=>{ // 1 cover
+ S.innerHTML=`<div class="brand">NUTRILITE™</div><div class="eyebrow">RAHSIA JAGA OTAK &amp; JANTUNG</div>
+ <h1 class="big" style="margin-top:14px">Kenali Omega-3!</h1>
+ <div class="sub brush" style="margin-top:12px">Kenapa EPA &amp; DHA penting<br>untuk badan anda?</div>
+ <div style="position:relative;width:100%;flex:1;margin:${10+extra/3}px 0 96px">
+  <img class="botol" src="a/botol.png" style="position:absolute;left:50%;transform:translateX(-50%);bottom:0;top:10px;height:calc(100% - 10px)">
+  <div class="card" style="position:absolute;right:0;top:${40+extra/3}px;width:210px;padding:16px;text-align:center"><div class="ic" style="margin:0 auto">${svg('otak')}</div><div class="ct"><b style="font-size:21px">Otak</b></div></div>
+  <div class="card" style="position:absolute;right:0;top:${210+extra/2}px;width:210px;padding:16px;text-align:center"><div class="ic" style="margin:0 auto">${svg('jantung')}</div><div class="ct"><b style="font-size:21px">Jantung</b></div></div>
+  <div class="card" style="position:absolute;left:0;top:${120+extra/3}px;width:210px;padding:16px;text-align:center"><div class="ic" style="margin:0 auto">${svg('ikan')}</div><div class="ct"><b style="font-size:21px">Ikan kecil</b><span style="font-size:16px">perairan Peru</span></div></div>
+ </div>`+foot('SLIDE UNTUK INFO');
+ },
+()=>{ // 2 jenis
+ S.innerHTML=head('Kenali 3 Jenis Omega-3','ALA • EPA • DHA','Badan hasilkan EPA &amp; DHA dalam jumlah yang sangat sedikit.')+
+ `<div class="body" style="margin-top:20px">
+ ${card('daun','ALA','Sumber tumbuhan: biji rami, chia &amp; walnut. Badan tukar sedikit sahaja kepada EPA &amp; DHA.')}
+ ${card('ikan','EPA','Sumber laut: ikan seperti sardin, bilis &amp; makarel.')}
+ ${card('otak','DHA','Sumber laut. Banyak terdapat di otak &amp; retina mata.')}
+ <div class="src" style="text-align:center">Sumber: NIH Office of Dietary Supplements</div></div>`+foot('SLIDE UNTUK PENYELESAIAN');},
+()=>{ // 3 produk
+ S.innerHTML=head('Omega-3 Fish Oil Plus','EPA + DHA + VITAMIN E')+
+ `<div style="width:100%;flex:1;display:flex;gap:22px;margin:18px 0 96px">
+  <div style="width:240px;flex:none;position:relative"><img class="botol" src="a/botol.png" style="position:absolute;left:0;top:50%;transform:translateY(-50%);width:240px"></div>
+  <div style="flex:1;display:flex;flex-direction:column;justify-content:space-evenly;padding-left:14px">
+  ${[['titis','286 mg EPA + 214 mg DHA','Jumlah 500 mg omega-3 sebiji'],['jantung','Sokong kesihatan otak &amp; jantung','Peranan utama EPA &amp; DHA'],['perisai','15 IU vitamin E','Sokongan antioksidan'],['ikan','Ikan kecil dari perairan Peru','Bilis, sardin &amp; makarel'],['tiada','Tiada pewarna, perisa &amp; pengawet tiruan',''],['hidung','Kurang rasa hanyir','selepas ditelan']].map(([k,b,s])=>`<div class="card row" style="padding:14px 18px;gap:14px">${ck}<div class="ic" style="width:58px;height:58px">${svg(k).replace('<svg','<svg style="width:52px;height:52px"')}</div><div class="ct"><b style="font-size:22px">${b}</b>${s?`<span style="font-size:18px;margin-top:2px">${s}</span>`:''}</div></div>`).join('')}
+  <div class="src">Sumber: amway.my</div></div></div>`+foot('SLIDE CARA AMALAN');},
+()=>{ // 4 amalan
+ S.innerHTML=head('Mudah Diamalkan<br>Setiap Hari','CARA PENGAMBILAN &amp; TEMPAHAN')+
+ `<div style="width:100%;flex:1;display:flex;gap:22px;margin:18px 0 96px">
+  <div style="width:220px;flex:none;position:relative"><img class="botol" src="a/botol.png" style="position:absolute;left:0;top:50%;transform:translateY(-50%);width:220px"></div>
+  <div style="flex:1;display:flex;flex-direction:column;justify-content:space-evenly;padding-left:14px">
+  ${[['makan','1 Softgel Sehari','Dewasa, sekali sehari selepas makan.'],['kalendar','30 atau 60 Softgel','Pilih saiz botol ikut keperluan anda.'],['doktor','Hamil atau Menyusu?','Rujuk doktor sebelum mengambil.']].map(([k,b,s],i)=>`<div class="card row" style="padding:16px 18px">${'<div class="num">'+(i+1)+'</div>'}<div class="ic">${svg(k)}</div><div class="ct"><b>${b}</b><span>${s}</span></div></div>`).join('')}
+  <div class="cta">${svg('troli')}<div><div style="font:400 34px/1.05 Serif">Dapatkan Hari Ini!</div><div style="font:500 18px/1.35 Mont;margin-top:4px">Klik link di bio atau WhatsApp terus</div></div></div>
+  <div class="src">Perkongsian ilmu umum. Bukan nasihat perubatan.<br>Sumber: amway.my</div></div></div>`+foot('');}
+];
+SL[n]();
+</script></body></html>
