@@ -18,3 +18,13 @@ Status: **DISAHKAN pengguna, 21 Dis 2026.** Guna untuk setiap set poster / carou
 - **"\*Gambar hanya ilustrasi sahaja"** pada setiap slaid yang ada gambar produk (huruf kecil italik, kiri bawah, dalam frame selamat).
 - Slaid akhir: "Perkongsian ilmu umum. Bukan nasihat perubatan." + amaran label (umur, hamil / menyusu, rujuk doktor) + "Sumber: amway.my".
 - Slaid simptom: diframe sebagai tanda perlu jumpa doktor, bukan masalah yang produk rawat. Tiada dakwaan rawat / cegah penyakit, tiada angka yang tiada di halaman rasmi.
+
+## 4. Kapsyen (setiap set poster)
+- Sediakan kapsyen Instagram, **Facebook**, Threads dan TikTok, setiap satu dengan butang Salin.
+- Kapsyen Facebook **wajib** ada ayat ini (tepat, Momyizz 21 Dis 2026):
+
+```
+Nak dapatkan produk, tekan sini👇👇👇
+www.wasap.my/60134207292/fbg
+```
+- Kapsyen juga ada "*Gambar hanya ilustrasi sahaja" dan nota "Perkongsian ilmu umum, bukan nasihat perubatan".
