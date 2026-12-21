@@ -10,7 +10,7 @@ Status: **DISAHKAN pengguna, 21 Dis 2026.** Guna untuk setiap set poster / carou
 - Latar krim / blush lembut dengan cahaya serong. Tajuk serif besar warna produk (contoh marun), "NUTRILITE™" huruf jarang di atas, pill bulat untuk subtajuk.
 - Kad putih bucu bulat, ikon garis halus + lencana tanda semak (atau nombor untuk langkah).
 - Gambar produk (kotak + pek / botol) dengan buah / bahan sebagai hiasan.
-- Pill "SLIDE UNTUK INFO →" di kanan bawah, footer `IG: @empayarbiz_momyizz | WhatsApp 013-420 7292`. Jangan guna handle / nombor dari poster contoh.
+- Footer (21 Dis 2026, sama seperti poster Omega-3): satu sticker 3D Momyizz berbingkai putih di bawah tengah (pose ikut produk, contoh tanda hati untuk produk wanita; sticker dalam `/mnt/project-files/stickers/`), kiri "INSTAGRAM / @empayarbiz_momyizz" + nota ilustrasi, kanan "WHATSAPP / 013-420 7292", pill "SLIDE UNTUK INFO →" di atas WhatsApp. Jangan guna handle / nombor dari poster contoh. Sticker tidak boleh tutup produk atau teks.
 - Set carousel 4 slaid: (1) hook "Wajib Tahu", (2) simptom / masalah, (3) kandungan & manfaat, (4) cara ambil & tempahan + CTA.
 - Contoh siap: `VIDEO_PRODUK/cranberry-probiotic/poster/poster.html`.
 
