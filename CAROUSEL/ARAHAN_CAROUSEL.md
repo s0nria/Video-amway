@@ -30,6 +30,9 @@ Status: **DISAHKAN pengguna, 10 Dis 2026.** Guna untuk setiap carousel baharu da
 4. Checklist posting dengan kiraan progres: Sebelum post / Instagram / TikTok / Threads / Lepas post.
 5. Nama fail: `IG-01-tajuk.png`, `TikTok-01-tajuk.png`. Versi edit tambah `-v2`, `-v3`.
 
+## SOP poster produk
+Gaya, nota wajib ("*Gambar hanya ilustrasi sahaja") dan susunan slaid: `TEMPLATES/SOP_POSTER_PRODUK.md`.
+
 ## Templat
 - `templat.html`: contoh "5 sarapan otak bawah 10 minit" (data slaid dalam `D`, pose sticker dalam `P`). Icon disusun automatik dalam frame.
 - `render_semak.py`: render dua set dan semak frame. Tukar senarai `N` ikut nama slaid.

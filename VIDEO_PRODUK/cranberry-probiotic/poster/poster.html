@@ -77,7 +77,7 @@ beg:'<path d="M14 30h42l-4 28H18z"/><path d="M24 30v-6a11 11 0 0 1 22 0v6"/><pat
 troli:'<path d="M6 12h9l7 30h30l6-20H18"/><circle cx="26" cy="52" r="4"/><circle cx="48" cy="52" r="4"/>'};
 const svg=(k,s)=>`<svg viewBox="0 0 70 70"${s?` style="width:${s}px;height:${s}px"`:''}>${I[k]}</svg>`;
 const ck='<div class="ck"><svg viewBox="0 0 20 20" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10l4 4 8-9"/></svg></div>';
-const foot=nx=>`<div class="ft"><div style="width:100%;display:flex;justify-content:flex-end;margin-bottom:16px">${nx?`<span class="next">${nx} →</span>`:''}</div><div class="foot">IG: @empayarbiz_momyizz &nbsp;|&nbsp; WhatsApp 013-420 7292</div></div>`;
+const foot=(nx,il=1)=>`<div class="ft"><div style="width:100%;display:flex;justify-content:space-between;align-items:center;margin-bottom:16px"><span class="src" style="font-style:italic">${il?'*Gambar hanya ilustrasi sahaja':''}</span>${nx?`<span class="next">${nx} →</span>`:''}</div><div class="foot">IG: @empayarbiz_momyizz &nbsp;|&nbsp; WhatsApp 013-420 7292</div></div>`;
 const SL=[
 ()=>{ // 1 hook: Wanita Wajib Tahu
  S.innerHTML=`<div class="eyebrow" style="margin-top:6px">RAHSIA KESIHATAN DALAMAN WANITA</div>
@@ -102,7 +102,7 @@ const SL=[
   </div>
   <div style="width:400px;margin:0 auto">${c('percik','Perubahan Warna','Keputihan kekuningan, kehijauan atau kelabu.')}</div>
   <div class="src" style="text-align:center;font-size:17px;color:var(--head)"><b>Tanda ini berlarutan? Dapatkan pemeriksaan doktor.</b></div>
- </div>`+foot('SLIDE UNTUK PENJAGAAN HARIAN');},
+ </div>`+foot('SLIDE UNTUK PENJAGAAN HARIAN',0);},
 ()=>{ // 3 produk
  const c=(k,b,s)=>`<div class="card row" style="padding:14px 18px;gap:12px">${ck}<div class="ic" style="width:62px;height:62px">${svg(k,56)}</div><div class="ct" style="padding-left:14px"><b style="font-size:20px;line-height:1.25">${b}</b>${s?`<span style="font-size:17px;margin-top:3px;line-height:1.32">${s}</span>`:''}</div></div>`;
  S.innerHTML=`<div class="brand">NUTRILITE™</div><div class="pill">CRANBERRY + PROBIOTIC + INULIN + FOS</div>

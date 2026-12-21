@@ -1,0 +1,20 @@
+# SOP poster produk (Momyizz)
+
+Status: **DISAHKAN pengguna, 21 Dis 2026.** Guna untuk setiap set poster / carousel produk. Ikut juga `CAROUSEL/ARAHAN_CAROUSEL.md` (saiz, frame selamat, cara hantar).
+
+## 1. Aliran kerja
+- Satu thread untuk satu produk buat video **dan** poster (guna semula info produk yang dah disemak). Produk yang belum pernah diedit: thread baharu.
+- Info produk dari halaman rasmi amway.my sahaja untuk dakwaan. Key selling dalam `AMWAY_BRAND/KEY_SELLING.md`.
+
+## 2. Gaya (rujukan: 4 poster Nutrilite Cranberry yang Momyizz beri, 21 Dis 2026)
+- Latar krim / blush lembut dengan cahaya serong. Tajuk serif besar warna produk (contoh marun), "NUTRILITE™" huruf jarang di atas, pill bulat untuk subtajuk.
+- Kad putih bucu bulat, ikon garis halus + lencana tanda semak (atau nombor untuk langkah).
+- Gambar produk (kotak + pek / botol) dengan buah / bahan sebagai hiasan.
+- Pill "SLIDE UNTUK INFO →" di kanan bawah, footer `IG: @empayarbiz_momyizz | WhatsApp 013-420 7292`. Jangan guna handle / nombor dari poster contoh.
+- Set carousel 4 slaid: (1) hook "Wajib Tahu", (2) simptom / masalah, (3) kandungan & manfaat, (4) cara ambil & tempahan + CTA.
+- Contoh siap: `VIDEO_PRODUK/cranberry-probiotic/poster/poster.html`.
+
+## 3. Nota wajib
+- **"\*Gambar hanya ilustrasi sahaja"** pada setiap slaid yang ada gambar produk (huruf kecil italik, kiri bawah, dalam frame selamat).
+- Slaid akhir: "Perkongsian ilmu umum. Bukan nasihat perubatan." + amaran label (umur, hamil / menyusu, rujuk doktor) + "Sumber: amway.my".
+- Slaid simptom: diframe sebagai tanda perlu jumpa doktor, bukan masalah yang produk rawat. Tiada dakwaan rawat / cegah penyakit, tiada angka yang tiada di halaman rasmi.
