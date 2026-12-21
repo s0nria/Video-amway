@@ -232,7 +232,7 @@ Sumber: https://www.amway.my/pdpcontent/MYBN/120571_en.html · https://www.amway
 | ❌ | "Baiki leaky gut", "rawat sembelit / IBS", "tingkatkan imun", "buang toksin" | Dilarang: dakwaan perubatan, tiada di halaman rasmi |
 
 ## NUTRILITE CRANBERRY FRUIT DRINK BASE WITH PROBIOTIC, INULIN & FOS (khusus wanita, untuk siri seterusnya)
-Sumber: https://www.amway.my/Brands/Nutrilite/Nutrilite-Cranberry-Fruit-Drink-Base-with-Probiotic,-Inulin-&-FOS/p/125341 · https://www.amway.my/pdpcontent/MYBN/125341_en.html (semak 20 Nov 2026). Gambar: PERLU.
+Sumber: https://www.amway.my/Brands/Nutrilite/Nutrilite-Cranberry-Fruit-Drink-Base-with-Probiotic,-Inulin-&-FOS/p/125341 · https://www.amway.my/pdpcontent/MYBN/125341_en.html (semak 20 Nov & 21 Dis 2026). Gambar: PERLU.
 
 | | Key selling (BM) | Petikan rasmi |
 |---|---|---|
@@ -244,7 +244,12 @@ Sumber: https://www.amway.my/Brands/Nutrilite/Nutrilite-Cranberry-Fruit-Drink-Ba
 | ✅ | Untuk 12 tahun ke atas; ada susu | "12 years & above" · "Contains milk" |
 | ✅ | Amaran: bawah 12 tahun, hamil / menyusu atau ada masalah kesihatan, rujuk doktor | "should consult a physician before using this product" |
 | ❌ | "Cegah / rawat jangkitan saluran kencing (UTI)", "rawat keputihan", "seimbangkan hormon" | Dilarang: dakwaan perubatan, tiada di halaman produk |
-| ⚠️ | Dakwaan pH faraj (artikel amwaynow.my) | PERLU SEMAK sebelum digunakan; bukan dari halaman produk |
+| ✅ | Disokong lebih 20 tahun kajian makmal & 10 tahun penilaian klinikal; 3 strain probiotik dikaji secara klinikal | "Backed by more than 20 years of laboratory research and 10 years of clinical evaluation" · "3 clinically studied Lactobacillus strains" (semak 21 Dis 2026) |
+| ✅ | Dwi-tindakan prebiotik + probiotik, diformulasi khas untuk wanita | "dual-action prebiotic and probiotic" · "Specially formulated as optimal probiotics for women" |
+| ✅ | Bantu capai tahap pH optimum, sokong mikrobiota faraj, kekalkan kesihatan & fungsi usus | "help reach optimal pH levels, support your vaginal microbiota, and maintain healthy intestinal and gut function" |
+| ✅ | Tiada pewarna, perisa tiruan atau pengawet | "Contains no artificial colours, flavours, or preservatives" |
+| ⚠️ | Angka pH "3.8–4.5" / "3.8–4.2", "10 bilion CFU" | Tiada di halaman rasmi MY (hanya poster contoh / artikel amwaynow). Tulis "tahap pH optimum" tanpa angka |
+| ⚠️ | Poster simptom (pedih, ruam, keputihan pekat, warna berubah) | Mesti diframe "tanda perlu jumpa doktor", bukan masalah yang produk selesaikan |
 
 ## NUTRILITE MIXED FIBER POWDER (4.5g x 30 paket, #102736)
 Halaman produk tiada maklumat ramuan / dakwaan semasa semakan 20 Nov 2026. ❌ PERLU SEMAK label sebelum digunakan. Untuk serat prebiotik, guna **Mixed FOS with Grape Ferment** (di atas).
