@@ -21,6 +21,7 @@ Status: **DISAHKAN pengguna, 21 Dis 2026.** Guna untuk setiap set poster / carou
 
 ## 4. Kapsyen (setiap set poster)
 - Sediakan kapsyen Instagram, **Facebook**, Threads dan TikTok, setiap satu dengan butang Salin.
+- Kapsyen TikTok (Momyizz, 21 Dis 2026): **ringkas tapi padat info**. Hook 1 baris, 4–5 poin ✅ key selling dari halaman rasmi, cara ambil, CTA (link di bio / WhatsApp), nota ilustrasi + bukan nasihat perubatan, 4–5 hashtag.
 - Kapsyen Facebook **wajib** ada ayat ini (tepat, Momyizz 21 Dis 2026):
 
 ```
