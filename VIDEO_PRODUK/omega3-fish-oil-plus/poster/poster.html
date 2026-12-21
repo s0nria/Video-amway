@@ -42,6 +42,7 @@ h1.big{font-size:96px}
 .num{position:absolute;left:-14px;top:-14px;width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;font:700 20px/40px Mont;text-align:center}
 .cta{background:linear-gradient(135deg,#2E5A85,#1E3A5C);color:#fff;border-radius:22px;display:flex;align-items:center;gap:20px;padding:20px 26px;box-shadow:0 12px 28px rgba(30,58,92,.3)}
 .cta svg{width:60px;height:60px;fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+img.stk{position:absolute;filter:drop-shadow(0 10px 16px rgba(30,58,92,.22))}
 img.botol{filter:drop-shadow(0 26px 30px rgba(30,58,92,.28))}
 </style></head><body>
 <div class="bg"><div class="streak" style="left:620px"></div><div class="streak" style="left:880px;width:160px"></div><div class="wave" id="wave"></div></div>
@@ -88,14 +89,16 @@ const SL=[
  <div class="sub brush" style="margin-top:12px">Kenapa EPA &amp; DHA penting<br>untuk badan anda?</div>
  <div style="position:relative;width:100%;flex:1;margin:${10+extra/3}px 0 96px">
   <img class="botol" src="a/botol.png" style="position:absolute;left:50%;transform:translateX(-50%);bottom:0;top:10px;height:calc(100% - 10px)">
+  <img class="stk" src="a/stk-peluk-tubuh.png" style="left:0;bottom:0;height:${235+extra/2}px">
   <div class="card" style="position:absolute;right:0;top:${40+extra/3}px;width:210px;padding:16px;text-align:center"><div class="ic" style="margin:0 auto">${svg('otak')}</div><div class="ct"><b style="font-size:21px">Otak</b></div></div>
   <div class="card" style="position:absolute;right:0;top:${210+extra/2}px;width:210px;padding:16px;text-align:center"><div class="ic" style="margin:0 auto">${svg('jantung')}</div><div class="ct"><b style="font-size:21px">Jantung</b></div></div>
-  <div class="card" style="position:absolute;left:0;top:${120+extra/3}px;width:210px;padding:16px;text-align:center"><div class="ic" style="margin:0 auto">${svg('ikan')}</div><div class="ct"><b style="font-size:21px">Ikan kecil</b><span style="font-size:16px">perairan Peru</span></div></div>
+  <div class="card" style="position:absolute;left:0;top:${30+extra/4}px;width:210px;padding:16px;text-align:center"><div class="ic" style="margin:0 auto">${svg('ikan')}</div><div class="ct"><b style="font-size:21px">Ikan kecil</b><span style="font-size:16px">perairan Peru</span></div></div>
  </div>`+foot('SLIDE UNTUK INFO');
  },
 ()=>{ // 2 jenis
  S.innerHTML=head('Kenali 3 Jenis Omega-3','ALA • EPA • DHA','Badan hasilkan EPA &amp; DHA dalam jumlah yang sangat sedikit.')+
- `<div class="body" style="margin-top:20px">
+ `<div class="body" style="margin-top:20px;padding-right:225px;position:relative">
+ <img class="stk" src="a/stk-peluk-tubuh.png" style="right:0;bottom:30px;height:270px">
  ${card('daun','ALA','Sumber tumbuhan: biji rami, chia &amp; walnut. Badan tukar sedikit sahaja kepada EPA &amp; DHA.')}
  ${card('ikan','EPA','Sumber laut: ikan seperti sardin, bilis &amp; makarel.')}
  ${card('otak','DHA','Sumber laut. Banyak terdapat di otak &amp; retina mata.')}
@@ -103,14 +106,14 @@ const SL=[
 ()=>{ // 3 produk
  S.innerHTML=head('Omega-3 Fish Oil Plus','EPA + DHA + VITAMIN E')+
  `<div style="width:100%;flex:1;display:flex;gap:22px;margin:18px 0 96px">
-  <div style="width:240px;flex:none;position:relative"><img class="botol" src="a/botol.png" style="position:absolute;left:0;top:50%;transform:translateY(-50%);width:240px"></div>
+  <div style="width:240px;flex:none;position:relative"><img class="botol" src="a/botol.png" style="position:absolute;left:30px;top:0;width:${165+extra/3}px"><img class="stk" src="a/stk-peluk-tubuh.png" style="left:20px;bottom:0;height:${205+extra*0.4}px"></div>
   <div style="flex:1;display:flex;flex-direction:column;justify-content:space-evenly;padding-left:14px">
   ${[['titis','286 mg EPA + 214 mg DHA','Jumlah 500 mg omega-3 sebiji'],['jantung','Sokong kesihatan otak &amp; jantung','Peranan utama EPA &amp; DHA'],['perisai','15 IU vitamin E','Sokongan antioksidan'],['ikan','Ikan kecil dari perairan Peru','Bilis, sardin &amp; makarel'],['tiada','Tiada pewarna, perisa &amp; pengawet tiruan',''],['hidung','Kurang rasa hanyir','Ditambah lime oil, bau lebih segar']].map(([k,b,s])=>`<div class="card row" style="padding:14px 18px;gap:14px">${ck}<div class="ic" style="width:58px;height:58px">${svg(k).replace('<svg','<svg style="width:52px;height:52px"')}</div><div class="ct"><b style="font-size:22px">${b}</b>${s?`<span style="font-size:18px;margin-top:2px">${s}</span>`:''}</div></div>`).join('')}
   <div class="src">Sumber: amway.my</div></div></div>`+foot('SLIDE CARA AMALAN');},
 ()=>{ // 4 amalan
  S.innerHTML=head('Mudah Diamalkan<br>Setiap Hari','CARA PENGAMBILAN &amp; TEMPAHAN')+
  `<div style="width:100%;flex:1;display:flex;gap:22px;margin:18px 0 96px">
-  <div style="width:220px;flex:none;position:relative"><img class="botol" src="a/botol.png" style="position:absolute;left:0;top:50%;transform:translateY(-50%);width:220px"></div>
+  <div style="width:220px;flex:none;position:relative"><img class="botol" src="a/botol.png" style="position:absolute;left:45px;top:0;width:${125+extra/3}px"><img class="stk" src="a/stk-peluk-tubuh.png" style="left:0;bottom:0;height:${218+extra*0.4}px"></div>
   <div style="flex:1;display:flex;flex-direction:column;justify-content:space-evenly;padding-left:14px">
   ${[['makan','1 Softgel Sehari','Dewasa, sekali sehari selepas makan.'],['kalendar','30 atau 60 Softgel','Pilih saiz botol ikut keperluan anda.'],['doktor','Hamil atau Menyusu?','Rujuk doktor sebelum mengambil.']].map(([k,b,s],i)=>`<div class="card row" style="padding:16px 18px">${'<div class="num">'+(i+1)+'</div>'}<div class="ic">${svg(k)}</div><div class="ct"><b>${b}</b><span>${s}</span></div></div>`).join('')}
   <div class="cta">${svg('troli')}<div><div style="font:400 34px/1.05 Serif">Dapatkan Hari Ini!</div><div style="font:500 18px/1.35 Mont;margin-top:4px">Klik link di bio atau WhatsApp terus</div></div></div>

@@ -49,6 +49,7 @@ Fail PNG lutsinar dalam `STICKERS/`. Dua set pakaian + kartun:
 | `06-satin-lambai-dua-tangan` · `07-satin-lambai-satu-tangan` | Melambai | Sapaan pembukaan / penutup |
 | `11-kartun-berdiri-penuh` | Berdiri penuh (kartun) | Intro siri, watak Momyizz |
 | `22-kartun-berdiri-separuh` | Berdiri separuh badan (kartun) | Pembuka, perkenalan, sebelah kad teks |
+| `23-purple-peluk-tubuh` | Berpeluk tubuh, baju purple (foto sebenar, dipotong) | **Sticker poster pilihan Momyizz (21 Dis): satu sticker ini di setiap slaid poster** |
 
 Peraturan penggunaan (cadangan, boleh diubah pengguna):
 1. Satu video guna satu set pakaian sahaja supaya konsisten. **Blazer** untuk fakta, kesihatan, mikroplastik. **Satin** untuk lifestyle, keluarga, kecantikan. Kartun boleh dicampur dengan mana-mana set.

@@ -43,3 +43,4 @@ Status: **DISAHKAN pengguna, 10 Dis 2026.** Guna untuk setiap carousel baharu da
   www.wasap.my/60134207292/fbg
   ```
 - Sediakan juga **ayat komen pin** yang pendek (1 baris ikut produk) beserta ayat dan pautan yang sama di atas, untuk dipin di ruang komen.
+- **Sticker poster produk:** guna SATU sticker sahaja, `AMWAY_BRAND/STICKERS/23-purple-peluk-tubuh.png` (berpeluk tubuh, baju purple), di setiap slaid. Kecil, dalam frame, tidak tutup ayat, kad atau botol/label produk.
