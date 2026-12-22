@@ -36,3 +36,6 @@ www.wasap.my/60134207292/fbg
 Nak dapatkan produk, tekan sini👇👇👇
 www.wasap.my/60134207292/fbg
 ```
+
+## 5. Video produk
+- Setiap video produk yang siap: hantar **kapsyen TikTok** sekali (ringkas tapi padat info, format sama seperti kapsyen TikTok poster). Arahan Momyizz, 22 Dis 2026.
