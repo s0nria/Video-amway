@@ -39,3 +39,9 @@ www.wasap.my/60134207292/fbg
 
 ## 5. Video produk
 - Setiap video produk yang siap: hantar **kapsyen TikTok** sekali (ringkas tapi padat info, format sama seperti kapsyen TikTok poster). Arahan Momyizz, 22 Dis 2026.
+
+## 6. Footer baharu (Momyizz, 22 Dis 2026, untuk semua poster akan datang)
+- **Tiada label "INSTAGRAM" dan "WHATSAPP"** lagi.
+- Kiri sticker: **Your Health & Beauty Buddy is Here**
+- Kanan sticker (2 baris): **Klik link di Bio** / **DM 013-4207292**
+- Sticker Momyizz kekal di bawah tengah; nota "*Gambar hanya ilustrasi sahaja" kekal.
