@@ -24,3 +24,21 @@ Untuk wanita 12 tahun ke atas. Nak dapatkan? Klik link di bio atau WhatsApp 013-
 *Gambar hanya ilustrasi. Bukan nasihat perubatan.
 #kesihatanwanita #probiotikwanita #nutrilite #amwaymalaysia #fyp
 ```
+
+## Video 2 "3 bakteria baik dalam 1 pek" (20.4 s, 22 Dis 2026)
+`python3 bg.py - /tmp/cvid/bg2.mp4 klip2.json` → `node render.js v2.html /tmp/cvid/f2 30` → ffmpeg overlay (sama, -t 20.4).
+Babak: hook 0–3, label belakang kotak (3 strain = 10 bilion CFU, + inulin & FOS) 3–6 (watermark disorok supaya tak tutup label), NCFM 6–8.8, La-14 8.8–11.6, HN001 11.6–14.4, sesuai untuk wanita yang (gaya hidup, bukan penyakit) 14.4–17.9, CTA + sticker 17.9–20.4.
+Fakta strain (info umum kajian, bukan dakwaan produk): NCFM antara strain acidophilus paling banyak dikaji, kajian kecil bersama Bi-07 kurangkan kembung (pesakit gangguan usus); La-14 + HN001 dikaji bersama untuk kesihatan wanita (Arch Gynecol Obstet 2015 pilot; Microorganisms 2023 RCT: mikrobiota faraj wanita sihat kekal stabil); La-14 & HN001 melekat pada sel HeLa (makmal); HN001 dipilih kerana tahan asid (pengeluar strain). CFU dari label: La-14 2.23, HN001 2.42, NCFM 5.35 bilion/2g.
+
+Kapsyen TikTok video 2:
+```
+3 bakteria baik dalam 1 pek, apa fungsinya? 🦠🌸
+1️⃣ L. acidophilus NCFM: antara strain acidophilus paling banyak dikaji, untuk keselesaan perut & usus
+2️⃣ L. acidophilus La-14: pasangan HN001 dalam kajian kesihatan wanita
+3️⃣ L. rhamnosus HN001: tahan suasana berasid
+➕ Inulin & FOS = makanan bakteria baik. Jumlah 10 bilion CFU setiap pek
+Sesuai untuk wanita yang kurang makan sayur, sibuk makan di luar, kerap travel & nak jaga keseimbangan pH dalaman.
+Nak dapatkan? Klik link di bio atau WhatsApp 013-420 7292
+*Gambar hanya ilustrasi. Bukan nasihat perubatan. Simptom berlarutan, jumpa doktor.
+#probiotikwanita #kesihatanwanita #nutrilite #amwaymalaysia #fyp
+```
